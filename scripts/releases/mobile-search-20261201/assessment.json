@@ -1,0 +1,57 @@
+{
+  "observedOn": "2026-12-01",
+  "current": [
+    "2026-11-22",
+    "2026-11-28"
+  ],
+  "previous": [
+    "2026-11-15",
+    "2026-11-21"
+  ],
+  "scope": [
+    "madabase.com",
+    "baby.madabase.com",
+    "homeoffice.madabase.com",
+    "network.madabase.com",
+    "pets.madabase.com",
+    "smarthome.madabase.com"
+  ],
+  "performance": {
+    "google": {
+      "impressions": 72,
+      "previousImpressions": 124,
+      "clicks": 0,
+      "previousClicks": 0
+    },
+    "bing": {
+      "impressions": 302,
+      "previousImpressions": 331,
+      "clicks": 3,
+      "previousClicks": 9
+    },
+    "googleRows": 96,
+    "bingRows": 101,
+    "bingActiveRows": 93
+  },
+  "submittedIndex": {
+    "asOf": "2026-11-27",
+    "total": 1145,
+    "indexed": 611,
+    "notIndexed": 534,
+    "previousAsOf": "2026-11-23",
+    "previousIndexed": 601
+  },
+  "aqara": {
+    "status": "indexed",
+    "lastCrawlDisplayed": "Nov 29, 2026, 7:13:59 PM",
+    "canonical": "self and Google-selected inspected URL",
+    "repeatSubmissionNeeded": false
+  },
+  "decision": "Publish the previously validated D8 mobile summary consolidation and Xfinity title/answer update. No new SKU expansion or broad redesign justified by this small window.",
+  "limitations": [
+    "The two pending page changes have not yet been deployed; current metrics do not measure them.",
+    "Performance is active-host page aggregation; filtered Google totals may be partial.",
+    "Bing totals are Web served-page rows, excluding retired hosts; not the Web-and-Chat overview.",
+    "Index summary lags today and does not prove traffic or sales gains."
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "host": "baby.madabase.com",
+    "path": "/reviews/momcozy-deepclean-d8-bottle-washer",
+    "status": 200,
+    "newXfinityTitleMentioned": false
+  },
+  {
+    "host": "baby.madabase.com",
+    "path": "/categories/feeding",
+    "status": 200,
+    "newXfinityTitleMentioned": false
+  },
+  {
+    "host": "baby.madabase.com",
+    "path": "/sitemap.xml",
+    "status": 200,
+    "newXfinityTitleMentioned": false
+  },
+  {
+    "host": "network.madabase.com",
+    "path": "/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+    "status": 200,
+    "newXfinityTitleMentioned": true
+  },
+  {
+    "host": "network.madabase.com",
+    "path": "/guides/deco-mesh-connection-drops-troubleshooting",
+    "status": 200,
+    "newXfinityTitleMentioned": true
+  },
+  {
+    "host": "network.madabase.com",
+    "path": "/guides/modem-router-combo-vs-separate-modem-router-guide",
+    "status": 200,
+    "newXfinityTitleMentioned": true
+  },
+  {
+    "host": "network.madabase.com",
+    "path": "/reviews/hitron-coda56-cable-modem",
+    "status": 200,
+    "newXfinityTitleMentioned": true
+  },
+  {
+    "host": "network.madabase.com",
+    "path": "/best/arris-s33-vs-motorola-mb8611-vs-hitron-coda56",
+    "status": 200,
+    "newXfinityTitleMentioned": true
+  },
+  {
+    "host": "network.madabase.com",
+    "path": "/categories/wired",
+    "status": 200,
+    "newXfinityTitleMentioned": true
+  },
+  {
+    "host": "network.madabase.com",
+    "path": "/sitemap.xml",
+    "status": 200,
+    "newXfinityTitleMentioned": false
+  }
+]

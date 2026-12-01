@@ -1,0 +1,21 @@
+# D8 mobile and Xfinity search update — December 1, 2026
+
+The owner requested a fresh review and publication with the changes deferred on November 29. The application source commit is `d5707b20f329d0e556c7ce5c3475beed30654f59`. Only five application files belong to this release; existing CJ click reporting, package scripts and shared ledgers remain excluded.
+
+D8 uses one compact mobile decision summary before the existing retailer button, with its load, sink-hose and exact US model checks. Repeated mobile badges/cards/verdict are suppressed; desktop and other products retain their existing presentation. The button's exact ASIN, tracking tag, disclosure and tracking behavior remain intact. Xfinity's title, description and short answer explain what bridge mode changes, including the distinction between private Wi-Fi and the separate Home Hotspot. Its URL, canonical and detailed setup sections are preserved. Xfinity's official instructions were checked again December 1; the content edit date remains November 29.
+
+`assessment.json` contains the fresh, comparable November 22–28 versus November 15–21 active-host search rows. Google Web page aggregation shows 72 versus 124 impressions and zero clicks in both periods. Bing Web page rows show 302 versus 331 impressions and 3 versus 9 clicks. The pending changes were not deployed during these periods. The Google submitted-URL report, as of November 27, shows 611 indexed and 534 not indexed out of the same 1,145 URLs. Aqara's Home Assistant guide is now indexed, with a November 29 crawl and self canonical; no repeat request is needed. Small samples do not justify adding more SKUs or a broad redesign.
+
+## Local validation and package
+
+The clean archived application commit passed a Node 20 production build, lint with zero errors and one pre-existing unused-import warning, 23 mocked controller failure/recovery cases, and all 91 local rendered requests. Mobile checks at 320px and 390px show no page overflow. At 390px, D8's summary starts at 375px and its one first-viewport purchase button starts at 603px. Desktop at 1280px retains the original verdict. `artifact.json` pins the archive SHA256, byte count and build ID; its archive contains no environment files. The Linux sharp dependencies reuse a version-matched local runtime; no production install or build is performed.
+
+The uploaded archive is `/tmp/mobile-search-20261201-c82d7b1b.tgz`; its server SHA256 matches `artifact.json`. The server source checkout is `/srv/madabase-affiliate/sources/9b924b7`. Its sole pre-existing modification was the previous runtime archive. Before activation, fast-forward to the release metadata commit, copy the verified upload to `apps/affiliate/.release/affiliate-runtime.tgz`, and run `deploy.py prepare --revision FULL_METADATA_COMMIT` followed by the default `deploy.py activate`.
+
+## Activation and acceptance
+
+The controller keeps the existing capacity gates, immutable previous release, retained static assets, pointer checks and recovery timer. State is isolated in `/var/tmp/madabase-mobile-search-20261201`. Default activation switches Affiliate only. No Main restart is authorized for this release; do not use `--allow-main-restart` without a new explicit approval. The baseline Main PID is `721580`. Retired services remain stopped and must retain their 410 responses. No database writes, firewall changes or server dependency installation are part of this release.
+
+After origin acceptance, purge only the ten prefixes and two exact homepage URLs listed beside this file. They include the four Network journeys that actually render the changed Xfinity title. No directory-root prefix or whole-zone purge is allowed. Verify plain public pages, both changed bodies, metadata, affiliate attribution, repeat cache responses and the unchanged Main process. Run `verify-release.py --output public-acceptance.json` for the public 91-request check. Submit only the changed D8 and Xfinity URLs for recrawling after the public bodies pass. Submission receipts are separate from actual indexing and performance.
+
+Production activation, public acceptance and final service health must be recorded before marking this release published. Use `deploy.py rollback` to restore the retained previous release if needed.

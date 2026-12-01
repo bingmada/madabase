@@ -1,0 +1,18 @@
+{
+  "status": "ready_after_local_validation",
+  "sourceRevision": "d5707b20f329d0e556c7ce5c3475beed30654f59",
+  "publicationAuthorizedOn": "2026-12-01",
+  "productionVerified": false,
+  "checks": {
+    "cleanProductionBuild": "passed",
+    "lintErrors": 0,
+    "preExistingLintWarnings": 1,
+    "controllerFailureRecoveryCases": 23,
+    "localRenderedRequests": 91,
+    "localRenderedFailures": 0,
+    "archiveEnvironmentFiles": 0,
+    "serverSha256Matched": true
+  },
+  "mainRestartAuthorized": false,
+  "unrelatedWorkingTreeChangesIncluded": false
+}
