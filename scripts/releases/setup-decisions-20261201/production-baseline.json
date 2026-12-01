@@ -1,0 +1,22 @@
+{
+  "units": {
+    "main": {
+      "MainPID": "815623",
+      "WorkingDirectory": "/srv/madabase-main/releases/network-readiness-20261109-ec9b2bcc9e42a9ab0a6030bc2821f52b6cebe2a8",
+      "ActiveState": "active"
+    },
+    "affiliate": {
+      "MainPID": "815739",
+      "WorkingDirectory": "/srv/madabase-affiliate/releases/mobile-search-20261201-b33a12053ae207547e190748246e185da0d4f818",
+      "ActiveState": "active"
+    }
+  },
+  "availableMiB": 372.78125,
+  "anonymousMiB": {
+    "main": 76.25390625,
+    "affiliate": 533.8984375
+  },
+  "affiliateOnlyForecastMiB": 906.6796875,
+  "requiredForecastMiB": 768,
+  "current": "/srv/madabase-affiliate/releases/mobile-search-20261201-b33a12053ae207547e190748246e185da0d4f818"
+}

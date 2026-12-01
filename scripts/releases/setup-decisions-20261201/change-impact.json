@@ -1,0 +1,30 @@
+{
+  "changedCanonicals": [
+    "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+    "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide",
+    "https://network.madabase.com/reviews/tp-link-deco-be67-wifi-7-mesh",
+    "https://network.madabase.com/reviews/tp-link-deco-be25-wifi-7-mesh",
+    "https://network.madabase.com/reviews/tp-link-deco-be85-wifi-7-mesh",
+    "https://network.madabase.com/reviews/asus-zenwifi-bt6-wifi-7-mesh",
+    "https://network.madabase.com/reviews/reolink-rla-ps1-poe-switch",
+    "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+    "https://smarthome.madabase.com/reviews/aqara-smart-lock-u100",
+    "https://smarthome.madabase.com/reviews/ring-battery-doorbell-plus-2nd-gen",
+    "https://smarthome.madabase.com/reviews/tapo-d210-video-doorbell",
+    "https://smarthome.madabase.com/reviews/ecobee-smart-thermostat-premium",
+    "https://smarthome.madabase.com/reviews/google-nest-learning-thermostat-4th-gen",
+    "https://smarthome.madabase.com/reviews/aqara-water-leak-sensor-3-pack-hub-kit",
+    "https://smarthome.madabase.com/reviews/govee-wifi-water-leak-detector-3-pack",
+    "https://network.madabase.com/reviews/trendnet-teg-s380-2-5g-switch"
+  ],
+  "newIndexableUrls": 0,
+  "retirementAuthorized": false,
+  "coreGuidePaths": [
+    "/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+    "/guides/aqara-hub-m3-home-assistant-matter-guide"
+  ],
+  "categories": {
+    "network.madabase.com": "/categories/wired",
+    "smarthome.madabase.com": "/categories/automation"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "sourceRevision": "5feba8503b232c1029890aafb408f977b6b60046",
+  "status": "local_verified_ready_to_publish",
+  "sitesRetired": [],
+  "mainRestartAuthorized": false,
+  "newIndexableUrls": 0,
+  "skill": {
+    "path": "/Users/liyingda/.codex/skills/madabase-website-operator/SKILL.md",
+    "validation": "passed",
+    "beforeBackup": "artifacts/operating-reset-20261201/skill-before",
+    "change": "Keep current task strategy in the repository; preserve URLs/tasks without freezing truthful improvements."
+  },
+  "checks": {
+    "xfinityDecisionCases": 16,
+    "aqaraDocumentedPaths": 5,
+    "fullSeoAudit": "passed",
+    "controllerFailureRecoveryCases": 23,
+    "productionBuild": "passed",
+    "environmentFilesInArchive": 0,
+    "localRequests": 132,
+    "localFailures": 0,
+    "mobile320NoOverflow": true,
+    "unsafeArchiveLinks": 0
+  },
+  "scope": "Two existing guide tools, current operating policy and protection list, 14 documentation-only product evidence classifications; existing merchant identities, site membership and unrelated CJ work excluded.",
+  "publication": null
+}

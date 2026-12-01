@@ -1,0 +1,17 @@
+{
+  "builtLocally": true,
+  "serverBuildAllowed": false,
+  "sourceRevision": "5feba8503b232c1029890aafb408f977b6b60046",
+  "environmentFilesInArchive": 0,
+  "unsafeLinksInArchive": 0,
+  "archiveFiles": 5713,
+  "artifacts": {
+    "affiliate": {
+      "buildId": "2YpmHgRkmyY2zmS3HajUT",
+      "sha256": "edf38187a6fa515abbe00028057afb93adb98a73fe1db0d3161276476ed1a82d",
+      "bytes": 59585799,
+      "distDir": ".next-release",
+      "archivePath": "apps/affiliate/.release/affiliate-runtime.tgz"
+    }
+  }
+}

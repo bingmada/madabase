@@ -1,0 +1,75 @@
+{
+  "xfinity": {
+    "unknownHeld": true,
+    "staleResultCleared": true,
+    "extendersBlocked": true,
+    "bridgePlan": true,
+    "keepCurrent": true,
+    "mobile390": {
+      "canonical": "http://network.localhost:3142/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "result": "bridge-plan",
+      "scrollWidth": 375,
+      "viewport": 390
+    },
+    "mobile320": {
+      "scrollWidth": 305,
+      "viewport": 320
+    }
+  },
+  "aqara": {
+    "cases": [
+      {
+        "selected": "door-p2",
+        "visible": [
+          "door-p2"
+        ],
+        "oneMatchingDevice": true,
+        "versionBoundaryVisible": true
+      },
+      {
+        "selected": "motion-p2",
+        "visible": [
+          "motion-p2"
+        ],
+        "oneMatchingDevice": true,
+        "versionBoundaryVisible": true
+      },
+      {
+        "selected": "door-t1",
+        "visible": [
+          "door-t1"
+        ],
+        "oneMatchingDevice": true,
+        "versionBoundaryVisible": true
+      },
+      {
+        "selected": "temperature-t1",
+        "visible": [
+          "temperature-t1"
+        ],
+        "oneMatchingDevice": true,
+        "versionBoundaryVisible": true
+      },
+      {
+        "selected": "presence-fp2",
+        "visible": [
+          "presence-fp2"
+        ],
+        "oneMatchingDevice": true,
+        "versionBoundaryVisible": true
+      }
+    ],
+    "mobile390": {
+      "scrollWidth": 375,
+      "viewport": 390
+    },
+    "mobile320": {
+      "scrollWidth": 305,
+      "viewport": 320
+    },
+    "desktop1280": {
+      "scrollWidth": 1265,
+      "viewport": 1280
+    }
+  }
+}
