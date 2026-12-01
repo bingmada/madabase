@@ -1,0 +1,33 @@
+{
+  "status": "local_implementation_validated_not_published",
+  "scope": "Madabase shopping and audited content remediation",
+  "requiredBuildAndDeployApps": [
+    "main",
+    "affiliate"
+  ],
+  "reason": "Main embeds generated search, shopping and research snapshots. Publishing only affiliate would leave the primary discovery entry stale.",
+  "retainedSites": [
+    "madabase.com",
+    "homeoffice.madabase.com",
+    "network.madabase.com",
+    "smarthome.madabase.com",
+    "baby.madabase.com",
+    "pets.madabase.com"
+  ],
+  "newPublicRoutes": [],
+  "siteRetirement": false,
+  "searchSnapshots": [
+    "apps/main/lib/search-index.json",
+    "apps/main/lib/shopping-catalog.json",
+    "apps/main/lib/research-updates.json"
+  ],
+  "validationBeforeRelease": [
+    "node apps/affiliate/scripts/export-site-search.mjs --check",
+    "node apps/affiliate/scripts/check-shopping-remediation.mjs",
+    "node apps/affiliate/scripts/check-regional-product-purchase-scope.mjs",
+    "node apps/affiliate/scripts/check-audit-smarthome-repairs.mjs --runtime"
+  ],
+  "report": "apps/affiliate/reports/platform-remediation-2026-12-01/delivery.json",
+  "runtimeAndCache": "Use the applicable production capacity gate and rollback process; define affected URLs from the final two-app release. This manifest does not execute deployment or broaden a cache purge.",
+  "protected": "Existing identities, original offer holds, draft/discovery exclusions, canonical URLs and retained sites remain in scope for verification."
+}

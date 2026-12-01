@@ -1,0 +1,442 @@
+{
+  "mainChecks": [
+    {
+      "host": "madabase.com",
+      "path": "/",
+      "markers": [
+        "Find gear that fits your home.",
+        "Your comparison",
+        "Shop category",
+        "Specific requirement"
+      ],
+      "canonical": "https://madabase.com"
+    },
+    {
+      "host": "madabase.com",
+      "path": "/research",
+      "markers": [
+        "MacBook Dual-Monitor Dock",
+        "Powered Cooling"
+      ],
+      "canonical": "https://madabase.com/research",
+      "noindex": false
+    },
+    {
+      "host": "madabase.com",
+      "path": "/guides/home-office-network-and-ergonomics",
+      "markers": [
+        "https://network.madabase.com/guides/usb-c-ethernet-adapter-guide"
+      ],
+      "canonical": "https://madabase.com/guides/home-office-network-and-ergonomics",
+      "negativeMarkers": [
+        "/guides/ethernet-adapter-speed-troubleshooting"
+      ],
+      "noindex": false
+    },
+    {
+      "host": "madabase.com",
+      "path": "/search?q=Momcozy%20D8",
+      "markers": [
+        "Momcozy DeepClean D8 Bottle Washer",
+        "momcozy-deepclean-d8-vs-kleanpal-pro"
+      ],
+      "canonical": "https://madabase.com/search",
+      "noindex": true
+    }
+  ],
+  "affiliateChecks": [
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/",
+      "markers": [
+        "Find the right fit for your home office.",
+        "Your comparison"
+      ],
+      "canonical": "https://homeoffice.madabase.com",
+      "noindex": false
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/",
+      "markers": [
+        "Compare home-network equipment",
+        "Your comparison"
+      ],
+      "canonical": "https://network.madabase.com",
+      "noindex": false
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/",
+      "markers": [
+        "Choose smart-home gear that fits your home.",
+        "Your comparison"
+      ],
+      "canonical": "https://smarthome.madabase.com",
+      "noindex": false
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/",
+      "markers": [
+        "Find baby gear for your daily routine.",
+        "Your comparison"
+      ],
+      "canonical": "https://baby.madabase.com",
+      "noindex": false
+    },
+    {
+      "host": "pets.madabase.com",
+      "path": "/",
+      "markers": [
+        "Find gear for your pet’s daily routine.",
+        "Your comparison"
+      ],
+      "canonical": "https://pets.madabase.com",
+      "noindex": false
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/categories/desks",
+      "markers": [
+        "Compare",
+        "Your comparison"
+      ],
+      "canonical": "https://homeoffice.madabase.com/categories/desks",
+      "noindex": false
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/categories/wired",
+      "markers": [
+        "Compare",
+        "Your comparison"
+      ],
+      "canonical": "https://network.madabase.com/categories/wired",
+      "noindex": false
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/categories/automation",
+      "markers": [
+        "Compare",
+        "Your comparison"
+      ],
+      "canonical": "https://smarthome.madabase.com/categories/automation",
+      "noindex": false
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/categories/feeding",
+      "markers": [
+        "Compare",
+        "Your comparison"
+      ],
+      "canonical": "https://baby.madabase.com/categories/feeding",
+      "noindex": false
+    },
+    {
+      "host": "pets.madabase.com",
+      "path": "/categories/feeding",
+      "markers": [
+        "Compare",
+        "Your comparison"
+      ],
+      "canonical": "https://pets.madabase.com/categories/feeding",
+      "noindex": false
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/categories/gear",
+      "markers": [
+        "Compare",
+        "Your comparison"
+      ],
+      "canonical": "https://baby.madabase.com/categories/gear",
+      "noindex": false
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/reviews/flexispot-e7-mini-standing-desk",
+      "markers": [
+        "Model identity and key specifications"
+      ],
+      "canonical": "https://homeoffice.madabase.com/reviews/flexispot-e7-mini-standing-desk",
+      "noindex": false
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/reviews/uplift-v3-standing-desk",
+      "markers": [
+        "Model identity and key specifications"
+      ],
+      "canonical": "https://homeoffice.madabase.com/reviews/uplift-v3-standing-desk",
+      "noindex": false
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/reviews/ergear-48x24-electric-standing-desk",
+      "markers": [
+        "Model identity and key specifications"
+      ],
+      "canonical": "https://homeoffice.madabase.com/reviews/ergear-48x24-electric-standing-desk",
+      "noindex": false
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/reviews/urevo-smart-walking-pad",
+      "markers": [
+        "URTM041",
+        "E1L Pro",
+        "https://www.urevo.com/pages/product-manual"
+      ],
+      "canonical": "https://homeoffice.madabase.com/reviews/urevo-smart-walking-pad",
+      "noindex": false
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/guides/macbook-dual-monitor-dock-chip-compatibility-guide",
+      "markers": [
+        "Base M6 MacBook Pro",
+        "https://support.apple.com/en-us/149456"
+      ],
+      "canonical": "https://homeoffice.madabase.com/guides/macbook-dual-monitor-dock-chip-compatibility-guide",
+      "noindex": false
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/reviews/ubbi-steel-diaper-pail",
+      "markers": [
+        "Daily Gear"
+      ],
+      "canonical": "https://baby.madabase.com/reviews/ubbi-steel-diaper-pail",
+      "noindex": false
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/guides/table-booster-seats-buying-guide",
+      "markers": [
+        "November 1",
+        "supersed"
+      ],
+      "canonical": "https://baby.madabase.com/guides/table-booster-seats-buying-guide",
+      "noindex": false
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/guides/table-booster-seats-vs-alternatives",
+      "markers": [
+        "November 1",
+        "supersed"
+      ],
+      "canonical": "https://baby.madabase.com/guides/table-booster-seats-vs-alternatives",
+      "noindex": false
+    },
+    {
+      "host": "pets.madabase.com",
+      "path": "/guides/wet-food-automatic-feeders-ownership-cost-and-maintenance",
+      "markers": [
+        "Wet-Food Feeder Care: Powered Cooling, Trays & Food",
+        "powered-cooling"
+      ],
+      "canonical": "https://pets.madabase.com/guides/wet-food-automatic-feeders-ownership-cost-and-maintenance",
+      "noindex": false
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/reviews/momcozy-deepclean-d8-bottle-washer",
+      "markers": [
+        "BW05",
+        "drain hose"
+      ],
+      "canonical": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
+      "noindex": false
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/best/momcozy-deepclean-d8-vs-kleanpal-pro",
+      "markers": [
+        "D8",
+        "KleanPal"
+      ],
+      "canonical": "https://baby.madabase.com/best/momcozy-deepclean-d8-vs-kleanpal-pro",
+      "noindex": false
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/reviews/ultraloq-bolt-se-smart-lock",
+      "markers": [
+        "choose Wi-Fi or Matter-over-Thread operating mode; not simultaneous"
+      ],
+      "canonical": "https://smarthome.madabase.com/reviews/ultraloq-bolt-se-smart-lock",
+      "noindex": false
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/reviews/x-sense-sws0a41-water-leak-detector-kit",
+      "markers": [
+        "sws0a-41-user-manual.pdf?v=1795662439"
+      ],
+      "canonical": "https://smarthome.madabase.com/reviews/x-sense-sws0a41-water-leak-detector-kit",
+      "noindex": false
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/guides/aqara-p2-vs-p1-door-window-sensor",
+      "markers": [
+        "lumi.magnet.ac01"
+      ],
+      "canonical": "https://smarthome.madabase.com/guides/aqara-p2-vs-p1-door-window-sensor",
+      "noindex": false
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/guides/smart-dehumidifiers-buying-guide",
+      "markers": [
+        "4512369/export/pdf"
+      ],
+      "canonical": "https://smarthome.madabase.com/guides/smart-dehumidifiers-buying-guide",
+      "noindex": false
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/en-gb/reviews/urevo-smart-walking-pad",
+      "markers": [
+        "US model reference"
+      ],
+      "canonical": "https://homeoffice.madabase.com/en-gb/reviews/urevo-smart-walking-pad",
+      "noMerchantCta": true,
+      "noindex": false
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/en-gb/reviews/tp-link-deco-be67-wifi-7-mesh",
+      "markers": [
+        "US model reference"
+      ],
+      "canonical": "https://network.madabase.com/en-gb/reviews/tp-link-deco-be67-wifi-7-mesh",
+      "noMerchantCta": true,
+      "noindex": false
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/en-gb/guides/aqara-hub-m3-matter-thread-setup",
+      "markers": [
+        "US model reference"
+      ],
+      "canonical": "https://smarthome.madabase.com/en-gb/guides/aqara-hub-m3-matter-thread-setup",
+      "scopeBeforeMerchant": true,
+      "noindex": true
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/en-ca/reviews/urevo-smart-walking-pad",
+      "markers": [
+        "US model reference"
+      ],
+      "canonical": "https://homeoffice.madabase.com/en-ca/reviews/urevo-smart-walking-pad",
+      "noMerchantCta": true,
+      "noindex": false
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/en-ca/reviews/tp-link-deco-be67-wifi-7-mesh",
+      "markers": [
+        "US model reference"
+      ],
+      "canonical": "https://network.madabase.com/en-ca/reviews/tp-link-deco-be67-wifi-7-mesh",
+      "noMerchantCta": true,
+      "noindex": false
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/en-ca/guides/aqara-hub-m3-matter-thread-setup",
+      "markers": [
+        "US model reference"
+      ],
+      "canonical": "https://smarthome.madabase.com/en-ca/guides/aqara-hub-m3-matter-thread-setup",
+      "scopeBeforeMerchant": true,
+      "noindex": true
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/de-de/reviews/urevo-smart-walking-pad",
+      "markers": [
+        "US-Modellreferenz"
+      ],
+      "canonical": "https://homeoffice.madabase.com/de-de/reviews/urevo-smart-walking-pad",
+      "noMerchantCta": true,
+      "noindex": false
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/de-de/reviews/tp-link-deco-be67-wifi-7-mesh",
+      "markers": [
+        "US-Modellreferenz"
+      ],
+      "canonical": "https://network.madabase.com/de-de/reviews/tp-link-deco-be67-wifi-7-mesh",
+      "noMerchantCta": true,
+      "noindex": false
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/de-de/guides/aqara-hub-m3-matter-thread-setup",
+      "markers": [
+        "US-Modellreferenz"
+      ],
+      "canonical": "https://smarthome.madabase.com/de-de/guides/aqara-hub-m3-matter-thread-setup",
+      "scopeBeforeMerchant": true,
+      "noindex": true
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/nl-nl/reviews/urevo-smart-walking-pad",
+      "markers": [
+        "Amerikaanse modelreferentie"
+      ],
+      "canonical": "https://homeoffice.madabase.com/nl-nl/reviews/urevo-smart-walking-pad",
+      "noMerchantCta": true,
+      "noindex": false
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/nl-nl/reviews/tp-link-deco-be67-wifi-7-mesh",
+      "markers": [
+        "Amerikaanse modelreferentie"
+      ],
+      "canonical": "https://network.madabase.com/nl-nl/reviews/tp-link-deco-be67-wifi-7-mesh",
+      "noMerchantCta": true,
+      "noindex": false
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/nl-nl/guides/aqara-hub-m3-matter-thread-setup",
+      "markers": [
+        "Amerikaanse modelreferentie"
+      ],
+      "canonical": "https://smarthome.madabase.com/nl-nl/guides/aqara-hub-m3-matter-thread-setup",
+      "scopeBeforeMerchant": true,
+      "noindex": true
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/de-de",
+      "markers": [
+        "Mesh",
+        "EUR"
+      ],
+      "canonical": "https://network.madabase.com/de-de",
+      "noindex": false
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/nl-nl",
+      "markers": [
+        "Nederland",
+        "EUR"
+      ],
+      "canonical": "https://network.madabase.com/nl-nl",
+      "noindex": false
+    }
+  ]
+}
