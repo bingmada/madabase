@@ -1,0 +1,74 @@
+{
+  "revision": "b33a12053ae207547e190748246e185da0d4f818",
+  "status": "origin-verified",
+  "unchangedMain": {
+    "workingDirectory": "/srv/madabase-main/releases/network-readiness-20261109-ec9b2bcc9e42a9ab0a6030bc2821f52b6cebe2a8",
+    "pid": "721580"
+  },
+  "apps": {
+    "affiliate": {
+      "old": "/srv/madabase-affiliate/releases/d8-pilot-20261127-9c3ada2c4fa378a14ac4139a4d13a54a9e03b9f7",
+      "new": "/srv/madabase-affiliate/releases/mobile-search-20261201-b33a12053ae207547e190748246e185da0d4f818",
+      "sha256": "c82d7b1b6e553c4e65371cbe19d3bb7f39207d81b815b460b7d4cc6fee3941af",
+      "retainedAssets": 223,
+      "currentSymlink": {
+        "path": "/srv/madabase-affiliate/current",
+        "previousTarget": "/srv/madabase-affiliate/releases/d8-pilot-20261127-9c3ada2c4fa378a14ac4139a4d13a54a9e03b9f7"
+      }
+    }
+  },
+  "startedAt": 1796093253.0362208,
+  "forecast": {
+    "capacity": {
+      "passed": false,
+      "availableMiB": 167.88671875,
+      "sliceHeadroomMiB": "unlimited",
+      "requiredMiB": 704,
+      "candidateMiB": 512,
+      "reserveMiB": 192,
+      "pressureAvg10": 0,
+      "reasons": [
+        "Insufficient MemAvailable; swap does not count as candidate capacity."
+      ]
+    },
+    "reclaimedAnonymousMiB": 820.234375,
+    "projectedMiB": 988.12109375,
+    "requiredMiB": 768
+  },
+  "testPaused": false,
+  "testRestored": false,
+  "retiredServicesLeftStopped": true,
+  "mainRestartAuthorized": true,
+  "gates": {
+    "main": {
+      "passed": true,
+      "availableMiB": 977.78515625,
+      "sliceHeadroomMiB": "unlimited",
+      "requiredMiB": 704,
+      "candidateMiB": 512,
+      "reserveMiB": 192,
+      "pressureAvg10": 0,
+      "reasons": []
+    },
+    "affiliate": {
+      "passed": true,
+      "availableMiB": 898.72265625,
+      "sliceHeadroomMiB": "unlimited",
+      "requiredMiB": 704,
+      "candidateMiB": 512,
+      "reserveMiB": 192,
+      "pressureAvg10": 0.72,
+      "reasons": []
+    }
+  },
+  "verification": {
+    "affiliate": {
+      "criticalPages": 80,
+      "hostSitemaps": 5,
+      "buildId": "Kty4ST8zAyM6tlQdha1Zw"
+    }
+  },
+  "mainRestoredAt": 1796093254.0895832,
+  "completedAt": 1796093264.241256,
+  "currentPointersVerified": true
+}

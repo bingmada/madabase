@@ -1,0 +1,45 @@
+{
+  "observedAt": "2026-12-01T02:52:37.780Z",
+  "mobile": {
+    "firstCtas": [
+      {
+        "href": "https://www.amazon.com/dp/B0H6Q2G76Z?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "rel": "sponsored nofollow noopener noreferrer",
+        "y": 603.40625
+      }
+    ],
+    "quickVerdict": [
+      {
+        "display": "none"
+      }
+    ],
+    "scrollWidth": 375,
+    "summary": [
+      {
+        "display": "block",
+        "rect": {
+          "height": 216,
+          "width": 309,
+          "x": 33,
+          "y": 375.40625
+        },
+        "text": "Best for\nCompare D8 for larger complete loads. Keep KleanPal Pro if your usual batch already fits.\nCheck first\nNeeds a hose route to a sink. Choose one permitted bottle or pump layout.\nModel\nUS D8/BW05, 120 V / 60 Hz. Check the kit, condition, seller, total and returns on Amazon."
+      }
+    ],
+    "title": "Momcozy DeepClean D8 Guide: Load Fit, Drain Hose & US Model",
+    "url": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer?madabase-qa=release-20261201",
+    "width": 390
+  },
+  "desktop": {
+    "quickVerdictDisplay": "block",
+    "summaryDisplay": "none",
+    "width": 1920
+  },
+  "xfinity": {
+    "answer": true,
+    "canonical": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+    "description": "Xfinity bridge mode turns off routing and private Wi-Fi. Check own-router setup, extender and CyberSecure limits, and the separate Home Hotspot.",
+    "title": "Xfinity Bridge Mode: What Changes & When to Use It",
+    "url": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide?madabase-qa=release-20261201"
+  }
+}

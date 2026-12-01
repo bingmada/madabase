@@ -1,8 +1,8 @@
 {
-  "status": "ready_after_local_validation",
+  "status": "published_verified",
   "sourceRevision": "d5707b20f329d0e556c7ce5c3475beed30654f59",
   "publicationAuthorizedOn": "2026-12-01",
-  "productionVerified": false,
+  "productionVerified": true,
   "checks": {
     "cleanProductionBuild": "passed",
     "lintErrors": 0,
@@ -11,8 +11,35 @@
     "localRenderedRequests": 91,
     "localRenderedFailures": 0,
     "archiveEnvironmentFiles": 0,
-    "serverSha256Matched": true
+    "serverSha256Matched": true,
+    "publicRenderedRequests": 91,
+    "publicRenderedFailures": 0,
+    "repeatCacheRequests": 24,
+    "repeatCacheFailures": 0,
+    "googleRecrawlRequestsAccepted": 2,
+    "indexNowUrlsAccepted": 2,
+    "mainHttpStatus": 200,
+    "watchdogActive": false
   },
-  "mainRestartAuthorized": false,
-  "unrelatedWorkingTreeChangesIncluded": false
+  "mainRestartAuthorized": true,
+  "unrelatedWorkingTreeChangesIncluded": false,
+  "servicesStopped": true,
+  "normalActivationAttempts": 2,
+  "maintenanceApproval": "explicit owner approval on 2026-12-01",
+  "capacityReceipt": "capacity-before-activation.json",
+  "publishedRevision": "b33a12053ae207547e190748246e185da0d4f818",
+  "buildId": "Kty4ST8zAyM6tlQdha1Zw",
+  "verifiedAt": "2026-12-01T03:00:34.047683+00:00",
+  "servicesRestored": true,
+  "mainCodeChanged": false,
+  "mainRestartPerformed": true,
+  "receipts": [
+    "origin-receipt.json",
+    "public-acceptance.json",
+    "public-browser-acceptance.json",
+    "cache-receipt.json",
+    "cache-public-acceptance.json",
+    "final-health.json",
+    "search-submission-receipt.json"
+  ]
 }
