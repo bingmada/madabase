@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-10-20T02:54:41.888925+00:00",
-  "purpose": "Tracked cross-conversation snapshot. Read this before every affiliate operation, then read docs/affiliate-growth-state.json and docs/affiliate-growth-runbook.md for the mutable history and operating rules.",
+  "purpose": "Historical operating snapshots and evidence pointers. Start with current-growth-policy.json for current scope; do not reactivate superseded freezes, daily checklists or retired businesses from the older records below.",
   "siteScopeDecision20260913": {
     "tools": "retired_owner_decision",
     "host": "tools.madabase.com",
@@ -1320,5 +1320,10 @@
     "state": "local_remediation_no_production_change",
     "rule": "Overrides all earlier seasonal, Wellness, Style, Test and Tools maintenance/distribution followups. Preserve historical evidence as history only. Retire code and exclusive data with final combined release after all retained batches and final acceptance; no per-batch publication.",
     "evidence": "reports/quality-remediation-2026-10-22/site-retirement-progress-latest.json"
+  },
+  "currentPolicy20261201": {
+    "path": "apps/affiliate/config/current-growth-policy.json",
+    "ownerDirection": "Proceed with rule reset and the two setup-content tasks; defer all site retirement.",
+    "supersedes": "Earlier mandatoryDailyScope, measurementGates and blanket publication freezes are historical. Relevant exact asset checks and permanent evidence/identity safeguards remain in force."
   }
 }

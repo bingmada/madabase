@@ -5,7 +5,7 @@ const updatedAt = "July 1, 2026";
 export const commercialExpansionProducts: Product[] = [
   {
 "purchaseCheck": "Choose this two-pack when two 2.5 GbE ports per node and dual-band Wi-Fi meet the actual layout. It has no 6 GHz band. Count WAN/backhaul before buying switches or extra nodes; keep adequate existing equipment when it works. Confirm the selected New two-pack, received revision and current seller/return terms rather than another size option.",
-"evidenceMode": "research-synthesis",
+"evidenceMode": "official-spec",
 "imageAlt": "Editorial illustration of the product category; not a photograph of the selected retail unit.",
 "researchNote": "November 1 selected US10001 identity/offer state and the named manufacturer product, specification or support sections reviewed. This is documented purchase research, not a physical speed, installation, security, alert, comfort or reliability test. Applicable manual scope and remaining revision/service conditions are explicit; no whole-manual claim is implied.",
 
@@ -53,7 +53,7 @@ export const commercialExpansionProducts: Product[] = [
   },
   {
 "purchaseCheck": "The exact two-pack has a November 1 New Amazon.com offer with expanded free-return terms, replacing the older unavailable finding. Buy only for a useful documented10 GbE/radio path. The RJ45/SFP+ combo shares one logical port; its two sockets are not two simultaneous links. Keep adequate lower-cost mesh and recheck regional revision, package and current terms.",
-"evidenceMode": "research-synthesis",
+"evidenceMode": "official-spec",
 "imageAlt": "Editorial illustration of the product category; not a photograph of the selected retail unit.",
 "researchNote": "November 1 selected US10001 identity/offer state and the named manufacturer product, specification or support sections reviewed. This is documented purchase research, not a physical speed, installation, security, alert, comfort or reliability test. Applicable manual scope and remaining revision/service conditions are explicit; no whole-manual claim is implied.",
 
@@ -120,7 +120,7 @@ export const commercialExpansionProducts: Product[] = [
   },
   {
 "purchaseCheck": "The exact shortcut is paused while the selected offer’s ownership terms remain unresolved. November 1 showed no featured offer and one New third-party listing from Midnight Raven Systems; its returns and warranty eligibility were not confirmed. The maker specifies one 2.5 GbE WAN and three 1 GbE LAN ports, despite the retail title. Keep working mesh or compare a separately documented current system.",
-"evidenceMode": "research-synthesis",
+"evidenceMode": "official-spec",
 "imageAlt": "Editorial illustration of the product category; not a photograph of the selected retail unit.",
 "researchNote": "November 1 selected US10001 identity/offer state and the named manufacturer product, specification or support sections reviewed. This is documented purchase research, not a physical speed, installation, security, alert, comfort or reliability test. Applicable manual scope and remaining revision/service conditions are explicit; no whole-manual claim is implied.",
 

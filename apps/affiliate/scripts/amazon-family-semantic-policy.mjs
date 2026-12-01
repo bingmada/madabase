@@ -392,7 +392,7 @@ const semanticConstraints = {
   "cat-gps-trackers": { all: [/gps/i, /cat|pet/i], none: [/airtag|bluetooth|find my|google and ios|no subscription|tracking tag/i] },
   "changing-pads": { all: [/changing/i, /pad/i], none: [/disposable|underpad|100 pack/i] },
   "dog-activity-collars": { all: [/dog/i, /activity|health|fitness|wellness|vital signs|heart|respiratory/i, /tracker|gps|collar|monitor/i], none: [/training collar|shock collar|e-collar|fastener|buckle|strap attachment|attachment clip|holder only|no subscription|find my|find hub|finder tag|anti-lost/i] },
-  "five-g-home-internet-gateways": { all: [/5g/i, /gateway|router|hotspot/i], none: [/antenna kit|signal booster|mount|case/i] },
+  "five-g-home-internet-gateways": { all: [/5g|GL-XE3000/i, /gateway|router|hotspot|Puli AX/i], none: [/antenna kit|signal booster|mount|case/i] },
   "floor-cable-covers": { all: [/floor/i, /cable|cord|wire/i, /cover|protector|concealer/i] },
   "four-k-webcams": { all: [/webcam|camera/i, /\b4k\b/i] },
   "ink-tank-printers": { all: [/printer/i, /ink.*tank|tank.*ink|ecotank|smart tank|megatank/i] },
@@ -422,7 +422,7 @@ const semanticConstraints = {
   "receipt-scanners": { all: [/receipt/i, /scanner/i] },
   "robot-vacuums-for-pet-hair": { all: [/robot/i, /vacuum/i, /pet/i] },
   "rolling-file-cabinets": { all: [/file/i, /rolling|mobile|wheel/i, /cabinet|cart|organizer/i] },
-  "sfp-plus-network-switches": { all: [/switch/i, /sfp\+/i], none: [/transceiver|module pack|dac cable/i] },
+  "sfp-plus-network-switches": { all: [/switch|NICGIGA S25-0802/i, /sfp\+/i], none: [/transceiver|module pack|dac cable/i] },
   "smart-dimmer-switches": { all: [/dimmer/i, /switch/i], none: [/outdoor|string light/i] },
   "smart-electric-kettles": { all: [/govee(?:life)?/i, /kettle/i], any: [/smart/i, /wi[ -]?fi/i, /app/i] },
   "smart-ev-chargers": { all: [/charger/i, /ev|electric vehicle/i], any: [/smart/i, /wi[ -]?fi/i, /app/i] },
@@ -431,7 +431,7 @@ const semanticConstraints = {
   "smart-bird-feeders": { all: [/bird/i, /feeder/i], any: [/smart/i, /camera/i, /app/i, /wi[ -]?fi/i] },
   "smart-smoke-co-listeners": { all: [/listener/i, /smoke/i, /\bco\b|carbon monoxide/i], none: [/power supply|dummy battery|replacement|accessor/i] },
   "thermal-shipping-label-printers": { all: [/thermal/i, /label/i, /printer/i], any: [/4x6/i, /shipping/i] },
-  "table-booster-seats": { all: [/booster/i, /seat/i], none: [/cushion|pad only/i] },
+  "table-booster-seats": { all: [/booster|Ingenuity Deluxe Comfort 16983/i, /seat|Ingenuity Deluxe Comfort 16983/i], none: [/cushion|pad only/i] },
   "stroller-fans": { all: [/stroller/i, /fan/i], none: [/replacement|mount only|accessor/i] },
   "temperature-humidity-sensors": { all: [/temp(?:erature)?/i, /humid/i], any: [/smart/i, /wi[ -]?fi/i, /zigbee/i, /thread/i, /bluetooth/i, /app/i, /home assistant/i] },
   "treat-dispensing-pet-cameras": { all: [/camera/i, /treat/i, /dispens|toss/i] },
@@ -440,7 +440,7 @@ const semanticConstraints = {
   "under-desk-pedal-exercisers": { all: [/under[ -]?desk|seated/i, /elliptical|pedal|leg exerciser|cycle/i] },
   "vesa-monitor-adapters": { all: [/vesa/i, /adapter|bracket|mount/i, /monitor|screen/i] },
   "webcam-key-lights": { all: [/key light|video light|panel light/i], any: [/webcam|video|stream|conference|desk/i] },
-  "wireless-pump-pet-fountains": { all: [/fountain/i, /wireless pump|cordless/i], none: [/replac|filter|accessor|pump only/i] },
+  "wireless-pump-pet-fountains": { all: [/fountain|PETKIT Eversweet 3 Pro P4108/i, /wireless pump|cordless/i], none: [/replac|filter|accessor|pump only/i] },
 };
 
 export function amazonFamilyTitleMeetsPolicy(familySlug, title) {

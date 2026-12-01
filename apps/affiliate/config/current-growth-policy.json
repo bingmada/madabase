@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-01",
+  "mode": "focused-experiments",
+  "authorization": "Owner accepted the December 1 content/rule reset and explicitly deferred site retirement. This records this task scope, not standing authority for future publication or infrastructure changes.",
+  "activeSites": [
+    "network",
+    "smarthome",
+    "homeoffice",
+    "baby",
+    "pet"
+  ],
+  "siteRetirement": {
+    "status": "deferred_by_owner",
+    "authorized": false
+  },
+  "supersedes": [
+    "The blanket zero-new-URL freeze and historical inventory-count limits in portfolio-recovery-2026-10-08.json",
+    "The August/September expansion freeze in search-recovery-control.json",
+    "Historical mandatory all-channel daily reviews and expired experiment holds in current-operations-handoff.json"
+  ],
+  "growthRule": "Choose a complete user task with distinct value and proportionate evidence. Improve an existing page when it serves the same task; a distinct task may justify a new URL in a future explicitly authorized scope. Low samples call for bounded investment, not indefinite observation or automatic approval. No recurring page quotas or permanent inventory ceiling.",
+  "protectedBaseCanonicals": [
+    {
+      "url": "https://homeoffice.madabase.com/best/logitech-litra-glow-vs-elgato-key-light-neo",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 6,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/48-vs-55-inch-desk-guide",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 4,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/dual-screen-portable-monitors-vs-alternatives",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 4,
+      "bingClicks": 0
+    },
+    {
+      "url": "https://network.madabase.com/guides/deco-be63-vs-be67-vs-be85-buying-guide",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 3,
+      "bingClicks": 8
+    },
+    {
+      "url": "https://baby.madabase.com/guides/ergobaby-omni-breeze-positions-by-age",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 2,
+      "bingClicks": 2
+    },
+    {
+      "url": "https://homeoffice.madabase.com/best/ergear-48x24-vs-flexispot-e7-mini",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 1,
+      "bingClicks": 0
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/momcozy-mw05-portable-milk-warmer",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 1,
+      "bingClicks": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-arm-clamp-reinforcement-guide",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 1,
+      "bingClicks": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/jabra-speak2-40-usb-speakerphone",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 1,
+      "bingClicks": 0
+    },
+    {
+      "url": "https://baby.madabase.com/best/momcozy-purehug-vs-ergobaby-omni-breeze",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 1,
+      "bingClicks": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/reduce-monitor-wobble-walking-desk",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 1,
+      "bingClicks": 0
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/babybjorn-carrier-harmony",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 1,
+      "bingClicks": 0
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/ubbi-steel-diaper-pail",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 1,
+      "bingClicks": 0
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/bc-babycare-3-in-1-potty-chair",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 1,
+      "bingClicks": 0
+    },
+    {
+      "url": "https://baby.madabase.com/guides/potty-training-seats-buying-guide",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 1,
+      "bingClicks": 0
+    },
+    {
+      "url": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 7
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 7
+    },
+    {
+      "url": "https://network.madabase.com/reviews/tp-link-deco-be63-wifi-7-mesh",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 3
+    },
+    {
+      "url": "https://network.madabase.com/guides/deco-be63-ethernet-backhaul-setup",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 2
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/eufy-e340-local-storage-and-homebase-guide",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 2
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-controller-vs-thread-border-router",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://network.madabase.com/reviews/tp-link-deco-be25-wifi-7-mesh",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 2
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/aqara-u400-vs-u100",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 2
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/tapo-p125m-vs-p110m",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 3
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/tapo-d210-video-doorbell",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://network.madabase.com/reviews/netgear-gs308e-gigabit-switch",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/momcozy-purehug-baby-carrier",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://network.madabase.com/reviews/tp-link-deco-be67-wifi-7-mesh",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://baby.madabase.com/guides/bottle-washer-vs-sterilizer-vs-dryer-guide",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://network.madabase.com/reviews/tp-link-tl-sg105-m2-2-5g-switch",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 2
+    },
+    {
+      "url": "https://network.madabase.com/best/tp-link-deco-be67-vs-be63",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 4
+    },
+    {
+      "url": "https://network.madabase.com/reviews/monoprice-slimrun-cat6a-ethernet-patch-cable",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 3
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/aqara-vs-govee-vs-xsense-vs-yolink-leak-sensors",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 3
+    },
+    {
+      "url": "https://network.madabase.com/best/arris-s33-vs-motorola-mb8611-vs-hitron-coda56",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-safety-and-skip-guide",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 2
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/best-tapo-matter-smart-plug-for-energy-or-compact-control",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/ultraloq-bolt-se-smart-lock",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/ring-battery-doorbell-plus-2nd-gen-vs-tapo-d210",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://network.madabase.com/guides/deco-be63-be67-two-pack-vs-three-pack",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://network.madabase.com/guides/network-punch-down-tools-buying-guide",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://network.madabase.com/guides/dual-wan-routers-compatibility-and-fit-guide",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-vs-alternatives",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/floodlight-security-cameras-vs-alternatives",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-lock-door-fit-hub-compatibility",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://network.madabase.com/best/deco-be85-vs-be67",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://network.madabase.com/guides/poe-splitters-vs-alternatives",
+      "reason": "Preserve the existing consolidation destination and its incoming redirect; historical clicks belong to observedUrl.",
+      "googleClicks": 0,
+      "bingClicks": 1,
+      "observedUrl": "https://network.madabase.com/guides/poe-splitters-compatibility-and-fit-guide"
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/grownsy-bottle-sterilizer-dryer",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 2
+    },
+    {
+      "url": "https://network.madabase.com/guides/outdoor-wifi-access-points-vs-alternatives",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/walking-pad-speed-monitor-stability-guide",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 0,
+      "bingClicks": 1
+    }
+  ],
+  "protectedLocaleCanonicals": [
+    {
+      "url": "https://baby.madabase.com/nl-nl/guides/ergobaby-omni-breeze-positions-by-age",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 2,
+      "bingClicks": 0
+    },
+    {
+      "url": "https://baby.madabase.com/de-de/guides/ergobaby-omni-breeze-positions-by-age",
+      "reason": "Observed search clicks in the reviewed three-month page rows; preserve the user task and route while allowing evidence-led improvements.",
+      "googleClicks": 1,
+      "bingClicks": 0
+    }
+  ],
+  "protectionRule": "Preserve the route, core task and useful links during unrelated work. Correct errors and improve experience without waiting for traffic thresholds. A recorded scoped consolidation can revise protection; one old click does not confer permanent immunity. Reassess with current evidence when a change affects the asset.",
+  "searchEvidence": {
+    "googlePeriod": [
+      "2026-08-30",
+      "2026-11-29"
+    ],
+    "bingPeriod": [
+      "2026-09-01",
+      "2026-11-30"
+    ],
+    "scope": "Worldwide Web page rows, Main plus five active subdomains; retired hosts excluded; filtered GSC reports may be partial.",
+    "record": "apps/affiliate/reports/portfolio-direction-2026-12-01/assessment.json"
+  },
+  "currentWork": {
+    "id": "setup-decisions-20261201",
+    "status": "implementation_authorized",
+    "existingUrls": [
+      "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide"
+    ],
+    "tasks": [
+      "Xfinity topology checklist with keep-current and unresolved outcomes",
+      "Aqara exact-device/feature/integration matrix with explicit version and evidence boundaries"
+    ],
+    "newIndexableUrls": 0,
+    "newMerchants": 0,
+    "siteRetirement": false,
+    "mainRestartAuthorized": false,
+    "publication": null,
+    "firstReview": "Compare the first two complete post-publication weeks when those reports are available. Repair verified defects immediately.",
+    "investmentDecision": "Reassess within 4-6 weeks of publication. Choose continue, revise acquisition, or stop this experiment; lack of samples does not automatically extend it. No automatic site retirement.",
+    "measure": [
+      "Non-brand page/query exposure",
+      "Qualified organic landings",
+      "Planner completions and feature selections",
+      "Merchant clicks",
+      "Attributable orders/commission, separately from clicks"
+    ],
+    "successClaim": "Publication, index requests and interactions do not establish traffic recovery or earnings."
+  },
+  "automaticPublication": {
+    "guardedActions": [
+      "bulk-family-product-publication"
+    ],
+    "approvedBatches": [],
+    "rule": "The legacy 144-product bulk publisher still needs an explicitly authorized batch. Ordinary scoped authoring is not blocked by historical inventory counts."
+  },
+  "permanentChecks": [
+    "Do not fabricate first-hand use, tests, ratings, performance or current merchant availability.",
+    "Keep exact model, canonical, region, source and tracking identity truthful.",
+    "Do not treat temporary experiments as standing publication, merchant or infrastructure authority.",
+    "Use relevant regression checks and the existing deployment/recovery gates."
+  ]
+}

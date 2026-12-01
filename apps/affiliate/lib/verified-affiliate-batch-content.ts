@@ -368,7 +368,7 @@ export const verifiedAffiliateBatchProducts: Product[] = [
   },
   {
 "purchaseCheck": "Compare this eight-port unmanaged model only when the endpoints and cable path can use 2.5 GbE. Confirm the hardware label and included supply. The retailer’s 25 Gbps title does not replace the reviewed manufacturer’s 40 Gbps aggregate figure or measure one transfer. November 1 selected offer showed a seasonal return deadline and expanded free-return policy; verify the current policy. Keep adequate gigabit equipment.",
-"evidenceMode": "research-synthesis",
+"evidenceMode": "official-spec",
 "imageAlt": "Editorial illustration of the product category; not a photograph of the selected retail unit.",
 "researchNote": "November 1 selected US10001 identity/offer state and the named manufacturer product, specification or support sections reviewed. This is documented purchase research, not a physical speed, installation, security, alert, comfort or reliability test. Applicable manual scope and remaining revision/service conditions are explicit; no whole-manual claim is implied.",
 

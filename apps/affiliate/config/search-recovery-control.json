@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "updatedAt": "2026-10-06T18:40:00+08:00",
-  "status": "september_2026_spam_update_active_all_site_existing_page_recovery_deployed_public_validated_new_growth_frozen",
+  "updatedAt": "2026-12-01",
+  "status": "focused_experiments_legacy_freeze_superseded",
   "currentTrigger": {
     "name": "September 2026 spam update",
     "startedAt": "2026-09-24T09:15:00-07:00",
@@ -17,7 +17,7 @@
     "evidence": "Google's Search Status Dashboard marks the August 2026 spam update Closed. Complete data through August 26 still fails the release test: the property is at 6 clicks and 1,794 impressions versus 26 and 4,442, while Network, Smarthome and Pets page-detail impressions remain down about 92.7%, 97.1% and 98.9%. Production, sitemap, current canonical, manual-action and security checks remain healthy, and the exact 486-URL inspection queue is complete at 471 indexed and 15 not on Google. The freeze therefore remains an evidence-backed search-exposure control rather than an outage response."
   },
   "freeze": {
-    "active": true,
+    "active": false,
     "sites": [
       "network",
       "smarthome",
@@ -41,7 +41,8 @@
       "existing-page-topic-hierarchy-repair",
       "query-backed-existing-page-refresh"
     ],
-    "releaseRule": "Keep new indexable expansion frozen throughout the active September 2026 spam update and until a complete post-update seven-day cohort shows qualified recovery. Calendar time, sitemap acceptance, or a successful indexing request never unfreezes the portfolio. Owner-authorized, query-backed repairs and exact intent consolidation on existing pages may proceed with a changed-URL ledger and full validation."
+    "releaseRule": "The owner-approved current-growth-policy.json supersedes this historic freeze. Scoped authoring uses that policy; the legacy bulk publisher requires a separately authorized batch. Historical update notices below are dated evidence, not current Google status.",
+    "supersededAt": "2026-12-01"
   },
   "siteStates": {
     "network": "recovery",
@@ -156,5 +157,6 @@
       "indexNow": "Exactly 48 changed canonicals were accepted with HTTP 200: 25 retained hubs, 19 changed category pages and four query-backed refreshes. Redirect sources and unchanged URLs were excluded.",
       "googleSitemaps": "Network, Smarthome, Homeoffice and Pets were resubmitted successfully in authenticated Search Console on 2026-08-24. Costumes had already been automatically reread on 2026-08-24 with the correct 121 discovered pages, so it was not duplicated. Baby and Style were unchanged and not due."
     }
-  }
+  },
+  "currentPolicy": "apps/affiliate/config/current-growth-policy.json"
 }

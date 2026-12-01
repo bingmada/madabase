@@ -1520,14 +1520,14 @@
       {
         "name": "Xfinity bridge-mode instructions",
         "url": "https://www.xfinity.com/support/articles/wireless-gateway-enable-disable-bridge-mode",
-        "note": "Rechecked November 29, 2026: modem and routing roles, private Wi-Fi, one-connected-device rule, extender/CyberSecure restrictions, the separate Home Hotspot and Admin Tool access."
+        "note": "Rechecked December 1, 2026: modem and routing roles, private Wi-Fi, one-connected-device rule, extender/CyberSecure restrictions, the separate Home Hotspot and Admin Tool access."
       }
     ],
     "pages": {
       "xfinity-gateway-bridge-mode-vs-own-router-guide": {
         "title": "Xfinity Bridge Mode: What Changes & When to Use It",
         "dek": "Bridge mode keeps the modem and turns off gateway routing and private Wi-Fi. Check your own-router setup, feature limits and the separate Home Hotspot.",
-        "updatedAt": "November 29, 2026",
+        "updatedAt": "December 1, 2026",
         "sections": [
           {
             "heading": "Start with the network you can keep",
@@ -1593,7 +1593,7 @@
           ]
         },
         "editorialMethod": [
-          "Xfinity bridge-mode documentation rechecked November 29, 2026. The topology choices are planning guidance, not a remote change or a test of the reader's service.",
+          "Xfinity bridge-mode documentation rechecked December 1, 2026. The topology choices are planning guidance, not a remote change or a test of the reader's service.",
           "No account, gateway or network settings were changed. Device approval, rental terms and voice support require the reader's own service details."
         ]
       }
@@ -1718,9 +1718,10 @@
         "searchQuestion": "Do I need an Aqara M3 to use Aqara devices in Home Assistant?",
         "quickAnswer": "M3 can bridge supported Aqara devices into Home Assistant through Matter, but it is not required for every Aqara or Matter setup. Keep an existing bridge or direct integration when it exposes the controls you need. Confirm the exact child-device support, Home Assistant Matter setup and local network before buying another hub.",
         "editorialMethod": [
-          "Home Assistant Matter integration and Aqara M3 product information rechecked October 22, 2026; the existing M3 manual remains model-specific supporting documentation.",
+          "Aqara M3, exact P2/T1/FP2 documentation and Home Assistant integration guidance checked December 1, 2026. The feature matrix separates documented device functions from an unverified installed-version/entity inventory.",
           "No hands-on pairing or throughput test. Exact child-device exposure and proprietary features must be checked in the actual setup."
-        ]
+        ],
+        "updatedAt": "December 1, 2026"
       }
     }
   },

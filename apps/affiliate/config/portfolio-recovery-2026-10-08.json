@@ -7,7 +7,7 @@
     "structuredData": "Review structured data remains prohibited unless the owner later supplies genuine first-hand evidence and explicitly changes this constraint."
   },
   "publicationFreeze": {
-    "status": "active",
+    "status": "superseded_by_focused_experiments",
     "effectiveAt": "2026-10-08",
     "reviewAt": "2026-11-05",
     "newIndexableUrls": 0,
@@ -24,7 +24,9 @@
       "New Review or Best claims without qualifying evidence",
       "Changing a protected page from a single 24-hour movement"
     ],
-    "rule": "Keep the existing portfolio baseline and protections. Owner direction on 2026-10-19 authorizes the exact compatibility/search quality pilot recorded below; it supersedes the former blanket zero-new-URL constraint for this cohort only."
+    "rule": "Historical October freeze. The owner-approved December 1 policy supersedes the blanket inventory ceiling; retain evidence/identity validation and scoped authorization.",
+    "supersededAt": "2026-12-01",
+    "supersededBy": "apps/affiliate/config/current-growth-policy.json"
   },
   "canonicalInventoryBaseline": {
     "measuredAt": "2026-10-08",
@@ -342,5 +344,6 @@
       "day7": "2026-10-28T10:53:49.193289+08:00",
       "day28": "2026-11-18T10:53:49.193289+08:00"
     }
-  }
+  },
+  "currentPolicy": "apps/affiliate/config/current-growth-policy.json"
 }

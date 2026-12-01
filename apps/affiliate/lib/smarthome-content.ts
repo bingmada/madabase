@@ -5,7 +5,7 @@ const updatedAt = "June 30, 2026";
 export const smartHomeProducts: Product[] = [
   {
 "purchaseCheck": "Choose U400 only when the actual door/deadbolt fits and every required entry method has a supported phone/controller path. UWB Apple approach unlocking specifically requires compatible Apple devices and a Thread-enabled Apple home hub; a generic Matter logo does not clear it. Check the selected Black US unit and rechargeable-pack routine. Keep a suitable working lock when UWB adds no useful benefit.",
-"evidenceMode": "research-synthesis",
+"evidenceMode": "official-spec",
 "imageAlt": "Editorial illustration of the product category; not a photograph of the selected retail unit.",
 "researchNote": "November 1 selected US10001 identity/offer state and the named manufacturer product, specification or support sections reviewed. This is documented purchase research, not a physical speed, installation, security, alert, comfort or reliability test. Applicable manual scope and remaining revision/service conditions are explicit; no whole-manual claim is implied.",
 
@@ -71,7 +71,7 @@ export const smartHomeProducts: Product[] = [
   },
   {
 "purchaseCheck": "Compare the selected Gray U100 for documented local fingerprint, keypad and Home Key entry on a suitable door. Remote and broader integration paths need the appropriate Aqara hub and ecosystem setup; this is not a direct Matter-over-Thread U400. Check the four-AA routine, mechanical-key fallback, seller and returns. Keep a suitable existing lock when those extra methods do not help.",
-"evidenceMode": "research-synthesis",
+"evidenceMode": "official-spec",
 "imageAlt": "Editorial illustration of the product category; not a photograph of the selected retail unit.",
 "researchNote": "November 1 selected US10001 identity/offer state and the named manufacturer product, specification or support sections reviewed. This is documented purchase research, not a physical speed, installation, security, alert, comfort or reliability test. Applicable manual scope and remaining revision/service conditions are explicit; no whole-manual claim is implied.",
 
@@ -131,7 +131,7 @@ export const smartHomeProducts: Product[] = [
   },
   {
 "purchaseCheck": "This exact purchase is Nickel Silver Doorbell Plus 2nd Gen plus White Chime Plus, not the standalone doorbell. Match the US power/installation instructions and budget the current paid recording plan separately; saved history is not included merely by buying hardware. November 1 expanded returns allow possible shipping fees. Keep an adequate doorbell; choose another documented recording path if the plan is unsuitable.",
-"evidenceMode": "research-synthesis",
+"evidenceMode": "official-spec",
 "imageAlt": "Editorial illustration of the product category; not a photograph of the selected retail unit.",
 "researchNote": "November 1 selected US10001 identity/offer state and the named manufacturer product, specification or support sections reviewed. This is documented purchase research, not a physical speed, installation, security, alert, comfort or reliability test. Applicable manual scope and remaining revision/service conditions are explicit; no whole-manual claim is implied.",
 
@@ -207,7 +207,7 @@ export const smartHomeProducts: Product[] = [
   },
   {
 "purchaseCheck": "Compare this battery-only D210 and included chime when2.4 GHz Wi-Fi, the view and a separate compatible microSD card meet the entrance need. Confirm V1/V2 before using a battery or sensor figure; do not borrow D225 hardwire features. Keep an adequate current doorbell. Recheck the selected New unit, included parts, seller and recording ownership requirements.",
-"evidenceMode": "research-synthesis",
+"evidenceMode": "official-spec",
 "imageAlt": "Editorial illustration of the product category; not a photograph of the selected retail unit.",
 "researchNote": "November 1 selected US10001 identity/offer state and the named manufacturer product, specification or support sections reviewed. This is documented purchase research, not a physical speed, installation, security, alert, comfort or reliability test. Applicable manual scope and remaining revision/service conditions are explicit; no whole-manual claim is implied.",
 
@@ -271,7 +271,7 @@ export const smartHomeProducts: Product[] = [
   },
   {
 "purchaseCheck": "Clear the exact 24 VAC system and C-wire or supported PEK path before choosing the selected Comfort and Security bundle. It includes door/window sensors and a selected 30-day service option; do not assume a free or permanent subscription. Siri additionally needs the documented Apple home hub. November 1 returns may charge shipping. Keep an adequate thermostat and use a qualified installer when system identity is unclear.",
-"evidenceMode": "research-synthesis",
+"evidenceMode": "official-spec",
 "imageAlt": "Editorial illustration of the product category; not a photograph of the selected retail unit.",
 "researchNote": "November 1 selected US10001 identity/offer state and the named manufacturer product, specification or support sections reviewed. This is documented purchase research, not a physical speed, installation, security, alert, comfort or reliability test. Applicable manual scope and remaining revision/service conditions are explicit; no whole-manual claim is implied.",
 
@@ -348,7 +348,7 @@ export const smartHomeProducts: Product[] = [
   },
   {
 "purchaseCheck": "Compare the selected Polished Gold 4th Gen plus temperature sensor only after Google’s current HVAC and power compatibility checks pass. Matter does not approve wiring or every ecosystem feature. Some systems need a C-wire or documented power accessory. Keep an adequate thermostat; do not replace equipment merely for a display or promise that a remote sensor repairs airflow.",
-"evidenceMode": "research-synthesis",
+"evidenceMode": "official-spec",
 "imageAlt": "Editorial illustration of the product category; not a photograph of the selected retail unit.",
 "researchNote": "November 1 selected US10001 identity/offer state and the named manufacturer product, specification or support sections reviewed. This is documented purchase research, not a physical speed, installation, security, alert, comfort or reliability test. Applicable manual scope and remaining revision/service conditions are explicit; no whole-manual claim is implied.",
 
