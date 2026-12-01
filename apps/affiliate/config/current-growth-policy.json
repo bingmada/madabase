@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-01T11:49:33.643750+00:00",
   "mode": "focused-experiments",
   "authorization": "Owner accepted the December 1 content/rule reset and explicitly deferred site retirement. This records this task scope, not standing authority for future publication or infrastructure changes.",
   "activeSites": [
@@ -345,39 +345,41 @@
     "record": "apps/affiliate/reports/portfolio-direction-2026-12-01/assessment.json"
   },
   "currentWork": {
-    "id": "setup-decisions-20261201",
+    "id": "platform-remediation-20261201",
     "status": "published_verified",
-    "existingUrls": [
-      "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
-      "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide"
-    ],
     "tasks": [
-      "Xfinity topology checklist with keep-current and unresolved outcomes",
-      "Aqara exact-device/feature/integration matrix with explicit version and evidence boundaries"
+      "Full audited-content repairs with retained evidence limits",
+      "Shared broad category/task/model selection and up-to-three comparison",
+      "Main search, shopping and editorial-update snapshots deployed with Affiliate",
+      "Regional purchase qualification and context-image replacement"
     ],
     "newIndexableUrls": 0,
     "newMerchants": 0,
     "siteRetirement": false,
-    "mainRestartAuthorized": false,
     "publication": {
-      "at": "2026-12-01T07:02:51.075877+00:00",
+      "at": "2026-12-01T11:39:33.669676+00:00",
+      "verifiedAt": "2026-12-01T11:49:33.643750+00:00",
       "clientTimeZone": "Asia/Shanghai",
-      "sourceRevision": "5feba8503b232c1029890aafb408f977b6b60046",
-      "deployedRevision": "bb457286d4802b68fec00874ab93d01c1b02ebd0",
-      "buildId": "2YpmHgRkmyY2zmS3HajUT",
-      "receipt": "scripts/releases/setup-decisions-20261201/acceptance.json",
-      "measurementCaveat": "An earlier D8/Xfinity title release also happened December 1. Page-level before/after results cannot isolate title versus planner effects."
+      "sourceRevision": "77ae27c3d764b1ea83dd429267424b402109b191",
+      "deployedRevision": "b9c89014c443d21861fe466978075c86486ab570",
+      "buildIds": {
+        "main": "kmQ1Pc-p9KaUnRX26Ppzr",
+        "affiliate": "Mdlu1fKVStwUXFj5MQfEY"
+      },
+      "receipt": "scripts/releases/platform-remediation-20261201/acceptance.json",
+      "measurementCaveat": "This broad UI/content release follows earlier December 1 D8/Xfinity titles and setup tools; later page-level changes cannot isolate those effects without a suitable comparison."
     },
-    "firstReview": "Compare the first two complete post-publication weeks when those reports are available. Repair verified defects immediately.",
-    "investmentDecision": "Reassess within 4-6 weeks of publication. Choose continue, revise acquisition, or stop this experiment; lack of samples does not automatically extend it. No automatic site retirement.",
-    "measure": [
-      "Non-brand page/query exposure",
-      "Qualified organic landings",
-      "Planner completions and feature selections",
-      "Merchant clicks",
-      "Attributable orders/commission, separately from clicks"
+    "priorExperiment": "setup-decisions-20261201 is retained in workHistory with its original review and investment decisions.",
+    "remainingGovernance": [
+      "Claim-level model/region/revision provenance and invalidation across older prose."
     ],
-    "successClaim": "Publication, index requests and interactions do not establish traffic recovery or earnings."
+    "measure": [
+      "Qualified organic landings",
+      "Model filters and shortlist use where observable",
+      "Merchant clicks",
+      "Attributable orders and commission separately from clicks"
+    ],
+    "successClaim": "Publication and technical acceptance do not establish traffic recovery or earnings."
   },
   "automaticPublication": {
     "guardedActions": [
@@ -391,5 +393,42 @@
     "Keep exact model, canonical, region, source and tracking identity truthful.",
     "Do not treat temporary experiments as standing publication, merchant or infrastructure authority.",
     "Use relevant regression checks and the existing deployment/recovery gates."
+  ],
+  "workHistory": [
+    {
+      "id": "setup-decisions-20261201",
+      "status": "published_verified",
+      "existingUrls": [
+        "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+        "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide"
+      ],
+      "tasks": [
+        "Xfinity topology checklist with keep-current and unresolved outcomes",
+        "Aqara exact-device/feature/integration matrix with explicit version and evidence boundaries"
+      ],
+      "newIndexableUrls": 0,
+      "newMerchants": 0,
+      "siteRetirement": false,
+      "mainRestartAuthorized": false,
+      "publication": {
+        "at": "2026-12-01T07:02:51.075877+00:00",
+        "clientTimeZone": "Asia/Shanghai",
+        "sourceRevision": "5feba8503b232c1029890aafb408f977b6b60046",
+        "deployedRevision": "bb457286d4802b68fec00874ab93d01c1b02ebd0",
+        "buildId": "2YpmHgRkmyY2zmS3HajUT",
+        "receipt": "scripts/releases/setup-decisions-20261201/acceptance.json",
+        "measurementCaveat": "An earlier D8/Xfinity title release also happened December 1. Page-level before/after results cannot isolate title versus planner effects."
+      },
+      "firstReview": "Compare the first two complete post-publication weeks when those reports are available. Repair verified defects immediately.",
+      "investmentDecision": "Reassess within 4-6 weeks of publication. Choose continue, revise acquisition, or stop this experiment; lack of samples does not automatically extend it. No automatic site retirement.",
+      "measure": [
+        "Non-brand page/query exposure",
+        "Qualified organic landings",
+        "Planner completions and feature selections",
+        "Merchant clicks",
+        "Attributable orders/commission, separately from clicks"
+      ],
+      "successClaim": "Publication, index requests and interactions do not establish traffic recovery or earnings."
+    }
   ]
 }

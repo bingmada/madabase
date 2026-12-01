@@ -1,0 +1,35 @@
+{
+  "status": "passed_public_browser_acceptance",
+  "date": "2026-12-01",
+  "release": "b9c89014c443d21861fe466978075c86486ab570",
+  "main": "https://madabase.com/",
+  "checks": {
+    "mainFiveCategoryEntry": true,
+    "mainD8ProductAndComparisonSearch": true,
+    "bottleWasherRequirementFindsD8": true,
+    "shortlistTwoModels": true,
+    "mobileComparisonContained": true,
+    "pausedUrevoRegionalCtaCount": 0,
+    "m3GermanScopeBeforeMerchant": true
+  },
+  "mobileMetrics": {
+    "comparisonTop": 110.125,
+    "documentWidth": 375,
+    "tableClientWidth": 341,
+    "tableScrollWidth": 581,
+    "width": 390
+  },
+  "qaFlagUsed": true,
+  "retailerLinksClicked": false,
+  "screenshots": [
+    "public-main-desktop.jpg",
+    "public-comparison-mobile.jpg"
+  ],
+  "mainErrors": [],
+  "regionalErrors": [],
+  "regionalTextOrder": {
+    "scope": 186,
+    "merchant": 1079,
+    "comparison": "Case-normalized rendered text because the scope label uses CSS uppercase."
+  }
+}

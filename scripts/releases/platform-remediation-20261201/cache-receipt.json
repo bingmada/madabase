@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-01",
+  "status": "custom_purge_completed_and_public_content_verified",
+  "prefixCount": 44,
+  "prefixEvidence": "New content prefixes shown in Recently Purged and modal closed after submission.",
+  "exactCount": 76,
+  "exactBatches": [
+    {
+      "batch": 1,
+      "count": 30,
+      "success": true
+    },
+    {
+      "batch": 2,
+      "count": 30,
+      "success": true
+    },
+    {
+      "batch": 3,
+      "count": 16,
+      "success": true
+    }
+  ],
+  "exactSuccessEvidence": "Purge request successfully received. Changes should take effect in less than 5 seconds.",
+  "purgedZone": false,
+  "purgedHostRootPrefix": false,
+  "purgedStaticAssetPrefix": false,
+  "requestLists": [
+    "purge-prefixes.txt",
+    "purge-urls.txt"
+  ],
+  "postPurgePublicVerification": "public-acceptance.json"
+}

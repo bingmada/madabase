@@ -1,0 +1,90 @@
+{
+  "status": "published_and_publicly_verified",
+  "publishedAt": "2026-12-01T11:39:33.669676+00:00",
+  "verifiedAt": "2026-12-01T11:49:33.643750+00:00",
+  "clientTimeZone": "Asia/Shanghai",
+  "sourceRevision": "77ae27c3d764b1ea83dd429267424b402109b191",
+  "deployedRevision": "b9c89014c443d21861fe466978075c86486ab570",
+  "ownerAuthorization": "User explicitly requested publication of the previously reviewed remediation.",
+  "apps": [
+    "main",
+    "affiliate"
+  ],
+  "hosts": [
+    "madabase.com",
+    "homeoffice.madabase.com",
+    "network.madabase.com",
+    "smarthome.madabase.com",
+    "baby.madabase.com",
+    "pets.madabase.com"
+  ],
+  "criticalOriginChecks": 44,
+  "fullOriginChecked": 1157,
+  "fullPublicChecked": 1157,
+  "staticAssetsChecked": 105,
+  "sitemapUrls": 1147,
+  "failed": 0,
+  "buildIds": {
+    "main": "kmQ1Pc-p9KaUnRX26Ppzr",
+    "affiliate": "Mdlu1fKVStwUXFj5MQfEY"
+  },
+  "transactionDurationSeconds": 7.216,
+  "capacity": {
+    "forecastRequiredMiB": 768,
+    "forecastProjectedMiB": 964.5859375,
+    "measuredGates": {
+      "main": {
+        "passed": true,
+        "availableMiB": 946.66796875,
+        "sliceHeadroomMiB": "unlimited",
+        "requiredMiB": 704,
+        "candidateMiB": 512,
+        "reserveMiB": 192,
+        "pressureAvg10": 0.04,
+        "reasons": []
+      },
+      "affiliate": {
+        "passed": true,
+        "availableMiB": 871.65625,
+        "sliceHeadroomMiB": "unlimited",
+        "requiredMiB": 704,
+        "candidateMiB": 512,
+        "reserveMiB": 192,
+        "pressureAvg10": 0.4,
+        "reasons": []
+      }
+    }
+  },
+  "cache": "44 named content prefixes and 76 exact URLs; no hostname-root, zone or static-resource purge.",
+  "rollbackAvailable": true,
+  "retainedStaticAssets": {
+    "main": 67,
+    "affiliate": 258
+  },
+  "noSiteRetirement": true,
+  "noDatabaseOrSecretChange": true,
+  "unrelatedWorkingChangesExcluded": true,
+  "browserAcceptance": "public-browser-acceptance.json",
+  "evidence": [
+    "artifact.json",
+    "origin-receipt.json",
+    "origin-acceptance.json",
+    "public-acceptance.json",
+    "final-health.json",
+    "cache-receipt.json",
+    "public-browser-acceptance.json"
+  ],
+  "limitations": [
+    "This verifies publication, rendered route/identity/indexability/attribution behavior and the named browser flows, not organic growth or earnings.",
+    "Unknown source/model/region details remain qualified. Full claim-level provenance automation is future governance."
+  ],
+  "evidenceSha256": {
+    "artifact.json": "9a077c79307c2fd7b496db47c443f885c00c04d8e2a69f3e146bd3b598d3d7c0",
+    "origin-receipt.json": "a4da15cb0de4c7345db5e230de976a33e10090a469f09b28d329d043fdc41c27",
+    "origin-acceptance.json": "fcc628dfcd9679b803cfd4aa8f8a586415640ad82b8b9de68226468b78e0a3f8",
+    "public-acceptance.json": "c5fe46affedcc3dfcedc7825b94cc4750d55808162165cd4967d1f1e5f97d74b",
+    "final-health.json": "5dcda755add1149a1a39236cee50fa701c173a86d9925ad9aa49bd4e9d09e878",
+    "cache-receipt.json": "2ee35d7ea56b20f350036aa40227ea99e603a2ea65e532eb2e2f63c6e8a64feb",
+    "public-browser-acceptance.json": "bf3af918c42a4e12fdcb857895d742f7d9fa9e220b0670c4ef8ff46c2528a78d"
+  }
+}

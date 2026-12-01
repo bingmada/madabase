@@ -1,5 +1,5 @@
 {
-  "status": "local_implementation_validated_not_published",
+  "status": "published_and_publicly_verified",
   "scope": "Madabase shopping and audited content remediation",
   "requiredBuildAndDeployApps": [
     "main",
@@ -29,5 +29,6 @@
   ],
   "report": "apps/affiliate/reports/platform-remediation-2026-12-01/delivery.json",
   "runtimeAndCache": "Use the applicable production capacity gate and rollback process; define affected URLs from the final two-app release. This manifest does not execute deployment or broaden a cache purge.",
-  "protected": "Existing identities, original offer holds, draft/discovery exclusions, canonical URLs and retained sites remain in scope for verification."
+  "protected": "Existing identities, original offer holds, draft/discovery exclusions, canonical URLs and retained sites remain in scope for verification.",
+  "publicationReceipt": "scripts/releases/platform-remediation-20261201/acceptance.json"
 }
