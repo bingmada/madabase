@@ -49,9 +49,15 @@
   },
   "decision": "Publish the previously validated D8 mobile summary consolidation and Xfinity title/answer update. No new SKU expansion or broad redesign justified by this small window.",
   "limitations": [
-    "The two pending page changes have not yet been deployed; current metrics do not measure them.",
+    "The two page changes were deployed after the reviewed performance periods; those metrics do not measure this release.",
     "Performance is active-host page aggregation; filtered Google totals may be partial.",
     "Bing totals are Web served-page rows, excluding retired hosts; not the Web-and-Chat overview.",
     "Index summary lags today and does not prove traffic or sales gains."
-  ]
+  ],
+  "publication": {
+    "status": "published_verified",
+    "revision": "b33a12053ae207547e190748246e185da0d4f818",
+    "buildId": "Kty4ST8zAyM6tlQdha1Zw",
+    "mainRestartExplicitlyAuthorized": true
+  }
 }

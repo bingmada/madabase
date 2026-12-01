@@ -1,0 +1,241 @@
+{
+  "observedAt": "2026-12-01T02:55:16.399898+00:00",
+  "plainCanonicalRequests": true,
+  "checked": 24,
+  "failed": 0,
+  "results": [
+    {
+      "url": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "1bfbcca367cf717971e65676cef23f7a065f00823bf20ad0f6f2fbd8ef082313",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "1bfbcca367cf717971e65676cef23f7a065f00823bf20ad0f6f2fbd8ef082313",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/categories/feeding",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "af56c520d09cd5dc92fd76d0fd091d02ffc578188f9a1a6aa31d5e42f5ac8f51",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/categories/feeding",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "af56c520d09cd5dc92fd76d0fd091d02ffc578188f9a1a6aa31d5e42f5ac8f51",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/sitemap.xml",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "d0ac73866d8217f7b649668b4f3842fb48a06360f48754c53bd3babfd2d3aa62",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/sitemap.xml",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "d0ac73866d8217f7b649668b4f3842fb48a06360f48754c53bd3babfd2d3aa62",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "65341a108b51c505f269d8afadafc8c6fe7bed40b05b2445569835b00e9c4cdd",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "65341a108b51c505f269d8afadafc8c6fe7bed40b05b2445569835b00e9c4cdd",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/guides/deco-mesh-connection-drops-troubleshooting",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "9df9a2ed98dc52cf80d0c3d0d0669886774cf01f137186364cdf10de0fd88116",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/guides/deco-mesh-connection-drops-troubleshooting",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "9df9a2ed98dc52cf80d0c3d0d0669886774cf01f137186364cdf10de0fd88116",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/guides/modem-router-combo-vs-separate-modem-router-guide",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "bdcea4fc3724d26b0d8bb4ff23a298e64bb923fe2a8c6f623e951270fc87801c",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/guides/modem-router-combo-vs-separate-modem-router-guide",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "bdcea4fc3724d26b0d8bb4ff23a298e64bb923fe2a8c6f623e951270fc87801c",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/hitron-coda56-cable-modem",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "4f047dc05c31c777bf61b6227ff41850d6d13009d950b7c71035e921ed7b8b29",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/hitron-coda56-cable-modem",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "4f047dc05c31c777bf61b6227ff41850d6d13009d950b7c71035e921ed7b8b29",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/best/arris-s33-vs-motorola-mb8611-vs-hitron-coda56",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "6fad01e4c75d8bceb7343abbcb6f91fd4e450506f115dc492a67dbcfce2663ce",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/best/arris-s33-vs-motorola-mb8611-vs-hitron-coda56",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "6fad01e4c75d8bceb7343abbcb6f91fd4e450506f115dc492a67dbcfce2663ce",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/categories/wired",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "52b7dfa9bcf23b9e4a6419cbe1cd6e8e68611aa01daf90c105d1f729b7dfbb4c",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/categories/wired",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "52b7dfa9bcf23b9e4a6419cbe1cd6e8e68611aa01daf90c105d1f729b7dfbb4c",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/sitemap.xml",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "7dbe2d042ec7e8c7cae115f6a29e7141ce03c4e930cfe9407199b81e6d2fdcf1",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/sitemap.xml",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "7dbe2d042ec7e8c7cae115f6a29e7141ce03c4e930cfe9407199b81e6d2fdcf1",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "e90130a1db35dfa480711813cc3acf2dfd4b91af4b9a7f5c2b26e3b1d5fb905d",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "e90130a1db35dfa480711813cc3acf2dfd4b91af4b9a7f5c2b26e3b1d5fb905d",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "ad87b2da5e9a69d74f7406ade540999582f8c756f8f8cfe699d72290f0c147c1",
+      "errors": [],
+      "originalErrors": [
+        "old-xfinity-title"
+      ],
+      "titleAssertionApplicable": false
+    },
+    {
+      "url": "https://network.madabase.com/",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "ad87b2da5e9a69d74f7406ade540999582f8c756f8f8cfe699d72290f0c147c1",
+      "errors": [],
+      "originalErrors": [
+        "old-xfinity-title"
+      ],
+      "titleAssertionApplicable": false
+    }
+  ],
+  "validationCorrection": {
+    "reason": "Network homepage does not render an Xfinity link or card. New Xfinity title is required only on the six URL paths confirmed by cache-impact.json. Homepage still requires HTTP 200 and the new build ID.",
+    "independentHomepageRead": {
+      "status": 200,
+      "newBuildPresent": true,
+      "xfinityMentions": 0
+    },
+    "initialOverbroadAssertionFailures": 2
+  }
+}

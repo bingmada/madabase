@@ -1,0 +1,21 @@
+{
+  "capacity": {
+    "passed": false,
+    "availableMiB": 168.5625,
+    "sliceHeadroomMiB": "unlimited",
+    "requiredMiB": 704,
+    "candidateMiB": 512,
+    "reserveMiB": 192,
+    "pressureAvg10": 0,
+    "reasons": [
+      "Insufficient MemAvailable; swap does not count as candidate capacity."
+    ]
+  },
+  "anonymousMiB": {
+    "main": 231.796875,
+    "affiliate": 589.7265625
+  },
+  "affiliateProjectionMiB": 758.2890625,
+  "mainAndAffiliateProjectionMiB": 990.0859375,
+  "transactionStatus": "prepared"
+}

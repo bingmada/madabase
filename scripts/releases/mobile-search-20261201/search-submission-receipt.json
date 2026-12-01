@@ -1,0 +1,34 @@
+{
+  "observedAt": "2026-12-01T02:58:56.122Z",
+  "google": [
+    {
+      "url": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "previouslyIndexed": true,
+      "request": "Indexing requested",
+      "accepted": true
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
+      "previouslyIndexed": true,
+      "request": "Indexing requested",
+      "accepted": true
+    }
+  ],
+  "aqara": {
+    "alreadyIndexed": true,
+    "repeatSubmitted": false
+  },
+  "meaning": "Recrawl requests accepted; not evidence that the updated content is reindexed or ranking better.",
+  "indexNow": [
+    {
+      "url": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "status": 200,
+      "submittedUrls": 1
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
+      "status": 200,
+      "submittedUrls": 1
+    }
+  ]
+}
