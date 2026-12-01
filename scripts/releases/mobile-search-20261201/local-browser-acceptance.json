@@ -1,0 +1,38 @@
+{
+  "narrow": {
+    "viewport": 320,
+    "width": 305
+  },
+  "mobile": {
+    "firstButtons": [
+      {
+        "href": "https://www.amazon.com/dp/B0H6Q2G76Z?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "rel": "sponsored nofollow noopener noreferrer",
+        "y": 603
+      }
+    ],
+    "oldMobileChecks": 0,
+    "quickVerdict": [
+      "none"
+    ],
+    "summaryDisplay": "block",
+    "summaryY": 375,
+    "viewport": 390,
+    "width": 375
+  },
+  "desktop": {
+    "quickVerdict": [
+      "block"
+    ],
+    "summaryDisplay": "none",
+    "viewport": 1280,
+    "width": 1265
+  },
+  "xfinity": {
+    "description": "Xfinity bridge mode turns off routing and private Wi-Fi. Check own-router setup, extender and CyberSecure limits, and the separate Home Hotspot.",
+    "h1": "Xfinity Bridge Mode: What Changes & When to Use It",
+    "quickAnswer": "Quick answerWhat does Xfinity bridge mode change?Xfinity bridge mode keeps the gateway's modem but turns off its routing and private Wi-Fi; connect one separate router to run your home network. Network personalization, WiFi Extenders and CyberSecure are unavailable. On supported gateways, the separate Home Hotspot is not disabled. Keep normal gateway mode if it already meets your needs.",
+    "title": "Xfinity Bridge Mode: What Changes & When to Use It",
+    "question": "What does Xfinity bridge mode change?"
+  }
+}

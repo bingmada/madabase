@@ -1,0 +1,16 @@
+{
+  "builtLocally": true,
+  "serverBuildAllowed": false,
+  "sourceRevision": "d5707b20f329d0e556c7ce5c3475beed30654f59",
+  "buildLog": "/private/tmp/madabase-mobile-search-20261201/build.log",
+  "environmentFilesInArchive": 0,
+  "artifacts": {
+    "affiliate": {
+      "buildId": "Kty4ST8zAyM6tlQdha1Zw",
+      "sha256": "c82d7b1b6e553c4e65371cbe19d3bb7f39207d81b815b460b7d4cc6fee3941af",
+      "bytes": 59576647,
+      "distDir": ".next-release",
+      "archivePath": "apps/affiliate/.release/affiliate-runtime.tgz"
+    }
+  }
+}
