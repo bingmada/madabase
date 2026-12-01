@@ -1,0 +1,404 @@
+{
+  "observedAt": "2026-12-01T07:07:59.575358+00:00",
+  "plainCanonicalUrls": true,
+  "checked": 44,
+  "failed": 0,
+  "results": [
+    {
+      "url": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "a84f3ae6b8dffc63c678d31efd99a10253bc0be7c652e381e0f327a2b1fd7a33",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "a84f3ae6b8dffc63c678d31efd99a10253bc0be7c652e381e0f327a2b1fd7a33",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "c39f56553122d1b66146885b847a49e9853dd25d6c54103405f001f15052aa5c",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "c39f56553122d1b66146885b847a49e9853dd25d6c54103405f001f15052aa5c",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/tp-link-deco-be67-wifi-7-mesh",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "ffa4b4cfc43e951cbf28c577f5044885cc1b907a27828df34379858ea952f25c",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/tp-link-deco-be67-wifi-7-mesh",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "ffa4b4cfc43e951cbf28c577f5044885cc1b907a27828df34379858ea952f25c",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/tp-link-deco-be25-wifi-7-mesh",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "83fb1b212aa77065e7b972b8548d8a67635c04d53e11758a798226947a90b252",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/tp-link-deco-be25-wifi-7-mesh",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "83fb1b212aa77065e7b972b8548d8a67635c04d53e11758a798226947a90b252",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/tp-link-deco-be85-wifi-7-mesh",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "8f9f2b4eac3753d7fa9fc9141bbc00e77c57848e824ef68492fd9f457ebe006c",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/tp-link-deco-be85-wifi-7-mesh",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "8f9f2b4eac3753d7fa9fc9141bbc00e77c57848e824ef68492fd9f457ebe006c",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/asus-zenwifi-bt6-wifi-7-mesh",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "4a25f579ece87a54a49fc393f589a30674ecde0bb2159e2fa7a1264a9c7f90b7",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/asus-zenwifi-bt6-wifi-7-mesh",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "4a25f579ece87a54a49fc393f589a30674ecde0bb2159e2fa7a1264a9c7f90b7",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/reolink-rla-ps1-poe-switch",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "d01819f9e32b8ede1f2cf037a1cf4a96b3b03b5c6c72e062d7b188c4d7cc845e",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/reolink-rla-ps1-poe-switch",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "d01819f9e32b8ede1f2cf037a1cf4a96b3b03b5c6c72e062d7b188c4d7cc845e",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "5b3a9cd473de070ced28b411c5d6c9030beb45abafd7ee4add591255f64042ce",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "5b3a9cd473de070ced28b411c5d6c9030beb45abafd7ee4add591255f64042ce",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u100",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "527f5659401c92e3a08beb72c018eb533f4217863cafd534a09503830a00ab29",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u100",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "527f5659401c92e3a08beb72c018eb533f4217863cafd534a09503830a00ab29",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/ring-battery-doorbell-plus-2nd-gen",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "2f87a38734af66f1358179f94083f207931365c21afc3d10ba4a56a6732f5b0c",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/ring-battery-doorbell-plus-2nd-gen",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "2f87a38734af66f1358179f94083f207931365c21afc3d10ba4a56a6732f5b0c",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/tapo-d210-video-doorbell",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "36a944340f610017811860bd934786506de5eb8156eef7f3ddbc5cd9bddf1208",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/tapo-d210-video-doorbell",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "36a944340f610017811860bd934786506de5eb8156eef7f3ddbc5cd9bddf1208",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/ecobee-smart-thermostat-premium",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "e04a29eb77df6c7cceefc9860b481563ca60aee796a78b272d4e400159134d12",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/ecobee-smart-thermostat-premium",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "e04a29eb77df6c7cceefc9860b481563ca60aee796a78b272d4e400159134d12",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/google-nest-learning-thermostat-4th-gen",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "0d66fb3bb5d076032c46aee0387d7411c56a7b4f132820ca203e59fab616dac9",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/google-nest-learning-thermostat-4th-gen",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "0d66fb3bb5d076032c46aee0387d7411c56a7b4f132820ca203e59fab616dac9",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/aqara-water-leak-sensor-3-pack-hub-kit",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "24859301f0bc44fb2af033f18cce4c0af6b9a46cb1b0eb7e19111e4d5f3d401e",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/aqara-water-leak-sensor-3-pack-hub-kit",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "24859301f0bc44fb2af033f18cce4c0af6b9a46cb1b0eb7e19111e4d5f3d401e",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/govee-wifi-water-leak-detector-3-pack",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "239593329c55d702cf36225963b9a595e489016075b0445da2c4c9fe2e788d6c",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/govee-wifi-water-leak-detector-3-pack",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "239593329c55d702cf36225963b9a595e489016075b0445da2c4c9fe2e788d6c",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/trendnet-teg-s380-2-5g-switch",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "77df4a83eb3c120fe60d3e1a981bb6d11bfa16415f8747c13b21f6644b796127",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/trendnet-teg-s380-2-5g-switch",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "77df4a83eb3c120fe60d3e1a981bb6d11bfa16415f8747c13b21f6644b796127",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/categories/wired",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "a5c573bee90e358dd991c8c0400c66f18feff159eb143bfee93a868a43e508ee",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/categories/wired",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "a5c573bee90e358dd991c8c0400c66f18feff159eb143bfee93a868a43e508ee",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/categories/automation",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "a912f629fe635b96ce9a70c99a5da22e21d74a8b3285fe09ddb4a4c41896b735",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/categories/automation",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "a912f629fe635b96ce9a70c99a5da22e21d74a8b3285fe09ddb4a4c41896b735",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/sitemap.xml",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "7dd63516a14c3324a0e3ab235b2cc26a03a76fb4493f52e37f081efeb67d6953",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/sitemap.xml",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "7dd63516a14c3324a0e3ab235b2cc26a03a76fb4493f52e37f081efeb67d6953",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/sitemap.xml",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "ecd30abceff650070992c1fb9818252c7bd82231470485508329886dce8907df",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/sitemap.xml",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "ecd30abceff650070992c1fb9818252c7bd82231470485508329886dce8907df",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "17c1ba61b2a58dd211b1252c19b0c5fa28c6d594e45b812ff37dece7555813fe",
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "17c1ba61b2a58dd211b1252c19b0c5fa28c6d594e45b812ff37dece7555813fe",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/",
+      "attempt": 1,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "b9a1179014466b8c83d6175ef8c387b24a2ef0ae707925e66329456d223dffe7",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/",
+      "attempt": 2,
+      "status": 200,
+      "cache": "DYNAMIC",
+      "age": null,
+      "bodySha256": "b9a1179014466b8c83d6175ef8c387b24a2ef0ae707925e66329456d223dffe7",
+      "errors": []
+    }
+  ]
+}

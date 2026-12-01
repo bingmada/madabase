@@ -1,5 +1,5 @@
 {
-  "mode": "origin",
+  "mode": "local-production-preview",
   "buildId": "2YpmHgRkmyY2zmS3HajUT",
   "checked": 132,
   "failed": 0,
@@ -928,5 +928,6 @@
       "status": 200,
       "errors": []
     }
-  ]
+  ],
+  "productionVerified": false
 }

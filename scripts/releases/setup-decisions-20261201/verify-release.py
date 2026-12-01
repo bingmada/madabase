@@ -37,6 +37,8 @@ def main():
     parser.add_argument("--base", help="Local/origin URL; omit to inspect actual public canonical URLs")
     parser.add_argument("--output", required=True)
     args = parser.parse_args()
+    sitemap_before = {row["host"]: set(row["urls"]) for row in json.loads((HERE / "sitemap-before.json").read_text())}
+    sitemap_membership = []
     build = json.loads((HERE / "artifact.json").read_text())["artifacts"]["affiliate"]["buildId"]
     checks = json.loads((HERE / "release-urls.json").read_text())["affiliateChecks"]
     opener = urllib.request.build_opener(urllib.request.ProxyHandler({})) if args.base else urllib.request.build_opener()
@@ -89,6 +91,14 @@ def main():
                 status, body, headers = get(host, path)
                 errors = []
                 if path == "/sitemap.xml":
+                    import xml.etree.ElementTree as ET
+                    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+                    actual_urls = {node.text for node in ET.fromstring(body).findall("s:url/s:loc", ns)}
+                    added = sorted(actual_urls - sitemap_before[host])
+                    removed = sorted(sitemap_before[host] - actual_urls)
+                    sitemap_membership.append({"host": host, "urls": len(actual_urls), "added": added, "removed": removed})
+                    if added or removed:
+                        errors.append("sitemap-membership-changed")
                     if "<loc>" not in body:
                         errors.append("empty-sitemap")
                     if host in IMPACT["categories"]:
@@ -110,7 +120,7 @@ def main():
     status, image, _ = get("baby.madabase.com", "/images/affiliate/momcozy-d8-load-decision.svg")
     results.append({"host": "baby.madabase.com", "path": "/images/affiliate/momcozy-d8-load-decision.svg", "status": status, "errors": [] if "<svg" in image else ["missing-diagram"]})
     failures = [row for row in results if row["errors"]]
-    output = {"mode": "origin" if args.base else "public", "buildId": build, "checked": len(results), "failed": len(failures), "failures": failures, "results": results}
+    output = {"mode": "origin" if args.base else "public", "buildId": build, "checked": len(results), "failed": len(failures), "failures": failures, "sitemapMembership": sitemap_membership, "results": results}
     Path(args.output).write_text(json.dumps(output, indent=2) + "\n")
     print(json.dumps({key: output[key] for key in ["mode", "buildId", "checked", "failed", "failures"]}))
     raise SystemExit(bool(failures))

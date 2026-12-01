@@ -1,0 +1,25 @@
+# Setup decisions and operating rules — December 1, 2026
+
+Published and publicly verified: release `bb457286d4802b68fec00874ab93d01c1b02ebd0`, built from application commit `5feba8503b232c1029890aafb408f977b6b60046`. Runtime build ID: `2YpmHgRkmyY2zmS3HajUT`. `artifact.json` pins the archive hash and size. The immutable previous runtime remains available for rollback.
+
+The owner approved the content/rule reset and deferred site retirement. No site was retired, no URL was added or removed, and no merchant or purchase identity was added. Existing CJ reporting and shared-ledger changes were excluded from the source commit and clean archived build.
+
+The existing Xfinity guide now provides a topology checklist with keep-current, incomplete-check, activated-Extender conflict, AP-mode and bridge-mode outcomes. It does not change a visitor's network. The existing Aqara M3 guide adds five exact-device paths, per-device sources, capability checks, unknowns and explicit firmware/version limitations. Both retain their URLs and titles. Analytics uses the existing discovery events for result categories and selections; raw answers are not sent.
+
+The current operating policy is `apps/affiliate/config/current-growth-policy.json`. Historical blanket expansion freezes and inventory ceilings are superseded. The legacy 144-product publisher still requires an explicitly authorized batch; this does not freeze ordinary scoped authoring. Forty-nine base assets and two existing locale URLs are recorded for preservation/review, allowing truthful improvements. One historic PoE source already redirects; its existing destination and incoming redirect are preserved rather than recreating the old page.
+
+Fourteen products had only official documentation and retail-identity research, without attributed external tests. Their evidence mode was corrected to `official-spec`; this is not new stock, price or physical testing verification. The SEO audit now uses the real runtime catalog for protected routes and discovery references. Four previously verified model names pass family checks while accessory/replacement-only examples still fail. Obsolete source-code date-literal checks were removed; rendered guide/category lastmods are validated instead. The complete SEO audit passes.
+
+The host operator skill and repository-map reference were narrowly updated and validated with skill-creator. The before copies remain at `artifacts/operating-reset-20261201/skill-before/`. Business priorities, experiment dates and protection candidates live in repository state rather than becoming permanent skill rules.
+
+Validation passed: Node 20 production build and type checks; lint with no new errors (existing unused-variable warnings remain); 16 Xfinity decision cases; five real-browser Aqara selections; policy and model/accessory checks; 23 mocked deployment recovery cases; and 132 local rendered checks. Both tools have no page overflow at actual 320px and 390px viewports. Temporary viewport overrides were reset.
+
+The first local package had an external dependency symlink and was rejected before upload. Dependencies were materialized in the isolated build and the final archive was rebuilt and rescanned: zero environment files and zero unsafe links, with actual Linux sharp/libvips binaries. The uploaded SHA256 matched before extraction. Only the final archive in `artifact.json` was uploaded.
+
+Default activation switched Affiliate only and passed unchanged capacity and recovery gates. Main PID `815623` and its original working directory stayed unchanged; Main returns HTTP 200. Affiliate is active at the pinned immutable release, its current pointer matches, and the recovery timer is inactive. No database writes or infrastructure retirement were performed.
+
+All 132 public URL checks pass, including the protected assets, metadata, attribution and sitemap checks. One Pets category TLS transport error passed an exact-URL retry with certificate verification retained; `public-retry.json` preserves both observations. All five sitemap sets match the pre-release 1,134 URLs exactly, with zero additions/removals. The two updated guides and their categories have December 1 lastmods. Cloudflare accepted 20 scoped prefixes and two exact homepages; all 44 repeat reads pass. No whole-zone or directory-root prefix purge was used.
+
+IndexNow accepted the two changed guide URLs with HTTP 200. No duplicate Google request was made. Accepted notifications and successful deployment do not establish search recovery or revenue. An earlier D8/Xfinity title release shares this calendar day, so later page-level comparisons cannot isolate title and planner effects. Start the policy's bounded review from actual publication, using complete reporting periods and separate search, interaction, merchant-click and attributable-order measures. No review automation or site-retirement action was created.
+
+Final status and evidence pointers are in `acceptance.json`. The controller's `rollback` action can restore the retained previous Affiliate release if needed. A Main restart remains outside this release's authorization.

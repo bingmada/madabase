@@ -1,6 +1,6 @@
 {
   "sourceRevision": "5feba8503b232c1029890aafb408f977b6b60046",
-  "status": "local_verified_ready_to_publish",
+  "status": "published_verified",
   "sitesRetired": [],
   "mainRestartAuthorized": false,
   "newIndexableUrls": 0,
@@ -20,8 +20,35 @@
     "localRequests": 132,
     "localFailures": 0,
     "mobile320NoOverflow": true,
-    "unsafeArchiveLinks": 0
+    "unsafeArchiveLinks": 0,
+    "publicUrlChecks": 132,
+    "publicFailures": 0,
+    "publicTransportRetries": 1,
+    "cacheRepeatRequests": 44,
+    "cacheFailures": 0,
+    "unchangedSitemapUrls": 1134,
+    "sitemapUrlsAdded": 0,
+    "sitemapUrlsRemoved": 0
   },
   "scope": "Two existing guide tools, current operating policy and protection list, 14 documentation-only product evidence classifications; existing merchant identities, site membership and unrelated CJ work excluded.",
-  "publication": null
+  "publication": {
+    "scope": "Affiliate only",
+    "mainRestarted": false,
+    "siteRetirementPerformed": false,
+    "mainPidUnchanged": true,
+    "previousReleaseRetained": "/srv/madabase-affiliate/releases/mobile-search-20261201-b33a12053ae207547e190748246e185da0d4f818"
+  },
+  "productionVerified": true,
+  "publishedRevision": "bb457286d4802b68fec00874ab93d01c1b02ebd0",
+  "buildId": "2YpmHgRkmyY2zmS3HajUT",
+  "publishedAt": "2026-12-01T07:02:51.075877+00:00",
+  "receipts": [
+    "origin-receipt.json",
+    "public-acceptance.json",
+    "public-retry.json",
+    "public-browser-acceptance.json",
+    "cache-receipt.json",
+    "cache-public-acceptance.json",
+    "final-health.json"
+  ]
 }
