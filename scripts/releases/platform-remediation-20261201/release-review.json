@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-01",
+  "reviewOwner": "network_office_audit",
+  "status": "controller_failure_injection_passed_concrete_release_acceptance_pending",
+  "productionActionsPerformed": false,
+  "reviewedInputs": [
+    "scripts/releases/setup-decisions-20261201/deploy.py",
+    "scripts/releases/final-20261102/deploy.py",
+    "scripts/releases/network-redesign-20261109/deploy.py",
+    "scripts/releases/checkpoint-20261027/check-release-capacity.mjs",
+    "scripts/package-next-standalone.mjs",
+    "scripts/releases/platform-remediation-20261201/deploy.py",
+    "scripts/releases/platform-remediation-20261201/launch.py"
+  ],
+  "reviewedControllerHashes": {
+    "scripts/releases/platform-remediation-20261201/deploy.py": "17aea32ad260266780e3c9cb0e58af53935b6c0f64943534f8d118becb93acfb",
+    "scripts/releases/platform-remediation-20261201/launch.py": "6f96d9f2015a0aaf6341d9859133dfd8feb6e9dddff1d0ad8aac15629e213d7b",
+    "scripts/releases/platform-remediation-20261201/test_deploy.py": "21295fb9c570276615e1e1011ffa23efae78e5ab11025eff91a9082781eada21"
+  },
+  "requiredTransactionApps": [
+    "main",
+    "affiliate"
+  ],
+  "lineLevelAdaptation": [
+    {
+      "from": {
+        "file": "scripts/releases/setup-decisions-20261201/deploy.py",
+        "line": 114,
+        "rangeEnd": 147
+      },
+      "to": {
+        "file": "scripts/releases/platform-remediation-20261201/deploy.py",
+        "line": 115,
+        "rangeEnd": 156
+      },
+      "change": "Replace unchangedMain + affiliate-only preparation with both-app archive, unit, PID, critical runtime hash and current-pointer snapshots. Main is a candidate with its own artifact/BUILD_ID, not an unchanged process."
+    },
+    {
+      "from": {
+        "file": "scripts/releases/setup-decisions-20261201/deploy.py",
+        "line": 150,
+        "rangeEnd": 172
+      },
+      "to": {
+        "file": "scripts/releases/platform-remediation-20261201/deploy.py",
+        "line": 157,
+        "rangeEnd": 176
+      },
+      "change": "Stop both candidates, restore both original units/current pointers, reload once and start both retained original apps independently. Remove mainRestartAuthorized/unchangedMain and all restore_test paths. Preserve rollback-failed reporting while attempting the other app."
+    },
+    {
+      "from": {
+        "file": "scripts/releases/setup-decisions-20261201/deploy.py",
+        "line": 186,
+        "rangeEnd": 225
+      },
+      "to": {
+        "file": "scripts/releases/platform-remediation-20261201/deploy.py",
+        "line": 188,
+        "rangeEnd": 224
+      },
+      "change": "Default dual-app activation. Verify both baselines and prepared unit/runtime hashes, forecast before first stop, arm independent recovery, stop retained apps, then gate/install/start/ready/verify each new app and only then switch both pointers. Remove old Main restart-only option."
+    },
+    {
+      "to": {
+        "file": "scripts/releases/platform-remediation-20261201/deploy.py",
+        "line": 123,
+        "rangeEnd": 128
+      },
+      "change": "Fail closed for existing/dangling release targets, absolute/traversal tar paths, links, special members and .env path components. Archive hash remains checked first."
+    },
+    {
+      "to": {
+        "file": "scripts/releases/platform-remediation-20261201/deploy.py",
+        "line": 132,
+        "rangeEnd": 144
+      },
+      "change": "Preserve ordinary old immutable assets without overwriting mismatching same-path content. Reject static-root ancestor symlinks and retained .env, symlink or special files. Two real temporary-fixture failures found during review were corrected by root and now pass."
+    },
+    {
+      "to": {
+        "file": "scripts/releases/platform-remediation-20261201/deploy.py",
+        "line": 202,
+        "rangeEnd": 207
+      },
+      "change": "Before any service stop, compare before/after prepared unit hashes, actual live unit hash, baseline PID/WorkingDirectory/active state, and the prepared critical runtime file hashes."
+    },
+    {
+      "to": {
+        "file": "scripts/releases/platform-remediation-20261201/launch.py",
+        "line": 20,
+        "rangeEnd": 26
+      },
+      "change": "Run activate as independent systemd Type=exec transient service with RuntimeMaxSec180s, TimeoutStopSec10s and KillMode=control-group. It releases its process lock by190s, before the independent recovery timer at240s; recovery service has240s own budget."
+    },
+    {
+      "to": {
+        "file": "scripts/releases/platform-remediation-20261201/deploy.py",
+        "line": 64,
+        "rangeEnd": 64
+      },
+      "change": "Support forbidden-content markers in addition to positive markers, canonical, runtime dist/BUILD_ID, retained-host home and sitemap checks."
+    }
+  ],
+  "preservedGates": {
+    "forecastMiB": 768,
+    "candidateMiB": 512,
+    "reserveMiB": 192,
+    "actualGateMiB": 704,
+    "memoryPressureAvg10MustBeBelow": 1,
+    "cgroupHeadroom": "Required at forecast and actual candidate gate; swap never counts as candidate capacity.",
+    "forecastBeforeFirstStop": true,
+    "actualGateBeforeEachCandidateStart": true,
+    "noServerBuild": true,
+    "noDependencyInstall": true,
+    "noDatabaseMutation": true,
+    "retiredServicesNeverOperated": [
+      "test",
+      "tools",
+      "wellness",
+      "style",
+      "costumes"
+    ]
+  },
+  "watchdogAndLock": {
+    "activationLock": "Nonblocking exclusive release-local activation.lock; contention causes no service action.",
+    "recoveryLock": "Recovery serializes on same lock, then is a no-op after origin-verified or rolled-back. Manual rollback explicitly changes terminal status first.",
+    "boundedLauncherSeconds": 180,
+    "forcedStopGraceSeconds": 10,
+    "earliestRecoveryAfterArmingSeconds": 240,
+    "recoveryServiceBudgetSeconds": 240,
+    "budgetOrderingValid": true,
+    "commandWorstCaseRecoveryBudgetExplanation": "Current run() default30s: two stops60 + daemon reload30 + two starts60 + two ready loops about52 = about202s, below240s excluding exceptional filesystem stalls. This is static budget reasoning, not actual systemd timing."
+  },
+  "validation": [
+    {
+      "command": "/usr/bin/python3 scripts/releases/platform-remediation-20261201/test_deploy.py -q",
+      "result": "passed",
+      "tests": 40,
+      "environment": "TemporaryDirectory files/archives/current pointers only. All external commands, HTTP and systemd calls substituted. Guard rejects special/traversal members before the extraction fixture could create them.",
+      "groups": [
+        "Dual-app success and both build verifications",
+        "Forecast fails before any stop",
+        "Timer arm failure before stop",
+        "PID/working-directory/unit/runtime drift",
+        "Nonblocking lock contention",
+        "Second actual capacity gate failure",
+        "Main health/Affiliate acceptance failure and full restoration",
+        "Partial recovery failure still attempts both apps",
+        "Late watchdog no-op and explicit manual rollback",
+        "Legacy testPaused never starts retired service",
+        "Prepared hash, source revision, tar environment/link/special/traversal and dangling target rejection",
+        "Static retention and collision protection",
+        "768 forecast, pressure and cgroup boundaries",
+        "Bounded launcher and launch revision/app-set rejection",
+        "Both app dist/BUILD_ID and retained host sitemap fingerprints",
+        "Negative content marker rejection"
+      ]
+    },
+    {
+      "command": "PATH=/Users/liyingda/.nvm/versions/node/v20.20.0/bin:$PATH node scripts/releases/checkpoint-20261027/check-release-capacity.mjs --self-test",
+      "result": "passed",
+      "cases": 9,
+      "environment": "Pure helper scenarios; not an actual host capacity probe."
+    },
+    {
+      "command": "Python ast.parse of deploy.py,launch.py,test_deploy.py",
+      "result": "passed",
+      "environment": "In-memory syntax check; no bytecode-cache write."
+    },
+    {
+      "command": "git diff --check -- scripts/releases/platform-remediation-20261201/test_deploy.py",
+      "result": "passed"
+    }
+  ],
+  "releaseSpecificAcceptancePending": {
+    "artifactManifestReadyAtReview": true,
+    "releaseUrlsLedgerPresentAtReview": false,
+    "remaining": [
+      "Fill both locally built archive SHA256, BUILD_ID, distDir and exact reviewed source/release revisions; placeholder manifest is not a release acceptance.",
+      "Supply nonempty mainChecks and affiliateChecks including new shopping behavior, corrected identity/copy, paused regional CTA negative markers, canonical and affected assets.",
+      "Run the exact pinned revision prepare on the authorized host; inspect actual 768MiB forecast including measured anonymous reclaim and preserve the704MiB actual gate for each new start.",
+      "Launch through launch.py rather than directly invoking activate. Verify transient activation and independent recovery unit properties on the host.",
+      "After origin verification, perform the authorized public/browser/precise-cache checks separately. No production capacity, real systemd timing, public response, browser or cache success is established by this review."
+    ]
+  },
+  "hashScopeLimit": "Prepared runtimeHashes currently cover start.mjs, selected server.js and BUILD_ID, not every generated runtime/static file. Archive SHA256 identifies the full package at prepare, and normal retained assets are collision checked. Do not describe this as a complete filesystem-integrity monitor.",
+  "agentWrites": [
+    "scripts/releases/platform-remediation-20261201/test_deploy.py",
+    "scripts/releases/platform-remediation-20261201/release-review.json"
+  ]
+}

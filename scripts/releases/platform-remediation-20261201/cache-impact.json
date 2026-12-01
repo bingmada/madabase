@@ -1,0 +1,8 @@
+{
+  "changedSurface": "Shared chrome, content normalization, model and category templates, task discovery, final reviewed facts and Main snapshots",
+  "coveredCanonicalPages": 1157,
+  "prefixes": 44,
+  "exactUrls": 76,
+  "scope": "Named content-route prefixes plus exact home/static/listing/sitemap/llms URLs; no zone, hostname-root or static-resource prefix purge.",
+  "staticAssetStrategy": "New hashed assets; preserve existing hashed assets in both immutable runtimes."
+}
