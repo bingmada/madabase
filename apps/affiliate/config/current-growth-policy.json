@@ -346,7 +346,7 @@
   },
   "currentWork": {
     "id": "setup-decisions-20261201",
-    "status": "implementation_authorized",
+    "status": "published_verified",
     "existingUrls": [
       "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
       "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide"
@@ -359,7 +359,15 @@
     "newMerchants": 0,
     "siteRetirement": false,
     "mainRestartAuthorized": false,
-    "publication": null,
+    "publication": {
+      "at": "2026-12-01T07:02:51.075877+00:00",
+      "clientTimeZone": "Asia/Shanghai",
+      "sourceRevision": "5feba8503b232c1029890aafb408f977b6b60046",
+      "deployedRevision": "bb457286d4802b68fec00874ab93d01c1b02ebd0",
+      "buildId": "2YpmHgRkmyY2zmS3HajUT",
+      "receipt": "scripts/releases/setup-decisions-20261201/acceptance.json",
+      "measurementCaveat": "An earlier D8/Xfinity title release also happened December 1. Page-level before/after results cannot isolate title versus planner effects."
+    },
     "firstReview": "Compare the first two complete post-publication weeks when those reports are available. Repair verified defects immediately.",
     "investmentDecision": "Reassess within 4-6 weeks of publication. Choose continue, revise acquisition, or stop this experiment; lack of samples does not automatically extend it. No automatic site retirement.",
     "measure": [

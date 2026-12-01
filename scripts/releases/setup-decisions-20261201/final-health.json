@@ -1,0 +1,21 @@
+{
+  "units": {
+    "madabase-main.service": {
+      "MainPID": "815623",
+      "WorkingDirectory": "/srv/madabase-main/releases/network-readiness-20261109-ec9b2bcc9e42a9ab0a6030bc2821f52b6cebe2a8",
+      "ActiveState": "active"
+    },
+    "madabase-affiliate.service": {
+      "MainPID": "820020",
+      "WorkingDirectory": "/srv/madabase-affiliate/releases/setup-decisions-20261201-bb457286d4802b68fec00874ab93d01c1b02ebd0",
+      "ActiveState": "active"
+    },
+    "madabase-setup-decisions-20261201-recovery.timer": {
+      "ActiveState": "inactive"
+    }
+  },
+  "current": "/srv/madabase-affiliate/releases/setup-decisions-20261201-bb457286d4802b68fec00874ab93d01c1b02ebd0",
+  "mainHttp": 200,
+  "observedAt": "2026-12-01T07:05:57.092Z",
+  "mainPidUnchanged": true
+}

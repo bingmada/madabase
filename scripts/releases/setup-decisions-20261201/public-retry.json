@@ -1,0 +1,18 @@
+{
+  "observedAt": "2026-12-01T07:11:20.450307+00:00",
+  "initialFailure": {
+    "host": "pets.madabase.com",
+    "path": "/categories/comfort",
+    "errors": [
+      "[SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2633)"
+    ]
+  },
+  "retry": {
+    "host": "pets.madabase.com",
+    "path": "/categories/comfort",
+    "status": 200,
+    "cache": null,
+    "errors": []
+  },
+  "certificateVerificationDisabled": false
+}

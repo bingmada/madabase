@@ -1,0 +1,22 @@
+{
+  "observedAt": "2026-12-01T07:04:39.917Z",
+  "xfinity": {
+    "canonical": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+    "result": "bridge-plan",
+    "scrollWidth": 375,
+    "title": "Xfinity Bridge Mode: What Changes & When to Use It",
+    "url": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide?madabase-qa=setup-mobile-20261201",
+    "viewport": 390
+  },
+  "aqara": {
+    "canonical": "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide",
+    "devices": [
+      "temperature-t1"
+    ],
+    "scrollWidth": 375,
+    "url": "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide?madabase-qa=setup-20261201",
+    "viewport": 390
+  },
+  "bridgePlanVisible": true,
+  "temperatureBoundaryVisible": true
+}

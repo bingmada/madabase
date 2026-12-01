@@ -1,0 +1,63 @@
+{
+  "revision": "bb457286d4802b68fec00874ab93d01c1b02ebd0",
+  "status": "origin-verified",
+  "unchangedMain": {
+    "workingDirectory": "/srv/madabase-main/releases/network-readiness-20261109-ec9b2bcc9e42a9ab0a6030bc2821f52b6cebe2a8",
+    "pid": "815623"
+  },
+  "apps": {
+    "affiliate": {
+      "old": "/srv/madabase-affiliate/releases/mobile-search-20261201-b33a12053ae207547e190748246e185da0d4f818",
+      "new": "/srv/madabase-affiliate/releases/setup-decisions-20261201-bb457286d4802b68fec00874ab93d01c1b02ebd0",
+      "sha256": "edf38187a6fa515abbe00028057afb93adb98a73fe1db0d3161276476ed1a82d",
+      "retainedAssets": 240,
+      "currentSymlink": {
+        "path": "/srv/madabase-affiliate/current",
+        "previousTarget": "/srv/madabase-affiliate/releases/mobile-search-20261201-b33a12053ae207547e190748246e185da0d4f818"
+      }
+    }
+  },
+  "startedAt": 1796108557.0380802,
+  "forecast": {
+    "capacity": {
+      "passed": false,
+      "availableMiB": 378.1953125,
+      "sliceHeadroomMiB": "unlimited",
+      "requiredMiB": 704,
+      "candidateMiB": 512,
+      "reserveMiB": 192,
+      "pressureAvg10": 0.01,
+      "reasons": [
+        "Insufficient MemAvailable; swap does not count as candidate capacity."
+      ]
+    },
+    "reclaimedAnonymousMiB": 515.8125,
+    "projectedMiB": 894.0078125,
+    "requiredMiB": 768
+  },
+  "testPaused": false,
+  "testRestored": false,
+  "retiredServicesLeftStopped": true,
+  "mainRestartAuthorized": false,
+  "gates": {
+    "affiliate": {
+      "passed": true,
+      "availableMiB": 866.90625,
+      "sliceHeadroomMiB": "unlimited",
+      "requiredMiB": 704,
+      "candidateMiB": 512,
+      "reserveMiB": 192,
+      "pressureAvg10": 0.01,
+      "reasons": []
+    }
+  },
+  "verification": {
+    "affiliate": {
+      "criticalPages": 121,
+      "hostSitemaps": 5,
+      "buildId": "2YpmHgRkmyY2zmS3HajUT"
+    }
+  },
+  "completedAt": 1796108571.075877,
+  "currentPointersVerified": true
+}

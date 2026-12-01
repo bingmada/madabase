@@ -1,0 +1,18 @@
+{
+  "observedOn": "2026-12-01",
+  "indexNow": [
+    {
+      "url": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "status": 200,
+      "submitted": 1
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide",
+      "status": 200,
+      "submitted": 1
+    }
+  ],
+  "googleRequestRepeated": false,
+  "googleNote": "The existing Xfinity URL already had a request earlier today. Updated guide and category lastmods are publicly verified; no duplicate manual request was made.",
+  "meaning": "Accepted crawl notifications do not establish reindexing, ranking, visits or sales gains."
+}

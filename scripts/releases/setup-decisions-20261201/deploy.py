@@ -1,4 +1,4 @@
-"""Publish the owner-authorized D8 mobile and Xfinity search update; only Affiliate is switched. Retired services stay stopped on success or rollback. No database mutation or server build in this controller."""
+"""Publish the owner-authorized setup tools and operating-rule update; only Affiliate is switched. Retired services stay stopped on success or rollback. No database mutation or server build in this controller."""
 import urllib.error
 import html, argparse, fcntl, hashlib, json, os, re, shutil, signal, subprocess, tarfile, time, urllib.request
 from pathlib import Path
