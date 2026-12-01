@@ -1,5 +1,61 @@
 [
   {
+    "site": "baby",
+    "title": "Table Booster Seats: Chair Fit, Restraints & Buying Checks",
+    "href": "https://baby.madabase.com/guides/table-booster-seats-buying-guide",
+    "summary": "Choose a dining booster by child readiness, the adult chair, two separate restraint systems and cleaning, with an Ingenuity manual as a specific example.",
+    "updatedAt": "2026-12-01",
+    "change": "Replaced superseded merchant conclusions with one dated November 1 observation and labelled the earlier source record as historical."
+  },
+  {
+    "site": "homeoffice",
+    "title": "MacBook Dual-Monitor Dock Compatibility by Apple Chip",
+    "href": "https://homeoffice.madabase.com/guides/macbook-dual-monitor-dock-chip-compatibility-guide",
+    "summary": "Match your exact MacBook chip, open- or closed-lid setup, screen resolution, and dock technology before buying a dual-monitor dock.",
+    "updatedAt": "2026-12-01",
+    "change": "Added Apple's model-specific M6 MacBook Pro display branch, retaining the exact resolution, refresh-rate and host-path checks."
+  },
+  {
+    "site": "homeoffice",
+    "title": "UREVO SpaceWalk E1L walking pad",
+    "href": "https://homeoffice.madabase.com/reviews/urevo-smart-walking-pad",
+    "summary": "A flat walking-pad option for a measured standing-desk setup. The current listing identifies SpaceWalk E1L / URTM041, which has an official US manual; its separate manufacturer-part field conflicts, so confirm the selected model before ordering.",
+    "updatedAt": "2026-12-01",
+    "change": "Separated flat E1L / URTM041 from the redirected E1L Pro page and retained the applicable US manual, supplied-version and listing-code conflicts."
+  },
+  {
+    "site": "pet",
+    "title": "Wet-Food Feeder Care: Powered Cooling, Trays & Food",
+    "href": "https://pets.madabase.com/guides/wet-food-automatic-feeders-ownership-cost-and-maintenance",
+    "summary": "Include permitted food-contact cleaning, electricity, food handling and a backup meal plan for an actively cooled feeder.",
+    "updatedAt": "2026-12-01",
+    "change": "Aligned the title, summary and search question with powered-cooling maintenance while preserving the separate ice-pack model and food-safety limits."
+  },
+  {
+    "site": "smarthome",
+    "title": "ULTRALOQ Bolt SE Smart Lock",
+    "href": "https://smarthome.madabase.com/reviews/ultraloq-bolt-se-smart-lock",
+    "summary": "Choose one Bolt SE operating path at a time: Wi-Fi remote access or Matter over Thread. Compare door fit, controller requirements, local entry and the supplied model instructions.",
+    "updatedAt": "2026-12-01",
+    "change": "Corrected the current operating-mode explanation: choose Wi-Fi or Matter over Thread on the matched hardware; the modes are not simultaneous."
+  },
+  {
+    "site": "baby",
+    "title": "Momcozy DeepClean D8 vs. KleanPal Pro",
+    "href": "https://baby.madabase.com/best/momcozy-deepclean-d8-vs-kleanpal-pro",
+    "summary": "Choose by the whole disassembled feeding set, drain route and exact US version. The larger advertised bottle count is not a measured cleaning or speed advantage.",
+    "updatedAt": "2026-11-29",
+    "change": "Compared the two distinct washer models using documented load layouts, supplied-version fit checks, drainage and complete workflow limits."
+  },
+  {
+    "site": "baby",
+    "title": "Momcozy DeepClean D8 Bottle Washer, Sterilizer & Dryer",
+    "href": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
+    "summary": "Compare Momcozy D8 with a four-bottle washer by complete load, pump-part fit, drain routing and the exact US version before choosing.",
+    "updatedAt": "2026-11-29",
+    "change": "Added the exact D8/BW05 reference, conditional loading layouts, required drain route and unresolved complete-cycle evidence."
+  },
+  {
     "site": "homeoffice",
     "title": "Home Office Cable Management: Fixed and Standing Desk Paths",
     "href": "https://homeoffice.madabase.com/guides/home-office-cable-management-guide",

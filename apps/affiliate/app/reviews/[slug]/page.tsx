@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { ProductSidebar } from "@/components/ProductSidebar";
 import { BaseMarketEditionLinks } from "@/components/MarketExperience";
 import { SearchOpportunityBacklinks, SearchOpportunityBlock } from "@/components/SearchOpportunityBlock";
-import { findProduct, siteGuides, siteProducts, siteRoundups } from "@/lib/content";
+import { findProduct, siteGuides, siteRoundups } from "@/lib/content";
 import { reviewCommerceProduct } from "@/lib/commerce-paths";
 import { buyerFacingBody, buyerFacingHeading, buyerFacingSummary } from "@/lib/conversion-copy";
 import { findAmazonOfferBlock } from "@/lib/amazon-offer-blocks";
@@ -19,12 +19,7 @@ import { breadcrumbSchema, pageMetadata, productNotesSchema, productPageTitle } 
 import { getCurrentSite } from "@/lib/sites";
 import type { Product } from "@/lib/types";
 import { NetworkReview } from "@/components/NetworkContent";
-
-function comparisonListingLabel(product: Product) {
-  const asin = (product.asin ?? product.specs.ASIN)?.trim();
-  if (asin && /^[A-Z0-9]{10}$/i.test(asin)) return `ASIN ${asin}`;
-  return product.specs["Retailer listing anchor"] ?? `Category reference: ${product.category}`;
-}
+import { productSpecificationEntriesForDisplay, safeProductListingReference } from "@/lib/product-listing-display";
 
 function siteContext(siteKey: string) {
   if (siteKey === "pet") return "pet-care routine";
@@ -92,6 +87,8 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
   const displayName = product.amazonTitle ?? product.name;
   const pageTitle = productPageTitle(product);
   const displayImage = editorialImageForDisplay(product.amazonImage ?? product.image);
+  const displayImageAlt = editorialImageAlt(displayImage, product.imageAlt ?? displayName);
+  const contextArtwork = displayImageAlt === "Editorial context image; not a photograph of the named product";
   const editorialDiagram = displayImage.endsWith(".svg") && product.imageAlt?.startsWith("Editorial ");
   const asin = product.asin ?? product.specs.ASIN;
   const compatibilityChecks = product.evidence.slice(0, 5);
@@ -114,9 +111,16 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
   const mobileDecision = !commerceIsAlternative && commerceOffer ? product.mobileDecision : undefined;
   const externalTests = product.externalTests ?? [];
   const evidencePresentation = productEvidencePresentation(product);
-  const officialSpecRows = Object.entries(product.specs)
+  const officialSpecRows = productSpecificationEntriesForDisplay(product)
     .filter(([key, value]) => key !== "Link status" && Boolean(value))
     .slice(0, 8);
+  const identityCandidateSpecs = productSpecificationEntriesForDisplay(product).filter(([key, value]) => Boolean(value)
+    && !/^(?:ASIN|Link status|Rejected historical identifier|Retailer listing anchor|Product type|Model(?: number| identifier| family)?|Manufacturer part number|UPC|EAN|Item model number|Historical offer identity|Selected (?:identity|listing|offer)|Offer(?: date| identity| status)?|Listing(?: identity| model)?|Market|Region)$/i.test(key));
+  const isTechnicalSpec = ([key]: [string, string]) => /capacity|dimension|voltage|power|footprint|height|width|depth|belt|speed|load|network|radio|protocol|port|range|compatib|sensor|battery/i.test(key);
+  const identitySpecRows = [
+    ...identityCandidateSpecs.filter(isTechnicalSpec),
+    ...identityCandidateSpecs.filter((row) => !isTechnicalSpec(row)),
+  ].slice(0, 2);
   const comparisonRows = [product, ...comparisonProducts].slice(0, 4);
   const purchaseChecks = beforeYouBuyChecks(site.key);
 
@@ -231,18 +235,28 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                 ) : null}
               </div>
               <div>
-                <div className={`relative w-full overflow-hidden rounded-md bg-[var(--surface-muted)] ${editorialDiagram ? "aspect-[18/11]" : "aspect-[4/3]"}`}>
-                  <Image className={editorialDiagram ? "object-contain" : "object-cover"} src={displayImage} alt={editorialImageAlt(displayImage, product.imageAlt ?? displayName)} fill priority sizes={editorialDiagram ? "(min-width: 1024px) 700px, 100vw" : "(min-width: 768px) 300px, 100vw"} />
-                </div>
-                {editorialDiagram ? (
-                  <p className="mt-2 text-xs leading-5 text-[var(--muted)]">Editorial decision diagram; not a product photograph. <a className="font-semibold underline underline-offset-2" href={displayImage} target="_blank" rel="noopener noreferrer">Open full diagram</a></p>
-                ) : isEditorialCategoryImage(displayImage) ? (
-                  <p className="mt-2 text-xs leading-5 text-[var(--muted)]">{editorialCategoryImageCaption}</p>
-                ) : product.imageAlt?.startsWith("Editorial ") ? (
-                  <p className="mt-2 text-xs leading-5 text-[var(--muted)]">
-                    Editorial image for visual context; the linked listing may have a different product appearance or configuration.
-                  </p>
-                ) : null}
+                {contextArtwork ? (
+                  <section className="min-w-0 rounded-md border border-[var(--border)] bg-white p-5" aria-label="Model identity and key specifications" data-product-identity-panel="true">
+                    <p className="text-xs font-bold uppercase tracking-wide text-[var(--muted)]">{product.brand}</p>
+                    <h2 className="mt-2 break-words text-xl font-bold leading-7">{displayName}</h2>
+                    <dl className="mt-4 divide-y divide-[var(--border)] text-sm leading-6">
+                      {identitySpecRows.map(([label, value]) => <div className="py-3" key={label}><dt className="font-semibold text-[var(--muted)]">{label}</dt><dd className="mt-1 break-words font-semibold">{value}</dd></div>)}
+                    </dl>
+                  </section>
+                ) : <>
+                  <div className={`relative w-full overflow-hidden rounded-md bg-[var(--surface-muted)] ${editorialDiagram ? "aspect-[18/11]" : "aspect-[4/3]"}`}>
+                    <Image className={editorialDiagram ? "object-contain" : "object-cover"} src={displayImage} alt={displayImageAlt} fill priority sizes={editorialDiagram ? "(min-width: 1024px) 700px, 100vw" : "(min-width: 768px) 300px, 100vw"} />
+                  </div>
+                  {editorialDiagram ? (
+                    <p className="mt-2 text-xs leading-5 text-[var(--muted)]">Editorial decision diagram; not a product photograph. <a className="font-semibold underline underline-offset-2" href={displayImage} target="_blank" rel="noopener noreferrer">Open full diagram</a></p>
+                  ) : isEditorialCategoryImage(displayImage) ? (
+                    <p className="mt-2 text-xs leading-5 text-[var(--muted)]">{editorialCategoryImageCaption}</p>
+                  ) : product.imageAlt?.startsWith("Editorial ") ? (
+                    <p className="mt-2 text-xs leading-5 text-[var(--muted)]">
+                      Editorial image for visual context; the linked listing may have a different product appearance or configuration.
+                    </p>
+                  ) : null}
+                </>}
               </div>
             </div>
             <DecisionReference site={site.key} slug={product.slug} />
@@ -425,7 +439,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                             <td className="px-4 py-4 text-[var(--muted)]">{item.cons[0]}</td>
                             <td className="px-4 py-4 font-bold">{item.priceBand}</td>
                             <td className="px-4 py-4 text-[var(--muted)]">
-                              {comparisonListingLabel(item)}
+                              {safeProductListingReference(item)}
                             </td>
                           </tr>
                         ))}
@@ -475,7 +489,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
               ) : null}
               <details className="not-prose my-6 rounded-md border border-[var(--border)] bg-white p-5">
                 <summary className="cursor-pointer font-bold">Exact listing and buying checks</summary>
-                <p className="mt-3 text-sm leading-6">{displayName}{asin ? ` · ASIN ${asin}` : ""}</p>
+                <p className="mt-3 text-sm leading-6">{displayName} · {safeProductListingReference(product)}</p>
                 {conciseOfferNote(primaryOffers[0]?.priceNote) ? <p className="mt-2 text-sm leading-6">{conciseOfferNote(primaryOffers[0]?.priceNote)}</p> : null}
                 <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6">
                   {purchaseChecks.map((item) => <li key={item}>{item}</li>)}
@@ -544,7 +558,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
             <div className="panel p-5">
               <h2 className="text-xl font-bold">Specs</h2>
               <dl className="mt-4 divide-y divide-[var(--border)]">
-                {Object.entries(product.specs)
+                {productSpecificationEntriesForDisplay(product)
                   .filter(([key]) => key !== "Link status")
                   .map(([key, value]) => (
                   <div className="grid min-w-0 gap-2 py-3 text-sm sm:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] sm:gap-4" key={key}>

@@ -3,11 +3,12 @@ import { ArrowUpRight, Menu } from "lucide-react";
 import { publications } from "@/lib/content";
 
 const primaryLinks = [
+  { href: "/#categories", label: "Categories" },
+  { href: "/#choose-products", label: "Compare models" },
   { href: "/search", label: "Search" },
   { href: "/research", label: "Latest research" },
   { href: "/guides", label: "Decision guides" },
   { href: "/methodology", label: "Methodology" },
-  { href: "/about", label: "About" },
 ];
 
 export function Logo() {

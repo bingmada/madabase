@@ -1,13 +1,23 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Check, Compass, FileCheck2, RefreshCw } from "lucide-react";
 import { JsonLd } from "@/components/JsonLd";
-import { GuideCard, PublicationCard } from "@/components/PageParts";
+import { GuideCard } from "@/components/PageParts";
 import { TrackedLink } from "@/components/TrackedLink";
 import { guides, publications, researchItems } from "@/lib/content";
+import { ShoppingBrowser } from "../../shared/ShoppingBrowser";
+import type { ShoppingChoice } from "../../shared/shopping";
+import shoppingCatalog from "@/lib/shopping-catalog.json";
 import { pageMetadata, siteDescription, siteName, siteUrl } from "@/lib/seo";
 
 export const metadata = pageMetadata(`${siteName} | Independent buying research`, siteDescription);
+
+const shoppingCategories = [
+  { number: "01", name: "Home office", description: "Desks, chairs, monitor arms, docks and video calls.", href: "https://homeoffice.madabase.com/", action: "Build your workspace" },
+  { number: "02", name: "Home networking", description: "Wi-Fi coverage, mesh, modems, switches and backup power.", href: "https://network.madabase.com/", action: "Plan your network" },
+  { number: "03", name: "Smart home", description: "Locks, doorbells, water alerts, sensors and heating controls.", href: "https://smarthome.madabase.com/", action: "Choose an upgrade" },
+  { number: "04", name: "Baby gear", description: "Bottle care, carriers, travel strollers and monitors.", href: "https://baby.madabase.com/", action: "Find gear for your routine" },
+  { number: "05", name: "Pet care", description: "Feeders, fountains, litter care, cameras and air purifiers.", href: "https://pets.madabase.com/", action: "Plan everyday pet care" },
+];
 
 const decisionPaths = [
   {
@@ -46,28 +56,19 @@ export default function HomePage() {
       <JsonLd data={organization} />
       <JsonLd data={website} />
 
-      <section className="home-hero">
-        <Image
-          alt="A lived-in connected home with a workspace, pet, family carrier, and smart-home details"
-          className="home-hero-image"
-          fill
-          priority
-          sizes="100vw"
-          src="/images/madabase-home-hero.webp"
-        />
-        <div className="home-hero-shade" />
-        <div className="shell home-hero-content">
-          <div className="hero-copy">
-            <p className="eyebrow on-dark">Independent consumer research</p>
-            <h1>Madabase</h1>
-            <p className="hero-dek">Clearer decisions for connected homes, better workspaces, family care, pet care, and the things that make daily life feel like yours.</p>
-            <div className="hero-actions">
-              <Link className="button button-light" href="/research">See the latest research <ArrowRight size={17} aria-hidden="true" /></Link>
-              <Link className="button button-ghost" href="/methodology">How we decide</Link>
-            </div>
-          </div>
+      <section className="shop-hero">
+        <div className="shell">
+          <p className="shop-eyebrow">Madabase · independent buying research</p>
+          <h1>Find gear that fits your home.</h1>
+          <p>Choose a category, narrow the job, and compare specific models. See what fits, what needs checking, and when to keep what you already own.</p>
+          <div className="shop-hero-actions"><a href="#choose-products">Find &amp; compare models ↓</a><Link href="/search">Search a model or question</Link></div>
+          <div className="shop-category-grid" id="categories">{shoppingCategories.map(category => <article className="shop-category-card" key={category.name}>
+            <p className="shop-eyebrow">{category.number}</p><h2>{category.name}</h2><p>{category.description}</p>
+            <a href={category.href}>{category.action} →</a>
+          </article>)}</div>
         </div>
       </section>
+      <div className="shell"><ShoppingBrowser choices={shoppingCatalog as ShoppingChoice[]} title="Find a model for the job" /></div>
 
       <section className="signal-strip" aria-label="Editorial principles">
         <div className="shell signal-grid">
@@ -81,23 +82,6 @@ export default function HomePage() {
         <article className="discovery-card"><h3><a href="https://homeoffice.madabase.com/compatibility">Displays, docks, monitor arms and Tiny PCs →</a></h3><p>Check the host, installation conditions and missing parts before choosing an upgrade.</p></article>
         <article className="discovery-card"><h3><a href="https://network.madabase.com/compatibility/ethernet">NAS and Ethernet bottlenecks →</a></h3><p>Map link-rate limits and the switch ports needed by the complete setup.</p></article>
       </div></div></section>
-      <section className="section publications-section" id="publications">
-        <div className="shell">
-          <div className="section-heading split-heading">
-            <div>
-              <p className="eyebrow">{publications.length} focused publications</p>
-              <h2>Start with the decision you are actually making.</h2>
-            </div>
-            <p>Each publication stays narrow enough to understand its products, while Madabase connects the decisions that cross rooms and routines.</p>
-          </div>
-          <div className="publication-grid">
-            {publications.map((publication, index) => <PublicationCard index={index} key={publication.key} publication={publication} />)}
-          </div>
-        </div>
-      </section>
-
-
-
       <section className="section research-section">
         <div className="shell">
           <div className="section-heading split-heading">

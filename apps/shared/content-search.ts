@@ -21,6 +21,7 @@ export function normalizeSearch(value: string) {
     .replace(/\b(?:gen|generation)\s*(\d+)\b/g, "gen$1")
     .replace(/\bmemory\b/g, "ram").replace(/\bmonitors?\b/g, "display").replace(/\bdisplays\b/g, "display")
     .replace(/\b(?:two|dual)\b/g, "2")
+    .replace(/\b(bottle|washer|carrier|lock|router|sensor|camera|desk|chair|feeder)s\b/g, "$1")
     .replace(/[^a-z0-9]+/g, " ").trim();
 }
 
@@ -50,7 +51,7 @@ export function searchContent(entries: SearchEntry[], query: string, filters: { 
         if (titleWords.includes(term)) { score += /\d/.test(term) ? 35 : 10; matched = true; }
         else if (aliasWords.includes(term)) { score += 18; matched = true; }
         else if (term.length > 2 && (title.includes(term) || aliases.includes(term))) { score += 5; matched = true; }
-        else if (bodyWords.includes(term) || (term.length > 2 && body.includes(term))) { score += 2; matched = true; }
+        else if (bodyWords.includes(term)) { score += 2; matched = true; }
         if (matched && (!coreTerms.length || !measurement(term))) matches++;
       }
       // Never answer an exact-model request with another model that merely shares a generic word.

@@ -4,6 +4,7 @@ import { Footer, Header } from "@/components/SiteChrome";
 import { siteDescription, siteName, siteUrl } from "@/lib/seo";
 import "./globals.css";
 import "../../shared/discovery.css";
+import "../../shared/shopping.css";
 import { SearchForm } from "../../shared/SearchControls";
 
 export const metadata: Metadata = {

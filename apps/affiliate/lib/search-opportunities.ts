@@ -539,8 +539,8 @@ export const searchOpportunities: SearchOpportunity[] = [
     kind: "product",
     slug: "ultraloq-bolt-se-smart-lock",
     query: "Does ULTRALOQ Bolt SE include both Matter over Thread and Wi-Fi?",
-    answer: "Do not assume one Bolt SE listing includes both Matter over Thread and Wi-Fi. ULTRALOQ presents these as technology variants, so choose the exact version that matches the home's controller, Thread-border-router, remote-access, and fallback requirements, then verify the selected Amazon variation before checkout.",
-    updatedAt: portfolioBatchUpdatedAt,
+    answer: "Bolt SE provides a choice of Wi-Fi or Matter-over-Thread operating mode; the manufacturer says they do not run simultaneously. Match the supplied SE revision and choose the mode around the home's controller, remote-access and backup-entry requirements. This is not evidence of two separate hardware variants.",
+    updatedAt: "December 1, 2026",
     preferredPaths: ["/best/ultraloq-bolt-se-vs-aqara-u400", "/guides/matter-smart-lock-controller-checklist", "/guides/smart-lock-door-fit-hub-compatibility", "/reviews/aqara-smart-lock-u400", "/reviews/aqara-smart-lock-u100"],
   },
   {

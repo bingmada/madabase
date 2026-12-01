@@ -215,6 +215,41 @@
       "href": "https://network.madabase.com/guides/poe-switch-for-home-cameras-and-access-points-guide",
       "updatedAt": "2026-10-25",
       "change": "Replaced non-PoE purchase references with a conditional PoE model and separated power standards, allocation, port count and data rates."
+    },
+    {
+      "href": "https://homeoffice.madabase.com/guides/macbook-dual-monitor-dock-chip-compatibility-guide",
+      "updatedAt": "2026-12-01",
+      "change": "Added Apple's model-specific M6 MacBook Pro display branch, retaining the exact resolution, refresh-rate and host-path checks."
+    },
+    {
+      "href": "https://homeoffice.madabase.com/reviews/urevo-smart-walking-pad",
+      "updatedAt": "2026-12-01",
+      "change": "Separated flat E1L / URTM041 from the redirected E1L Pro page and retained the applicable US manual, supplied-version and listing-code conflicts."
+    },
+    {
+      "href": "https://baby.madabase.com/guides/table-booster-seats-buying-guide",
+      "updatedAt": "2026-12-01",
+      "change": "Replaced superseded merchant conclusions with one dated November 1 observation and labelled the earlier source record as historical."
+    },
+    {
+      "href": "https://pets.madabase.com/guides/wet-food-automatic-feeders-ownership-cost-and-maintenance",
+      "updatedAt": "2026-12-01",
+      "change": "Aligned the title, summary and search question with powered-cooling maintenance while preserving the separate ice-pack model and food-safety limits."
+    },
+    {
+      "href": "https://smarthome.madabase.com/reviews/ultraloq-bolt-se-smart-lock",
+      "updatedAt": "2026-12-01",
+      "change": "Corrected the current operating-mode explanation: choose Wi-Fi or Matter over Thread on the matched hardware; the modes are not simultaneous."
+    },
+    {
+      "href": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
+      "updatedAt": "2026-11-29",
+      "change": "Added the exact D8/BW05 reference, conditional loading layouts, required drain route and unresolved complete-cycle evidence."
+    },
+    {
+      "href": "https://baby.madabase.com/best/momcozy-deepclean-d8-vs-kleanpal-pro",
+      "updatedAt": "2026-11-29",
+      "change": "Compared the two distinct washer models using documented load layouts, supplied-version fit checks, drainage and complete workflow limits."
     }
   ]
 }

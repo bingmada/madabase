@@ -10,6 +10,7 @@ import { compatibilityTopicForGuide } from "@/lib/compatibility-topics";
 import { compatibilityPurchaseOptions } from "@/lib/compatibility-purchase-options";
 import { absoluteUrl } from "@/lib/seo";
 import { isBlockedAmazonSource } from "@/lib/amazon-offer-blocks";
+import { buyerFacingBody,buyerFacingHeading } from "@/lib/conversion-copy";
 import { NetworkComparison,NetworkDecisionTable,NetworkReview,NetworkSources } from "./NetworkContent";
 import { NetworkCategory } from "./NetworkHome";
 import { NetworkContinuation,NetworkPageLead,NetworkRegionalScope } from "./NetworkJourney";
@@ -21,6 +22,55 @@ import { GuideTaskAlternative } from "./GuideTaskAlternative";
 import { AffiliateButton } from "./AffiliateButton";
 import { JsonLd } from "./JsonLd";
 
+function regionalProductReferenceCopy(market: MarketProfile) {
+  if (market.key === "de") return {
+    title: "US-Modellreferenz · lokales Angebot nicht verifiziert",
+    identity: "Referenz aus der US-Recherche",
+    body: "Die Recherche und die gegebenenfalls verlinkte Kaufoption beziehen sich auf das benannte US-Modell. Ein passendes deutsches Modell, der genaue lokale Lieferumfang, gegebenenfalls erforderliche Netzteile und regionale Unterstützung sind nicht unabhängig bestätigt.",
+    routing: "Eine OneLink-Weiterleitung bestätigt weder dasselbe Modell noch ein passendes lokales Verkaufspaket oder dessen Stromversorgung.",
+    original: "US-Originalrecherche mit Modell- und Quellenangaben öffnen (Englisch)",
+    urevo: "Die US-Unterlagen für E1L/URTM041 nennen 110–120 V. Sie bestätigen keine deutsche 230-V-Ausführung; E1L Pro ist ein anderes Modell.",
+    be67: "Die Recherche beschreibt das US-BE67-Zweierpaket. Deutsches beziehungsweise EU-Modell, Funkfreigabe, tatsächliche Knotenzahl und jedes mitgelieferte Netzteil müssen separat bestätigt werden.",
+  };
+  if (market.key === "nl") return {
+    title: "Amerikaanse modelreferentie · lokaal aanbod niet geverifieerd",
+    identity: "Referentie uit het Amerikaanse onderzoek",
+    body: "Het onderzoek en een eventueel gekoppelde koopoptie gaan over het genoemde Amerikaanse model. Een passend Nederlands model, de exacte lokale pakketinhoud, eventuele voedingen en regionale ondersteuning zijn niet onafhankelijk bevestigd.",
+    routing: "Een OneLink-doorverwijzing bevestigt niet hetzelfde model, een passend lokaal verkooppakket of de voeding daarvan.",
+    original: "Open het Amerikaanse onderzoek met modelgegevens en bronnen (Engels)",
+    urevo: "De Amerikaanse documentatie voor E1L/URTM041 vermeldt 110–120 V. Dit bevestigt geen Nederlandse 230V-uitvoering; E1L Pro is een ander model.",
+    be67: "Het onderzoek beschrijft het Amerikaanse BE67-pakket met twee nodes. Het Nederlandse of EU-model, toegestane radiofuncties, werkelijke nodeaantal en elke meegeleverde voeding moeten afzonderlijk worden bevestigd.",
+  };
+  const country = market.key === "gb" ? "UK" : "Canadian";
+  return {
+    title: "US model reference · local offer not verified",
+    identity: "US research reference",
+    body: `The research and any linked purchase option describe the named US model. A matching ${country} model, complete local sale package, any required power supplies and regional support have not been independently verified.`,
+    routing: "A OneLink redirect does not establish a model match, equivalent local sale package or suitable power supply.",
+    original: "Read the original US research, exact model and sources",
+    urevo: market.key === "gb"
+      ? "The US E1L/URTM041 documentation specifies 110–120 V. It does not qualify a UK 230 V unit; E1L Pro is a different model."
+      : "The US E1L/URTM041 documentation specifies 110–120 V. The exact Canadian model, supplied instructions, power and warranty still need separate confirmation; E1L Pro is a different model.",
+    be67: `The research describes the US BE67 two-pack. Establish the actual ${country} model, supported radios, node count and each supplied power adapter separately.`,
+  };
+}
+
+/** Shared by both regional templates so their product CTA boundary stays visible. */
+export function RegionalProductReferencePanel({market,basePath,referenceName,slug,paused=false,framed=true}:{
+  market:MarketProfile; basePath:string; referenceName:string; slug:string; paused?:boolean; framed?:boolean;
+}) {
+  const copy=regionalProductReferenceCopy(market);
+  const modelNote=slug==="urevo-smart-walking-pad"?copy.urevo:slug==="tp-link-deco-be67-wifi-7-mesh"?copy.be67:undefined;
+  return <div className={framed?"mt-4 rounded-md border border-[var(--border)] bg-white p-4":"mb-4 border-b border-[var(--border)] pb-4"} lang={market.languageTag} data-regional-product-reference="true" data-regional-model-scope="true" data-first-viewport-commerce={paused?"true":undefined} data-commerce-paused={paused?"true":undefined}>
+    <p className="eyebrow">{copy.title}</p>
+    <p className="mt-2 text-sm font-semibold leading-6">{copy.identity}: {referenceName}</p>
+    <p className="mt-2 text-sm leading-6">{copy.body}</p>
+    {modelNote?<p className="mt-2 text-sm leading-6">{modelNote}</p>:null}
+    <p className="mt-2 text-sm leading-6 text-[var(--muted)]">{copy.routing}</p>
+    <Link className="mt-3 inline-block text-sm font-bold underline underline-offset-4" href={basePath} hrefLang="en-US">{copy.original}</Link>
+  </div>;
+}
+
 export function NetworkRegionalContent({site,market,page,variant}:{site:SiteConfig;market:MarketProfile;page:LocalizedMarketPage;variant:LocalizedMarketVariant}) {
   const path=`/${page.route}/${page.slug}`;
   const comparison=page.route==="best"?findRoundup("network",page.slug):undefined;
@@ -29,6 +79,16 @@ export function NetworkRegionalContent({site,market,page,variant}:{site:SiteConf
   const tool=page.route==="tools"?findTool("network",page.slug):undefined;
   const schema={"@context":"https://schema.org","@type":"Article",headline:variant.title,description:variant.dek,url:absoluteUrl(site,`/${market.routeSlug}${path}`),inLanguage:market.languageTag,author:{"@type":"Organization",name:`${site.name} editorial desk`},citation:(page.sourceLinks??[]).filter(source=>!isBlockedAmazonSource("network",source.url)).map(source=>source.url)};
   if(comparison)return <><JsonLd data={schema}/><NetworkComparison site={site} roundup={comparison} market={market}/></>;
+  if(product&&page.commercePausedReason)return <main className="shell network-article" lang={market.languageTag} data-network-regional-content="reviews" data-network-regional-reference-only="true">
+    <JsonLd data={schema}/><NetworkPageLead path={path} market={market}/>
+    <header><p className="eyebrow">{market.labels.edition}</p><h1>{variant.title}</h1><p className="network-dek">{variant.dek}</p></header>
+    <RegionalProductReferencePanel market={market} basePath={path} referenceName={product.amazonTitle??product.name} slug={page.slug} paused/>
+    <section className="network-decision"><h2>{market.labels.quickAnswer}</h2><p>{variant.quickAnswer}</p></section>
+    <article className="network-article-section prose-lite">{variant.sections.map(section=><section key={section.heading}><h2>{buyerFacingHeading(section.heading)}</h2><p>{buyerFacingBody(section.body)}</p></section>)}</article>
+    <section className="network-article-section"><h2>{market.labels.buyerChecks}</h2><ul className="list-disc space-y-3 pl-5 text-sm leading-7">{variant.checkoutChecks.map(check=><li key={check}>{check}</li>)}</ul></section>
+    <section className="network-article-section" id="network-regional-sources"><h2>{market.labels.evidence}</h2><NetworkSources sources={(page.sourceLinks??product.sources??[]).filter(source=>!/^https:\/\/(?:[a-z0-9-]+\.)?amazon\.[a-z.]+\//i.test(source.url))}/><Link className="network-text-link" href={path} hrefLang="en-US">{market.labels.originalEdition} →</Link></section>
+    <NetworkContinuation path={path} market={market}/>
+  </main>;
   if(product)return <><JsonLd data={schema}/><NetworkReview site={site} product={product} market={market} variant={variant}/></>;
   if(page.route==="categories")return <NetworkCategory site={site} slug={page.slug} market={market}/>;
   const primary=guide??tool;

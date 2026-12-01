@@ -156,7 +156,7 @@ export const guides: Guide[] = [
     related: [
       { label: "Review the Branch Ergonomic Chair fit and warranty", href: "https://homeoffice.madabase.com/reviews/branch-ergonomic-chair" },
       { label: "Compare monitor arms for home offices", href: "https://homeoffice.madabase.com/best/best-monitor-arms-for-home-office" },
-      { label: "Plan a wired home-office connection", href: "https://network.madabase.com/guides/ethernet-adapter-speed-troubleshooting" },
+      { label: "Plan a wired home-office connection", href: "https://network.madabase.com/guides/usb-c-ethernet-adapter-guide" },
     ],
     sources: [
       { label: "OSHA Computer Workstations eTool", href: "https://www.osha.gov/etools/computer-workstations" },

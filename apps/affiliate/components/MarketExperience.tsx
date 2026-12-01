@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { NetworkRegionalContent } from "./NetworkRegional";
+import { NetworkRegionalContent, RegionalProductReferencePanel } from "./NetworkRegional";
 import { NetworkHome } from "./NetworkHome";
 import { withConciseReaderCopy } from "@/lib/reader-copy";
 import Link from "next/link";
@@ -122,7 +122,7 @@ export function MarketEditionNav({
 }
 
 export function MarketHome({ site, market }: { site: SiteConfig; market: MarketProfile }) {
-  if (site.key === "network") return <NetworkHome site={site} market={market} />;
+  if (site.key === "network" && (market.key === "gb" || market.key === "ca")) return <NetworkHome site={site} market={market} />;
   const copy = marketHomeCopy[market.key][site.key];
   if (!copy) return null;
   const indexablePages = indexableLocalizedMarketPagesForSite(site.key, market.key);
@@ -278,29 +278,29 @@ function marketFactRows(
   if (market.key === "de") {
     return [
       ["Produkt", displayName],
-      ["ASIN", asin ?? "Im passenden Amazon-Angebot prüfen"],
+      ["ASIN der US-Recherche", asin ? `${asin} · kein bestätigtes lokales Kaufmodell` : "Kein regionales Kaufmodell bestätigt"],
       ["Länderausgabe", market.localName],
       ["Vergleichswährung", market.currency],
-      ["Amazon-Weiterleitung", "US Associates / OneLink; regionales Modell und Angebot prüfen"],
+      ["Amazon-Weiterleitung", "US Associates / OneLink; keine Bestätigung desselben lokalen Modells"],
       ["Quellenumfang", "Benannte Quellen und ihre Modell- und Geltungsgrenzen unten beachten"],
     ];
   }
   if (market.key === "nl") {
     return [
       ["Product", displayName],
-      ["ASIN", asin ?? "Controleer in het passende Amazon-aanbod"],
+      ["ASIN van het Amerikaanse onderzoek", asin ? `${asin} · geen bevestigd lokaal koopmodel` : "Geen lokaal koopmodel bevestigd"],
       ["Landedities", market.localName],
       ["Vergelijkingsvaluta", market.currency],
-      ["Amazon-doorsturen", "US Associates / OneLink; controleer het regionale model en aanbod"],
+      ["Amazon-doorsturen", "US Associates / OneLink; geen bevestiging van hetzelfde lokale model"],
       ["Bronbereik", "Zie de genoemde bronnen en hun model- en toepassingsgrenzen hieronder"],
     ];
   }
   return [
     ["Product", displayName],
-    ["ASIN", asin ?? "Verify on the matching Amazon offer"],
+    ["US research ASIN", asin ? `${asin} · not a verified local purchase identity` : "No local purchase identity verified"],
     ["Country edition", market.localName],
     ["Currency to compare", market.currency],
-    ["Amazon routing", "US Associates / OneLink; confirm the regional model and offer"],
+    ["Amazon routing", "US Associates / OneLink; not confirmation of an equivalent local model"],
     ["Source coverage", "See the named references and their model and scope notes below"],
   ];
 }
@@ -362,6 +362,7 @@ export function LocalizedMarketContent({
   const product = page.primaryProductSlug
     ? findProduct(site.key, page.primaryProductSlug)
     : undefined;
+  const regionalProductReference = Boolean(product);
   const taskPaths = page.route === "guides" ? taskGuidePaths(site.key, page.slug) : undefined;
   const modelCheckerHandoff = site.key === "homeoffice" && page.route === "guides"
     && ["thinkcentre-m720q-upgrade-compatibility-guide", "thinkcentre-m920q-upgrade-compatibility-guide", "thinkcentre-m920x-upgrade-compatibility-guide"].includes(page.slug);
@@ -465,7 +466,9 @@ export function LocalizedMarketContent({
           <article className="min-w-0">
             <p className="eyebrow">{market.labels.edition} · {site.name}</p>
             <h1 className="mt-3 text-4xl font-black leading-tight">{variant.title}</h1>
-            {commercePausedReason ? (
+            {commercePausedReason && regionalProductReference ? (
+              <RegionalProductReferencePanel market={market} basePath={basePath} referenceName={displayName} slug={page.slug} paused />
+            ) : commercePausedReason ? (
               <section className="mt-4 rounded-md border border-[var(--border)] bg-white p-4" aria-label="Exact retailer link paused" data-first-viewport-commerce="true" data-commerce-paused="true">
                 <p className="eyebrow">Exact retailer link paused</p>
                 <p className="mt-2 text-sm leading-5">{page.commerceFamilyTitle}</p>
@@ -473,6 +476,7 @@ export function LocalizedMarketContent({
               </section>
             ) : !familyDecision && ((marketProduct && marketProduct.offers.length) || (commerceFamilyIdentity && commerceFamilyOffer)) ? (
               <section className="mt-4 rounded-md border border-[var(--border)] bg-white p-4 sm:mt-5" aria-label="First-screen retailer option" data-first-viewport-commerce="true">
+                {regionalProductReference ? <RegionalProductReferencePanel market={market} basePath={basePath} referenceName={commerceProduct?.amazonTitle ?? commerceProduct?.name ?? displayName} slug={page.slug} framed={false} /> : null}
                 <p className="eyebrow">{commerceIsAlternative ? "Different product · separate buying option" : market.labels.quickAnswer}</p>
                 <p className="mt-2 text-sm font-semibold leading-5 text-[var(--muted)]">
                   {commerceFamilyIdentity?.amazonTitle ?? (commerceIsAlternative ? `This button is for ${commerceProduct?.amazonTitle ?? commerceProduct?.name}, not the original item.` : commerceProduct?.amazonTitle ?? commerceProduct?.name)}
@@ -516,6 +520,7 @@ export function LocalizedMarketContent({
             ) : null}
             {familyDecision && commerceFamilyIdentity && commerceFamilyOffer ? (
               <aside className="mt-4 rounded-md border border-[var(--border)] bg-white p-5" aria-label={`Next step for ${familyDecision.model}`} data-guide-decision-purchase="true">
+                {regionalProductReference ? <RegionalProductReferencePanel market={market} basePath={basePath} referenceName={commerceFamilyIdentity.amazonTitle} slug={page.slug} framed={false} /> : null}
                 <h2 className="text-lg font-bold">When {familyDecision.model} fits</h2>
                 <p className="mt-2 text-sm leading-6">{familyDecision.qualifies}</p>
                 <p className="mt-3 text-sm leading-6 text-[var(--muted)]">{familyDecision.stop}</p>
@@ -559,7 +564,7 @@ export function LocalizedMarketContent({
                 <ul className="mt-5 space-y-3">
                   {sourceLinks.slice(0, 6).map((source) => (
                     <li key={source.url}>
-                      <>{isBlockedAmazonSource(site.key, source.url) ? (
+                      <>{isBlockedAmazonSource(site.key, source.url) || (commercePausedReason && regionalProductReference && /^https:\/\/(?:[a-z0-9-]+\.)?amazon\.[a-z.]+\//i.test(source.url)) ? (
                         <span className="font-bold" data-source-link-paused="true">{source.name}</span>
                       ) : (
                         <a className="font-bold text-[var(--brand-strong)] hover:underline" href={source.url} rel="noopener noreferrer" target="_blank">{source.name}</a>
@@ -603,7 +608,7 @@ export function LocalizedMarketContent({
             </div> : null}
             {displayImage && isEditorialCategoryImage(displayImage) ? <p className="mt-2 text-xs leading-5 text-[var(--muted)]">{editorialCategoryImageCaption}</p> : null}
             {editorialDiagram ? <p className="mt-2 text-xs leading-5 text-[var(--muted)]">Editorial decision diagram; not a product photograph.</p> : null}
-            {!usProviderGuide ? <div className="panel mt-5 p-5 text-sm leading-6 text-[var(--muted)]">
+            {!usProviderGuide && !regionalProductReference ? <div className="panel mt-5 p-5 text-sm leading-6 text-[var(--muted)]">
               <strong className="text-[var(--text)]">{market.amazonStore}:</strong> {market.labels.oneLink}
             </div> : null}
           </aside>
