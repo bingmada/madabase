@@ -19,6 +19,7 @@ import { roundupSourceLinks } from "@/lib/roundup-source-links";
 import { ComparisonStart } from "@/components/ComparisonStart";
 import { DecisionWorkedExamples } from "@/components/DecisionWorkedExamples";
 import { NetworkComparison } from "@/components/NetworkContent";
+import { hasRejectedListingIdentity, safeProductListingReference } from "@/lib/product-listing-display";
 
 const roundupAdvice: Record<SiteKey, Record<string, { spendMore: string; spendLess: string; compare: string[] }>> = {
   pet: {
@@ -258,7 +259,7 @@ export default async function RoundupPage({ params }: { params: Promise<{ slug: 
                         <div>
                           <p className="text-xs font-bold uppercase text-[var(--muted)]">Facts</p>
                           <p className="mt-1 text-sm leading-6">
-                            {product.asin ? `ASIN ${product.asin}` : product.priceBand} · {product.category}
+                            {hasRejectedListingIdentity(product) ? safeProductListingReference(product) : product.asin ? `ASIN ${product.asin}` : product.priceBand} · {product.category}
                           </p>
                         </div>
                         {roundup.purchaseFlow === "task-links" && product.purchaseCheck ? (
@@ -313,7 +314,7 @@ export default async function RoundupPage({ params }: { params: Promise<{ slug: 
                               .map(([key, value]) => `${key}: ${value}`)
                               .join(" · ") || product.bestFor}
                           </td>
-                          <td className="px-4 py-4 text-[var(--muted)]">{product.asin ? `ASIN ${product.asin}` : product.specs.ASIN ?? "Confirm live listing"}</td>
+                          <td className="px-4 py-4 text-[var(--muted)]">{hasRejectedListingIdentity(product) ? safeProductListingReference(product) : product.asin ? `ASIN ${product.asin}` : product.specs.ASIN ?? "Confirm live listing"}</td>
                           <td className="px-4 py-4 text-[var(--muted)]">{conciseOfferNote(product.offers[0]?.priceNote) || product.purchaseCheck || product.evidence[0] || product.bestFor}</td>
                           <td className="px-4 py-4 text-[var(--muted)]">{product.updatedAt ?? "Pending"}</td>
                         </tr>

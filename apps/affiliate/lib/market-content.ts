@@ -1,3 +1,4 @@
+import { repairNetworkOfficeMarketPage } from "./audit-network-office-repairs";
 import {
   marketKeys,
   marketPath,
@@ -800,7 +801,7 @@ const curatedMarketPageMap = new Map(
 
 export const localizedMarketPages: LocalizedMarketPage[] = automaticLocalizedMarketPages.map((page) => {
   const curated = curatedMarketPageMap.get(`${page.site}:${page.route}:${page.slug}`);
-  return curated ? { ...page, ...curated } : page;
+  return repairNetworkOfficeMarketPage(curated ? { ...page, ...curated } : page);
 });
 
 export function findLocalizedMarketPage(site: SiteKey, market: MarketKey, route: string, slug: string) {

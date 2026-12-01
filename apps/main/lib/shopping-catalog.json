@@ -1,0 +1,3965 @@
+[
+  {
+    "id": "homeoffice:flexispot-e7-mini-standing-desk",
+    "site": "homeoffice",
+    "category": "desks",
+    "name": "FlexiSpot E7 Mini Standing Desk",
+    "brand": "FlexiSpot",
+    "href": "https://homeoffice.madabase.com/reviews/flexispot-e7-mini-standing-desk",
+    "task": "desk",
+    "taskLabel": "Choose a standing desk",
+    "priceBand": "$$$",
+    "summary": "FlexiSpot E7 Mini dimensions, height range, load rating, presets, and the fit checks that matter in a bedroom, closet office, or narrow workstation. The original model has no verified Amazon purchase here; EGESD5B Black is a separately named fixed-foot option only when its own 47.2 × 23.6-inch footprint and 28.3–46.5-inch adjustment meet the task.",
+    "bestFor": "Bedrooms, closet offices, and narrow work corners",
+    "caution": "A compact top leaves limited room for two monitors, a printer, or large speakers",
+    "purchaseCheck": "The original B0F9X3FDYY identifies a HUANUO desk, not E7 Mini, so the original purchase remains paused. The separate fixed-foot EGESD5B Black has a 47.2 × 23.6-inch top and documented 28.3–46.5-inch adjustment. Skip it if the Mini’s narrower top or lower position is essential. Confirm its controller: the listing says four presets, while the manual shows three stored heights.",
+    "retailerLinkProvided": false,
+    "revisedAt": "November 2, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Applicable desktop: Official page conflicts: 31.5–40 vs 31.5–45 in wide; 23.6–31.5 in deep; verify chosen top · Frame height: 22.8–48.4 in without desktop"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Listed load capacity: 352 lb"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Warranty: 15 years listed for frame/mechanisms/electronics; desktop coverage varies by material"
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Frame: T-shaped, high-strength steel"
+      }
+    ]
+  },
+  {
+    "id": "network:tp-link-deco-be63-wifi-7-mesh",
+    "site": "network",
+    "category": "wifi",
+    "name": "TP-Link Deco BE63 Wi-Fi 7 Mesh System",
+    "brand": "TP-Link",
+    "href": "https://network.madabase.com/reviews/tp-link-deco-be63-wifi-7-mesh",
+    "task": "mesh",
+    "taskLabel": "Choose a mesh Wi-Fi system",
+    "priceBand": "$$$",
+    "summary": "A source-attributed Deco BE63 research guide comparing independent speed, range, wired-throughput, and satellite-latency findings with official US specifications, hardware-version risks, pack size, and BE67 or BE85 alternatives.",
+    "bestFor": "Wi-Fi 7 mesh with 2.5G wired backhaul",
+    "caution": "Overkill for small homes with modest internet plans",
+    "purchaseCheck": "Consider the three-pack only when the layout needs several nodes and the wired or wireless backhaul plan fits. Confirm US hardware revision and supplied power units; this is not BE67 or BE85. Keep one adequate router when it already covers the home.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "multi-gig-ports",
+        "label": "Listed 2.5GbE ports",
+        "field": "Ports",
+        "value": "4x 2.5Gbps WAN/LAN auto-sensing ports per unit"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Pack: 3-pack"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Listed radio rates: 6GHz 5188Mbps; 5GHz 4324Mbps; 2.4GHz 574Mbps · Ports: 4x 2.5Gbps WAN/LAN auto-sensing ports per unit"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:aqara-smart-lock-u400",
+    "site": "smarthome",
+    "category": "access",
+    "name": "Aqara Smart Lock U400",
+    "brand": "Aqara",
+    "href": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+    "task": "lock",
+    "taskLabel": "Choose a door lock",
+    "priceBand": "$$$$",
+    "summary": "A research-based buying guide to Aqara's UWB deadbolt, with the controller, phone, door-fit, battery, and regional-version checks that determine whether its hands-free entry features make sense.",
+    "bestFor": "Apple households that want UWB hands-free entry plus local backup methods",
+    "caution": "Advanced ecosystem features require compatible controllers and phones",
+    "purchaseCheck": "Choose U400 only when the actual door/deadbolt fits and every required entry method has a supported phone/controller path. UWB Apple approach unlocking specifically requires compatible Apple devices and a Thread-enabled Apple home hub; a generic Matter logo does not clear it. Check the selected Black US unit and rechargeable-pack routine. Keep a suitable working lock when UWB adds no useful benefit.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "thread",
+        "label": "Matter-over-Thread operating option",
+        "field": "Primary network",
+        "value": "Matter over Thread"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Door type: Compatible single-cylinder deadbolt; verify dimensions"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Primary network: Matter over Thread · Entry methods: UWB, fingerprint, keypad, Home Key, NFC, app, physical key"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Battery: Rechargeable; actual service interval depends on use and applicable instructions"
+      }
+    ]
+  },
+  {
+    "id": "baby:infant-optics-dxr-8-pro",
+    "site": "baby",
+    "category": "sleep",
+    "name": "Infant Optics DXR-8 PRO Baby Monitor",
+    "brand": "Infant Optics",
+    "href": "https://baby.madabase.com/reviews/infant-optics-dxr-8-pro",
+    "task": "monitor",
+    "taskLabel": "Choose a baby monitor",
+    "priceBand": "$$",
+    "summary": "A non-Wi-Fi parent-unit monitor reference for checking from elsewhere at home. Verify actual room coverage and safe placement; this non-SS model does not gain the newer SS model's split-screen and dual audio.",
+    "bestFor": "At-home parent-unit monitoring after room and placement checks",
+    "caution": "No remote internet viewing path",
+    "purchaseCheck": "Confirm the non-SS model, actual room coverage, safe cord placement and separate camera/parent-unit power supplies. PRO SS split-screen and dual-audio features belong to a different model.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 26, 2026",
+    "image": {
+      "src": "https://baby.madabase.com/images/affiliate/baby-parent-unit-workflow-editorial.svg",
+      "alt": "Editorial diagram of a camera and dedicated parent unit; not an exact DXR-8 PRO product image",
+      "role": "diagram"
+    },
+    "requirements": [],
+    "attributes": []
+  },
+  {
+    "id": "pet:petlibro-granary-automatic-cat-feeder",
+    "site": "pet",
+    "category": "feeding",
+    "name": "PETLIBRO Granary Smart Cat Feeder",
+    "brand": "PETLIBRO",
+    "href": "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder",
+    "task": "feeder",
+    "taskLabel": "Plan feeding and food access",
+    "priceBand": "$",
+    "summary": "A PLAF103 scheduled dry-food feeder reference. Match the selected capacity and bowls, weigh actual portions, and check the saved schedule, dry-base cleaning and emergency mode before comparing newer Granary 2 features.",
+    "bestFor": "Scheduled dry-food feeding with app control and local backup",
+    "caution": "Dry food only, with a listed 2–15mm kibble range",
+    "purchaseCheck": "Select Black 3L-with WiFi B0BYD73PHN/PLAF103 if that capacity and bowl suit the task. Confirm its actual portion range, suitable dry food, backup limits and human care; do not treat it as a 5 L or Granary 2 weighing/RFID feeder. Recheck current seller, delivery and returns.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "requirements": [
+      {
+        "id": "dry-kibble",
+        "label": "Dry-kibble feeding",
+        "field": "Allowed food",
+        "value": "Dry kibble, 2–15mm"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Official current PLAF103 capacity: 5L; confirm the Amazon ASIN capacity, single- or dual-bowl variant, color, and seller before checkout"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: 2.4GHz and 5GHz Wi-Fi"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: 5V adapter; 3 alkaline D batteries for backup"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:uplift-v3-standing-desk",
+    "site": "homeoffice",
+    "category": "desks",
+    "name": "UPLIFT V3 Standing Desk",
+    "brand": "UPLIFT Desk",
+    "href": "https://homeoffice.madabase.com/reviews/uplift-v3-standing-desk",
+    "task": "desk",
+    "taskLabel": "Choose a standing desk",
+    "priceBand": "$$$$",
+    "summary": "UPLIFT V3 frame dimensions, desktop range, height, capacity, cable management, and the trade-offs versus a compact standing desk. The original model has no verified Amazon purchase here; EGESD5B Black is a separately named fixed-foot option only when its own 47.2 × 23.6-inch footprint and 28.3–46.5-inch adjustment meet the task.",
+    "bestFor": "Long-term workstations with heavier monitors and accessories",
+    "caution": "Requires more room than a true compact desk",
+    "purchaseCheck": "UPLIFT V3 remains a configurable reference without a verified Amazon offer here. The separate fixed-foot EGESD5B Black has a 47.2 × 23.6-inch top and documented 28.3–46.5-inch adjustment. Skip it when the required surface, lower position or configuration exceeds those limits; UPLIFT’s load and warranty do not transfer. Confirm its controller: the listing says four presets, while the manual shows three stored heights.",
+    "retailerLinkProvided": false,
+    "revisedAt": "November 2, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Current desktop choices: 42–80 inches wide; 24 or 30 inches deep in current configurator"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Warranty: 15 years advertised; check component, purchase and geography terms"
+      }
+    ]
+  },
+  {
+    "id": "network:amazon-eero-6-mesh-wifi-system",
+    "site": "network",
+    "category": "wifi",
+    "name": "Amazon eero 6 Mesh Wi-Fi System",
+    "brand": "Amazon eero",
+    "href": "https://network.madabase.com/reviews/amazon-eero-6-mesh-wifi-system",
+    "task": "mesh",
+    "taskLabel": "Choose a mesh Wi-Fi system",
+    "priceBand": "$$",
+    "summary": "A plain-English eero 6 guide explaining the router-versus-extender pack, why neither unit is a modem, Ethernet-port limits, listed coverage, and who still benefits from this older dual-band mesh system.",
+    "bestFor": "Simple mesh coverage for everyday homes",
+    "caution": "Not the choice for multi-gig wired networking",
+    "purchaseCheck": "This selection contains three eero 6 routers, not one router and two portless extenders. Consider it for adequate Gigabit-era mesh and app-led setup; skip if multi-gig Ethernet or 6 GHz is essential. Keep a working existing mesh when it already covers the home.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Linked pack: Three eero 6 routers; without eero Plus"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ethernet: Two Gigabit ports per router; portless extenders are a different product"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:aqara-smart-lock-u100",
+    "site": "smarthome",
+    "category": "access",
+    "name": "Aqara Smart Lock U100",
+    "brand": "Aqara",
+    "href": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u100",
+    "task": "lock",
+    "taskLabel": "Choose a door lock",
+    "priceBand": "$$$",
+    "summary": "A practical guide to the U100's fingerprint, keypad, Apple Home Key, Zigbee, hub requirements, door fit, and AA-battery routine.",
+    "bestFor": "Fingerprint and Apple Home Key entry without paying for UWB",
+    "caution": "Aqara hub is required for remote and broader third-party functions",
+    "purchaseCheck": "Compare the selected Gray U100 for documented local fingerprint, keypad and Home Key entry on a suitable door. Remote and broader integration paths need the appropriate Aqara hub and ecosystem setup; this is not a direct Matter-over-Thread U400. Check the four-AA routine, mechanical-key fallback, seller and returns. Keep a suitable existing lock when those extra methods do not help.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Primary radio: Zigbee · Entry methods: Fingerprint, keypad, Apple Home Key, NFC, app, physical key"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Battery: 4 AA batteries"
+      }
+    ]
+  },
+  {
+    "id": "baby:nanit-pro-smart-baby-monitor",
+    "site": "baby",
+    "category": "sleep",
+    "name": "Nanit Essentials Smart Baby Monitor with Floor Stand",
+    "brand": "Nanit",
+    "href": "https://baby.madabase.com/reviews/nanit-pro-smart-baby-monitor",
+    "task": "monitor",
+    "taskLabel": "Choose a baby monitor",
+    "priceBand": "$$$",
+    "summary": "A historical Nanit Essentials floor-stand bundle reference. Its exact purchase link remains paused; current camera/display choices and Insights terms do not establish this package's contents or renewal offer.",
+    "bestFor": "Comparing the floor-stand app workflow while exact bundle purchase is paused",
+    "caution": "Historical Essentials ASIN purchase remains paused",
+    "purchaseCheck": "The historical Essentials purchase remains paused. The separately named camera-and-floor-stand option has its own ASIN and package; it does not establish the old bundle's contents. Confirm mount, account access and renewing plan terms.",
+    "retailerLinkProvided": false,
+    "revisedAt": "November 2, 2026",
+    "image": {
+      "src": "https://baby.madabase.com/images/affiliate/baby-wifi-monitor-workflow-editorial.svg",
+      "alt": "Editorial diagram of a camera, Wi-Fi router and phone app; not an exact Nanit bundle image",
+      "role": "diagram"
+    },
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Service: Historical Insights Sleep trial reference; no current trial duration or renewal amount established"
+      }
+    ]
+  },
+  {
+    "id": "pet:catit-flower-cat-water-fountain",
+    "site": "pet",
+    "category": "feeding",
+    "name": "Catit Flower Cat Water Fountain",
+    "brand": "Catit",
+    "href": "https://pets.madabase.com/reviews/catit-flower-cat-water-fountain",
+    "task": "fountain",
+    "taskLabel": "Choose a water fountain",
+    "priceBand": "$",
+    "summary": "A green Catit Flower 3 L fountain reference. The current listing identifies 43742W but uses LED in its title; confirm the actual model, footprint, supplied pump and filters before selecting it.",
+    "bestFor": "A monitored moving-water routine with practical model-specific cleaning",
+    "caution": "Filters add recurring purchases",
+    "purchaseCheck": "Choose the intended Green 43742W B0146QXOB0 package and resolve any LED/model or footprint uncertainty before checkout. Confirm the regional supply, filter package, current condition, seller, delivery and returns. Keep a fresh-water bowl and routine human checks.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "image": {
+      "src": "https://pets.madabase.com/images/affiliate/pet-fountain-care-editorial.svg",
+      "alt": "Editorial fountain-care diagram showing reservoir, filter and pump as separate maintenance checks; not a Catit product photograph",
+      "role": "diagram"
+    },
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions: Current retail selection 9.0 × 8.3 × 7.7 inches; official original reference 8.3 × 8.3 × 7.3 differs. Confirm the actual footprint."
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Capacity: 3 L listed; not days without care"
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Care: Original manual calls for weekly maintenance and conditional filter replacement"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:branch-ergonomic-chair",
+    "site": "homeoffice",
+    "category": "ergonomics",
+    "name": "Branch Ergonomic Chair",
+    "brand": "Branch",
+    "href": "https://homeoffice.madabase.com/reviews/branch-ergonomic-chair",
+    "task": "chair",
+    "taskLabel": "Choose a desk chair",
+    "priceBand": "$$",
+    "summary": "Branch lists seven years for Ergonomic Chair components and three for fabric. Compare fit, authorized-seller proof and the $40 direct-purchase chair return fee before ordering. The old Branch Amazon link remains paused; HON Ignition2.0 Black is a separately named chair to compare by its actual model,seat material,dimensions,included controls and seller terms.",
+    "bestFor": "Remote workers upgrading from a dining chair",
+    "caution": "Not as deeply adjustable as premium Steelcase or Herman Miller models",
+    "purchaseCheck": "The former Branch ASIN B0GWGK4JFK still returns Page Not Found; the original Amazon link stays paused. Ergonomic Chair, Lite and Pro are different models. Measure seat and arm fit, confirm seller warranty eligibility and keep packaging. Branch's direct 30-day policy deducts $40 per chair; that is not the Amazon seller's return policy. The selected Black HON Ignition2.0 B06Y3PGPR2 has conflicting metadata: ModelHONI2MM2AMC10BT, PartHONI2M2AMLC10TK and two listed UPCs195540834045/888206730743. Confirm the actual supplied model,seat material,seat dimensions and included controls before choosing. Older I2M2 seat,dimension and care instructions do not establish the MM2 configuration; follow the received model/material instructions. The family control sheet does not promise every illustrated control.",
+    "retailerLinkProvided": false,
+    "revisedAt": "November 2, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Warranty: Components: 7 years; fabric: 3 years; eligibility and exclusions apply · Direct return: Like-new in original packaging within 30 days of delivery; $40 per chair return shipping"
+      }
+    ]
+  },
+  {
+    "id": "network:netgear-orbi-970-wifi-7-mesh",
+    "site": "network",
+    "category": "wifi",
+    "name": "NETGEAR Orbi 970 Series Wi-Fi 7 Mesh System",
+    "brand": "NETGEAR",
+    "href": "https://network.madabase.com/reviews/netgear-orbi-970-wifi-7-mesh",
+    "task": "mesh",
+    "taskLabel": "Choose a mesh Wi-Fi system",
+    "priceBand": "$$$$",
+    "summary": "A premium quad-band Wi-Fi 7 mesh system for very large homes, heavy device counts, and multi-gig internet setups.",
+    "bestFor": "Large homes with premium Wi-Fi 7 budgets",
+    "caution": "Very expensive for normal homes",
+    "purchaseCheck": "Consider the RBE973S three-pack only for a layout and backhaul plan that justify its cost. This is a new-unit offer; the previously observed used offer is separate. Optional Armor is a trial/subscription, and coverage is not guaranteed. Keep a smaller working system when it meets the need.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Selected pack: White RBE973S-100NAS; one router plus two satellites"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Security service: Optional Armor subscription after trial; no all-features-free promise"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:ring-battery-doorbell-plus-2nd-gen",
+    "site": "smarthome",
+    "category": "cameras",
+    "name": "Ring Battery Doorbell Plus (2nd Gen)",
+    "brand": "Ring",
+    "href": "https://smarthome.madabase.com/reviews/ring-battery-doorbell-plus-2nd-gen",
+    "task": "doorbell",
+    "taskLabel": "Choose a video doorbell",
+    "priceBand": "$$$",
+    "summary": "A research-based look at Ring's removable-battery 2K doorbell, including field of view, Wi-Fi, optional wiring, recording-plan boundaries, and the Chime Plus bundle in the linked offer.",
+    "bestFor": "Alexa households that want a removable battery and polished Ring app",
+    "caution": "Recording history and some features require a Ring plan",
+    "purchaseCheck": "This exact purchase is Nickel Silver Doorbell Plus 2nd Gen plus White Chime Plus, not the standalone doorbell. Match the US power/installation instructions and budget the current paid recording plan separately; saved history is not included merely by buying hardware. November 1 expanded returns allow possible shipping fees. Keep an adequate doorbell; choose another documented recording path if the plan is unsuitable.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: Dual-band Wi-Fi 6"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: Quick-release battery or optional 8–24 VAC hardwire"
+      }
+    ]
+  },
+  {
+    "id": "baby:baby-jogger-city-tour-2-stroller",
+    "site": "baby",
+    "category": "travel",
+    "name": "Baby Jogger City Tour 2 Stroller",
+    "brand": "Baby Jogger",
+    "href": "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+    "task": "stroller",
+    "taskLabel": "Choose a travel stroller",
+    "priceBand": "$$",
+    "summary": "Compare this City Tour 2 reference only after matching the selected Eco Black package, the child's instructions and the actual folded loading path. A small fold does not prove car or cabin fit.",
+    "bestFor": "A measured small-storage routine with the exact child and model fit confirmed",
+    "caution": "No physical loading, wheel, comfort or child-fit test is available here",
+    "purchaseCheck": "Eco Black with Belly Bar, Single Stroller. Match the supplied US/CAN Eco instructions and child fit; seat, basket and pocket limits are separate. Check actual fold, carrier allowance, seller and returns.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Current selected package: Eco Black with Belly Bar; Single Stroller. Confirm received parts and regional label."
+      }
+    ]
+  },
+  {
+    "id": "pet:furbo-360-dog-camera",
+    "site": "pet",
+    "category": "home-care",
+    "name": "Furbo 360 Dog Camera",
+    "brand": "Furbo",
+    "href": "https://pets.madabase.com/reviews/furbo-360-dog-camera",
+    "task": "pet-camera",
+    "taskLabel": "Check in with a pet camera",
+    "priceBand": "$$",
+    "summary": "The historical B0BWN22T25 reference is a Furbo 360 Dog Camera sold with paid activation, distinct from Standalone hardware. Current official articles disagree on basic access after cancellation, so that entitlement remains unknown.",
+    "bestFor": "Dog check-ins and treat interaction when the applicable paid contract is acceptable",
+    "caution": "Paid activation is part of the historical linked purchase",
+    "purchaseCheck": "Choose B0BWN22T25 only if the Subscription Required to Activate offer and its stated three-month minimum fit the budget. Review the actual activation, billed term and renewal; confirm the selected model, condition, seller, delivery and returns. Post-cancellation basic access remains a separate unresolved entitlement.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Power package: Confirm supplied adapter and cable; current quick-start package wording may differ"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: Use model-specific 2.4 GHz setup instructions"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power package: Confirm supplied adapter and cable; current quick-start package wording may differ"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:hon-ignition-2-0-chair",
+    "site": "homeoffice",
+    "category": "ergonomics",
+    "name": "HON Ignition 2.0 Ergonomic Chair",
+    "brand": "HON",
+    "href": "https://homeoffice.madabase.com/reviews/hon-ignition-2-0-chair",
+    "task": "chair",
+    "taskLabel": "Choose a desk chair",
+    "priceBand": "$",
+    "summary": "HON Ignition 2.0 warranty and fit guide: eligible lifetime coverage, 12-year controls and cylinders, five-year seating textiles, plus exact seller and configuration checks.",
+    "bestFor": "Value-focused buyers who still want adjustable arms and lumbar support",
+    "caution": "Ignition 2.0 configurations can differ by arms, lumbar, seat depth, and control",
+    "purchaseCheck": "The selected Black HON Ignition2.0 B06Y3PGPR2 has conflicting metadata: ModelHONI2MM2AMC10BT, PartHONI2M2AMLC10TK and two listed UPCs195540834045/888206730743. Confirm the actual supplied model,seat material,seat dimensions and included controls before choosing. Older I2M2 seat,dimension and care instructions do not establish the MM2 configuration; follow the received model/material instructions. The family control sheet does not promise every illustrated control. Verify seat glide,lumbar,arms,tilt,desk fit and seller warranty/return eligibility. Keep proof of purchase and the actual product label.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 2, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Warranty path: Confirm seller eligibility, proof, geography, component terms, and dealer service"
+      }
+    ]
+  },
+  {
+    "id": "network:tp-link-be400-wifi-7-router",
+    "site": "network",
+    "category": "wifi",
+    "name": "TP-Link BE400 Wi-Fi 7 Router",
+    "brand": "TP-Link",
+    "href": "https://network.madabase.com/reviews/tp-link-be400-wifi-7-router",
+    "task": "router",
+    "taskLabel": "Choose a Wi-Fi router",
+    "priceBand": "$$",
+    "summary": "A dual-band Wi-Fi 7 router for homes that want a single-router upgrade with 2.5Gbps ports and modern wireless support.",
+    "bestFor": "Single-router Wi-Fi 7 upgrades",
+    "caution": "Dual-band design is less expansive than premium tri-band systems",
+    "purchaseCheck": "Consider BE400 when one well-placed router is enough and its two 2.5G ports serve a useful path. It has no 6 GHz radio. Confirm the actual hardware revision and EasyMesh requirements; keep a working router when the bottleneck is placement or the internet service.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: One 2.5G WAN, one 2.5G LAN, three Gigabit LAN; USB 3.0"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:tapo-d210-video-doorbell",
+    "site": "smarthome",
+    "category": "cameras",
+    "name": "Tapo D210 Video Doorbell",
+    "brand": "Tapo",
+    "href": "https://smarthome.madabase.com/reviews/tapo-d210-video-doorbell",
+    "task": "doorbell",
+    "taskLabel": "Choose a video doorbell",
+    "priceBand": "$",
+    "summary": "A model-correct guide to the battery-only Tapo D210, covering 2K 3MP video, 160-degree view, included chime, microSD storage, optional cloud service, and person alerts.",
+    "bestFor": "Battery installation with local microSD storage and no required recording plan",
+    "caution": "Battery-only D210 requires periodic charging",
+    "purchaseCheck": "Compare this battery-only D210 and included chime when2.4 GHz Wi-Fi, the view and a separate compatible microSD card meet the entrance need. Confirm V1/V2 before using a battery or sensor figure; do not borrow D225 hardwire features. Keep an adequate current doorbell. Recheck the selected New unit, included parts, seller and recording ownership requirements.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "wifi-24",
+        "label": "2.4 GHz Wi-Fi connection",
+        "field": "Network",
+        "value": "2.4GHz Wi-Fi"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: 2.4GHz Wi-Fi"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Battery: Hardware-version dependent: official US V1 lists 6400mAh and US V2 lists 5200mAh"
+      }
+    ]
+  },
+  {
+    "id": "baby:summer-3dlite-convenience-stroller",
+    "site": "baby",
+    "category": "travel",
+    "name": "Summer 3Dlite Convenience Stroller",
+    "brand": "Summer",
+    "href": "https://baby.madabase.com/reviews/summer-3dlite-convenience-stroller",
+    "task": "stroller",
+    "taskLabel": "Choose a travel stroller",
+    "priceBand": "$",
+    "summary": "A Summer/Ingenuity 3Dlite family reference with the exact ASIN purchase paused while model and manual applicability are checked. Current family pages do not establish the selected version's child limits or complete fold.",
+    "bestFor": "Checking exact 3Dlite instructions before any new purchase",
+    "caution": "Exact ASIN-to-manual applicability is unresolved; purchase paused",
+    "purchaseCheck": "The exact purchase remains paused until the selected model and applicable manual are matched. Do not borrow child limits or folded dimensions from another 3Dlite SKU.",
+    "retailerLinkProvided": false,
+    "revisedAt": "October 31, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Folded dimensions: Obtain all 3 measurements for the exact version and attached parts"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Child limits: Use the matched regional manual; no limits transferred from another SKU"
+      }
+    ]
+  },
+  {
+    "id": "pet:wyze-cam-pan-v3-pet-camera",
+    "site": "pet",
+    "category": "home-care",
+    "name": "Wyze Cam Pan v3",
+    "brand": "Wyze",
+    "href": "https://pets.madabase.com/reviews/wyze-cam-pan-v3-pet-camera",
+    "task": "pet-camera",
+    "taskLabel": "Check in with a pet camera",
+    "priceBand": "$",
+    "summary": "The White single-camera Wyze Cam Pan v3 option now uses matched ASIN B0B9TWY11Q. Compare 2.4 GHz setup, local-card recording, paid cloud features and the required power/mounting kit.",
+    "bestFor": "Powered indoor room check-ins with an explicit local-card or cloud-recording plan",
+    "caution": "Requires suitable power and 2.4 GHz Wi-Fi",
+    "purchaseCheck": "Select Pan v3 B0B9TWY11Q, White 1-pack, model WYZECPAN3. Confirm indoor power, 2.4 GHz Wi-Fi and the chosen recording method; an outdoor installation needs the correct separate adapter. Recheck condition, current seller, delivery and returns.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "image": {
+      "src": "https://pets.madabase.com/images/affiliate/pet-camera-workflow-editorial.svg",
+      "alt": "Editorial diagram separating live view, local-card recordings and cloud-service checks; not a Wyze product photograph",
+      "role": "diagram"
+    },
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: 2.4 GHz Wi-Fi; no 5 GHz support"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: 5 V/2 A microUSB in Pan v3 specifications"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:huanuo-titanlift-heavy-duty-monitor-arm",
+    "site": "homeoffice",
+    "category": "ergonomics",
+    "name": "HUANUO TitanLift Heavy Duty Monitor Arm",
+    "brand": "HUANUO",
+    "href": "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+    "task": "monitor-arm",
+    "taskLabel": "Mount a monitor",
+    "priceBand": "$$",
+    "summary": "A HUANUO TitanLift fit guide covering its 44 lb limit, VESA support, large-screen range, clamp clearance, desk strength, and walking-desk stability.",
+    "bestFor": "Heavy single monitors and ultrawides that pass every fit check",
+    "caution": "Large screen size does not guarantee compatibility with weight, VESA, or rear-panel shape",
+    "purchaseCheck": "Select non-RGB HUANUO HNSS48B / B0DQ19YC9H. All three limits must pass: 17–49-inch display, 6.6–44 lb monitor-only weight and 75×75 or 100×100 mm VESA. Confirm the supplied HNSS48B instructions and desk mounting range; the linked HNSS48 family manual is not proof of every B-variant detail. Keep the stock stand if the desk cannot carry the leverage.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Screen range: 17–49in listed"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Weight range: 6.6–44lb / 3–20kg listed"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Mounting: C-clamp or grommet; confirm exact desk-thickness range"
+      }
+    ]
+  },
+  {
+    "id": "network:asus-rt-be86u-wifi-7-gaming-router",
+    "site": "network",
+    "category": "wifi",
+    "name": "ASUS RT-BE86U Wi-Fi 7 Gaming Router",
+    "brand": "ASUS",
+    "href": "https://network.madabase.com/reviews/asus-rt-be86u-wifi-7-gaming-router",
+    "task": "router",
+    "taskLabel": "Choose a Wi-Fi router",
+    "priceBand": "$$$",
+    "summary": "A research-based RT-BE86U guide covering its dual-band BE6800 design, 10G WAN/LAN port, four 2.5G LAN ports, MLO, single-router fit, and the exact ASIN checks before buying.",
+    "bestFor": "Gaming and advanced single-router setups",
+    "caution": "More router than many homes need",
+    "purchaseCheck": "Consider RT-BE86U for useful 10G/2.5G wired paths and its documented controls. Skip it when 6 GHz is the reason for upgrading: it is dual-band. Keep a suitable current router when placement or the service line is the actual limit; gaming performance is not guaranteed.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: 1x 10G WAN/LAN plus 4x 2.5G LAN listed"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:ecobee-smart-thermostat-premium",
+    "site": "smarthome",
+    "category": "climate",
+    "name": "ecobee Smart Thermostat Premium",
+    "brand": "ecobee",
+    "href": "https://smarthome.madabase.com/reviews/ecobee-smart-thermostat-premium",
+    "task": "thermostat",
+    "taskLabel": "Control heating and cooling",
+    "priceBand": "$$$$",
+    "summary": "A compatibility-first guide to ecobee Premium, including 24VAC systems, C-wire or PEK power, room sensing, air-quality features, voice assistants, and the larger security bundle in the supplied offer.",
+    "bestFor": "Room-aware comfort and broad ecosystem support on a compatible 24VAC system",
+    "caution": "HVAC compatibility and power wiring must be checked",
+    "purchaseCheck": "Clear the exact 24 VAC system and C-wire or supported PEK path before choosing the selected Comfort and Security bundle. It includes door/window sensors and a selected 30-day service option; do not assume a free or permanent subscription. Siri additionally needs the documented Apple home hub. November 1 returns may charge shipping. Keep an adequate thermostat and use a qualified installer when system identity is unclear.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: Dual-band Wi-Fi"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: C-wire or included Power Extender Kit for supported systems"
+      }
+    ]
+  },
+  {
+    "id": "baby:momcozy-kleanpal-pro-baby-bottle-washer",
+    "site": "baby",
+    "category": "feeding",
+    "name": "Momcozy KleanPal Pro Baby Bottle Washer, Sterilizer & Dryer",
+    "brand": "Momcozy",
+    "href": "https://baby.madabase.com/reviews/momcozy-kleanpal-pro-baby-bottle-washer",
+    "task": "bottle-washer",
+    "taskLabel": "Wash bottles and pump parts",
+    "priceBand": "$$$",
+    "summary": "An all-in-one bottle washer, sterilizer, and dryer for families who want less hand-washing across bottles, pump parts, and baby feeding essentials.",
+    "bestFor": "Bottle-heavy homes that want washing plus sterilizing and drying",
+    "caution": "Manual and older support dimensions differ; exact-version counter fit needs confirmation",
+    "purchaseCheck": "Match BS03 KleanPal Pro B0CWLHKQNT, selected kit and US 120 V/60 Hz base; D8/BW05 is a separate model. Confirm actual-version dimensions, drain access, consumables, compatible loading and the complete wash/steam/dry/cooling routine before ordering.",
+    "retailerLinkProvided": true,
+    "revisedAt": "June 30, 2026",
+    "requirements": [
+      {
+        "id": "four-bottle-layout",
+        "label": "Four-bottle planning layout",
+        "field": "Capacity",
+        "value": "Four bottles in the manual; exact bottle/pump layout still needs care and fit checks."
+      }
+    ],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions: Original A9 manual 340×250×410 mm; older support table 350×270×390 mm. Confirm actual-version dimensions and lid/drain clearance."
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Capacity: Four bottles in the manual; exact bottle/pump layout still needs care and fit checks."
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "US power: Original US manual: 120 V / 60 Hz, 530 W; match appliance label."
+      }
+    ]
+  },
+  {
+    "id": "pet:litter-genie-plus-pail",
+    "site": "pet",
+    "category": "home-care",
+    "name": "Litter Genie Plus Pail",
+    "brand": "Litter Genie",
+    "href": "https://pets.madabase.com/reviews/litter-genie-plus-pail",
+    "task": "cleaning",
+    "taskLabel": "Manage pet hair and household care",
+    "priceBand": "$",
+    "summary": "Silver Plus Pail with a square-refill system. The buying link now matches Plus rather than Easy Roll; compare seller-fulfilled offers and recurring refill cost.",
+    "bestFor": "Apartments where litter odor control is the priority",
+    "caution": "Refills add recurring cost",
+    "purchaseCheck": "Select Silver Plus Pail B007IRMTXE and the required square Standard/Jumbo/Jumbo Eco refill. Easy Roll tear-off bags are a different system. Current offers were seller-fulfilled with no featured offer; check the actual seller, condition, delivered price and seller-specific return terms.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Brand capacity framing: Up to 14 days for one cat"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:amazon-basics-monitor-arm",
+    "site": "homeoffice",
+    "category": "ergonomics",
+    "name": "Amazon Basics Monitor Arm",
+    "brand": "Amazon Basics",
+    "href": "https://homeoffice.madabase.com/reviews/amazon-basics-monitor-arm",
+    "task": "monitor-arm",
+    "taskLabel": "Mount a monitor",
+    "priceBand": "$",
+    "summary": "A single gas-spring arm for a measured 15–27-inch monitor weighing 4.4–15.4 lb, with VESA, desk support and spring-tension checks.",
+    "bestFor": "Budget buyers with one standard-size monitor",
+    "caution": "Outside the listed weight range, the spring may not hold position",
+    "purchaseCheck": "Select single GasSpringMonitor DS-MADSBE / B0CQXMT3QC. Match 15–27-inch screen size, 4.4–15.4 lb monitor-only weight and 75×75 or 100×100 mm VESA together. Retail lists 0.39–4-inch desks, but material, underside clearance and the supplied mounting instructions still control. Adjust spring tension only with the monitor supported and attached as instructed; never open the spring.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Desk range: 0.39–4 inches in retail listing; confirm actual mounting method and instructions"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Monitor-only weight: 4.4–15.4 lb (2–7 kg) listed"
+      }
+    ]
+  },
+  {
+    "id": "network:glinet-beryl-ax-travel-router",
+    "site": "network",
+    "category": "wifi",
+    "name": "GL.iNet GL-MT3000 Beryl AX Travel Router",
+    "brand": "GL.iNet",
+    "href": "https://network.madabase.com/reviews/glinet-beryl-ax-travel-router",
+    "task": "travel-router",
+    "taskLabel": "Connect while travelling",
+    "priceBand": "$$",
+    "summary": "A portable Wi-Fi 6 travel router for hotels, rentals, RVs, cruises, VPN workflows, and remote-work travel kits.",
+    "bestFor": "Travel VPN and portable Wi-Fi setups",
+    "caution": "Not intended to replace a full home mesh system",
+    "purchaseCheck": "Consider GL-MT3000 for a permitted travel-network and VPN routine with suitable USB-C power. The 2.5G port is WAN; LAN is Gigabit. Confirm plug and venue sign-in behavior, and keep direct access or tethering as a fallback. It is not Beryl 7 or a cellular modem.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions / weight: 120 × 83 × 34mm / 196g listed"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ethernet: 1x 2.5Gbps WAN plus 1x Gigabit LAN"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power input: USB-C 5V/3A listed"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:google-nest-learning-thermostat-4th-gen",
+    "site": "smarthome",
+    "category": "climate",
+    "name": "Google Nest Learning Thermostat (4th Gen)",
+    "brand": "Google Nest",
+    "href": "https://smarthome.madabase.com/reviews/google-nest-learning-thermostat-4th-gen",
+    "task": "thermostat",
+    "taskLabel": "Control heating and cooling",
+    "priceBand": "$$$$",
+    "summary": "A research-based guide to Google's 2024 Learning Thermostat, covering 24V HVAC compatibility, its 2.7-inch display, included temperature sensor offer, Matter, Google Home app, and power checks.",
+    "bestFor": "Google Home households that want a polished learning thermostat and remote sensor",
+    "caution": "Exact 24V HVAC and power compatibility must be checked",
+    "purchaseCheck": "Compare the selected Polished Gold 4th Gen plus temperature sensor only after Google’s current HVAC and power compatibility checks pass. Matter does not approve wiring or every ecosystem feature. Some systems need a C-wire or documented power accessory. Keep an adequate thermostat; do not replace equipment merely for a display or promise that a remote sensor repairs airflow.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: Dual-band Wi-Fi"
+      }
+    ]
+  },
+  {
+    "id": "baby:baby-brezza-sterilizer-dryer-advanced",
+    "site": "baby",
+    "category": "feeding",
+    "name": "Baby Brezza Sterilizer Dryer Advanced",
+    "brand": "Baby Brezza",
+    "href": "https://baby.madabase.com/reviews/baby-brezza-sterilizer-dryer-advanced",
+    "task": "sterilizer",
+    "taskLabel": "Sterilize and dry cleaned bottles",
+    "priceBand": "$$",
+    "summary": "A model-specific look at the eight-bottle Baby Brezza Sterilizer Dryer Advanced, including which bottle materials and brands it supports, how the modular bins change usable capacity, and what still needs to be measured before buying.",
+    "bestFor": "Large bottle or pump-part loads that need sterilizing plus drying",
+    "caution": "Does not wash milk residue from feeding parts",
+    "purchaseCheck": "Match ASIN B0C3DHK1LL to Advanced BRZ0069, the regional power label, selected color and included parts. The 30-minute claim is drying after steam, with separate cooling and restart conditions; verify the current offer and returns before ordering.",
+    "retailerLinkProvided": true,
+    "revisedAt": "August 23, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Published capacity: Up to 8 bottles or 2 full pump-part sets plus accessories"
+      }
+    ]
+  },
+  {
+    "id": "pet:petfusion-ultimate-dog-bed",
+    "site": "pet",
+    "category": "comfort",
+    "name": "PetFusion Ultimate Dog Bed",
+    "brand": "PetFusion",
+    "href": "https://pets.madabase.com/reviews/petfusion-ultimate-dog-bed",
+    "task": "bed",
+    "taskLabel": "Choose a dog bed",
+    "priceBand": "$",
+    "summary": "A matched Large Brown PF-IBL2 PetFusion Ultimate bed option. Its listed 36 × 28-inch outer footprint does not establish the clear sleeping area inside the bolsters.",
+    "bestFor": "A bolstered Large-bed comparison after resting-space and layer-care checks",
+    "caution": "Inner sleeping space and entry suitability need checking",
+    "purchaseCheck": "Choose PetFusion Large Brown PF-IBL2, B017J9KPGS. Confirm usable sleeping area as well as the 36 × 28-inch listed outer footprint, entry height and separate cover/liner/foam care. Recheck current condition, seller, delivery and returns. Keep an intact suitable bed if replacement solves no real problem.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "image": {
+      "src": "https://pets.madabase.com/images/affiliate/pet-bed-fit-editorial.svg",
+      "alt": "Editorial dog-bed fit diagram comparing inner sleeping area with full room footprint; not a PetFusion product photograph",
+      "role": "diagram"
+    },
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Liner/foam/bolsters: Do not transfer cover washing instructions to these separate layers"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:logitech-litra-glow",
+    "site": "homeoffice",
+    "category": "meetings",
+    "name": "Logitech Litra Glow",
+    "brand": "Logitech",
+    "href": "https://homeoffice.madabase.com/reviews/logitech-litra-glow",
+    "task": "lighting",
+    "taskLabel": "Light a desk or video call",
+    "priceBand": "$",
+    "summary": "A research-based Litra Glow guide covering mount fit, camera placement, glare, controls, power, and whether a compact face light matches the real desk-lighting job.",
+    "bestFor": "Laptop and monitor-based video calls in dim rooms",
+    "caution": "Does not replace task or room lighting",
+    "purchaseCheck": "Select Litra Glow Graphite 946-000001 / B097QZGRCQ for face lighting near the camera. Check monitor-edge support, webcam clearance, supplied USB cable and adequate USB power. G HUB controls require a supported computer; physical controls are separate. It is not a desk lamp, and diffuse light does not guarantee glare-free glasses or eye comfort.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": []
+  },
+  {
+    "id": "network:tp-link-tl-sg108-gigabit-switch",
+    "site": "network",
+    "category": "wired",
+    "name": "TP-Link TL-SG108 8-Port Gigabit Switch",
+    "brand": "TP-Link",
+    "href": "https://network.madabase.com/reviews/tp-link-tl-sg108-gigabit-switch",
+    "task": "switch",
+    "taskLabel": "Add wired network ports",
+    "priceBand": "$",
+    "summary": "A simple unmanaged 8-port gigabit switch for adding wired ports to a TV stand, office desk, router shelf, or small network cabinet.",
+    "bestFor": "Simple wired port expansion",
+    "caution": "Gigabit only",
+    "purchaseCheck": "Choose the selected No PoE TL-SG108 for simple Gigabit port expansion. Count the uplink as one of eight ports. Skip it when powered ports, VLAN management or multi-gig speed is needed; keep the existing switch when it has enough suitable ports.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": []
+  },
+  {
+    "id": "smarthome:aqara-water-leak-sensor-3-pack-hub-kit",
+    "site": "smarthome",
+    "category": "automation",
+    "name": "Aqara Water Leak Sensor 3 Pack & Zigbee Hub Kit",
+    "brand": "Aqara",
+    "href": "https://smarthome.madabase.com/reviews/aqara-water-leak-sensor-3-pack-hub-kit",
+    "task": "leak-alerts",
+    "taskLabel": "Get water-leak alerts",
+    "priceBand": "$$",
+    "summary": "A guide to the current three-sensor and M100 bundle, with separate checks for USB power, Zigbee/Matter bridging, phone notifications and a documented audible-alert path.",
+    "bestFor": "Aqara households that want multiple leak sensors and hub-based automations",
+    "caution": "Current bundle names M100; generic Aqara Hub alarm text does not establish a built-in siren",
+    "purchaseCheck": "The current bundle description names M100 and three leak sensors. Document the complete alert path before buying: the M100 original does not establish an audible alarm function, and the listing’s generic Aqara Hub alarm sentence is insufficient. Confirm any separate sound-producing device, notifications and fallback. No automatic shutoff is included. November 1 return shipping may be charged; keep suitable existing leak protection.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Protocol: Current bundle description names M100: Zigbee/Thread hub and Matter bridge/controller roles"
+      }
+    ]
+  },
+  {
+    "id": "baby:ergobaby-omni-breeze-carrier",
+    "site": "baby",
+    "category": "travel",
+    "name": "Ergobaby Omni Breeze Baby Carrier",
+    "brand": "Ergobaby",
+    "href": "https://baby.madabase.com/reviews/ergobaby-omni-breeze-carrier",
+    "task": "carrier",
+    "taskLabel": "Choose a baby carrier",
+    "priceBand": "$$",
+    "summary": "An Omni Breeze Onyx Black reference with its exact purchase paused. The separately named Onyx Blooms option has its own ASIN and selection checks; no fit, cooling or comfort winner is established.",
+    "bestFor": "A structured carrying task with a documented eligible position and individual fit",
+    "caution": "Each carry position needs its own size, development and setup conditions",
+    "purchaseCheck": "The purchase option is a separately selected Omni Breeze Onyx Blooms, not the paused Onyx Black listing or a different Omni model. Keep the original Onyx Black purchase held until its own offer is verified. Match the selected carrier’s supplied regional instructions and the child’s position-specific size, development and fit requirements.",
+    "retailerLinkProvided": false,
+    "revisedAt": "December 1, 2026",
+    "requirements": [
+      {
+        "id": "outward-carry",
+        "label": "Outward carry mode (child fit checks apply)",
+        "field": "Front outward",
+        "value": "Manual: 14–about 30lb and strong, consistent head/neck control; confirm all fit checks"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Material: SoftFlex mesh"
+      }
+    ]
+  },
+  {
+    "id": "pet:chomchom-roller-pet-hair-remover",
+    "site": "pet",
+    "category": "home-care",
+    "name": "ChomChom Roller Pet Hair Remover",
+    "brand": "ChomChom",
+    "href": "https://pets.madabase.com/reviews/chomchom-roller-pet-hair-remover",
+    "task": "cleaning",
+    "taskLabel": "Manage pet hair and household care",
+    "priceBand": "$",
+    "summary": "An original-size reusable manual roller identified as Black Classic in the indexed B0C2FMZMHP listing. It is a surface-hair cleanup option, with fabric compatibility and exact care still requiring confirmation.",
+    "bestFor": "A separate surface-hair cleanup task after fabric and version checks",
+    "caution": "Exact fabric safety and care are not established for every surface",
+    "purchaseCheck": "Confirm Original Size Black Classic B0C2FMZMHP and applicable surface/care instructions, seller and returns. Pause for delicate or unidentified fabric compatibility. Keep a working cleanup method; this roller does not replace washing, deep cleaning or a dog bed.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "image": {
+      "src": "https://pets.madabase.com/images/affiliate/pet-hair-cleanup-editorial.svg",
+      "alt": "Editorial diagram separating loose surface-hair removal from cover washing and deep cleaning; not a ChomChom product photograph",
+      "role": "diagram"
+    },
+    "requirements": [],
+    "attributes": []
+  },
+  {
+    "id": "homeoffice:benq-screenbar-halo",
+    "site": "homeoffice",
+    "category": "meetings",
+    "name": "BenQ ScreenBar Halo 2",
+    "brand": "BenQ",
+    "href": "https://homeoffice.madabase.com/reviews/benq-screenbar-halo",
+    "task": "lighting",
+    "taskLabel": "Light a desk or video call",
+    "priceBand": "$",
+    "summary": "A current-generation monitor light bar for reducing desk clutter while improving keyboard and desk illumination.",
+    "bestFor": "Desk lighting without taking up surface space",
+    "caution": "More expensive than basic lamps",
+    "purchaseCheck": "This is ScreenBar Halo 2 B0DK59YKRS, not the original Halo. BenQ lists 0.43–6 cm monitor thickness and USB-C 5 V / up to 3 A input; verify the rear housing and bezel can take the clamp. Confirm adapter, controller and webcam accessory in the selected package. It lights the desk, not your face, and cannot guarantee comfort or zero reflections for every setup.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Monitor thickness: 0.43–6 cm listed; check housing and bezel"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power input: USB-C 5 V, max. 3 A; max. 15 W"
+      }
+    ]
+  },
+  {
+    "id": "network:netgear-gs308e-gigabit-switch",
+    "site": "network",
+    "category": "wired",
+    "name": "NETGEAR GS308E 8-Port Gigabit Switch",
+    "brand": "NETGEAR",
+    "href": "https://network.madabase.com/reviews/netgear-gs308e-gigabit-switch",
+    "task": "switch",
+    "taskLabel": "Add wired network ports",
+    "priceBand": "$",
+    "summary": "An 8-port easy smart gigabit switch for users who want simple wired expansion with a little more control than an unmanaged switch.",
+    "bestFor": "Quiet smart-ish wired expansion",
+    "caution": "Still gigabit class",
+    "purchaseCheck": "Choose GS308E-400NAS when Gigabit ports and its documented basic management are useful. It is not the unmanaged GS308 and has no PoE. Confirm the supplied revision and needed VLAN/link settings; keep an unmanaged switch when those controls add no useful function.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: 8 · Ports and power: Eight Gigabit Ethernet ports; no PoE"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Ports and power: Eight Gigabit Ethernet ports; no PoE"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:govee-wifi-water-leak-detector-3-pack",
+    "site": "smarthome",
+    "category": "automation",
+    "name": "Govee WiFi Water Leak Detector 3 Pack",
+    "brand": "Govee",
+    "href": "https://smarthome.madabase.com/reviews/govee-wifi-water-leak-detector-3-pack",
+    "task": "leak-alerts",
+    "taskLabel": "Get water-leak alerts",
+    "priceBand": "$",
+    "summary": "Reference for the H5040/H5054 three-pack whose exact offer remains paused. For a new four-point alarm system, compare the separately identified X-Sense SWS0A41 and SBS50 base under its own alert-path limits.",
+    "bestFor": "Existing H5040/H5054 owners comparing the complete alert path",
+    "caution": "Gateway still needs stable 2.4GHz Wi-Fi",
+    "purchaseCheck": "The original Govee B07J9HZ5VN link remains paused. The separate X-Sense SWS0A41 option is four SWS0A sensors plus one SBS50 base, not four standalone sirens. Verify flat probe locations, a dry powered base, audible response and phone delivery; it does not support Home Assistant or itself close a valve.",
+    "retailerLinkProvided": false,
+    "revisedAt": "December 1, 2026",
+    "requirements": [],
+    "attributes": []
+  },
+  {
+    "id": "baby:hatch-rest-sound-machine",
+    "site": "baby",
+    "category": "sleep",
+    "name": "Hatch Baby Sound Machine",
+    "brand": "Hatch",
+    "href": "https://baby.madabase.com/reviews/hatch-rest-sound-machine",
+    "task": "sound",
+    "taskLabel": "Choose a sound machine",
+    "priceBand": "$",
+    "summary": "Hatch Baby Putty guidance for app setup, physical controls, power needs and free versus subscription features, using the current generation's support information.",
+    "bestFor": "Nursery sound and night-light routines",
+    "caution": "App and Wi-Fi setup may add a dependency the routine does not need",
+    "purchaseCheck": "Match Hatch Baby Putty B0F7C6XJ3P and the included adapter, not older Rest hardware. Confirm app/Wi-Fi setup, continuous power without battery backup and the exact included trial/renewal terms. Basic lights and sounds remain available without premium content.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 8, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: Included adapter required; Hatch Baby has no backup battery."
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Subscription: Basic lights/sleep sounds remain without Hatch+; premium content/support and included trial terms need exact offer confirmation."
+      }
+    ]
+  },
+  {
+    "id": "pet:shark-neverchange-max-air-purifier",
+    "site": "pet",
+    "category": "home-care",
+    "name": "Shark NeverChange MAX HP301 Air Purifier",
+    "brand": "Shark",
+    "href": "https://pets.madabase.com/reviews/shark-neverchange-max-air-purifier",
+    "task": "air-purifier",
+    "taskLabel": "Compare room air purifiers",
+    "priceBand": "$$$",
+    "summary": "The linked Grey B0C95R5CBW is HP301, with a listed 1,300-square-foot one-hour coverage claim. Compare room airflow, screen/HEPA care and the scented cartridge; HP302’s 1,400 figure is a different model reference.",
+    "bestFor": "Large pet rooms where dander and pre-filter cleaning matter",
+    "caution": "Coverage is a one-hour framing rather than uniform filtration through every room",
+    "purchaseCheck": "Select Grey HP301 B0C95R5CBW, 1,300-square-foot option; not the HP302/1,400-square-foot variation. Check the actual dimensions because retail and maker tables differ, leave intake clearance and confirm current condition, seller, package and returns. Keep suitable existing equipment when it meets the task.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions: Retail 13.2 × 13.2 × 22.5 in; official HP301 table 14.88 × 13.31 × 25.04 in. Discrepancy unresolved, measure the available space."
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Warranty: Manufacturer lists two-year limited warranty, subject to its applicable terms; not the retailer return period."
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:anker-675-usb-c-docking-station",
+    "site": "homeoffice",
+    "category": "desks",
+    "name": "Anker 675 USB-C Docking Station",
+    "brand": "Anker",
+    "href": "https://homeoffice.madabase.com/reviews/anker-675-usb-c-docking-station",
+    "task": "dock",
+    "taskLabel": "Connect a laptop and displays",
+    "priceBand": "$$$",
+    "summary": "A 12-in-1 powered monitor stand and one-monitor USB-C dock with wireless charging, up to 100W laptop charging, a 180W adapter, and a strict single-HDMI display limit.",
+    "bestFor": "One-monitor desks that need a powered stand and cable cleanup",
+    "caution": "Supports only one external monitor",
+    "purchaseCheck": "Select Anker 675 A8377 / B0BNZ4D72B for one HDMI display up to 4K60; its USB-C accessory ports do not output video. Check full-function host USB-C, included upstream cable and the 180 W regional power adapter. Up to 100 W host charging is separate from shared accessory power. The fixed-height riser does not raise the keyboard or replace a standing desk.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Stand dimensions: 21.26 x 8.66 x 3.54 inches, fixed height"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Charging: Up to 100W laptop charging; 45W shared USB-C accessory charging listed · Power: 180W AC adapter included"
+      }
+    ]
+  },
+  {
+    "id": "network:jadaol-cat6-flat-ethernet-cable",
+    "site": "network",
+    "category": "wired",
+    "name": "Jadaol Cat 6 Flat Ethernet Cable",
+    "brand": "Jadaol",
+    "href": "https://network.madabase.com/reviews/jadaol-cat6-flat-ethernet-cable",
+    "task": "cable",
+    "taskLabel": "Choose an Ethernet cable",
+    "priceBand": "$",
+    "summary": "A selected White 50 ft Cat6 flat patch lead for a protected, serviceable route, with category, PoE, jacket and floor-traffic limits kept explicit.",
+    "bestFor": "Flat room-to-room Ethernet runs",
+    "caution": "Not the first choice for permanent in-wall installation",
+    "purchaseCheck": "Choose the White 50 ft flat lead only for a suitable protected, serviceable route. Retail 10Gbps/Cat7/Cat8 wording does not change its Cat6 identity or certify an installed link. Avoid doors, compression and traffic; keep a sound existing cable when it already meets the link requirement.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": []
+  },
+  {
+    "id": "smarthome:x-sense-sws0a41-water-leak-detector-kit",
+    "site": "smarthome",
+    "category": "automation",
+    "name": "X-Sense SWS0A41 Wi-Fi Water Leak Detector Kit",
+    "brand": "X-Sense",
+    "href": "https://smarthome.madabase.com/reviews/x-sense-sws0a41-water-leak-detector-kit",
+    "task": "leak-alerts",
+    "taskLabel": "Get water-leak alerts",
+    "priceBand": "$$",
+    "summary": "A four-sensor SWS0A41 kit with an SBS50 base: check where water can reach each probe, where the alarm sounds and how phone alerts survive the actual network conditions.",
+    "bestFor": "Four indoor leak points with a dry, powered base and a clear response plan",
+    "caution": "No supported Home Assistant path claimed",
+    "purchaseCheck": "Match the four-sensor SWS0A41 + SBS50 kit. Confirm flat probe placement, a dry powered base, 2.4 GHz Wi-Fi, audible alarm and phone-alert requirements. Choose another documented system if Home Assistant or automatic shutoff is required.",
+    "retailerLinkProvided": true,
+    "revisedAt": "December 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Kit: 4 water sensors and 1 base station listed"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: Sensor-to-base radio is separate from the base’s 2.4 GHz Wi-Fi connection"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Sensor power: Two replaceable 1.5 V AAA cells per SWS0A; keep the base on its approved supply"
+      }
+    ]
+  },
+  {
+    "id": "baby:babybjorn-carrier-harmony",
+    "site": "baby",
+    "category": "travel",
+    "name": "BabyBjörn Carrier Harmony 3D Mesh",
+    "brand": "BabyBjörn",
+    "href": "https://baby.madabase.com/reviews/babybjorn-carrier-harmony",
+    "task": "carrier",
+    "taskLabel": "Choose a baby carrier",
+    "priceBand": "$$$",
+    "summary": "Harmony 3D Mesh guidance for front buckles, position-specific limits and a newborn-instruction conflict that needs exact-version confirmation. Its exact purchase remains paused; Omni Breeze Onyx Blooms is a separately named choice with its own fit and position conditions.",
+    "bestFor": "Soft structured mesh with front-access buckles",
+    "caution": "Unresolved newborn minimum and leg-strap differences in the linked US manual",
+    "purchaseCheck": "The separate Omni Breeze option does not provide Harmony’s front-buckle layout; compare the caregiver’s fastening access before choosing a different carrier. Resolve the exact US label and instructions before relying on newborn eligibility: the linked manual has differing 7/8 lb and leg-strap statements. Silver 3D Mesh identity and a current offer do not resolve that conflict. Outward and back limits remain separate.",
+    "retailerLinkProvided": false,
+    "revisedAt": "December 1, 2026",
+    "requirements": [
+      {
+        "id": "outward-carry",
+        "label": "Outward carry mode (child fit checks apply)",
+        "field": "Positions",
+        "value": "Front inward, front outward, and back carry"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Listed range: Current product page: 7–40 lb; linked US manual warning: 8–40 lb, while its chart says 7 lb. Resolve the exact version before newborn use."
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Positions: Front inward, front outward, and back carry"
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Material: 3D mesh"
+      }
+    ]
+  },
+  {
+    "id": "pet:levoit-vital-200s-p-air-purifier",
+    "site": "pet",
+    "category": "home-care",
+    "name": "Levoit Vital 200S-P Air Purifier",
+    "brand": "Levoit",
+    "href": "https://pets.madabase.com/reviews/levoit-vital-200s-p-air-purifier",
+    "task": "air-purifier",
+    "taskLabel": "Compare room air purifiers",
+    "priceBand": "$$",
+    "summary": "A research-based Levoit Vital 200S-P guide for pet homes, separating the 250 CFM official specification and washable pre-filter from attributed particle, noise, pet-hair, and ownership observations.",
+    "bestFor": "Pet rooms needing a washable pre-filter and smart controls",
+    "caution": "Main filter remains a recurring replacement cost",
+    "purchaseCheck": "Choose White Vital 200S-P when room size, fan sound, clearance and filter cost fit. Confirm the selected New offer and exact filter. Keep an adequate current purifier and source-cleaning routine; this cannot remove settled hair or fix odor sources.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Official dimensions: 15.6 x 8.5 x 19.8 in"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Controls: VeSync app, auto mode, schedules, and air-quality display"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Official rated power: Product page 50W; linked original manual 51W. Use the received electrical label; neither is measured running consumption."
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:plugable-usbc-6950pdz-displaylink-dock",
+    "site": "homeoffice",
+    "category": "desks",
+    "name": "Plugable USBC-6950PDZ DisplayLink Dock",
+    "brand": "Plugable",
+    "href": "https://homeoffice.madabase.com/reviews/plugable-usbc-6950pdz-displaylink-dock",
+    "task": "dock",
+    "taskLabel": "Connect a laptop and displays",
+    "priceBand": "$$",
+    "summary": "A DisplayLink-based dual-HDMI dock for two extended 4K60 office displays, including base M-series Mac support, driver and screen-recording permissions, 82W host charging, and protected-video or gaming limitations.",
+    "bestFor": "Two office displays on base M-series Macs that allow DisplayLink software",
+    "caution": "Requires DisplayLink software; macOS requires screen-recording permission",
+    "purchaseCheck": "Select USBC-6950PDZ B0BKLT853Z. Both HDMI outputs use DisplayLink; allow driver installation and macOS Screen Recording permission. Bring a compatible 45–100 W USB-C charger: the dock passes up to 82 W to the laptop and includes no power adapter. Skip for protected video, gaming, color-critical work or computers that prohibit the software.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "displaylink",
+        "label": "DisplayLink driver path",
+        "field": "Driver",
+        "value": "DisplayLink required; manual install on macOS"
+      },
+      {
+        "id": "own-adapter",
+        "label": "Separate power adapter needed",
+        "field": "Power adapter",
+        "value": "Not included"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: Gigabit Ethernet"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Charging: Accepts up to 100W input; up to 82W to host · Power adapter: Not included"
+      }
+    ]
+  },
+  {
+    "id": "network:monoprice-slimrun-cat6a-ethernet-patch-cable",
+    "site": "network",
+    "category": "wired",
+    "name": "Monoprice SlimRun Cat6A Ethernet Patch Cable",
+    "brand": "Monoprice",
+    "href": "https://network.madabase.com/reviews/monoprice-slimrun-cat6a-ethernet-patch-cable",
+    "task": "cable",
+    "taskLabel": "Choose an Ethernet cable",
+    "priceBand": "$",
+    "summary": "A slim Cat6A patch cable pack for short network cabinet, switch, router, and desk runs where cleaner cable bundles matter.",
+    "bestFor": "Short Cat6A patch runs and cleaner bundles",
+    "caution": "5-foot patch length is not for room-to-room routing",
+    "purchaseCheck": "This link selects Blue 5 ft cables in a ten-pack, model 15158. Use them for suitable short serviceable patch runs; confirm the bundle and PoE limits. Skip if Black, another length, an in-wall jacket or unverified high-power use is essential. Keep an adequate existing patch lead.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": []
+  },
+  {
+    "id": "smarthome:yolink-lora-water-alarm-bundle",
+    "site": "smarthome",
+    "category": "automation",
+    "name": "YoLink LoRa Smart Water Alarm Bundle",
+    "brand": "YoLink",
+    "href": "https://smarthome.madabase.com/reviews/yolink-lora-water-alarm-bundle",
+    "task": "leak-alerts",
+    "taskLabel": "Get water-leak alerts",
+    "priceBand": "$$",
+    "summary": "A buying guide to the YoLink LoRa leak-alarm bundle, including the hub, two water leak sensors, wireless siren, long-range claims, optional SMS/email/push alerts, and device-to-device alarm pairing.",
+    "bestFor": "Two leak locations plus a separately placed siren and a planned YoLink system",
+    "caution": "The selected bundle has two sensors, so other leak locations need additional compatible parts",
+    "purchaseCheck": "Confirm the hub + two sensors + separate siren selection and each received model. Plan power, indoor/environment limits, radio paths and D2D setup; check SMS terms. This alarm bundle does not include an automatic water shutoff.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Radio: YoLink LoRa device ecosystem"
+      }
+    ]
+  },
+  {
+    "id": "baby:babybjorn-carrier-mini-3d-mesh",
+    "site": "baby",
+    "category": "travel",
+    "name": "BabyBjörn Carrier Mini 3D Mesh",
+    "brand": "BabyBjörn",
+    "href": "https://baby.madabase.com/reviews/babybjorn-carrier-mini-3d-mesh",
+    "task": "carrier",
+    "taskLabel": "Choose a baby carrier",
+    "priceBand": "$$",
+    "summary": "Mini 3D Mesh guidance covering newborn minimums, front-only carrying and a current sales-page versus manual upper-limit difference. Its exact purchase remains paused; Omni Breeze Onyx Blooms is a separately named choice with its own fit and position conditions.",
+    "bestFor": "A documented front-carry routine within the exact Mini version’s size and fit limits",
+    "caution": "Current US page and linked manual list different upper limits",
+    "purchaseCheck": "The separate Omni Breeze option is a waist-belt, multi-position carrier, not the Mini’s compact front-only format. Match Gray-beige 3D Mesh and the supplied US label/manual before use. The current page lists 24 lb maximum while the linked manual lists 25 lb; do not extend a selection from the larger number. Check minimum length, leg straps, head support and outward readiness separately.",
+    "retailerLinkProvided": false,
+    "revisedAt": "December 1, 2026",
+    "requirements": [
+      {
+        "id": "outward-carry",
+        "label": "Outward carry mode (child fit checks apply)",
+        "field": "Positions",
+        "value": "Front inward; outward after at least 5 months and independent upright head control. No back carry."
+      }
+    ],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Listed range: Current US page: 7–24 lb/21–30 in; linked 2026 US manual: 7–25 lb, minimum 21 in. Follow the matched label/manual and confirm discrepancies."
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Positions: Front inward; outward after at least 5 months and independent upright head control. No back carry."
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Material: 3D mesh"
+      }
+    ]
+  },
+  {
+    "id": "pet:coway-airmega-mighty2-air-purifier",
+    "site": "pet",
+    "category": "home-care",
+    "name": "Coway Airmega Mighty2 Air Purifier",
+    "brand": "Coway",
+    "href": "https://pets.madabase.com/reviews/coway-airmega-mighty2-air-purifier",
+    "task": "air-purifier",
+    "taskLabel": "Compare room air purifiers",
+    "priceBand": "$$",
+    "summary": "A pet-home guide to the new-generation Mighty2, including Coway-listed particle CADR, carbon media, ACH-based room sizing, pre-filter care, sensor modes, and comparison with Levoit and Winix.",
+    "bestFor": "A medium pet room needing manual controls and documented particle filtration",
+    "caution": "Replacement filters remain a recurring cost",
+    "purchaseCheck": "Match White AP-1512N(W) Mighty2 and Max2 filter. Check room fit, airflow clearance, dry pre-filter upkeep and selected New terms. Original Mighty and MightyS differ. Keep an adequate current purifier; filtration does not remove settled hair or fix odor sources.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions: 16.9 x 17.9 x 9.3 in"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: 56W; US/Canada manual specifies 120V, 60Hz"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Filter-life context: Official sources describe approximately 6-12 months or around 12 months depending on use · Pre-filter care risk: The product page calls it washable, but the current manual directs vacuum or dry-cloth cleaning; follow the manual rather than prescribing rinsing"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:plugable-tbt4-ud5-thunderbolt-dock",
+    "site": "homeoffice",
+    "category": "desks",
+    "name": "Plugable TBT4-UD5 Thunderbolt 4 Dock",
+    "brand": "Plugable",
+    "href": "https://homeoffice.madabase.com/reviews/plugable-tbt4-ud5-thunderbolt-dock",
+    "task": "dock",
+    "taskLabel": "Connect a laptop and displays",
+    "priceBand": "$$$",
+    "summary": "A driverless 13-port Thunderbolt 4 dock with two HDMI outputs, dual 4K60 support on compatible hosts, 100W power delivery with 96W certified, Gigabit Ethernet, and exact Mac-chip limits.",
+    "bestFor": "Compatible Thunderbolt 4 or USB4 laptops needing driverless dual 4K60 HDMI",
+    "caution": "Base M1 and M2 Macs remain limited to one external display",
+    "purchaseCheck": "Select TBT4-UD5 B0CNTTVVN6 with its power supply and Thunderbolt cable. Two HDMI sockets do not override the host: base M1/M2 give one display; base M3 needs the documented closed-lid setup; check newer chips, ports and OS separately. Thunderbolt 3 or ordinary USB-C gives one. Up to 100 W charging is 96 W certified, not the retail 134 W field as laptop output.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "native-display",
+        "label": "Native display path (host limits apply)",
+        "field": "Driver",
+        "value": "No display driver normally required"
+      },
+      {
+        "id": "thunderbolt",
+        "label": "Thunderbolt host path",
+        "field": "Host",
+        "value": "Thunderbolt 4, Thunderbolt 5, or USB4 for full dual-display path"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: 13 total listed · Network: Gigabit Ethernet"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Charging: 100W PD; 96W certified"
+      }
+    ]
+  },
+  {
+    "id": "network:ugreen-revodok-usb-c-gigabit-ethernet-hub",
+    "site": "network",
+    "category": "wired",
+    "name": "UGREEN Revodok USB-C Gigabit Ethernet Hub",
+    "brand": "UGREEN",
+    "href": "https://network.madabase.com/reviews/ugreen-revodok-usb-c-gigabit-ethernet-hub",
+    "task": "adapter",
+    "taskLabel": "Connect a wired client",
+    "priceBand": "$",
+    "summary": "A model 15598 six-in-one hub with Gigabit Ethernet, 4K at 30 Hz HDMI, three USB-A ports and PD input, with the 85W / 95W charging-output conflict explicitly unresolved.",
+    "bestFor": "Laptop Ethernet plus desk hub needs",
+    "caution": "US retail 85W and regional manufacturer 95W passthrough claims conflict",
+    "purchaseCheck": "Confirm 15598 six-in-one, a DP Alt Mode host and the 4K at 30 Hz limit. 100W PD input is not 100W laptop charging: US retail says 85W passthrough, while a regional manufacturer page says 95W. Confirm the actual revision and required output. Skip for 4K at 60 Hz, card readers or unresolved charging needs.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ethernet: Gigabit"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Charging: 100W PD input; US retailer 85W / regional manufacturer 95W host output unresolved"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:aqara-valve-controller-t1",
+    "site": "smarthome",
+    "category": "automation",
+    "name": "Aqara Valve Controller T1",
+    "brand": "Aqara",
+    "href": "https://smarthome.madabase.com/reviews/aqara-valve-controller-t1",
+    "task": "water-shutoff",
+    "taskLabel": "Add a water shutoff",
+    "priceBand": "$$",
+    "summary": "A battery-powered Zigbee retrofit actuator for compatible lever or butterfly valves, with Aqara-hub automation, Matter-over-bridge support, manual control, and valve-fit limits.",
+    "bestFor": "Aqara homes with a compatible accessible quarter-turn main valve",
+    "caution": "Requires a compatible Aqara Zigbee hub for smart functions",
+    "purchaseCheck": "Match T1 VC-X01E, supplied clamp and the actual healthy valve’s handle, size, sweep and clearance. Include a supported Aqara hub, suitable sensor and tested automation. Keep the unit dry and manual shutoff accessible; do not force a stiff valve.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Valve fit: DN15, DN20, DN25; 1/2, 3/4, and 1 in listed"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Radio: Zigbee 3.0; Aqara hub required for connected features"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: 4 x AA batteries"
+      }
+    ]
+  },
+  {
+    "id": "baby:momcozy-purehug-baby-carrier",
+    "site": "baby",
+    "category": "travel",
+    "name": "Momcozy PureHug Baby Carrier",
+    "brand": "Momcozy",
+    "href": "https://baby.madabase.com/reviews/momcozy-purehug-baby-carrier",
+    "task": "carrier",
+    "taskLabel": "Choose a baby carrier",
+    "priceBand": "$",
+    "summary": "PureHug Black guidance covering the three-month starting condition, exact fabric/model checks and unresolved 44/45 lb and carry-mode wording in current manufacturer information. Its exact purchase remains paused; Omni Breeze Onyx Blooms is a separately named choice with its own fit and position conditions.",
+    "bestFor": "Checking the exact PureHug Black instructions before a three-month-plus front-carry plan",
+    "caution": "Current Black page gives differing 44/45 lb upper limits",
+    "purchaseCheck": "The separate Omni Breeze option is not a like-for-like PureHug budget or fabric choice; compare the actual carrying job and complete price. Pause the exact PureHug Black purchase until its model/manual, 44/45 lb upper limit and advertised back-mode instructions are resolved. A three-month floor remains separate from the 7 lb claim; do not substitute Air Mesh or infer newborn use.",
+    "retailerLinkProvided": false,
+    "revisedAt": "December 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Care: Machine washable; follow the current care label"
+      }
+    ]
+  },
+  {
+    "id": "pet:winix-5510-air-purifier",
+    "site": "pet",
+    "category": "home-care",
+    "name": "Winix 5510 Air Purifier",
+    "brand": "Winix",
+    "href": "https://pets.madabase.com/reviews/winix-5510-air-purifier",
+    "task": "air-purifier",
+    "taskLabel": "Compare room air purifiers",
+    "priceBand": "$$",
+    "summary": "A Winix 5510 comparison for room fit, separate pre-filter care, replacement carbon/HEPA filters and optional app control.",
+    "bestFor": "A room needing model-specific filtration, automatic modes and optional app control",
+    "caution": "Not the same model as 5500-2",
+    "purchaseCheck": "Compare 5510 and matching Filter Q for the actual room, clearance and replacement cost. Carbon and HEPA filters must not be washed. Recheck selected New and seller terms; keep a suitable existing purifier when replacement adds little.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Controls: Manual/Auto/Sleep, Wi-Fi and separately switchable PlasmaWave described in original instructions"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "US power: 120V60Hz,65W rated in manual; not measured consumption"
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Care: Pre-filter only: permitted rinse and at least 24h drying. Carbon and HEPA: do not wash."
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:caldigit-ts4-thunderbolt-dock",
+    "site": "homeoffice",
+    "category": "desks",
+    "name": "CalDigit TS4 Thunderbolt 4 Dock",
+    "brand": "CalDigit",
+    "href": "https://homeoffice.madabase.com/reviews/caldigit-ts4-thunderbolt-dock",
+    "task": "dock",
+    "taskLabel": "Connect a laptop and displays",
+    "priceBand": "$$$$",
+    "summary": "A premium 18-port Thunderbolt 4 dock with 98W host charging, 2.5GbE, DisplayPort, downstream Thunderbolt, extensive USB and audio, and host-dependent dual-display support.",
+    "bestFor": "Premium native Thunderbolt desks with 2.5GbE and many peripherals",
+    "caution": "Premium price is wasted when most ports remain empty",
+    "purchaseCheck": "Premium price is wasted when most ports remain empty",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 19, 2026",
+    "requirements": [
+      {
+        "id": "thunderbolt",
+        "label": "Thunderbolt host path",
+        "field": "Host",
+        "value": "Thunderbolt 4; backward compatibility varies by host"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: 18 total listed · Network: 2.5 Gigabit Ethernet"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Charging: Up to 98W to host"
+      }
+    ]
+  },
+  {
+    "id": "network:arris-surfboard-s33-cable-modem",
+    "site": "network",
+    "category": "wired",
+    "name": "ARRIS SURFboard S33 DOCSIS 3.1 Cable Modem",
+    "brand": "ARRIS",
+    "href": "https://network.madabase.com/reviews/arris-surfboard-s33-cable-modem",
+    "task": "modem",
+    "taskLabel": "Replace a cable modem",
+    "priceBand": "$$",
+    "summary": "A multi-gig cable-modem buying guide for the S33, including DOCSIS 3.1, its 2.5GbE plus 1GbE port layout, ISP approval risk, and why a separate router is still required.",
+    "bestFor": "Cable internet users moving from rental gear to a standalone 2.5GbE modem",
+    "caution": "No router or Wi-Fi functions",
+    "purchaseCheck": "Choose S33 only with ISP approval for this address, plan and upload profile, plus a suitable router WAN port. No Wi-Fi or voice. Keep a sufficient approved modem. Recheck the selected New seller and terms.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: 1x2.5GbE plus 1x1GbE listed"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:yolink-x3-bulldog-valve-controller",
+    "site": "smarthome",
+    "category": "automation",
+    "name": "YoLink X3 Valve Controller & Bulldog Valve Robot",
+    "brand": "YoLink",
+    "href": "https://smarthome.madabase.com/reviews/yolink-x3-bulldog-valve-controller",
+    "task": "water-shutoff",
+    "taskLabel": "Add a water shutoff",
+    "priceBand": "$$$",
+    "summary": "A manufacturer-documented X3 controller and Bulldog actuator reference with unresolved exact Amazon kit and controller-rating differences. For a compatible dry indoor valve, compare the separate Aqara T1 route only if its mechanical and hub limits fit.",
+    "bestFor": "Long-range leak-to-shutoff automation on an existing ball valve",
+    "caution": "Full app functionality requires a YoLink Hub or SpeakerHub",
+    "purchaseCheck": "The original YoLink kit has no verified exact Amazon path. Separately compare Aqara Valve Controller T1 VC-X01E only for a sound supported quarter-turn lever/butterfly valve, matching size/sweep/clamp/clearance and dry indoor location. Resolve stiff, leaking, shared or fire-suppression supplies professionally. Include the supported Aqara hub and intended sensor/automation; preserve manual shutoff.",
+    "retailerLinkProvided": false,
+    "revisedAt": "November 2, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Valve fit: Healthy compatible ball valve and secure bracket on its non-round valve body; actual handle/axis clearance required"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Radio: YoLink LoRa"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: Replaceable 3.6V lithium battery in X3 controller"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Hub: Kit-only selection excludes hub; app access/remote alerts need a compatible hub"
+      }
+    ]
+  },
+  {
+    "id": "baby:baby-tula-lite-carrier",
+    "site": "baby",
+    "category": "travel",
+    "name": "Baby Tula Lite Carrier",
+    "brand": "Baby Tula",
+    "href": "https://baby.madabase.com/reviews/baby-tula-lite-carrier",
+    "task": "carrier",
+    "taskLabel": "Choose a baby carrier",
+    "priceBand": "$$",
+    "summary": "Tula Lite guidance for front inward at 12–30 lb and later back carry at 18–30 lb with developmental requirements, plus the packable pouch, hood and version checks.",
+    "bestFor": "Packable carrying for a child who meets the intended Lite position’s requirements",
+    "caution": "Not newborn use; front begins at 12 lb and back at 18 lb with additional requirements",
+    "purchaseCheck": "Match Lite Slate and its supplied instructions. The reviewed guidance separates front inward 12–30 lb from back 18–30 lb plus required head/neck/torso and sitting control. It is not newborn, outward or infant-insert use.",
+    "retailerLinkProvided": true,
+    "revisedAt": "July 2, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Listed child range: Front inward 12–30 lb; back 18–30 lb plus head/neck/torso control and seated readiness."
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Positions: Front inward and back carry; no outward-facing carry"
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Material: Quick-drying ripstop nylon"
+      }
+    ]
+  },
+  {
+    "id": "pet:petlibro-one-rfid-smart-feeder",
+    "site": "pet",
+    "category": "feeding",
+    "name": "PETLIBRO One RFID Smart Feeder",
+    "brand": "PETLIBRO",
+    "href": "https://pets.madabase.com/reviews/petlibro-one-rfid-smart-feeder",
+    "task": "feeder",
+    "taskLabel": "Plan feeding and food access",
+    "priceBand": "$$",
+    "summary": "A PLAF301W collar-tag feeder for a real selective-access and scheduled dry-food need. The original ASIN has a current new offer; battery-mode Wi-Fi and received-revision details still need confirmation.",
+    "bestFor": "Protecting one pet's scheduled dry-food meals in a multi-pet home",
+    "caution": "It does not read implanted microchips or third-party tags",
+    "purchaseCheck": "Compare PLAF301W for corded use when the dedicated tag, reader, dry food and measured portions fit. Skip implanted-microchip access, wet food or guaranteed outage Wi-Fi. Confirm the selected New single 3 L kit and terms; keep supervised feeding if fit fails.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "rfid-collar",
+        "label": "Dedicated RFID collar access",
+        "field": "Pet recognition",
+        "value": "Dedicated PETLIBRO RFID collar tag; not an implanted microchip"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions: Product page lists 442mm length; V0005 manual lists 449mm. Match the received revision and full installed footprint"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Capacity: 3L / about 13 cups"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: 2.4GHz and 5GHz Wi-Fi · Battery connectivity: Unresolved by revision: V0005 retains Wi-Fi; product/support describes Wi-Fi disabled"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: Corded; 3 alkaline D batteries for emergency backup · Battery connectivity: Unresolved by revision: V0005 retains Wi-Fi; product/support describes Wi-Fi disabled"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:urevo-smart-walking-pad",
+    "site": "homeoffice",
+    "category": "desks",
+    "name": "UREVO SpaceWalk E1L walking pad",
+    "brand": "UREVO",
+    "href": "https://homeoffice.madabase.com/reviews/urevo-smart-walking-pad",
+    "task": "walking-pad",
+    "taskLabel": "Fit an under-desk walking pad",
+    "priceBand": "$$",
+    "summary": "A flat walking-pad option for a measured standing-desk setup. The current listing identifies SpaceWalk E1L / URTM041, which has an official US manual; its separate manufacturer-part field conflicts, so confirm the selected model before ordering.",
+    "bestFor": "An adult considering a flat walking pad after measuring usable belt space, desk height, storage and access to controls.",
+    "caution": "Retailer model URTM041 conflicts with the URTM025/URTM026 manufacturer-part field; confirm the actual unit.",
+    "purchaseCheck": "Check SpaceWalk E1L / URTM041 and the supplied US power label; another listing field says URTM025/URTM026. Compare condition, seller and returns. Proceed only when belt space, desk height and controls fit; do not buy an unidentified version.",
+    "retailerLinkProvided": true,
+    "revisedAt": "December 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Official URTM041 overall dimensions: 42.1 × 19.3 × 4.2 inches; not a measured belt-surface height"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Official maximum load: 265 lb / 120 kg; applies to matching URTM041, not an unidentified unit"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Controls: Documented remote; optional UREVO app connection; verify supplied remote/battery type"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Official US power: 110–120 V AC, 478 W; grounded outlet and supplied cord"
+      }
+    ]
+  },
+  {
+    "id": "network:motorola-mb8611-cable-modem",
+    "site": "network",
+    "category": "wired",
+    "name": "Motorola MB8611 DOCSIS 3.1 Cable Modem",
+    "brand": "Motorola",
+    "href": "https://network.madabase.com/reviews/motorola-mb8611-cable-modem",
+    "task": "modem",
+    "taskLabel": "Replace a cable modem",
+    "priceBand": "$$",
+    "summary": "A modem-only buying guide for MB8611, including the 2.5GbE Ethernet port, DOCSIS 3.1 support, ISP approval checks, and when it is a better value than renting a gateway.",
+    "bestFor": "Standalone 2.5GbE modem handoff to an owned router",
+    "caution": "No Wi-Fi, routing, or voice port",
+    "purchaseCheck": "Choose only with current ISP approval for this address, tier and upload profile, and a separate router. No Wi-Fi or voice. Keep a sufficient approved modem; check the New seller, shipping, support and warranty.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": []
+  },
+  {
+    "id": "smarthome:moen-flo-900-001-smart-water-shutoff",
+    "site": "smarthome",
+    "category": "automation",
+    "name": "Moen Flo 3/4-Inch Smart Water Shutoff 900-001",
+    "brand": "Moen",
+    "href": "https://smarthome.madabase.com/reviews/moen-flo-900-001-smart-water-shutoff",
+    "task": "water-shutoff",
+    "taskLabel": "Add a water shutoff",
+    "priceBand": "$$$$",
+    "summary": "An inline 3/4-inch smart water monitor and shutoff with flow, pressure, temperature, remote and automatic closure, exact pipe-size variants, power and Wi-Fi requirements, and professional-installation risks.",
+    "bestFor": "Whole-home flow monitoring plus inline automatic shutoff",
+    "caution": "Requires inline plumbing work, nearby approved power, Wi-Fi, commissioning, and code review",
+    "purchaseCheck": "Match 900-001, the 3/4-inch variant. Have a plumber confirm line size, pressure, exact clearance, fire-system separation and code. Include approved nearby power, 2.4 GHz Wi-Fi, correct account, learning period and manual fallback; never treat 175 psi as a continuous installation target.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: 2.4 GHz Wi-Fi and correct Moen account type; offline/Local Mode affects shutoff behavior"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: AC adapter and nearby approved outlet required"
+      }
+    ]
+  },
+  {
+    "id": "baby:bc-babycare-hexa-effortless-carrier",
+    "site": "baby",
+    "category": "travel",
+    "name": "Bc Babycare Hexa Effortless Carrier",
+    "brand": "Bc Babycare",
+    "href": "https://baby.madabase.com/reviews/bc-babycare-hexa-effortless-carrier",
+    "task": "carrier",
+    "taskLabel": "Choose a baby carrier",
+    "priceBand": "$$",
+    "summary": "Check Hexa's detachable hip seat, exact Stone Grey selection and unresolved child-limit conflict: the sales page starts at 8lb, while the linked manual warns 13.2lb minimum.",
+    "bestFor": "Resolving the exact manual, child limits and caregiver fit before considering a hip-seat carrier",
+    "caution": "The sales page and linked manual disagree on the minimum weight and maximum age; the exact purchase is paused.",
+    "purchaseCheck": "The separate Omni Breeze option does not provide Hexa’s detachable rigid hip seat or its standalone supported-seat task. Purchase paused: the sales page starts at 8lb while linked manual BC2402503KJ requires at least six months and 13.2lb. Resolve the exact supplied instructions and label before purchase or use; ordinary carrier returns require unused, unopened condition.",
+    "retailerLinkProvided": false,
+    "revisedAt": "December 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Official child range: Conflict: sales page 8–33lb; linked manual warning 13.2–33lb (6–15kg). Do not use the lower 8lb claim to override the manual."
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Material: Nylon/polyester/rayon-blend components with 3D mesh; see current care label"
+      }
+    ]
+  },
+  {
+    "id": "pet:neakasa-m1-plus-self-cleaning-litter-box",
+    "site": "pet",
+    "category": "home-care",
+    "name": "Neakasa M1 Plus Self-Cleaning Litter Box",
+    "brand": "Neakasa",
+    "href": "https://pets.madabase.com/reviews/neakasa-m1-plus-self-cleaning-litter-box",
+    "task": "litter-box",
+    "taskLabel": "Choose a litter box",
+    "priceBand": "$$$$",
+    "summary": "An open-top automatic-litter-box reference. The current M1 Plus page and its linked older M1 manual differ, so the received version and applicable instructions matter more than a generic M1 label.",
+    "bestFor": "An eligible cat that accepts an open-top machine, with confirmed Plus instructions and practical cleaning space",
+    "caution": "Original M1 instructions are not automatically exact M1 Plus instructions",
+    "purchaseCheck": "Compare after the seller confirms the Grey M1 Plus, applicable instructions, cat eligibility, dimensions and accessories. PS0120 alone does not settle the Plus revision. Recheck condition and terms; keep an ordinary box when those requirements remain unknown.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "image": {
+      "src": "https://pets.madabase.com/images/affiliate/pet-m1-plus-version-editorial.svg",
+      "alt": "Editorial decision diagram: current M1 Plus catalog and older M1 manual are separate references",
+      "role": "diagram"
+    },
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Historical listed dimensions: Older listing20.67×23.26×20.2in differs from November 1 listing22×20×26in. Neither is a measured usable/service clearance."
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Warranty: Current Plus terms and older manual differ; check originating seller and region"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:ergotron-hx-monitor-arm",
+    "site": "homeoffice",
+    "category": "ergonomics",
+    "name": "Ergotron HX Heavy-Duty Monitor Arm",
+    "brand": "Ergotron",
+    "href": "https://homeoffice.madabase.com/reviews/ergotron-hx-monitor-arm",
+    "task": "monitor-arm",
+    "taskLabel": "Mount a monitor",
+    "priceBand": "$$$",
+    "summary": "An Ergotron HX fit guide covering its listed 20–42 lb range, VESA support, pivot choice, desk strength, clamp fit, and walking-desk stability.",
+    "bestFor": "Heavy ultrawide monitors on strong desks",
+    "caution": "Expensive",
+    "purchaseCheck": "Expensive",
+    "retailerLinkProvided": true,
+    "revisedAt": "September 24, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Listed monitor weight: 20–42lb with standard pivot"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Mount: Desk clamp or grommet hardware; verify desk limits"
+      }
+    ]
+  },
+  {
+    "id": "network:hitron-coda56-cable-modem",
+    "site": "network",
+    "category": "wired",
+    "name": "Hitron CODA56 DOCSIS 3.1 Cable Modem",
+    "brand": "Hitron",
+    "href": "https://network.madabase.com/reviews/hitron-coda56-cable-modem",
+    "task": "modem",
+    "taskLabel": "Replace a cable modem",
+    "priceBand": "$$",
+    "summary": "A value-focused CODA56 guide covering DOCSIS 3.1, its 2.5GbE port, no-router/no-Wi-Fi design, ISP compatibility, and why it belongs on a shortlist with S33 and MB8611.",
+    "bestFor": "Budget 2.5GbE DOCSIS 3.1 modem replacement",
+    "caution": "No Wi-Fi, router, or voice features",
+    "purchaseCheck": "Choose only after ISP approval for the address, plan and upload profile, with a separate router. Keep sufficient approved hardware. Confirm condition, seller, warranty and dimensions: the official and retailer footprints disagree.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": []
+  },
+  {
+    "id": "smarthome:aqara-hub-m3",
+    "site": "smarthome",
+    "category": "automation",
+    "name": "Aqara Hub M3",
+    "brand": "Aqara",
+    "href": "https://smarthome.madabase.com/reviews/aqara-hub-m3",
+    "task": "hub",
+    "taskLabel": "Choose a smart-home hub",
+    "priceBand": "$$",
+    "summary": "A source-backed Aqara Hub M3 review covering Matter controller and bridge roles, Thread border routing, Zigbee migration, Home Assistant, PoE, infrared control, and whether M2 owners should upgrade.",
+    "bestFor": "Aqara-centered homes that need Thread, Matter bridging, and wired PoE placement",
+    "caution": "Supported third-party Matter device types and bridged features remain narrower than each vendor's native app",
+    "purchaseCheck": "Match the regional M3 and the specific Zigbee, Matter/controller or Thread job it must perform. Include the missing 5 V / 2 A adapter or compatible PoE source, suitable dry placement and current feature support. Keep a working M2/controller when no needed role is missing.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions: 105 x 105 x 36.5 mm"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Capacity: Published device counts require category, repeaters and actual supported child-device checks; do not assume a combined 254-device deployment"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: 2.4GHz/5GHz Wi-Fi, Ethernet, WPA3, and PoE"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: 5V 2A USB-C or 48V 0.27A PoE; adapter not included"
+      }
+    ]
+  },
+  {
+    "id": "baby:bc-babycare-clarvion-bottle-washer",
+    "site": "baby",
+    "category": "feeding",
+    "name": "Bc Babycare Clarvion Baby Bottle Washer",
+    "brand": "Bc Babycare",
+    "href": "https://baby.madabase.com/reviews/bc-babycare-clarvion-bottle-washer",
+    "task": "bottle-washer",
+    "taskLabel": "Wash bottles and pump parts",
+    "priceBand": "$$$$",
+    "summary": "A bundle-specific Clarvion guide covering the 26-jet wash system, steam and drying modes, 4–6-set capacity, 89- and 99-minute cycles, detergent dependence, counter fit, cleaning duties, and the direct-brand return path.",
+    "bestFor": "High-frequency bottle and pump-part routines that justify one automated wash, steam, and dry workflow",
+    "caution": "Variant 50562047410422 is the washer-plus-240-tablet bundle, not the lower-cost washer-only selection",
+    "purchaseCheck": "Match Light Beige washer-plus-240-tablet variant 50562047410422, every supplied pack, US power and the applicable manual. Plan the four-bottle layout, cooling, water and care; confirm the conflicting filter interval. Check the US destination exclusions, including Rhode Island, Alaska and Hawaii, and the differing delivery estimates. Clarvion returns allow 30 calendar days from receipt with return shipping covered, generally only for original, unused, unopened items; defective or arrival-damaged items follow separate instructions.",
+    "retailerLinkProvided": true,
+    "revisedAt": "August 11, 2026",
+    "image": {
+      "src": "https://baby.madabase.com/images/affiliate/bc-babycare-clarvion-bottle-washer.png",
+      "alt": "Exact Bc Babycare Clarvion bottle washer bundle with detergent tablets, supplied through the authorized CJ product feed",
+      "role": "product"
+    },
+    "requirements": [
+      {
+        "id": "four-bottle-layout",
+        "label": "Four-bottle planning layout",
+        "field": "Manual planning load",
+        "value": "Four bottles recommended; larger compatible loads require rack-clearance and detergent-dose checks."
+      }
+    ],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions and weight: 11.3 × 12.8 × 16.6 in; 14.74 lb"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Official rack claim: Up to 4–6 bottle sets; confirm every bottle and pump-part shape · Manual planning load: Four bottles recommended; larger compatible loads require rack-clearance and detergent-dose checks."
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Returns: 30 calendar days from receipt; return shipping covered. Original, unused, unopened items with packaging intact; defective or arrival-damaged items follow separate instructions."
+      }
+    ]
+  },
+  {
+    "id": "pet:petkit-puramax-2-self-cleaning-litter-box",
+    "site": "pet",
+    "category": "home-care",
+    "name": "PETKIT PuraMax 2 Self-Cleaning Litter Box",
+    "brand": "PETKIT",
+    "href": "https://pets.madabase.com/reviews/petkit-puramax-2-self-cleaning-litter-box",
+    "task": "litter-box",
+    "taskLabel": "Choose a litter box",
+    "priceBand": "$$$$",
+    "summary": "An enclosed automatic-litter-box reference whose reviewed PURA MAX 2 manual sets overall cat eligibility and distinguishes basic from premium accessories. Kitten Mode is not a workaround for an ineligible cat.",
+    "bestFor": "An eligible cat and household able to maintain the exact PuraMax 2 setup, consumables and cleaning routine",
+    "caution": "Not recommended below the manual’s overall age or weight guidance",
+    "purchaseCheck": "Consider only for a cat older than six months and at least 1.5 kg. Match PuraMax 2, received revision, adapter, sifter and basic/premium kit; check Smart Spray separately. Recheck condition and terms. Keep an ordinary box if eligibility or setup is uncertain.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "image": {
+      "src": "https://pets.madabase.com/images/affiliate/pet-puramax2-eligibility-editorial.svg",
+      "alt": "Editorial decision diagram: PuraMax 2 age, weight and premium-package boundaries",
+      "role": "diagram"
+    },
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions in reviewed manual: 620×538×552mm /24.41×21.18×21.73in"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Package boundary: Basic versus premium; Smart Spray premium-only"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: Manual setup excludes 5 GHz; follow applicable app instructions"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:ergear-48x24-electric-standing-desk",
+    "site": "homeoffice",
+    "category": "desks",
+    "name": "ErGear 48×24 Electric Standing Desk with Wheels",
+    "brand": "ErGear",
+    "href": "https://homeoffice.madabase.com/reviews/ergear-48x24-electric-standing-desk",
+    "task": "desk",
+    "taskLabel": "Choose a standing desk",
+    "priceBand": "$$",
+    "summary": "The original ErGear48×24 wheeled listing remains paused after dated unavailable observations. This guide keeps its mobility and room-fit checks separate from the named EGESD5B Black fixed-foot option for readers who do not need the desk to roll.",
+    "bestFor": "An original wheeled-desk reference; compare the separate fixed-foot option only for stationary use",
+    "caution": "The original wheeled listing is currently unavailable",
+    "purchaseCheck": "Original wheeled B0B6JJKSNM unavailable on October 31. The separate EGESD5B Black option uses fixed feet, not wheels; check actual top, height, controller, seller and returns.",
+    "retailerLinkProvided": false,
+    "revisedAt": "November 2, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Desktop: 48 × 24 inches; split-board construction in the linked listing"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Controls: Memory controller listed"
+      }
+    ]
+  },
+  {
+    "id": "network:trendnet-teg-s350-2-5g-switch",
+    "site": "network",
+    "category": "wired",
+    "name": "TRENDnet TEG-S350 5-Port 2.5G Switch",
+    "brand": "TRENDnet",
+    "href": "https://network.madabase.com/reviews/trendnet-teg-s350-2-5g-switch",
+    "task": "switch",
+    "taskLabel": "Add wired network ports",
+    "priceBand": "$$",
+    "summary": "A compact 2.5GbE switch guide for desks, router shelves, and small NAS corners where five multi-gig ports are enough.",
+    "bestFor": "Compact five-port 2.5GbE expansion",
+    "caution": "Only five ports, so one router plus one NAS plus two clients leaves little spare room",
+    "purchaseCheck": "Choose for a simple 2.5GbE network with four device ports after the uplink. Confirm the supplied revision, support and adapter: older versions were replaced by V2. Verify required legacy-device rates. Keep sufficient gear; choose other hardware for PoE or managed VLANs.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "fanless",
+        "label": "Fanless cooling",
+        "field": "Cooling",
+        "value": "Fanless"
+      },
+      {
+        "id": "unmanaged",
+        "label": "Unmanaged switch",
+        "field": "Management",
+        "value": "Unmanaged"
+      },
+      {
+        "id": "multi-gig-ports",
+        "label": "Listed 2.5GbE ports",
+        "field": "Ports",
+        "value": "5x2.5GBASE-T RJ45"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Switching capacity: 25Gbps listed"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: 5x2.5GBASE-T RJ45"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:aqara-door-and-window-sensor-p2",
+    "site": "smarthome",
+    "category": "automation",
+    "name": "Aqara Door and Window Sensor P2",
+    "brand": "Aqara",
+    "href": "https://smarthome.madabase.com/reviews/aqara-door-and-window-sensor-p2",
+    "task": "sensors",
+    "taskLabel": "Detect presence or open doors",
+    "priceBand": "$",
+    "summary": "Check the exact P2 controller and Thread border-router path, indoor alignment, less-than-22mm magnet gap and CR123A access before choosing an opening-state sensor.",
+    "bestFor": "Indoor opening-state reminders with a suitable Matter controller and Thread border router",
+    "caution": "Requires compatible controller and Thread border router",
+    "purchaseCheck": "Match the single P2 pair and regional instructions. Confirm a compatible Matter controller and Thread border router, indoor aligned mounting with the specified magnet gap, CR123A access and supported opening-state alerts. A closed state does not prove locking or vacancy.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "thread",
+        "label": "Matter-over-Thread operating option",
+        "field": "Protocol",
+        "value": "Matter over Thread; BLE for commissioning"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Sensing fit: Align main/accessory marks; FAQ specifies a gap below 22mm"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Protocol: Matter over Thread; BLE for commissioning"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Battery: CR123A; use the exact received instructions"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Required roles: Compatible Matter controller and Thread border router"
+      }
+    ]
+  },
+  {
+    "id": "baby:bc-babycare-baby-food-maker",
+    "site": "baby",
+    "category": "feeding",
+    "name": "Bc Babycare Baby Food Maker",
+    "brand": "Bc Babycare",
+    "href": "https://baby.madabase.com/reviews/bc-babycare-baby-food-maker",
+    "task": "daily-care",
+    "taskLabel": "Organize feeding and daily care",
+    "priceBand": "$$",
+    "summary": "A variant-specific guide to the 10oz glass-bowl Baby Food Maker, its 26,000-RPM one-touch blending, small-batch role, sharp removable blades, hand-wash requirement, texture limits, and the unresolved contents of the selected Extra Replacement Part option.",
+    "bestFor": "Small permitted batches after safe ingredient preparation, when an existing tool does not already do the job",
+    "caution": "It blends only; ingredients still need safe cooking, cooling, cutting, and preparation before use",
+    "purchaseCheck": "Selected reference: Soft Blue variant 51018982392054, option named Extra Replacement Part. Confirm whether the main blender is included and obtain the complete parts list; do not infer Standard Set contents. Follow the original hand-wash and pulse/rest limits. Check the US destination exclusions and differing delivery estimates. The All Other Items return policy allows 14 calendar days from receipt, with customer-paid return shipping, generally for original, unused, unopened items; defective or arrival-damaged items follow separate instructions.",
+    "retailerLinkProvided": true,
+    "revisedAt": "August 11, 2026",
+    "image": {
+      "src": "https://baby.madabase.com/images/affiliate/bc-babycare-baby-food-maker.jpg",
+      "alt": "Bc Babycare Baby Food Maker and removable components in an advertiser-supplied image; the image does not confirm the selected variant's contents",
+      "role": "product"
+    },
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions and weight: 3.8 × 3.8 × 7.4 in; 2.64 lb"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Capacity: 10 fl oz borosilicate-glass bowl"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Returns: All Other Items: 14 calendar days from receipt; customer pays return shipping. Original, unused, unopened items with packaging intact; defective or arrival-damaged items follow separate instructions."
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Materials: ABS shell, food-grade PP inner cover, borosilicate glass, 304 stainless steel blades and shaft · Care: Current Bc Babycare page says hand wash only; do not use the dishwasher"
+      }
+    ]
+  },
+  {
+    "id": "pet:neakasa-p1-pro-pet-grooming-vacuum",
+    "site": "pet",
+    "category": "home-care",
+    "name": "Neakasa P1 Pro Grooming Vacuum",
+    "brand": "Neakasa",
+    "href": "https://pets.madabase.com/reviews/neakasa-p1-pro-pet-grooming-vacuum",
+    "task": "cleaning",
+    "taskLabel": "Manage pet hair and household care",
+    "priceBand": "$$",
+    "summary": "A corded P1 Pro grooming-kit reference with separate brushing, deshedding, clipping and cleanup tools. Individual pet acceptance and exact filter care matter more than accessory count.",
+    "bestFor": "Cooperative shedding pets introduced gradually to vacuum sound and airflow",
+    "caution": "Noise, airflow and the hose can frighten pets",
+    "purchaseCheck": "Confirm P1 Pro, received power version and included tools. Compare only for a suitable coat task, calm introduction and workable cleaning/drying routine. Keep a manual brush or professional care when those checks fail; recheck selected condition and seller terms.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: Corded; use received model instructions"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Filter care: At least 24 hours air drying and completely dry before refitting"
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Filter care: At least 24 hours air drying and completely dry before refitting"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:elgato-key-light-neo",
+    "site": "homeoffice",
+    "category": "meetings",
+    "name": "Elgato Key Light Neo",
+    "brand": "Elgato",
+    "href": "https://homeoffice.madabase.com/reviews/elgato-key-light-neo",
+    "task": "lighting",
+    "taskLabel": "Light a desk or video call",
+    "priceBand": "$$",
+    "summary": "A monitor-mounted edge-lit video-call light for remote workers who want better face exposure and adjustable color without building a full studio setup.",
+    "bestFor": "Dedicated face lighting for Zoom, Meet, Teams, and streaming calls",
+    "caution": "Monitor or laptop fit must be checked",
+    "purchaseCheck": "Match Black with Monitor Mount, model 10LAJ9911. Compare New and used conditions separately, and confirm the selected kit, USB power, seller and returns. The external 3 A supply is separate.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 30, 2026",
+    "requirements": [],
+    "attributes": []
+  },
+  {
+    "id": "network:tp-link-ue302c-2-5g-usb-c-ethernet-adapter",
+    "site": "network",
+    "category": "wired",
+    "name": "TP-Link UE302C 2.5G USB-C Ethernet Adapter",
+    "brand": "TP-Link",
+    "href": "https://network.madabase.com/reviews/tp-link-ue302c-2-5g-usb-c-ethernet-adapter",
+    "task": "adapter",
+    "taskLabel": "Connect a wired client",
+    "priceBand": "$",
+    "summary": "A 2.5GbE USB-C adapter guide for laptops, iPads, compact desktops, and NAS troubleshooting where the built-in Ethernet port is missing or capped at gigabit.",
+    "bestFor": "Adding 2.5GbE to USB-C laptops and tablets",
+    "caution": "Requires a compatible USB-C host and 2.5GbE switch or router path",
+    "purchaseCheck": "Choose with USB 3.0 or faster host data, a supported OS/driver and a complete 2.5GbE path. USB-C shape alone is insufficient. Keep reliable gigabit if sufficient; recheck the exact model, seller and return terms.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ethernet: 2.5GbE RJ45"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: Bus powered"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:tapo-p110m-energy-monitoring-smart-plug",
+    "site": "smarthome",
+    "category": "automation",
+    "name": "Tapo P110M Energy-Monitoring Smart Plug (4-Pack)",
+    "brand": "Tapo",
+    "href": "https://smarthome.madabase.com/reviews/tapo-p110m-energy-monitoring-smart-plug",
+    "task": "plug",
+    "taskLabel": "Control a plug-in appliance",
+    "priceBand": "$$",
+    "summary": "A model- and pack-aware guide to Tapo P110M, including energy monitoring, Matter setup, 2.4GHz Wi-Fi, electrical limits, and the difference between Tapo app data and third-party ecosystem controls.",
+    "bestFor": "Energy monitoring for lamps and ordinary indoor plug-in loads",
+    "caution": "Third-party Matter apps may expose fewer energy features than Tapo",
+    "purchaseCheck": "Match the US P110M four-pack and the required Tapo/Matter energy features. Check the exact load-specific and startup limits, including the attached guide’s 60–75 W adapter warning; no EV charging. Use the lowest matching rating and keep local appliance controls available.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "energy-monitoring",
+        "label": "Energy monitoring in the maker app",
+        "field": "Energy monitoring",
+        "value": "Available in Tapo app; third-party availability may differ"
+      },
+      {
+        "id": "wifi-24",
+        "label": "2.4 GHz Wi-Fi connection",
+        "field": "Network",
+        "value": "2.4GHz Wi-Fi"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Pack: 4-pack; confirm current Amazon variation"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: 2.4GHz Wi-Fi"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Electrical: Use the received US label and lowest applicable load-specific limit; 15 A is not universal appliance approval"
+      }
+    ]
+  },
+  {
+    "id": "baby:bc-babycare-3-in-1-potty-chair",
+    "site": "baby",
+    "category": "gear",
+    "name": "Bc Babycare 3-in-1 Potty Chair",
+    "brand": "Bc Babycare",
+    "href": "https://baby.madabase.com/reviews/bc-babycare-3-in-1-potty-chair",
+    "task": "daily-care",
+    "taskLabel": "Organize feeding and daily care",
+    "priceBand": "$$",
+    "summary": "A readiness-first review of the standalone potty, removable toilet reducer, and footrest modes, with the exact Soft Green Standard Set, 55lb limit, floor fit, splash guard, cleaning path, and direct-brand return terms kept separate.",
+    "bestFor": "Families wanting one cleanable chair that can later become a toilet reducer and bathroom footrest",
+    "caution": "The 6-month product label begins well before many children are developmentally ready for toilet training",
+    "purchaseCheck": "Purchase paused: complete assembly and mode-specific instructions have not been obtained for Soft Green Standard Set variant 47121956372726. Confirm the exact parts, permitted modes and toilet/floor fit before buying or using it. The six-month label and 55 lb sales-page claim do not establish readiness, stability or approval for every mode.",
+    "retailerLinkProvided": false,
+    "revisedAt": "October 31, 2026",
+    "image": {
+      "src": "https://baby.madabase.com/images/affiliate/bc-babycare-3-in-1-potty-chair.png",
+      "alt": "Exact Soft Green Bc Babycare 3-in-1 Potty Chair Standard Set, supplied through the authorized CJ product feed",
+      "role": "product"
+    },
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions and weight: 23.0 L × 12.0 W × 10.0 H in; 6.73 lb"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Weight capacity: Up to 55 lb"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Returns: 14 days for all other items; customer-paid return shipping and unopened eligibility language"
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Materials: PP main body, PU cushion, TPE anti-slip components"
+      }
+    ]
+  },
+  {
+    "id": "pet:tractive-dog-6-gps-tracker",
+    "site": "pet",
+    "category": "comfort",
+    "name": "Tractive DOG 6 GPS Tracker",
+    "brand": "Tractive",
+    "href": "https://pets.madabase.com/reviews/tractive-dog-6-gps-tracker",
+    "task": "tracker",
+    "taskLabel": "Choose a dog tracker",
+    "priceBand": "$$",
+    "summary": "A collar-mounted GPS and cellular tracker with a required paid plan. Its value depends on actual route coverage, collar fit, charging and a response plan; a country-support claim is not a route test.",
+    "bestFor": "A dog and collar that fit the exact DOG 6, with usable local connectivity and a maintained paid plan",
+    "caution": "Paid plan and renewal are separate from the device price",
+    "purchaseCheck": "Match DOG 6 Black, dog/collar fit, full US plan charge and renewal. Check selected New and evaluation/return terms. Current stock does not prove radio revision or route coverage. Keep physical containment and a recovery plan.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "image": {
+      "src": "https://pets.madabase.com/images/affiliate/pet-dog6-decision-editorial.svg",
+      "alt": "Editorial decision diagram: DOG 6 fit, route connection and billed plan",
+      "role": "diagram"
+    },
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Connection: GPS plus cellular; exact historical radio standard unresolved"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Battery target: Manufacturer up to 2 weeks with Power Saving Zones; not a measured result · Charging: DOG 6 USB-C; follow received manual and keep port dry"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Subscription: Required; selected country, term and full charge matter"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:lume-cube-edge-2-desk-light",
+    "site": "homeoffice",
+    "category": "meetings",
+    "name": "Lume Cube Edge 2.0 LED Desk Lamp",
+    "brand": "Lume Cube",
+    "href": "https://homeoffice.madabase.com/reviews/lume-cube-edge-2-desk-light",
+    "task": "lighting",
+    "taskLabel": "Light a desk or video call",
+    "priceBand": "$$$",
+    "summary": "A clamp-on LED desk lamp with adjustable color, brightness, swing-arm positioning, USB ports, and a webcam-light role for home office calls.",
+    "bestFor": "Hybrid task lighting and video-call lighting on a fixed desk",
+    "caution": "Larger and pricier than compact video lights",
+    "purchaseCheck": "LC-EDGE2 Black single clamp lamp. Check desk-edge fit, full arm movement and supplied power parts; base/Go versions and multi-packs are separate. Recheck condition, seller and returns.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Controls: Adjustable brightness and color temperature"
+      }
+    ]
+  },
+  {
+    "id": "network:sabrent-nt-25ga-2-5g-usb-c-ethernet-adapter",
+    "site": "network",
+    "category": "wired",
+    "name": "Sabrent NT-25GA USB-C 2.5GbE Ethernet Adapter",
+    "brand": "Sabrent",
+    "href": "https://network.madabase.com/reviews/sabrent-nt-25ga-2-5g-usb-c-ethernet-adapter",
+    "task": "adapter",
+    "taskLabel": "Connect a wired client",
+    "priceBand": "$",
+    "summary": "A compact 2.5GbE adapter guide for buyers comparing chipset notes, Wake-on-LAN support, aluminum body design, and multi-OS use.",
+    "bestFor": "2.5GbE laptop adapter with clear model and chipset notes",
+    "caution": "Still depends on host USB and OS support",
+    "purchaseCheck": "Choose with USB 3.0 or faster data, a supported OS/driver and a 2.5GbE path. Keep sufficient Ethernet. Check seller/returns and Sabrent warranty eligibility, including its 90-day registration condition for two-year extended coverage.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ethernet: 2.5GbE RJ45"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:tapo-p125m-matter-smart-plug",
+    "site": "smarthome",
+    "category": "automation",
+    "name": "Tapo P125M Matter Smart Plug (3-Pack)",
+    "brand": "Tapo",
+    "href": "https://smarthome.madabase.com/reviews/tapo-p125m-matter-smart-plug",
+    "task": "plug",
+    "taskLabel": "Control a plug-in appliance",
+    "priceBand": "$",
+    "summary": "A model-correct guide to the compact P125M Matter smart plug, covering 15A loads, 2.4GHz Wi-Fi, ecosystem commissioning, local controls, schedules, and the lack of energy monitoring.",
+    "bestFor": "Compact Matter control for lamps and ordinary appliances",
+    "caution": "2.4GHz Wi-Fi only",
+    "purchaseCheck": "Match the US P125M three-pack, supported 2.4 GHz Wi-Fi and chosen Matter controller. Confirm the actual load class and supplied limits; choose an energy-monitoring model if consumption data is the goal. Keep a suitable existing manual switch when remote control adds no useful function.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "wifi-24",
+        "label": "2.4 GHz Wi-Fi connection",
+        "field": "Network",
+        "value": "2.4GHz Wi-Fi"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Pack: 3-pack"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: 2.4GHz Wi-Fi"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Electrical: 15A / 1800W maximum listed; follow load restrictions"
+      }
+    ]
+  },
+  {
+    "id": "baby:dr-browns-all-in-one-sterilizer-dryer",
+    "site": "baby",
+    "category": "feeding",
+    "name": "Dr. Brown's All-in-One Sterilizer and Dryer",
+    "brand": "Dr. Brown's",
+    "href": "https://baby.madabase.com/reviews/dr-browns-all-in-one-sterilizer-dryer",
+    "task": "sterilizer",
+    "taskLabel": "Sterilize and dry cleaned bottles",
+    "priceBand": "$$",
+    "summary": "AC177/AC377 guidance for already-clean feeding parts: rack capacity, steam and drying modes, separate cooling, US power and recurring care.",
+    "bestFor": "Bottle-heavy routines that need sterilizing plus drying without automatic washing",
+    "caution": "Does not wash residue off parts",
+    "purchaseCheck": "The manual linked from B089QWNQXC names AC177, 120 V AC/60 Hz, 600 W and two filters. Match the base label and supplied instructions. Plan a direct wall outlet: this F2 copy prohibits extension cords, while the separate AC177/AC377 F5 manual differs. If your setup needs an extension cord or the instructions disagree, ask Dr. Brown's before buying or using it. Check bottle fit, cycle/cooling time and current offer/returns; this appliance does not wash residue.",
+    "retailerLinkProvided": true,
+    "revisedAt": "September 24, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Listed capacity: Up to six narrow or wide-neck bottles plus accessories"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "US power: 120 V AC / 60 Hz, 600 W in original AC177/AC377 instructions."
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:logitech-mx-brio-4k-webcam",
+    "site": "homeoffice",
+    "category": "meetings",
+    "name": "Logitech MX Brio 4K Webcam",
+    "brand": "Logitech",
+    "href": "https://homeoffice.madabase.com/reviews/logitech-mx-brio-4k-webcam",
+    "task": "meeting-accessories",
+    "taskLabel": "Equip a desk or meeting",
+    "priceBand": "$$$",
+    "summary": "A fixed premium webcam with 4K30 or 1080p60 capture, autofocus, three fields of view, dual beamforming microphones, Show Mode, USB-C connectivity, and an integrated privacy shutter.",
+    "bestFor": "A fixed professional desk that needs sharp video and a physical privacy control",
+    "caution": "No motorized pan-and-tilt tracking",
+    "purchaseCheck": "No motorized pan-and-tilt tracking",
+    "retailerLinkProvided": true,
+    "revisedAt": "August 8, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Connection: USB-C; USB 3.0 recommended for full modes"
+      }
+    ]
+  },
+  {
+    "id": "network:screenbeam-ecb7250k02-moca-2-5-adapter-kit",
+    "site": "network",
+    "category": "wired",
+    "name": "ScreenBeam ECB7250K02 MoCA 2.5 Starter Kit",
+    "brand": "ScreenBeam",
+    "href": "https://network.madabase.com/reviews/screenbeam-ecb7250k02-moca-2-5-adapter-kit",
+    "task": "adapter",
+    "taskLabel": "Connect a wired client",
+    "priceBand": "$$",
+    "summary": "A MoCA 2.5 starter-kit guide for homes with coax already in the walls, covering adapter count, splitters, cable modem coexistence, point-of-entry filters, and when Ethernet is still better.",
+    "bestFor": "Stable room-to-room wired backhaul over existing coax",
+    "caution": "Coax splitters and topology can break expectations",
+    "purchaseCheck": "Choose the matched pair only after confirming coax, splitters and provider/DOCSIS coexistence. Do not mix ECB6200/6250 or other brands without ScreenBeam confirmation. Keep a sufficient wired path. Recheck the exact two-unit kit, condition and seller.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Kit: Two adapters listed"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:schlage-encode-plus-smart-lock",
+    "site": "smarthome",
+    "category": "access",
+    "name": "Schlage Encode Plus Smart WiFi Deadbolt",
+    "brand": "Schlage",
+    "href": "https://smarthome.madabase.com/reviews/schlage-encode-plus-smart-lock",
+    "task": "lock",
+    "taskLabel": "Choose a door lock",
+    "priceBand": "$$$$",
+    "summary": "A compatibility-first guide to Encode Plus, covering Apple Home Key, built-in Wi-Fi, keypad codes, physical-key fallback, batteries, door preparation, and comparison with Aqara and Yale.",
+    "bestFor": "Apple Home Key with built-in Wi-Fi and keyed fallback",
+    "caution": "Premium price",
+    "purchaseCheck": "Match BE499WB CAM 619, Camelot/Satin Nickel and the complete door/strike dimensions. Confirm supported Apple home-key setup and each resident’s local entry method, batteries and physical key. Correct a binding bolt before fitting the motorized lock.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Door fit: Selected listing: 1-3/8–1-3/4 in thickness, 2-3/8 or 2-3/4 in backset; verify complete bore/strike requirements"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: Built-in Wi-Fi and Bluetooth"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: AA batteries; verify current manual"
+      }
+    ]
+  },
+  {
+    "id": "baby:grownsy-bottle-sterilizer-dryer",
+    "site": "baby",
+    "category": "feeding",
+    "name": "GROWNSY Bottle Sterilizer and Dryer",
+    "brand": "GROWNSY",
+    "href": "https://baby.madabase.com/reviews/grownsy-bottle-sterilizer-dryer",
+    "task": "sterilizer",
+    "taskLabel": "Sterilize and dry cleaned bottles",
+    "priceBand": "$",
+    "summary": "A compact bottle sterilizer and dryer for parents who want steam sanitizing and drying without dedicating a large appliance footprint.",
+    "bestFor": "Comparing the LS-BE916 rack and complete loading space with an actual washed-part load",
+    "caution": "Five/six-bottle descriptions do not establish capacity for every mixed load",
+    "purchaseCheck": "Match grey LS-BE916 and its 120 V/60 Hz instructions, actual rack and complete loading clearance. Resolve the five-bottle listing versus six-bottle illustration for the intended parts; do not substitute a newer model or assume a filter feature.",
+    "retailerLinkProvided": true,
+    "revisedAt": "September 24, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Listed dimensions: 8.1 x 7.5 x 14.94 inches"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Capacity check: Amazon title says five bottles; manufacturer illustration shows six. Verify the exact loaded layout."
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "US power: LS-BE916 original manual: 120 V / 60 Hz 500 W."
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:insta360-link-2-webcam",
+    "site": "homeoffice",
+    "category": "meetings",
+    "name": "Insta360 Link 2 Webcam",
+    "brand": "Insta360",
+    "href": "https://homeoffice.madabase.com/reviews/insta360-link-2-webcam",
+    "task": "meeting-accessories",
+    "taskLabel": "Equip a desk or meeting",
+    "priceBand": "$$$",
+    "summary": "A 4K webcam with a 1/2-inch sensor, two-axis gimbal, AI tracking, phase-detection autofocus, HDR, DeskView, Whiteboard, portrait modes, gesture control, and automatic lens-down privacy behavior.",
+    "bestFor": "Presenters who move, demonstrate desk work, or use a whiteboard",
+    "caution": "Gimbal and software add complexity to a simple seated call",
+    "purchaseCheck": "Original Link 2 CINSABNB, Graphite Black standard kit, not 2C or Pro. Check USB power, magnetic mount, supplied cable/adapter and required software permissions; compare condition, seller and returns.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Connection: USB-C with USB-A adapter in the standard bundle"
+      }
+    ]
+  },
+  {
+    "id": "network:tp-link-tl-sg105-m2-2-5g-switch",
+    "site": "network",
+    "category": "wired",
+    "name": "TP-Link TL-SG105-M2 5-Port 2.5G Switch",
+    "brand": "TP-Link",
+    "href": "https://network.madabase.com/reviews/tp-link-tl-sg105-m2-2-5g-switch",
+    "task": "switch",
+    "taskLabel": "Add wired network ports",
+    "priceBand": "$$",
+    "summary": "A version-aware guide to the fanless TL-SG105-M2, covering its five 100M/1G/2.5G ports, 25Gbps switching capacity, 12.11W listed maximum draw, port budget, and unmanaged limits.",
+    "bestFor": "Five-port 2.5GbE expansion with detailed official documentation",
+    "caution": "No VLAN configuration, port monitoring, link aggregation, or PoE",
+    "purchaseCheck": "Choose for four downstream devices after the uplink and a real 2.5GbE need. Keep sufficient gigabit gear. Confirm regional revision and delivery: observed shipping was in 1–2 days. Choose other hardware for PoE or managed VLANs.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "fanless",
+        "label": "Fanless cooling",
+        "field": "Cooling",
+        "value": "Fanless"
+      },
+      {
+        "id": "unmanaged",
+        "label": "Unmanaged switch",
+        "field": "Management",
+        "value": "Unmanaged"
+      },
+      {
+        "id": "multi-gig-ports",
+        "label": "Listed 2.5GbE ports",
+        "field": "Ports",
+        "value": "5 x 100Mbps/1Gbps/2.5Gbps RJ45"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions: 8.2 x 4.9 x 1.0 in listed"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Switching capacity: 25Gbps"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: 5 x 100Mbps/1Gbps/2.5Gbps RJ45"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Maximum power: 12.11W listed"
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Jumbo frame: 10KB"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:yale-assure-lock-2-touch-fingerprint",
+    "site": "smarthome",
+    "category": "access",
+    "name": "Yale Assure Lock 2 Touch with Fingerprint",
+    "brand": "Yale",
+    "href": "https://smarthome.madabase.com/reviews/yale-assure-lock-2-touch-fingerprint",
+    "task": "lock",
+    "taskLabel": "Choose a door lock",
+    "priceBand": "$$$",
+    "summary": "A model-specific guide to the key-free YRD450-F-WF1 Assure Lock 2 Touch, including fingerprint, touchscreen codes, Wi-Fi, Auto-Unlock, batteries, DoorSense, and comparison with Schlage.",
+    "bestFor": "Fingerprint entry with a clean key-free touchscreen",
+    "caution": "Key-free exterior removes a traditional key fallback",
+    "purchaseCheck": "Use only where another point of entry remains available. Match key-free YRD450-F-WF1-BSP Black Suede, included Wi-Fi module and the separate YRD450-F instructions. Resolve door fit and documented emergency entry. Verify module/app versions before relying on 5 GHz; do not use the retailer’s keyed420-F PDF.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: Wi-Fi Smart Module; 5 GHz requires compatible module firmware 1.0.32+ and Yale Access app 24.25.0+ per current maker FAQ"
+      }
+    ]
+  },
+  {
+    "id": "baby:chicco-advanced-sterilizer-dryer",
+    "site": "baby",
+    "category": "feeding",
+    "name": "Chicco Advanced Electric Steam Sterilizer and Dryer",
+    "brand": "Chicco",
+    "href": "https://baby.madabase.com/reviews/chicco-advanced-sterilizer-dryer",
+    "task": "sterilizer",
+    "taskLabel": "Sterilize and dry cleaned bottles",
+    "priceBand": "$$",
+    "summary": "Chicco Advanced steam-and-dry guide: six-bottle or compact loading, program length, lid clearance and filter care. The 20/30/45-minute drying choices do not describe the whole cycle.",
+    "bestFor": "Comparing a compatible full-size or compact steam-and-dry load with the existing routine",
+    "caution": "Does not wash milk residue from feeding parts",
+    "purchaseCheck": "Choose Advanced Sterilizer & Dryer B0BG67HG7S, reference 00007392100070; not the microwave or 3-in-1 selection. Match the received regional power label, racks and bottle load. October 31 US ZIP 10001 showed an Amazon.com offer; recheck condition, delivery and item-specific returns before checkout.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions: 10.75 x 7.9 x 14.75 inches"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Listed capacity: Up to six bottles plus accessories"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "US power: 120 V / 60 Hz, 650 W in the visible manual technical table."
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Filter care: Not washable; replace at least every four months of use and when indicated, following the exact manual."
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Filter care: Not washable; replace at least every four months of use and when indicated, following the exact manual."
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:ugreen-30768-usb-3-switch",
+    "site": "homeoffice",
+    "category": "desks",
+    "name": "UGREEN 30768 USB 3.0 Switch",
+    "brand": "UGREEN",
+    "href": "https://homeoffice.madabase.com/reviews/ugreen-30768-usb-3-switch",
+    "task": "meeting-accessories",
+    "taskLabel": "Equip a desk or meeting",
+    "priceBand": "$$",
+    "summary": "A physical four-port USB 3.0 switch for sharing peripherals between two computers, with one critical limit: it does not switch a monitor or charge a laptop.",
+    "bestFor": "Two computers sharing USB peripherals while the monitor is switched separately",
+    "caution": "No video switching",
+    "purchaseCheck": "30768 shares USB peripherals, not video or laptop charging. Check the selected auxiliary-power port: current retail says USB-C, older instructions show Micro-USB. Confirm host adapter, supplied cables, condition and returns.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Auxiliary-power version: Current retail: USB-C 5 V 2 A; older US216 manual: Micro-USB 5 V. Match supplied unit and instructions."
+      }
+    ]
+  },
+  {
+    "id": "network:netgear-ms305-2-5g-switch",
+    "site": "network",
+    "category": "wired",
+    "name": "NETGEAR MS305 5-Port 2.5G Switch",
+    "brand": "NETGEAR",
+    "href": "https://network.madabase.com/reviews/netgear-ms305-2-5g-switch",
+    "task": "switch",
+    "taskLabel": "Add wired network ports",
+    "priceBand": "$$",
+    "summary": "A compact-switch guide to MS305, with five 100M/1G/2.5G ports, fanless metal construction, 9.24W listed maximum draw, 9,720-byte jumbo frames, mounting kit, and warranty-region checks.",
+    "bestFor": "Compact under-desk or wall-mounted five-port 2.5GbE expansion",
+    "caution": "No VLAN, link aggregation, per-port statistics, or PoE controls",
+    "purchaseCheck": "Choose MS305, not MS305E, for four downstream devices after the uplink and a 2.5GbE need. No PoE or managed VLANs. Keep sufficient gigabit gear. Check the supplied adapter, US warranty eligibility and seller terms.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "fanless",
+        "label": "Fanless cooling",
+        "field": "Cooling",
+        "value": "Fanless"
+      },
+      {
+        "id": "unmanaged",
+        "label": "Unmanaged switch",
+        "field": "Management",
+        "value": "Unmanaged"
+      },
+      {
+        "id": "multi-gig-ports",
+        "label": "Listed 2.5GbE ports",
+        "field": "Ports",
+        "value": "5 x 100Mbps/1Gbps/2.5Gbps RJ45"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions: 6.2 x 4.0 x 1.1 in listed"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: 5 x 100Mbps/1Gbps/2.5Gbps RJ45"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Maximum power: 9.24W listed · Mounting: Desktop, wall, or under table"
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Jumbo frame: 9,720 bytes listed"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:eufy-video-doorbell-e340",
+    "site": "smarthome",
+    "category": "cameras",
+    "name": "eufy Video Doorbell E340",
+    "brand": "eufy",
+    "href": "https://smarthome.madabase.com/reviews/eufy-video-doorbell-e340",
+    "task": "doorbell",
+    "taskLabel": "Choose a video doorbell",
+    "priceBand": "$$",
+    "summary": "A model-correct guide to the standalone E340 dual-camera doorbell, covering 2K main video, package view, battery or wired power, built-in local storage, color night vision, AI alerts, and HomeBase options.",
+    "bestFor": "Dual-camera package coverage without a required monthly plan",
+    "caution": "The linked model does not include HomeBase 3",
+    "purchaseCheck": "Match the standalone E340/T8214 and its actual included battery. Keep that battery installed even in wired mode and resolve the transformer/chime requirements first. Confirm 2.4 GHz Wi-Fi and local-event storage; no HomeKit or included HomeBase is assumed.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: 2.4 GHz Wi-Fi; current maker FAQ excludes HomeKit"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: Battery must remain installed in wired mode; match exact transformer, chime and received installation instructions"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Subscription: Not required for listed local recording"
+      }
+    ]
+  },
+  {
+    "id": "baby:philips-avent-premium-fast-bottle-warmer-scf358",
+    "site": "baby",
+    "category": "feeding",
+    "name": "Philips Avent Premium Fast Bottle Warmer SCF358",
+    "brand": "Philips Avent",
+    "href": "https://baby.madabase.com/reviews/philips-avent-premium-fast-bottle-warmer-scf358",
+    "task": "warmer",
+    "taskLabel": "Warm milk or a bottle",
+    "priceBand": "$",
+    "summary": "A physical-dial SCF358/00 water-bath warmer with volume settings, defrost and baby-food modes. The reviewed instructions include warming in its roughly 60-minute shut-off period.",
+    "bestFor": "A straightforward counter warmer with physical controls and no app requirement",
+    "caution": "No phone notification or remote control",
+    "purchaseCheck": "Match SCF358/00 and B0876T9DQZ, the received regional voltage and the actual bottle material. Choose the milk volume rather than bottle capacity, check every feed, and recheck current seller, condition, delivery and returns on Amazon.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Controls: Physical dial with volume and mode selections"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: Corded electric"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:jabra-speak2-40-usb-speakerphone",
+    "site": "homeoffice",
+    "category": "meetings",
+    "name": "Jabra Speak2 40 UC",
+    "brand": "Jabra",
+    "href": "https://homeoffice.madabase.com/reviews/jabra-speak2-40-usb-speakerphone",
+    "task": "meeting-accessories",
+    "taskLabel": "Equip a desk or meeting",
+    "priceBand": "$$",
+    "summary": "A wired USB-A and USB-C speakerphone with four beamforming microphones, full-duplex audio, a 50mm speaker, and separate UC versus Microsoft Teams variants.",
+    "bestFor": "Small-room calls where several people need one wired microphone and speaker",
+    "caution": "Wired only",
+    "purchaseCheck": "Wired only",
+    "retailerLinkProvided": true,
+    "revisedAt": "August 8, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Connection: Integrated USB-C with USB-A adapter"
+      }
+    ]
+  },
+  {
+    "id": "network:apc-back-ups-router-modem-bundle",
+    "site": "network",
+    "category": "backup",
+    "name": "APC BE850G2 Back-UPS 850VA",
+    "brand": "APC",
+    "href": "https://network.madabase.com/reviews/apc-back-ups-router-modem-bundle",
+    "task": "backup",
+    "taskLabel": "Keep the network powered",
+    "priceBand": "$$",
+    "summary": "A model-specific guide to the APC BE850G2 for an ONT, modem, router, switch, or small NAS, with six battery-backed outlets, three surge-only outlets, USB charging, replacement-battery planning, and runtime caveats.",
+    "bestFor": "A fuller network shelf with ONT, router, switch and optional small NAS",
+    "caution": "Larger and usually more expensive than a low-load router shelf needs",
+    "purchaseCheck": "Choose this single 120V UPS only after checking measured load, matching runtime and six battery-backed sockets. No router/modem included. Confirm battery condition, replacement path and returns. Keep a healthy UPS that already meets the target.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Capacity: 850VA / 450W"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Battery-backed outlets: 6 · Battery: APC RBC17 replacement battery listed"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:ultraloq-bolt-se-smart-lock",
+    "site": "smarthome",
+    "category": "access",
+    "name": "ULTRALOQ Bolt SE Smart Lock",
+    "brand": "ULTRALOQ",
+    "href": "https://smarthome.madabase.com/reviews/ultraloq-bolt-se-smart-lock",
+    "task": "lock",
+    "taskLabel": "Choose a door lock",
+    "priceBand": "$$",
+    "summary": "Choose one Bolt SE operating path at a time: Wi-Fi remote access or Matter over Thread. Compare door fit, controller requirements, local entry and the supplied model instructions.",
+    "bestFor": "Fingerprint/keypad entry with a deliberately chosen Wi-Fi or Matter-over-Thread mode",
+    "caution": "Wi-Fi and Matter modes do not run simultaneously",
+    "purchaseCheck": "Match Black Bolt SE/UUL-BOLT-BK and its supplied instructions. Choose Wi-Fi or Matter mode; they cannot run simultaneously. Confirm door fit, batteries, controller/remote-access path and a physical-key fallback. A door sensor is not included.",
+    "retailerLinkProvided": true,
+    "revisedAt": "December 1, 2026",
+    "requirements": [
+      {
+        "id": "thread",
+        "label": "Matter-over-Thread operating option",
+        "field": "Connectivity",
+        "value": "Current manufacturer: choose Wi-Fi or Matter-over-Thread operating mode; not simultaneous"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Entry methods: Fingerprint, PIN code, app, auto-unlock, and physical key · Connectivity: Current manufacturer: choose Wi-Fi or Matter-over-Thread operating mode; not simultaneous"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: Replaceable batteries; life varies with technology, battery type, signal, and use"
+      }
+    ]
+  },
+  {
+    "id": "baby:baby-brezza-smart-bottle-warmer",
+    "site": "baby",
+    "category": "feeding",
+    "name": "Baby Brezza Smart Bottle Warmer",
+    "brand": "Baby Brezza",
+    "href": "https://baby.madabase.com/reviews/baby-brezza-smart-bottle-warmer",
+    "task": "warmer",
+    "taskLabel": "Warm milk or a bottle",
+    "priceBand": "$$",
+    "summary": "A BRZ0088 Bluetooth warmer with water-bath and steam modes, physical controls and completion alerts. Match the supplied instructions; an older Safe + Smart manual identifies a different model.",
+    "bestFor": "App-assisted night feeds with a deliberate choice of water-bath or steam mode",
+    "caution": "More settings and water measurement than a simple dial warmer",
+    "purchaseCheck": "Select BRZ0088, B09H17F8F3 and the required measuring cup; do not assume a PerfectWarm non-Bluetooth model is the same item. Confirm the received regional power label and matching instructions, current condition, seller, delivery and returns.",
+    "retailerLinkProvided": true,
+    "revisedAt": "December 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: Corded electric; confirm US voltage"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:asus-zenscreen-mb16acv-portable-monitor",
+    "site": "homeoffice",
+    "category": "meetings",
+    "name": "ASUS ZenScreen MB16ACV",
+    "brand": "ASUS",
+    "href": "https://homeoffice.madabase.com/reviews/asus-zenscreen-mb16acv-portable-monitor",
+    "task": "meeting-accessories",
+    "taskLabel": "Equip a desk or meeting",
+    "priceBand": "$$",
+    "summary": "A 15.6-inch 1080p IPS portable display with a kickstand and one hybrid USB-C port, using DP Alt Mode directly or DisplayLink software for compatible USB-A hosts.",
+    "bestFor": "Travel and temporary desks with a verified USB-C video or DisplayLink path",
+    "caution": "No HDMI input",
+    "purchaseCheck": "MB16ACV has one USB-C input and no HDMI or speakers. Confirm a video-capable DP Alt Mode host; verify exact MB16ACV drivers and permissions before relying on USB-A. Recheck included parts, seller and returns.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "requirements": [],
+    "attributes": []
+  },
+  {
+    "id": "network:apc-be600m1-router-ups",
+    "site": "network",
+    "category": "backup",
+    "name": "APC BE600M1 Back-UPS 600VA",
+    "brand": "APC",
+    "href": "https://network.madabase.com/reviews/apc-be600m1-router-ups",
+    "task": "backup",
+    "taskLabel": "Keep the network powered",
+    "priceBand": "$",
+    "summary": "A compact 600VA/330W UPS guide for an ONT, modem, router, and one small switch, with five battery-backed outlets, two surge-only outlets, one USB port, and a replaceable-battery path.",
+    "bestFor": "ONT, modem, router and one low-power switch",
+    "caution": "Less watt headroom than BE850G2",
+    "purchaseCheck": "Choose only after checking measured load, matching runtime, 120V/NEMA fit and five battery-backed sockets. Confirm battery condition, replacement instructions and seller terms. Keep a serviceable UPS that already meets the required runtime.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Capacity: 600VA / 330W"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Battery-backed outlets: 5 · Battery: User-replaceable path listed"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:aqara-presence-multi-sensor-fp300",
+    "site": "smarthome",
+    "category": "automation",
+    "name": "Aqara Presence Multi-Sensor FP300",
+    "brand": "Aqara",
+    "href": "https://smarthome.madabase.com/reviews/aqara-presence-multi-sensor-fp300",
+    "task": "sensors",
+    "taskLabel": "Detect presence or open doors",
+    "priceBand": "$",
+    "summary": "A model-specific buying and setup guide to FP300's battery-powered presence sensing: choose Thread or Zigbee, budget for the required controller, check what settings the platform exposes, and verify presence and absence before relying on an automation.",
+    "bestFor": "Single-zone presence automation where a power cable would be awkward",
+    "caution": "Does not provide FP2-style multi-zone room mapping",
+    "purchaseCheck": "Match FP300 PS-S04E, supplied mount and two specified CR2450 cells. Choose Thread or Zigbee and verify the required controller and exposed settings. Switching protocols clears settings/data. Keep a suitable PIR or wired FP2 path when that better meets the room task.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 13, 2026",
+    "requirements": [
+      {
+        "id": "thread",
+        "label": "Matter-over-Thread operating option",
+        "field": "Protocols",
+        "value": "Thread/Matter or Zigbee"
+      },
+      {
+        "id": "replaceable-sensor-battery",
+        "label": "Replaceable sensor batteries",
+        "field": "Power",
+        "value": "2× replaceable CR2450 batteries"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Protocols: Thread/Matter or Zigbee"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: 2× replaceable CR2450 batteries · Published battery estimate: Up to 3 years in Zigbee or 2 years in Thread"
+      }
+    ]
+  },
+  {
+    "id": "baby:ubbi-steel-diaper-pail",
+    "site": "baby",
+    "category": "gear",
+    "name": "Ubbi Steel Diaper Pail",
+    "brand": "Ubbi",
+    "href": "https://baby.madabase.com/reviews/ubbi-steel-diaper-pail",
+    "task": "daily-care",
+    "taskLabel": "Organize feeding and daily care",
+    "priceBand": "$$",
+    "summary": "A powder-coated steel diaper pail with rubber seals, sliding lid, child lock, and compatibility with standard 13-gallon kitchen bags instead of proprietary refill cassettes.",
+    "bestFor": "Families that want a sealed steel pail without proprietary refill bags",
+    "caution": "Opening the lid still releases some odor",
+    "purchaseCheck": "Choose the standard White pail B00821FLT4, not Venti, Fluted White or the gift set. Confirm standard-bag fit and dry-cloth-only care. The October 31 US selection explicitly showed Buy New from Amazon.com; recheck live terms and keep a working pail when replacement adds no useful benefit.",
+    "retailerLinkProvided": true,
+    "revisedAt": "December 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions: Current manufacturer: 8.4 W × 11.4 D × 19.5 H inches"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Capacity: Manufacturer examples: up to 55 newborn or about 20 larger diapers; not an observed change interval"
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Body: Powder-coated steel; current manufacturer page specifies stainless steel · Care: Dry-cloth wiping; no liquids or disassembly of factory-assembled parts"
+      }
+    ]
+  },
+  {
+    "id": "network:cyberpower-sl700u-router-ups",
+    "site": "network",
+    "category": "backup",
+    "name": "CyberPower SL700U Standby UPS",
+    "brand": "CyberPower",
+    "href": "https://network.madabase.com/reviews/cyberpower-sl700u-router-ups",
+    "task": "backup",
+    "taskLabel": "Keep the network powered",
+    "priceBand": "$$",
+    "summary": "A slim 700VA/370W standby UPS with five battery-backed outlets, three surge-only outlets, two USB-A charging ports, wall-mount capability, and a non-user-replaceable battery tradeoff.",
+    "bestFor": "Tight shelves or wall-mounted network installations",
+    "caution": "Internal battery is not user replaceable",
+    "purchaseCheck": "Choose if the slim 120V installation and load-specific runtime fit, and a non-user-replaceable battery is acceptable. Confirm seller/battery terms. Choose a serviceable UPS if replacement is required; keep one that already meets the target.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Capacity: 700VA / 370W"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Battery-backed outlets: 5 · Battery: Non-user-replaceable"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:aqara-presence-sensor-fp2",
+    "site": "smarthome",
+    "category": "automation",
+    "name": "Aqara Presence Sensor FP2",
+    "brand": "Aqara",
+    "href": "https://smarthome.madabase.com/reviews/aqara-presence-sensor-fp2",
+    "task": "sensors",
+    "taskLabel": "Detect presence or open doors",
+    "priceBand": "$$",
+    "summary": "A wired 2.4GHz Wi-Fi mmWave presence sensor built around room mapping, up to 30 zones, multi-person positioning, and platform integrations without an Aqara hub, with important placement, power, privacy, and fall-detection limits.",
+    "bestFor": "Mapped living rooms, bedrooms, or offices with several automation zones",
+    "caution": "Needs continuous USB power and 2.4GHz Wi-Fi",
+    "purchaseCheck": "Match FP2 PS-S02E, continuous approved 5V/1A power and 2.4 GHz Wi-Fi. Plan zone calibration, supplied mounting rules and actual platform features. Fall detection and elderly-care marketing do not establish a medical or guaranteed-response system.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "wifi-24",
+        "label": "2.4 GHz Wi-Fi connection",
+        "field": "Network",
+        "value": "2.4GHz Wi-Fi"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: 2.4GHz Wi-Fi"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: Continuous 5 V/1A USB supply required; adapter not included with current retail selection"
+      }
+    ]
+  },
+  {
+    "id": "baby:momcozy-mw05-portable-milk-warmer",
+    "site": "baby",
+    "category": "feeding",
+    "name": "Momcozy MW05 Portable Milk Warmer",
+    "brand": "Momcozy",
+    "href": "https://baby.madabase.com/reviews/momcozy-mw05-portable-milk-warmer",
+    "task": "warmer",
+    "taskLabel": "Warm milk or a bottle",
+    "priceBand": "$$",
+    "summary": "A 17-ounce direct-contact milk or water warmer whose exact charging package matters: Momcozy warns against using the included 18V adapter from affected packages with other ordinary USB-C devices.",
+    "bestFor": "Travel days that need a rechargeable milk or water warming vessel",
+    "caution": "Affected packages include an 18V adapter that must not power other ordinary USB-C devices",
+    "purchaseCheck": "Choose MW05 B0DKHCWJ5G in the intended green configuration and identify the received charging package. Keep any affected included 18V adapter away from other USB-C devices. The October 31 selected offer was Momcozy Direct Store, shipped by Amazon; recheck condition, supplied parts, delivery and returns. Warming remains optional.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Capacity: Manufacturer: 17oz / 500mL"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Battery: Current specification sheet lists 2700mAh; no independently measured run time · Charging: Type-C connector; identify the actual adapter and follow that version's instructions"
+      }
+    ]
+  },
+  {
+    "id": "network:tp-link-tl-sg1005p-poe-switch",
+    "site": "network",
+    "category": "wired",
+    "name": "TP-Link TL-SG1005P 5-Port Gigabit PoE Switch",
+    "brand": "TP-Link",
+    "href": "https://network.madabase.com/reviews/tp-link-tl-sg1005p-poe-switch",
+    "task": "poe",
+    "taskLabel": "Power devices over Ethernet",
+    "priceBand": "$",
+    "summary": "A compact PoE+ switch guide for powering a few cameras, one access point, or a small smart-home wiring corner without buying managed features.",
+    "bestFor": "Small camera or access-point installs needing four PoE+ ports",
+    "caution": "Only four powered ports",
+    "purchaseCheck": "Choose for up to four powered devices within the confirmed shared budget. Above 15.4W per device, verify the actual revision’s PoE+ limit and adapter first: official wording conflicts. Keep sufficient injectors; check exact model and seller.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "fanless",
+        "label": "Fanless cooling",
+        "field": "Cooling",
+        "value": "Fanless"
+      },
+      {
+        "id": "unmanaged",
+        "label": "Unmanaged switch",
+        "field": "Management",
+        "value": "Unmanaged"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: 5x gigabit RJ45 total · PoE ports: 4 ports; retailer says PoE+, verify actual revision and per-port limit"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:meross-msg100-homekit-garage-door-opener",
+    "site": "smarthome",
+    "category": "automation",
+    "name": "Meross MSG100 HomeKit Garage Door Opener",
+    "brand": "Meross",
+    "href": "https://smarthome.madabase.com/reviews/meross-msg100-homekit-garage-door-opener",
+    "task": "automation",
+    "taskLabel": "Automate an existing fixture",
+    "priceBand": "$$",
+    "summary": "A one-door Wi-Fi retrofit reference whose MSG100HK version adds Apple Home support. The opener interface, exact HomeKit variant and any required regional accessory must be confirmed separately.",
+    "bestFor": "One compatible garage door in an established HomeKit or voice-control home",
+    "caution": "Compatibility must be checked by opener model",
+    "purchaseCheck": "MSG100HK for one compatible opener, on 2.4 GHz Wi-Fi. Run Meross's exact opener check and confirm any accessory before buying; Security+ 3.0 is excluded in the current listing. No Meross hub is needed, but Apple remote access has its own home-hub requirement. Keep working original controls when smart access adds no benefit.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "wifi-24",
+        "label": "2.4 GHz Wi-Fi connection",
+        "field": "Network",
+        "value": "2.4GHz Wi-Fi"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: 2.4GHz Wi-Fi"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Hub: No Meross hub required"
+      }
+    ]
+  },
+  {
+    "id": "baby:boon-lawn-bottle-drying-rack",
+    "site": "baby",
+    "category": "feeding",
+    "name": "Boon LAWN Drying Rack",
+    "brand": "Boon",
+    "href": "https://baby.madabase.com/reviews/boon-lawn-bottle-drying-rack",
+    "task": "daily-care",
+    "taskLabel": "Organize feeding and daily care",
+    "priceBand": "$$",
+    "summary": "A green LAWN blade-and-tray drying rack for a dedicated bottle-parts area. Confirm the selected revision and footprint; the current maker and retail dimension tables differ.",
+    "bestFor": "A dedicated bottle-parts drying zone with enough counter space",
+    "caution": "Uses meaningful counter space",
+    "purchaseCheck": "Choose green LAWN B004OR1DTC and confirm its actual footprint and rack/tray package. Current retail B377A2 and manufacturer B377A8 labels differ. Hand-wash care and full air drying must suit the routine; recheck current condition, seller, delivery and returns.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 31, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Footprint: Manufacturer 13.5 × 11 × 2.5 inches; current retail table 11 × 11 × 2.5 differs. Confirm the supplied version and measure the available counter."
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Material: Polypropylene and ABS · Cleaning: Hand wash in warm soapy water"
+      }
+    ]
+  },
+  {
+    "id": "network:tp-link-tl-sg108pe-poe-switch",
+    "site": "network",
+    "category": "wired",
+    "name": "TP-Link TL-SG108PE 8-Port Easy Smart PoE Switch",
+    "brand": "TP-Link",
+    "href": "https://network.madabase.com/reviews/tp-link-tl-sg108pe-poe-switch",
+    "task": "poe",
+    "taskLabel": "Power devices over Ethernet",
+    "priceBand": "$$",
+    "summary": "An Easy Smart PoE switch guide for buyers who need four powered ports plus VLAN, QoS, IGMP, and basic traffic visibility on a small home network.",
+    "bestFor": "Small PoE installs needing VLANs or basic switch management",
+    "caution": "Only four of eight ports provide PoE",
+    "purchaseCheck": "Choose V3 for four PoE+ devices within 64W total and local management. Confirm revision, matching firmware and seller. Keep sufficient gear; choose another model for more powered ports, 2.5GbE or Omada management.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "managed",
+        "label": "Managed switch features",
+        "field": "Management",
+        "value": "Easy Smart managed"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: 8x gigabit RJ45 total · PoE ports: 4x PoE+ ports listed"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:switchbot-blind-tilt",
+    "site": "smarthome",
+    "category": "automation",
+    "name": "SwitchBot Blind Tilt",
+    "brand": "SwitchBot",
+    "href": "https://smarthome.madabase.com/reviews/switchbot-blind-tilt",
+    "task": "automation",
+    "taskLabel": "Automate an existing fixture",
+    "priceBand": "$$",
+    "summary": "A solar-assisted retrofit motor for horizontal blinds with a tilt wand, using nearby Bluetooth by itself and a SwitchBot Hub for remote, voice, or Matter integrations.",
+    "bestFor": "Existing horizontal blinds with a tilt wand that should open on a schedule",
+    "caution": "Not for roller or vertical blinds, or for lifting the blind",
+    "purchaseCheck": "Select Blind Tilt ×1 B0BMLFZ4CP: one motor and a solar panel, with no hub included. Fits a compatible horizontal-blind tilt wand; it does not lift blinds or drive roller/vertical shades. Nearby Bluetooth needs no hub; Apple Home via Matter needs a supported bridge, firmware and available slots. Plain Hub Mini is not the Matter-enabled model.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Connection: Bluetooth; network integration through a supported bridge"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Power: Rechargeable motor; verify the selected solar-panel bundle"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Hub: Not required for nearby Bluetooth"
+      }
+    ]
+  },
+  {
+    "id": "baby:momcozy-deepclean-d8-bottle-washer",
+    "site": "baby",
+    "category": "feeding",
+    "name": "Momcozy DeepClean D8 Bottle Washer, Sterilizer & Dryer",
+    "brand": "Momcozy",
+    "href": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
+    "task": "bottle-washer",
+    "taskLabel": "Wash bottles and pump parts",
+    "priceBand": "$$$",
+    "summary": "Compare Momcozy D8 with a four-bottle washer by complete load, pump-part fit, drain routing and the exact US version before choosing.",
+    "bestFor": "Households whose actual feeding load exceeds a four-bottle layout",
+    "caution": "Requires a suitable drain route; it is not a hose-free washer",
+    "purchaseCheck": "Select US D8/BW05, ASIN B0H6Q2G76Z. It needs a drain hose. Match every detached feeding part to one permitted layout; the eight-bottle maximum does not include an assumed extra pump kit.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 29, 2026",
+    "image": {
+      "src": "https://baby.madabase.com/images/affiliate/momcozy-d8-load-decision.svg",
+      "alt": "Editorial D8 decision diagram: choose one bottle or pump-part layout, check every part, and plan a drain route; not a product photograph",
+      "role": "diagram"
+    },
+    "requirements": [
+      {
+        "id": "eight-bottle-layout",
+        "label": "Up-to-eight-bottle layout",
+        "field": "Loading",
+        "value": "Up to eight bottles in a specified layout; separate four-bottle and example pump-set layouts"
+      },
+      {
+        "id": "drain-hose",
+        "label": "External drain hose required",
+        "field": "Drain",
+        "value": "External hose; manufacturer describes a 0.75 m hose and no waste tank"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Counter fit: Confirm actual US-version dimensions, lid travel, tank access and drain routing before ordering"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Loading: Up to eight bottles in a specified layout; separate four-bottle and example pump-set layouts"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "US power: 120 V / 60 Hz in the selected US listing and manufacturer support; match the appliance label · Drain: External hose; manufacturer describes a 0.75 m hose and no waste tank"
+      }
+    ]
+  },
+  {
+    "id": "network:netgear-gs308epp-poe-switch",
+    "site": "network",
+    "category": "wired",
+    "name": "NETGEAR GS308EPP 8-Port PoE+ Easy Smart Switch",
+    "brand": "NETGEAR",
+    "href": "https://network.madabase.com/reviews/netgear-gs308epp-poe-switch",
+    "task": "poe",
+    "taskLabel": "Power devices over Ethernet",
+    "priceBand": "$$$",
+    "summary": "A higher-budget 8-port PoE+ switch guide for buyers who want every port powered, a 123W budget, and small-business style management in a desktop or wall-mount box.",
+    "bestFor": "Eight-port camera or access-point installs needing more PoE headroom",
+    "caution": "Costs more than four-port PoE switches",
+    "purchaseCheck": "Choose only if 123W shared PoE+, gigabit and seven device sockets after the uplink suffice. Keep sufficient gear. No featured offer was shown: select and verify a New seller in buying options, including returns and warranty.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "managed",
+        "label": "Managed switch features",
+        "field": "Management",
+        "value": "Easy Smart Managed Essentials listed"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: 8x gigabit RJ45 · PoE ports: 8x PoE+ ports listed"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "Mounting: Desktop or wall mount listed"
+      }
+    ]
+  },
+  {
+    "id": "smarthome:emporia-vue-3-home-energy-monitor",
+    "site": "smarthome",
+    "category": "climate",
+    "name": "Emporia Vue 3 Home Energy Monitor",
+    "brand": "Emporia",
+    "href": "https://smarthome.madabase.com/reviews/emporia-vue-3-home-energy-monitor",
+    "task": "automation",
+    "taskLabel": "Automate an existing fixture",
+    "priceBand": "$$",
+    "summary": "A circuit-level electrical-panel monitor with clamp sensors, Wi-Fi or Ethernet connectivity, cloud dashboards, and strict panel, installation, and offline-data trade-offs.",
+    "bestFor": "Homeowners who want circuit-level usage trends and accept cloud dashboards",
+    "caution": "Electrical-panel installation has shock and arc-flash risk",
+    "purchaseCheck": "Select Vue Gen 3 EMV3A-2P-16 with 16 branch sensors, B0C79PNK84. Have a qualified electrician check the service, panel space, CT fit and required extra sensors before purchase. Cloud access is required for app readings; Ethernet does not create local access. Use existing utility data instead when circuit detail does not justify panel work.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Network: Wi-Fi or Ethernet"
+      }
+    ]
+  },
+  {
+    "id": "network:reolink-rla-ps1-poe-switch",
+    "site": "network",
+    "category": "wired",
+    "name": "Reolink RLA-PS1 PoE Switch",
+    "brand": "Reolink",
+    "href": "https://network.madabase.com/reviews/reolink-rla-ps1-poe-switch",
+    "task": "poe",
+    "taskLabel": "Power devices over Ethernet",
+    "priceBand": "$$",
+    "summary": "A camera-first PoE switch guide for Reolink users comparing 8 PoE camera ports, 2 gigabit uplinks, a 120W budget, and NVR-centered wiring.",
+    "bestFor": "Reolink PoE camera systems and NVR-centered installs",
+    "caution": "Current maker overview says gigabit PoE, while its specification table says 10/100; exact stock revision must be confirmed",
+    "purchaseCheck": "Compare this exact camera switch only after the received revision’s port map, permitted PoE loads and 120 W shared budget fit the NVR plan. The current maker overview says gigabit PoE while its table says 10/100; do not assume eight gigabit device ports. Keep a suitable existing switch; choose separately documented all-gigabit or managed equipment when required.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "PoE ports: Eight PoE+ ports; current maker overview/table conflict on data rate"
+      }
+    ]
+  },
+  {
+    "id": "network:tp-link-deco-be67-wifi-7-mesh",
+    "site": "network",
+    "category": "wifi",
+    "name": "TP-Link Deco BE67 Wi-Fi 7 Mesh (2-Pack)",
+    "brand": "TP-Link",
+    "href": "https://network.madabase.com/reviews/tp-link-deco-be67-wifi-7-mesh",
+    "task": "mesh",
+    "taskLabel": "Choose a mesh Wi-Fi system",
+    "priceBand": "$$$$",
+    "summary": "A source-checked Deco BE67 review covering the BE14000 two-pack, 10GbE and 2.5GbE ports, 6GHz backhaul, current firmware, and the network that can actually use it.",
+    "bestFor": "Premium Wi-Fi 7 mesh with a real 10GbE use case",
+    "caution": "Costs more than BE63",
+    "purchaseCheck": "Compare the selected two-pack when a defined WAN, backhaul or local-transfer path can use its single 10 GbE port. Count the other 2.5 GbE and 1 GbE ports separately and match regional hardware/firmware. The retailer component table contains a quantity typo; confirm two nodes and two supplies. Keep adequate existing Wi-Fi; coverage and signal-class numbers are not measured results.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Pack: 2-pack"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: 1×10GbE, 1×2.5GbE, and 1×1GbE per unit · Backhaul: Wireless or Ethernet"
+      }
+    ]
+  },
+  {
+    "id": "network:tp-link-deco-be25-wifi-7-mesh",
+    "site": "network",
+    "category": "wifi",
+    "name": "TP-Link Deco BE25 Wi-Fi 7 Mesh (2-Pack)",
+    "brand": "TP-Link",
+    "href": "https://network.madabase.com/reviews/tp-link-deco-be25-wifi-7-mesh",
+    "task": "mesh",
+    "taskLabel": "Choose a mesh Wi-Fi system",
+    "priceBand": "$$",
+    "summary": "A Deco BE25 two-pack review for 1Gbps and multi-gig homes: compare its two 2.5GbE ports, wired-backhaul fit, missing 6GHz band, and when the BE63 upgrade solves a real problem.",
+    "bestFor": "Affordable dual-band Wi-Fi 7 mesh with wired backhaul",
+    "caution": "No 6GHz band",
+    "purchaseCheck": "Choose this two-pack when two 2.5 GbE ports per node and dual-band Wi-Fi meet the actual layout. It has no 6 GHz band. Count WAN/backhaul before buying switches or extra nodes; keep adequate existing equipment when it works. Confirm the selected New two-pack, received revision and current seller/return terms rather than another size option.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Pack: 2-pack"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: 2×2.5GbE per unit · Backhaul: Wireless or Ethernet"
+      }
+    ]
+  },
+  {
+    "id": "network:tp-link-deco-be85-wifi-7-mesh",
+    "site": "network",
+    "category": "wifi",
+    "name": "TP-Link Deco BE85 Wi-Fi 7 Mesh (2-Pack)",
+    "brand": "TP-Link",
+    "href": "https://network.madabase.com/reviews/tp-link-deco-be85-wifi-7-mesh",
+    "task": "mesh",
+    "taskLabel": "Choose a mesh Wi-Fi system",
+    "priceBand": "$$$$",
+    "summary": "A premium-mesh guide to the BE85 two-pack, including its tri-band Wi-Fi 7 radios, two 10GbE paths, two 2.5GbE ports, SFP+ option, and substantial price premium over BE67.",
+    "bestFor": "Premium 10GbE mesh and demanding local networks",
+    "caution": "Very expensive",
+    "purchaseCheck": "The exact two-pack has a November 1 New Amazon.com offer with expanded free-return terms, replacing the older unavailable finding. Buy only for a useful documented10 GbE/radio path. The RJ45/SFP+ combo shares one logical port; its two sockets are not two simultaneous links. Keep adequate lower-cost mesh and recheck regional revision, package and current terms.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Pack: 2-pack"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: One10 GbE RJ45 + one shared10 GbE RJ45/SFP+ combo + two 2.5 GbE per unit · Backhaul: Wireless, Ethernet, or combined"
+      }
+    ]
+  },
+  {
+    "id": "network:asus-zenwifi-bt6-wifi-7-mesh",
+    "site": "network",
+    "category": "wifi",
+    "name": "ASUS ZenWiFi BT6 Wi-Fi 7 Mesh (2-Pack)",
+    "brand": "ASUS",
+    "href": "https://network.madabase.com/reviews/asus-zenwifi-bt6-wifi-7-mesh",
+    "task": "mesh",
+    "taskLabel": "Choose a mesh Wi-Fi system",
+    "priceBand": "$$$",
+    "summary": "A documented comparison of the ASUS ZenWiFi BT6 two-pack with the separate Deco BE63 three-pack, keeping the port layout, system software, node count and buying terms specific to each model.",
+    "bestFor": "Tri-band Wi-Fi 7 mesh with ASUS controls",
+    "caution": "Only one 2.5GbE Ethernet port per unit; the other three Ethernet ports are gigabit",
+    "purchaseCheck": "BT6 B0DHWBW4MZ remains the ASUS two-pack with one 2.5 GbE WAN and three Gigabit LAN ports per unit. A separate Deco BE63 B0CN8QLS4K three-pack can be considered for its own topology and software requirements. Confirm node quantity, regional hardware, supplied power, current condition, seller and ownership terms; keep a working system when it meets the task.",
+    "retailerLinkProvided": false,
+    "revisedAt": "November 2, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Pack: 2-pack; confirm the current Amazon variation"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: 1x 2.5GbE WAN, 3x 1GbE LAN, and 1x USB 3.0 · Backhaul: Wireless or Ethernet; map the single 2.5GbE port separately from the three gigabit LAN ports"
+      }
+    ]
+  },
+  {
+    "id": "network:trendnet-teg-s380-2-5g-switch",
+    "site": "network",
+    "category": "wired",
+    "name": "TRENDnet TEG-S380 8-Port 2.5G Switch",
+    "brand": "TRENDnet",
+    "href": "https://network.madabase.com/reviews/trendnet-teg-s380-2-5g-switch",
+    "task": "switch",
+    "taskLabel": "Add wired network ports",
+    "priceBand": "$$",
+    "summary": "A version-aware guide to TRENDnet's unmanaged eight-port 2.5GbE switch, including fanless operation, Cat5e-or-better cabling, its 40Gbps official switching specification, and the hardware-version check the Amazon title does not make obvious.",
+    "bestFor": "Quiet eight-port 2.5GbE expansion for a multi-gig home network",
+    "caution": "No managed VLAN, link-aggregation, or monitoring controls",
+    "purchaseCheck": "Compare this eight-port unmanaged model only when the endpoints and cable path can use 2.5 GbE. Confirm the hardware label and included supply. The retailer’s 25 Gbps title does not replace the reviewed manufacturer’s 40 Gbps aggregate figure or measure one transfer. November 1 selected offer showed a seasonal return deadline and expanded free-return policy; verify the current policy. Keep adequate gigabit equipment.",
+    "retailerLinkProvided": true,
+    "revisedAt": "November 1, 2026",
+    "requirements": [
+      {
+        "id": "fanless",
+        "label": "Fanless cooling",
+        "field": "Cooling",
+        "value": "Fanless"
+      },
+      {
+        "id": "multi-gig-ports",
+        "label": "Listed 2.5GbE ports",
+        "field": "Ports",
+        "value": "8 × 2.5GBASE-T RJ-45"
+      }
+    ],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Official switching capacity: Reviewed manufacturer version: 40 Gbps aggregate; not single-transfer throughput or proof of retail hardware revision"
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Ports: 8 × 2.5GBASE-T RJ-45"
+      }
+    ]
+  }
+]

@@ -3,6 +3,7 @@ import { headers } from "next/headers";
 import "./globals.css";
 import "./network.css";
 import "../../shared/discovery.css";
+import "../../shared/shopping.css";
 import { SiteChrome } from "@/components/LayoutParts";
 import { ClarityAnalytics } from "@/components/ClarityAnalytics";
 import { CommerceAnalytics } from "@/components/CommerceAnalytics";

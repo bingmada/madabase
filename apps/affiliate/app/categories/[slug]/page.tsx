@@ -4,11 +4,11 @@ import { CategoryBrowser } from "@/components/CategoryBrowser";
 import { siteSearchIndex } from "@/lib/site-search";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
-import { AffiliateButtonGroup } from "@/components/AffiliateButton";
 import { BaseMarketEditionLinks } from "@/components/MarketExperience";
-import { ProductCard, RoundupCard } from "@/components/LayoutParts";
-import { siteGuides, siteProducts, siteRoundups, siteTools } from "@/lib/content";
-import { categoryCommerceProduct } from "@/lib/commerce-paths";
+import { RoundupCard } from "@/components/LayoutParts";
+import { siteGuides, siteRoundups, siteTools } from "@/lib/content";
+import { shoppingChoicesForSite } from "@/lib/shopping-catalog";
+import { ShoppingBrowser } from "../../../../shared/ShoppingBrowser";
 import { breadcrumbSchema, itemListSchema, pageMetadata } from "@/lib/seo";
 import { prioritizeBySearchDemand, siteSearchDemandPriorities } from "@/lib/search-demand-priorities";
 import { getCurrentSite } from "@/lib/sites";
@@ -115,7 +115,7 @@ function GovernedDecisionGuideLinks({ guides }: { guides: Guide[] }) {
         <p className="eyebrow">Topic hubs</p>
         <h2 className="mt-3 text-2xl font-black" id="specialized-decision-guides-heading">Start with one complete buying decision</h2>
         <p className="mt-3 leading-7 text-[var(--muted)]">
-          Each primary guide either contains or links to its focused comparison, compatibility, ownership, setup, and safety checks. This keeps one clear topic hierarchy instead of flattening every supporting page into the category index.
+          Find the comparison, fit checks, setup and maintenance advice for the product family you are considering.
         </p>
       </div>
       <ul className="mt-7 grid gap-x-7 gap-y-3 lg:grid-cols-2">
@@ -141,10 +141,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function CategoryPage({
   params,
-  searchParams,
 }: {
   params: Promise<{ slug: string }>;
-  searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const site = await getCurrentSite();
   const { slug } = await params;
@@ -156,13 +154,7 @@ export default async function CategoryPage({
     siteGuides(site.key).filter((item) => item.category === slug && !item.discoveryExcluded),
     (item) => `/guides/${item.slug}`,
   );
-  const products = prioritizeBySearchDemand(
-    site.key,
-    siteProducts(site.key)
-      .filter((item) => item.category === slug && !item.discoveryExcluded && item.offers.length > 0)
-      .reverse(),
-    (item) => `/reviews/${item.slug}`,
-  );
+  const choices = shoppingChoicesForSite(site.key, slug);
   const roundups = prioritizeBySearchDemand(
     site.key,
     siteRoundups(site.key).filter((item) => item.category === slug && !item.discoveryExcluded),
@@ -177,9 +169,8 @@ export default async function CategoryPage({
     (item) => `/guides/${item.slug}`,
   );
   const tools = siteTools(site.key).filter((item) => item.category === slug && !item.discoveryExcluded);
-  const commerceProduct = categoryCommerceProduct(site.key, slug);
   const categoryItems = [
-    ...products.map((product) => ({ name: product.amazonTitle ?? product.name, path: `/reviews/${product.slug}` })),
+    ...choices.map(choice => ({ name: choice.name, path: choice.href })),
     ...roundups.map((roundup) => ({ name: roundup.title, path: `/best/${roundup.slug}` })),
     ...guides.map((guide) => ({ name: guide.title, path: `/guides/${guide.slug}` })),
     ...tools.map((tool) => ({ name: tool.title, path: `/tools/${tool.slug}` })),
@@ -193,49 +184,20 @@ export default async function CategoryPage({
       <div className="shell">
         <p className="eyebrow">Category</p>
         <h1 className="mt-3 text-4xl font-black">{category.name}</h1>
-        {commerceProduct && site.key !== "homeoffice" ? (
-          <section className="mt-4 flex flex-col gap-3 rounded-md border border-[var(--border)] bg-white p-4 sm:mt-5 sm:flex-row sm:items-center sm:justify-between sm:p-5" aria-label="First-screen category retailer starting point" data-first-viewport-commerce="true">
-            <div>
-              <p className="eyebrow">Current retailer option</p>
-              <h2 className="mt-2 text-xl font-bold">{commerceProduct.amazonTitle ?? commerceProduct.name}</h2>
-              <p className="mt-2 max-w-xl text-sm leading-6 text-[var(--muted)]">Open the named listing to compare the live price, availability, delivery, seller, configuration, and returns.</p>
-            </div>
-            <div className="shrink-0">
-              <AffiliateButtonGroup site={site.key} product={commerceProduct} position="category-first-viewport-starting-option" limit={1} firstViewport sticky={false} />
-              <p className="mt-2 text-xs leading-5 text-[var(--muted)]">Current price &amp; availability · purchase link</p>
-            </div>
-          </section>
-        ) : null}
         <p className="mt-4 max-w-2xl text-lg leading-8 text-[var(--muted)]">{category.description}</p>
-        <CategoryBrowser site={site.key} entries={siteSearchIndex(site.key).filter((entry) => entry.category === slug)} />
-        <BaseMarketEditionLinks site={site} basePath={`/categories/${slug}`} />
-        <section className="mt-8 rounded-md border border-[var(--border)] bg-[var(--surface-muted)] p-5">
-          <h2 className="text-xl font-bold">How to think about {category.name.toLowerCase()}</h2>
-          <p className="mt-3 max-w-3xl leading-7 text-[var(--muted)]">{framework.focus}</p>
-          <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <section className="mt-5" aria-label="What to check before choosing">
+          <p className="max-w-3xl text-sm leading-6 text-[var(--muted)]">{framework.focus}</p>
+          <ul className="mt-3 flex flex-wrap gap-2">
             {framework.checks.map((check) => (
-              <div className="rounded-md bg-white px-4 py-3 text-sm font-semibold text-[var(--text)]" key={check}>
+              <li className="rounded-md border border-[var(--border)] bg-[var(--surface-muted)] px-3 py-2 text-xs font-semibold text-[var(--text)]" key={check}>
                 {check}
-              </div>
+              </li>
             ))}
-          </div>
+          </ul>
         </section>
-        {products.length ? (
-          <section className="mt-10" aria-labelledby="product-reviews-heading">
-            <div className="max-w-2xl">
-              <p className="eyebrow">Product research</p>
-              <h2 className="mt-3 text-3xl font-black" id="product-reviews-heading">Compare products in this category</h2>
-              <p className="mt-4 leading-8 text-[var(--muted)]">
-                Check model-specific strengths, trade-offs, compatibility details, and alternatives before opening the retailer listing.
-              </p>
-            </div>
-            <div className="mt-8 grid gap-5 lg:grid-cols-3">
-            {products.map((product) => (
-              <ProductCard key={product.slug} product={product} />
-            ))}
-            </div>
-          </section>
-        ) : null}
+        <div className="mt-7"><ShoppingBrowser choices={choices} initialSite={site.key} title={`Find & compare ${category.name.toLowerCase()} models`} /></div>
+        <BaseMarketEditionLinks site={site} basePath={`/categories/${slug}`} />
+        <div className="mt-10" id="reference-library"><CategoryBrowser site={site.key} entries={siteSearchIndex(site.key).filter(entry => entry.category === slug)} /></div>
         <section className="mt-10" aria-labelledby="category-guides-heading">
           <div className="max-w-2xl">
             <p className="eyebrow">Comparisons and guides</p>
