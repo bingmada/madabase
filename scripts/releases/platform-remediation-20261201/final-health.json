@@ -1,0 +1,46 @@
+{
+  "checkedAt": 1796125773.64375,
+  "units": {
+    "madabase-main.service": {
+      "MainPID": "825002",
+      "NRestarts": "0",
+      "MemoryCurrent": "103411712",
+      "WorkingDirectory": "/srv/madabase-main/releases/platform-remediation-20261201-b9c89014c443d21861fe466978075c86486ab570",
+      "ActiveState": "active"
+    },
+    "madabase-affiliate.service": {
+      "MainPID": "825162",
+      "NRestarts": "0",
+      "MemoryCurrent": "345202688",
+      "WorkingDirectory": "/srv/madabase-affiliate/releases/platform-remediation-20261201-b9c89014c443d21861fe466978075c86486ab570",
+      "ActiveState": "active"
+    },
+    "madabase-test.service": {
+      "MainPID": "0",
+      "NRestarts": "0",
+      "MemoryCurrent": "[not set]",
+      "WorkingDirectory": "",
+      "ActiveState": "inactive"
+    },
+    "madabase-tools.service": {
+      "MainPID": "0",
+      "NRestarts": "0",
+      "MemoryCurrent": "[not set]",
+      "WorkingDirectory": "",
+      "ActiveState": "inactive"
+    },
+    "madabase-wellness.service": {
+      "MainPID": "0",
+      "NRestarts": "0",
+      "MemoryCurrent": "[not set]",
+      "WorkingDirectory": "",
+      "ActiveState": "inactive"
+    }
+  },
+  "transactionStatus": "origin-verified",
+  "activeNewDirectories": true,
+  "retiredRemainInactive": true,
+  "recoveryTimerNotActive": true,
+  "originFailed": 0,
+  "publicFailed": 0
+}

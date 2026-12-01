@@ -1,0 +1,93 @@
+{
+  "revision": "b9c89014c443d21861fe466978075c86486ab570",
+  "status": "origin-verified",
+  "apps": {
+    "main": {
+      "old": "/srv/madabase-main/releases/network-readiness-20261109-ec9b2bcc9e42a9ab0a6030bc2821f52b6cebe2a8",
+      "new": "/srv/madabase-main/releases/platform-remediation-20261201-b9c89014c443d21861fe466978075c86486ab570",
+      "sha256": "16f53d6a99ff3ff9ff442dd8af1b9932c7305af7cb18e6a81bb1194607daf9be",
+      "retainedAssets": 67,
+      "unitBeforeSha256": "9986148a885a9b281d08d051d43c4c6eb03505e12caaca957158bce688a4dc9c",
+      "unitAfterSha256": "14b75cad4928916aef197a17a51b8fc9ab36304065d0f4234fcaf04e22558c32",
+      "baselinePid": "815623",
+      "runtimeHashes": {
+        "start.mjs": "334b479e23f36c2b21eadfaae42b8a59d3ab93a89dab430fc36dd8a06ff99714",
+        "apps/main/server.js": "0ec5b24992f70a4b0e849e9c81564a7f032f6c0b66881f81e4182c26d676cf3a",
+        "apps/main/.next-release/BUILD_ID": "da5f4c52b8000dba18cc8ee668ba621598a07af8bb7ad78933bd40b287fb4cb3"
+      }
+    },
+    "affiliate": {
+      "old": "/srv/madabase-affiliate/releases/setup-decisions-20261201-bb457286d4802b68fec00874ab93d01c1b02ebd0",
+      "new": "/srv/madabase-affiliate/releases/platform-remediation-20261201-b9c89014c443d21861fe466978075c86486ab570",
+      "sha256": "52e2510d5ddc7baa38644af25d1c8a58c5964b9d0ab7fcab57942c068c8bc7fe",
+      "retainedAssets": 258,
+      "unitBeforeSha256": "b3ae9c571b8bd3db6506ddac7c75cf5e1a5491fe48c3c5eabfd1076623bdf0c4",
+      "unitAfterSha256": "4dc595dc63be74a8af457091cfff3d20b0354681ee390d07065303b3ece3e0d1",
+      "baselinePid": "820020",
+      "runtimeHashes": {
+        "start.mjs": "118dc9aa63cab00f7ab1a2baf1f90678f2e251255b620c0e63bb52dd9c700201",
+        "apps/affiliate/server.js": "716dc6d800a6ac2774e8e41fae50954fbde2fc818e5adb0051bd5733a3d42d35",
+        "apps/affiliate/.next-release/BUILD_ID": "b0e1230ca3dc10c075c82d24f6b494aa48e4b2274ef4686bd5a5f205a4358b01"
+      },
+      "currentSymlink": {
+        "path": "/srv/madabase-affiliate/current",
+        "previousTarget": "/srv/madabase-affiliate/releases/setup-decisions-20261201-bb457286d4802b68fec00874ab93d01c1b02ebd0"
+      }
+    }
+  },
+  "startedAt": 1796125166.4539313,
+  "forecast": {
+    "capacity": {
+      "passed": false,
+      "availableMiB": 273.90625,
+      "sliceHeadroomMiB": "unlimited",
+      "requiredMiB": 704,
+      "candidateMiB": 512,
+      "reserveMiB": 192,
+      "pressureAvg10": 0.04,
+      "reasons": [
+        "Insufficient MemAvailable; swap does not count as candidate capacity."
+      ]
+    },
+    "reclaimedAnonymousMiB": 690.6796875,
+    "projectedMiB": 964.5859375,
+    "requiredMiB": 768
+  },
+  "retiredServicesLeftStopped": true,
+  "gates": {
+    "main": {
+      "passed": true,
+      "availableMiB": 946.66796875,
+      "sliceHeadroomMiB": "unlimited",
+      "requiredMiB": 704,
+      "candidateMiB": 512,
+      "reserveMiB": 192,
+      "pressureAvg10": 0.04,
+      "reasons": []
+    },
+    "affiliate": {
+      "passed": true,
+      "availableMiB": 871.65625,
+      "sliceHeadroomMiB": "unlimited",
+      "requiredMiB": 704,
+      "candidateMiB": 512,
+      "reserveMiB": 192,
+      "pressureAvg10": 0.4,
+      "reasons": []
+    }
+  },
+  "verification": {
+    "main": {
+      "criticalPages": 4,
+      "hostSitemaps": 1,
+      "buildId": "kmQ1Pc-p9KaUnRX26Ppzr"
+    },
+    "affiliate": {
+      "criticalPages": 40,
+      "hostSitemaps": 5,
+      "buildId": "Mdlu1fKVStwUXFj5MQfEY"
+    }
+  },
+  "completedAt": 1796125173.6696763,
+  "currentPointersVerified": true
+}
