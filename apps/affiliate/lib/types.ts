@@ -41,6 +41,8 @@ export type Product = Publishable & {
   evidenceMode?: EvidenceMode;
   researchNote?: string;
   purchaseCheck?: string;
+  /** One compact decision summary before the mobile retailer button. */
+  mobileDecision?: { fit: string; check: string; model: string };
   /** Explicit task-matched substitutes; an empty list keeps an unavailable offer paused. */
   purchaseAlternatives?: string[];
   externalTests?: ExternalTestEvidence[];

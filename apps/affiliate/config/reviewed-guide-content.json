@@ -1520,13 +1520,14 @@
       {
         "name": "Xfinity bridge-mode instructions",
         "url": "https://www.xfinity.com/support/articles/wireless-gateway-enable-disable-bridge-mode",
-        "note": "Checked October 22, 2026: routing, one-connected-device rule, extender/CyberSecure restrictions, Home Hotspot and Admin Tool access."
+        "note": "Rechecked November 29, 2026: modem and routing roles, private Wi-Fi, one-connected-device rule, extender/CyberSecure restrictions, the separate Home Hotspot and Admin Tool access."
       }
     ],
     "pages": {
       "xfinity-gateway-bridge-mode-vs-own-router-guide": {
-        "title": "Xfinity Gateway Bridge Mode vs Buying Your Own Router",
-        "dek": "Choose between keeping the gateway, bridging it to your router, and replacing the modem after checking Xfinity feature and plan tradeoffs.",
+        "title": "Xfinity Bridge Mode: What Changes & When to Use It",
+        "dek": "Bridge mode keeps the modem and turns off gateway routing and private Wi-Fi. Check your own-router setup, feature limits and the separate Home Hotspot.",
+        "updatedAt": "November 29, 2026",
         "sections": [
           {
             "heading": "Start with the network you can keep",
@@ -1552,8 +1553,8 @@
         "image": "/images/affiliate/network-mesh-router-generic-realistic.webp",
         "imageAlt": "Home router and mesh equipment arranged for an ISP gateway bridge-mode versus own-router decision",
         "decisionLayout": true,
-        "searchQuestion": "Should I bridge the Xfinity gateway or replace it?",
-        "quickAnswer": "Keep the gateway if it already meets the job. When you want a separate router to handle routing and Wi-Fi, bridge the Xfinity gateway and connect only that router to it. Replacing the modem is a separate purchase decision: first verify provider approval, speed tier, voice service and rental or plan terms.",
+        "searchQuestion": "What does Xfinity bridge mode change?",
+        "quickAnswer": "Xfinity bridge mode keeps the gateway's modem but turns off its routing and private Wi-Fi; connect one separate router to run your home network. Network personalization, WiFi Extenders and CyberSecure are unavailable. On supported gateways, the separate Home Hotspot is not disabled. Keep normal gateway mode if it already meets your needs.",
         "comparisonTable": {
           "title": "Choose the change before the hardware",
           "columns": [
@@ -1592,7 +1593,7 @@
           ]
         },
         "editorialMethod": [
-          "Xfinity bridge-mode documentation rechecked October 22, 2026. The topology choices are planning guidance, not a remote change or a test of the reader's service.",
+          "Xfinity bridge-mode documentation rechecked November 29, 2026. The topology choices are planning guidance, not a remote change or a test of the reader's service.",
           "No account, gateway or network settings were changed. Device approval, rental terms and voice support require the reader's own service details."
         ]
       }

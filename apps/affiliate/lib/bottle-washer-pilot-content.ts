@@ -35,7 +35,12 @@ export const bottleWasherPilotProducts: Product[] = [{
   category: "feeding",
   asin: "B0H6Q2G76Z",
   seoTitle: "Momcozy DeepClean D8 Guide: Load Fit, Drain Hose & US Model",
-  updatedAt: checkedAt,
+  updatedAt: "November 29, 2026",
+  mobileDecision: {
+    fit: "Compare D8 for larger complete loads. Keep KleanPal Pro if your usual batch already fits.",
+    check: "Needs a hose route to a sink. Choose one permitted bottle or pump layout.",
+    model: "US D8/BW05, 120 V / 60 Hz. Check the kit, condition, seller, total and returns on Amazon.",
+  },
   evidenceMode: "official-spec",
   researchNote: "Manufacturer product/US voltage FAQ, BW05 support and selected Amazon US listing rechecked November 27, 2026; regional PDF review November 24, 2026. This is a documentation-based buying guide. The English PDF linked by the BW05 support menu specifies 220–240 V; its dimensions, program timings and regional warranty have not been transferred to the US product. No cleaning, noise, durability or time-saving measurement supports a performance ranking.",
   image: "/images/affiliate/momcozy-d8-load-decision.svg",

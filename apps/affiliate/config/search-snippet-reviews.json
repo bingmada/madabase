@@ -31,7 +31,7 @@
     "description": "Compare Deco BE63, BE67 and BE85 by exact port layout, backhaul and pack size. Find when 2.5GbE is enough and when a 10GbE path matters."
   },
   "network:guide:xfinity-gateway-bridge-mode-vs-own-router-guide": {
-    "description": "Keep Xfinity's gateway, bridge it to your router, or replace the modem? Compare routing, extender and hotspot limits before buying hardware."
+    "description": "Xfinity bridge mode turns off routing and private Wi-Fi. Check own-router setup, extender and CyberSecure limits, and the separate Home Hotspot."
   },
   "network:guide:pass-through-ethernet-crimping-tools-buying-guide": {
     "description": "Choose the Klein VDV226-110 only as part of a matching cable, connector and test workflow.",

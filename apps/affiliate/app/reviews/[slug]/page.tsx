@@ -111,6 +111,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
   const commerceProduct = reviewCommerceProduct(site.key, product);
   const commerceOffer = commerceProduct?.offers[0];
   const commerceIsAlternative = Boolean(commerceProduct && commerceProduct.slug !== product.slug);
+  const mobileDecision = !commerceIsAlternative && commerceOffer ? product.mobileDecision : undefined;
   const externalTests = product.externalTests ?? [];
   const evidencePresentation = productEvidencePresentation(product);
   const officialSpecRows = Object.entries(product.specs)
@@ -142,13 +143,20 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                     </Link>
                   ) : null}
                 </div>
-                <h1 className="mt-3 text-4xl font-black leading-tight">{pageTitle}</h1>
+                <h1 className={`mt-3 font-black leading-tight ${mobileDecision ? "text-3xl sm:text-4xl" : "text-4xl"}`}>{pageTitle}</h1>
                 {commerceProduct && commerceOffer ? (
                   <div className="mt-4 rounded-md border border-[var(--border)] bg-white p-4" aria-label="First-screen retailer option" data-first-viewport-commerce="true">
-                    <p className="text-xs font-bold uppercase text-[var(--muted)]">{commerceIsAlternative ? "Different product · separate buying option" : "Current buying option"}</p>
-                    <p className="mt-2 font-bold">{commerceProduct.amazonTitle ?? commerceProduct.name}</p>
+                    {mobileDecision ? (
+                      <dl className="space-y-3 text-sm leading-5 md:hidden" aria-label="Mobile decision summary">
+                        <div><dt className="font-bold">Best for</dt><dd className="mt-1 text-[var(--muted)]">{mobileDecision.fit}</dd></div>
+                        <div><dt className="font-bold">Check first</dt><dd className="mt-1 text-[var(--muted)]">{mobileDecision.check}</dd></div>
+                        <div><dt className="font-bold">Model</dt><dd className="mt-1 text-[var(--muted)]">{mobileDecision.model}</dd></div>
+                      </dl>
+                    ) : null}
+                    <p className={`text-xs font-bold uppercase text-[var(--muted)] ${mobileDecision ? "hidden md:block" : ""}`}>{commerceIsAlternative ? "Different product · separate buying option" : "Current buying option"}</p>
+                    <p className={`mt-2 font-bold ${mobileDecision ? "hidden md:block" : ""}`}>{commerceProduct.amazonTitle ?? commerceProduct.name}</p>
                     {commerceIsAlternative ? <p className="mt-1 text-sm leading-5 text-[var(--muted)]">The exact reviewed listing is paused; this button is for the named alternative above.</p> : null}
-                    {commerceProduct.purchaseCheck ? <p className="mt-2 text-sm leading-6 text-[var(--muted)]" data-review-purchase-check="true">{commerceProduct.purchaseCheck}</p> : null}
+                    {commerceProduct.purchaseCheck ? <p className={`mt-2 text-sm leading-6 text-[var(--muted)] ${mobileDecision ? "hidden md:block" : ""}`} data-review-purchase-check="true">{commerceProduct.purchaseCheck}</p> : null}
                     <div className="mt-3">
                       <AffiliateButton site={site.key} product={commerceProduct} offer={commerceOffer} position={commerceIsAlternative ? "review-first-viewport-verified-alternative" : "review-first-viewport"} firstViewport />
                     </div>
@@ -164,14 +172,14 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                     <p className="mt-2 font-semibold">The exact product listing is being rechecked. No unrelated product is substituted.</p>
                   </div>
                 )}
-                <p className="mt-5 text-lg leading-8 text-[var(--muted)]">{buyerFacingSummary(product.summary)}</p>
+                <p className={`mt-5 text-lg leading-8 text-[var(--muted)] ${mobileDecision ? "hidden md:block" : ""}`}>{buyerFacingSummary(product.summary)}</p>
                 {effectiveUpdatedAt ? (
                   <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm font-semibold text-[var(--muted)]">
                     <Link className="underline underline-offset-4" href="/about">Prepared by the {site.name} editorial desk</Link>
                     <span>Updated {effectiveUpdatedAt}</span>
                   </div>
                 ) : null}
-                <div className="mt-6 flex flex-wrap items-center gap-3">
+                <div className={`mt-6 flex-wrap items-center gap-3 ${mobileDecision ? "hidden md:flex" : "flex"}`}>
                   <span className="rounded-md bg-[var(--brand-soft)] px-3 py-2 font-semibold text-[var(--brand-strong)]">{product.bestFor}</span>
                   <span className="rounded-md border border-[var(--border)] bg-white px-3 py-2 text-sm font-semibold text-[var(--muted)]">Price band: {product.priceBand}</span>
                 </div>
@@ -199,7 +207,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                     <p className="mt-1" data-review-purchase-check="true">{product.purchaseCheck}</p>
                   </div>
                 ) : null}
-                {commerceOffer ? (
+                {commerceOffer && !mobileDecision ? (
                   <section
                     aria-label="Mobile purchase decision checks"
                     className="mt-5 rounded-md border border-[var(--border)] bg-white p-4 md:hidden"
@@ -242,7 +250,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
               {searchOpportunity ? <SearchOpportunityBlock opportunity={searchOpportunity} /> : null}
               <SearchOpportunityBacklinks site={site.key} kind="product" slug={slug} />
               <BaseMarketEditionLinks site={site} basePath={`/reviews/${slug}`} />
-              <div className="not-prose mt-5 rounded-md border border-[var(--border)] bg-[var(--surface-muted)] p-5">
+              <div className={`not-prose mt-5 rounded-md border border-[var(--border)] bg-[var(--surface-muted)] p-5 ${mobileDecision ? "hidden md:block" : ""}`}>
                 <h2 className="text-xl font-bold">Quick verdict</h2>
                 <div className="mt-4 grid gap-4 sm:grid-cols-3">
                   <div>
