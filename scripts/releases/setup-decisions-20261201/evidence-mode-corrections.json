@@ -1,0 +1,114 @@
+[
+  {
+    "file": "apps/affiliate/lib/adjacent-expansion-content.ts",
+    "site": "network",
+    "slug": "tp-link-deco-be67-wifi-7-mesh",
+    "previous": "research-synthesis",
+    "current": "official-spec",
+    "reason": "Current sources document model/specification and retail identity; no attributed external tests are present."
+  },
+  {
+    "file": "apps/affiliate/lib/commercial-expansion-content.ts",
+    "site": "network",
+    "slug": "tp-link-deco-be25-wifi-7-mesh",
+    "previous": "research-synthesis",
+    "current": "official-spec",
+    "reason": "Current sources document model/specification and retail identity; no attributed external tests are present."
+  },
+  {
+    "file": "apps/affiliate/lib/commercial-expansion-content.ts",
+    "site": "network",
+    "slug": "tp-link-deco-be85-wifi-7-mesh",
+    "previous": "research-synthesis",
+    "current": "official-spec",
+    "reason": "Current sources document model/specification and retail identity; no attributed external tests are present."
+  },
+  {
+    "file": "apps/affiliate/lib/commercial-expansion-content.ts",
+    "site": "network",
+    "slug": "asus-zenwifi-bt6-wifi-7-mesh",
+    "previous": "research-synthesis",
+    "current": "official-spec",
+    "reason": "Current sources document model/specification and retail identity; no attributed external tests are present."
+  },
+  {
+    "file": "apps/affiliate/lib/network-poe-expansion-content.ts",
+    "site": "network",
+    "slug": "reolink-rla-ps1-poe-switch",
+    "previous": "research-synthesis",
+    "current": "official-spec",
+    "reason": "Current sources document model/specification and retail identity; no attributed external tests are present."
+  },
+  {
+    "file": "apps/affiliate/lib/smarthome-content.ts",
+    "site": "smarthome",
+    "slug": "aqara-smart-lock-u400",
+    "previous": "research-synthesis",
+    "current": "official-spec",
+    "reason": "Current sources document model/specification and retail identity; no attributed external tests are present."
+  },
+  {
+    "file": "apps/affiliate/lib/smarthome-content.ts",
+    "site": "smarthome",
+    "slug": "aqara-smart-lock-u100",
+    "previous": "research-synthesis",
+    "current": "official-spec",
+    "reason": "Current sources document model/specification and retail identity; no attributed external tests are present."
+  },
+  {
+    "file": "apps/affiliate/lib/smarthome-content.ts",
+    "site": "smarthome",
+    "slug": "ring-battery-doorbell-plus-2nd-gen",
+    "previous": "research-synthesis",
+    "current": "official-spec",
+    "reason": "Current sources document model/specification and retail identity; no attributed external tests are present."
+  },
+  {
+    "file": "apps/affiliate/lib/smarthome-content.ts",
+    "site": "smarthome",
+    "slug": "tapo-d210-video-doorbell",
+    "previous": "research-synthesis",
+    "current": "official-spec",
+    "reason": "Current sources document model/specification and retail identity; no attributed external tests are present."
+  },
+  {
+    "file": "apps/affiliate/lib/smarthome-content.ts",
+    "site": "smarthome",
+    "slug": "ecobee-smart-thermostat-premium",
+    "previous": "research-synthesis",
+    "current": "official-spec",
+    "reason": "Current sources document model/specification and retail identity; no attributed external tests are present."
+  },
+  {
+    "file": "apps/affiliate/lib/smarthome-content.ts",
+    "site": "smarthome",
+    "slug": "google-nest-learning-thermostat-4th-gen",
+    "previous": "research-synthesis",
+    "current": "official-spec",
+    "reason": "Current sources document model/specification and retail identity; no attributed external tests are present."
+  },
+  {
+    "file": "apps/affiliate/lib/smarthome-leak-expansion-content.ts",
+    "site": "smarthome",
+    "slug": "aqara-water-leak-sensor-3-pack-hub-kit",
+    "previous": "research-synthesis",
+    "current": "official-spec",
+    "reason": "Current sources document model/specification and retail identity; no attributed external tests are present."
+  },
+  {
+    "file": "apps/affiliate/lib/smarthome-leak-expansion-content.ts",
+    "site": "smarthome",
+    "slug": "govee-wifi-water-leak-detector-3-pack",
+    "previous": "research-synthesis",
+    "current": "official-spec",
+    "reason": "Current sources document model/specification and retail identity; no attributed external tests are present."
+  },
+  {
+    "file": "apps/affiliate/lib/verified-affiliate-batch-content.ts",
+    "site": "network",
+    "slug": "trendnet-teg-s380-2-5g-switch",
+    "previous": "research-synthesis",
+    "current": "official-spec",
+    "reason": "Current sources document model/specification and retail identity; no attributed external tests are present."
+  }
+]
