@@ -11,7 +11,8 @@ const contentDirectory = path.join(root, "apps/affiliate/lib");
 
 assertSearchRecoveryPublishingAllowed({
   sites: Object.keys(expectedCounts),
-  action: "new-product-publication",
+  action: "bulk-family-product-publication",
+  batchId: valueFor("--batch"),
 });
 
 function valueFor(name) {

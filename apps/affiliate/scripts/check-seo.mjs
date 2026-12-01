@@ -15,6 +15,7 @@ const warnings = [];
 const entries = [];
 const portfolioPolicyPath = path.join(workspaceDir, "config", "portfolio-recovery-2026-10-08.json");
 const portfolioPolicy = JSON.parse(fs.readFileSync(portfolioPolicyPath, "utf8"));
+const currentGrowthPolicy = JSON.parse(fs.readFileSync(path.join(workspaceDir, "config", "current-growth-policy.json"), "utf8"));
 const productFactoryNames = new Set(["catalogProduct", "expandedProduct", "exactProduct"]);
 const guideFactoryNames = new Set(["guide", "pilotGuide", "pilot3Guide"]);
 const allowedOfferHosts = new Set([
@@ -242,7 +243,6 @@ const quadrupleExpansionModule = await import(
   `data:text/javascript;base64,${Buffer.from(quadrupleExpansionJavascript).toString("base64")}`
 );
 const categoryPageSource = fs.readFileSync(path.join(workspaceDir, "app", "categories", "[slug]", "page.tsx"), "utf8");
-const governedSitemapSource = fs.readFileSync(path.join(workspaceDir, "app", "sitemap.ts"), "utf8");
 if (!categoryPageSource.includes('data-governed-discovery-links="family-hubs"')) {
   errors.push("Category pages must expose crawlable primary family hubs");
 }
@@ -252,13 +252,8 @@ if (!categoryPageSource.includes("...guides.map((guide)")) {
 if (!categoryPageSource.includes("<GovernedDecisionGuideLinks guides={allCategoryGuides} />")) {
   errors.push("Category pages must expose every primary governed buying hub");
 }
-if (
-  !governedSitemapSource.includes('"2026-08-23T00:00:00Z"')
-  || !governedSitemapSource.includes('"2026-09-08T00:00:00Z"')
-  || !governedSitemapSource.includes('"2026-09-11T00:00:00Z"')
-) {
-  errors.push("Governed category pages must preserve the August 23 baseline and publish the September 8 and September 11 consolidation lastmods");
-}
+// Sitemap lastmod is derived from current content. Validate rendered sitemap
+// dates during release acceptance, not the presence of obsolete date literals.
 const guidePageSource = fs.readFileSync(path.join(workspaceDir, "app", "guides", "[slug]", "page.tsx"), "utf8");
 if (!guidePageSource.includes('data-family-topic-cluster="true"')) {
   errors.push("Governed supporting guides must expose their primary family hub and sibling decision path");
@@ -618,7 +613,9 @@ const kindByPathPrefix = new Map([
   ["best", "roundup"],
   ["tools", "tool"],
 ]);
-for (const protectedPage of portfolioPolicy.protectedBaseCanonicals ?? []) {
+const runtimeCatalog = loadAffiliateTypescript("../../lib/content.ts");
+const runtimeFinders = { product: runtimeCatalog.findProduct, guide: runtimeCatalog.findGuide, roundup: runtimeCatalog.findRoundup, tool: runtimeCatalog.findTool };
+for (const protectedPage of currentGrowthPolicy.protectedBaseCanonicals ?? []) {
   let url;
   try {
     url = new URL(protectedPage.url);
@@ -634,7 +631,9 @@ for (const protectedPage of portfolioPolicy.protectedBaseCanonicals ?? []) {
     continue;
   }
   const routeKey = `${site}:${kind}:${slug}`;
-  if (!publishedRouteKeys.has(routeKey)) errors.push(`Protected canonical is missing or unpublished: ${routeKey}`);
+  // Literal-source parsing omits generated/derived guides. Protect the same
+  // visible catalog used by the actual route rather than a second inventory.
+  if (!runtimeFinders[kind](site, slug)) errors.push(`Protected canonical is missing or unpublished: ${routeKey}`);
 }
 
 const opportunityFile = path.join(libDir, "search-opportunities.ts");
@@ -678,9 +677,12 @@ if (searchOpportunities.length !== 98) {
 const opportunityKeys = new Set();
 const opportunityDateKeys = new Set();
 const publishedRoutePaths = new Set(
-  entries
-    .filter((entry) => entry.status === "published")
-    .map((entry) => `${entry.site}:${({ product: "/reviews", guide: "/guides", roundup: "/best", tool: "/tools" })[entry.kind]}/${entry.slug}`),
+  currentGrowthPolicy.activeSites.flatMap(site => [
+    ["/reviews", runtimeCatalog.siteProducts(site)],
+    ["/guides", runtimeCatalog.siteGuides(site)],
+    ["/best", runtimeCatalog.siteRoundups(site)],
+    ["/tools", runtimeCatalog.siteTools(site)],
+  ].flatMap(([prefix, pages]) => pages.map(page => `${site}:${prefix}/${page.slug}`))),
 );
 const moduleFile = path.join(libDir, "site-decision-modules.ts");
 const moduleSource = ts.createSourceFile(

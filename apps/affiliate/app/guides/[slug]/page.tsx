@@ -4,6 +4,7 @@ import { NetworkContinuation, NetworkPageLead } from "@/components/NetworkJourne
 import { editorialImageAlt, isEditorialCategoryImage, editorialCategoryImageCaption, editorialImageForDisplay } from "@/lib/editorial-image";
 import type { CSSProperties } from "react";
 import { DecisionReference } from "@/components/DecisionReference";
+import { GuideSetupDecision, setupModuleForGuide } from "@/components/GuideSetupDecision";
 import { DecisionWorkedExamples } from "@/components/DecisionWorkedExamples";
 import { GuideTaskAlternative } from "@/components/GuideTaskAlternative";
 import { GuideTaskPaths } from "@/components/GuideTaskPaths";
@@ -244,6 +245,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     rawGuide.familySlug ? siteGuideFamily(site.key, rawGuide.familySlug) : [rawGuide],
   );
   const tailoredGuide = Boolean(guide.decisionLayout || focusedSearchAnswer(site.key, "guide", slug));
+  const setupModule = setupModuleForGuide(site.key, guide.slug);
   const authoredTaskPaths = taskGuidePaths(site.key, guide.slug);
   const taskOnly = guide.purchaseFlow === "task-links" || Boolean(authoredTaskPaths);
   const searchOpportunity = findSearchOpportunity(site.key, "guide", slug);
@@ -370,7 +372,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <h2 className="mt-2 scroll-mt-24 text-xl font-bold" id="guide-quick-answer">{answerHeading}</h2>
           <p className="mt-3 leading-7 text-[var(--text)]">{directAnswer}</p>
         </section>
-        <details className="guide-toc mt-6"><summary>On this page</summary><nav aria-label="Guide contents"><ul><li><a href="#guide-quick-answer">Quick answer</a></li>{guide.comparisonTable ? <li><a href="#guide-comparison">Decision table</a></li> : null}{worksheetKind ? <li><a href="#fit-worksheet">Measurement worksheet</a></li> : null}{plannerTopic ? <li><a href="#compatibility-checker">Check my setup</a></li> : null}{plannerTopic === "mini-pcs" ? <li><a href="#parts-reference">Parts, quantities and exact-FRU steps</a></li> : null}{guide.sections.map((section, index) => <li key={`${index}-${section.heading}`}><a href={`#guide-section-${index + 1}`}>{buyerFacingHeading(section.heading)}</a></li>)}</ul></nav></details>
+        <details className="guide-toc mt-6"><summary>On this page</summary><nav aria-label="Guide contents"><ul><li><a href="#guide-quick-answer">Quick answer</a></li>{guide.comparisonTable ? <li><a href="#guide-comparison">Decision table</a></li> : null}{setupModule ? <li><a href={setupModule === "xfinity" ? "#xfinity-setup-planner" : "#aqara-feature-check"}>{setupModule === "xfinity" ? "Build my setup checklist" : "Check my exact Aqara device"}</a></li> : null}{worksheetKind ? <li><a href="#fit-worksheet">Measurement worksheet</a></li> : null}{plannerTopic ? <li><a href="#compatibility-checker">Check my setup</a></li> : null}{plannerTopic === "mini-pcs" ? <li><a href="#parts-reference">Parts, quantities and exact-FRU steps</a></li> : null}{guide.sections.map((section, index) => <li key={`${index}-${section.heading}`}><a href={`#guide-section-${index + 1}`}>{buyerFacingHeading(section.heading)}</a></li>)}</ul></nav></details>
+        <GuideSetupDecision site={site.key} slug={guide.slug} />
         {plannerTopic ? <>
           <CompatibilityPlanner topic={plannerTopic as PlannerTopic} initialModel={miniPcProfiles.find((model) => model.guide === guide.slug)?.id} purchaseOptions={compatibilityPurchaseOptions(site.key, plannerTopic)} />
           <UpgradePartsReference modelId={miniPcProfiles.find((model) => model.guide === guide.slug)?.id ?? ""} />

@@ -582,7 +582,7 @@ export const adjacentExpansionProducts: Product[] = [
   },
   {
 "purchaseCheck": "Compare the selected two-pack when a defined WAN, backhaul or local-transfer path can use its single 10 GbE port. Count the other 2.5 GbE and 1 GbE ports separately and match regional hardware/firmware. The retailer component table contains a quantity typo; confirm two nodes and two supplies. Keep adequate existing Wi-Fi; coverage and signal-class numbers are not measured results.",
-"evidenceMode": "research-synthesis",
+"evidenceMode": "official-spec",
 "imageAlt": "Editorial illustration of the product category; not a photograph of the selected retail unit.",
 "researchNote": "November 1 selected US10001 identity/offer state and the named manufacturer product, specification or support sections reviewed. This is documented purchase research, not a physical speed, installation, security, alert, comfort or reliability test. Applicable manual scope and remaining revision/service conditions are explicit; no whole-manual claim is implied.",
 

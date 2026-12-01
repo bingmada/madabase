@@ -8,7 +8,7 @@ const amazonSource = (asin: string, note: string) => ({ name: `Amazon listing fo
 export const smartHomeLeakExpansionProducts: Product[] = [
   {
 "purchaseCheck": "The current bundle description names M100 and three leak sensors. Document the complete alert path before buying: the M100 original does not establish an audible alarm function, and the listing’s generic Aqara Hub alarm sentence is insufficient. Confirm any separate sound-producing device, notifications and fallback. No automatic shutoff is included. November 1 return shipping may be charged; keep suitable existing leak protection.",
-"evidenceMode": "research-synthesis",
+"evidenceMode": "official-spec",
 "imageAlt": "Editorial illustration of the product category; not a photograph of the selected retail unit.",
 "researchNote": "November 1 selected US10001 identity/offer state and the named manufacturer product, specification or support sections reviewed. This is documented purchase research, not a physical speed, installation, security, alert, comfort or reliability test. Applicable manual scope and remaining revision/service conditions are explicit; no whole-manual claim is implied.",
 
@@ -96,7 +96,7 @@ export const smartHomeLeakExpansionProducts: Product[] = [
   },
   {
 "purchaseCheck": "The exact three-pack remains unavailable in the November 1 US observation, so its shortcut stays paused; no restock date or EOL is inferred. The linked original names H5040 gateway and H5054 sensors. Existing owners should distinguish the local detector sound from gateway/Wi-Fi/app delivery. Keep suitable protection or compare another kit’s complete alert path; do not substitute a newer Govee model’s pairing instructions.",
-"evidenceMode": "research-synthesis",
+"evidenceMode": "official-spec",
 "imageAlt": "Editorial illustration of the product category; not a photograph of the selected retail unit.",
 "researchNote": "November 1 selected US10001 identity/offer state and the named manufacturer product, specification or support sections reviewed. This is documented purchase research, not a physical speed, installation, security, alert, comfort or reliability test. Applicable manual scope and remaining revision/service conditions are explicit; no whole-manual claim is implied.",
 
