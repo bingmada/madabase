@@ -9,7 +9,11 @@ import { getAffiliatePrisma, hasDatabaseUrl } from "@/lib/db";
 const headers={"Cache-Control":"private, no-store"};
 let catalog:ReturnType<typeof allShoppingChoices>|undefined;
 export async function POST(request:Request) {
-  const requestHost=request.headers.get("host")||new URL(request.url).host;
+  let requestHost=request.headers.get("host")||new URL(request.url).host;
+  // Next's patched fetch normalizes Host. Accept the Main collector's fixed
+  // host only on the loopback listener; never trust this header on public hosts.
+  const internalHost=request.headers.get("x-madabase-collector-host");
+  if(/^(127\.0\.0\.1|localhost)(:\d+)?$/.test(requestHost)&&internalHost&&/^(madabase\.com|localhost(?::\d+)?|127\.0\.0\.1(?::\d+)?)$/.test(internalHost))requestHost=internalHost;
   let host:string;
   try {
     host=new URL(`https://${requestHost}`).hostname;
