@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-05T03:57:00.510919+00:00",
   "mode": "focused-experiments",
   "authorization": "Owner explicitly authorized the December 5 shopping measurement, homepage cards/order and Xfinity/Deco/Aqara follow-up, including direct publication after validation. Site retirement and new merchants are outside this scope.",
   "activeSites": [
@@ -346,7 +346,7 @@
   },
   "currentWork": {
     "id": "shopping-followup-20261205",
-    "status": "implementing",
+    "status": "published_verified",
     "tasks": [
       "First-party discovery, filtering, comparison and canonical model-open events joined to existing merchant clicks",
       "Eligible-link-first broad category ordering and shorter cards retaining exact limits and reference models",
@@ -366,7 +366,20 @@
     "remainingGovernance": [
       "Claim-level model/region/revision provenance and invalidation across older prose."
     ],
-    "successClaim": "A validated release does not establish traffic recovery, human US buyers or increased commission."
+    "successClaim": "A validated release does not establish traffic recovery, human US buyers or increased commission.",
+    "publication": {
+      "at": "2026-12-05T03:45:19.476003+00:00",
+      "verifiedAt": "2026-12-05T03:57:00.510919+00:00",
+      "clientTimeZone": "Asia/Shanghai",
+      "sourceRevision": "8bcc13149af54a5c4e045a12f43cd1d4994cd254",
+      "deployedRevision": "946181363780bcd8bc797ba8b7677ff9ebf93c65",
+      "buildIds": {
+        "main": "-9uJHwJK-2OcmMmJ8Tbw6",
+        "affiliate": "K42F_OpxqobGf11OnGuKq"
+      },
+      "receipt": "scripts/releases/shopping-followup-20261205/acceptance.json",
+      "measurementCaveat": "New anonymous browser sessions and discovery events start with this release. Use matched complete periods; technical acceptance does not establish traffic recovery or earnings."
+    }
   },
   "automaticPublication": {
     "guardedActions": [

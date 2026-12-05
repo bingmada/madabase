@@ -1,0 +1,75 @@
+{
+  "status": "published_verified",
+  "publishedAt": "2026-12-05T03:45:19.476003+00:00",
+  "verifiedAt": "2026-12-05T03:57:00.510919+00:00",
+  "clientTimeZone": "Asia/Shanghai",
+  "sourceRevision": "8bcc13149af54a5c4e045a12f43cd1d4994cd254",
+  "deployedRevision": "946181363780bcd8bc797ba8b7677ff9ebf93c65",
+  "buildIds": {
+    "main": "-9uJHwJK-2OcmMmJ8Tbw6",
+    "affiliate": "K42F_OpxqobGf11OnGuKq"
+  },
+  "scope": [
+    "Main plus all five active Affiliate sites",
+    "First-party shopping measurement, canonical model-open to retailer-click joins and read-only report",
+    "Eligible-link-first interleaving, compact cards with retained complete specifications and reference models",
+    "Xfinity topology, Deco ports and pack decisions, Aqara protocol paths and missing-device checks"
+  ],
+  "newIndexableUrls": 0,
+  "newMerchants": 0,
+  "siteRetirement": false,
+  "validation": {
+    "local": {
+      "pages": 39,
+      "assets": 93,
+      "failed": 0
+    },
+    "origin": {
+      "pages": 39,
+      "assets": 93,
+      "failed": 0
+    },
+    "public": {
+      "pages": 39,
+      "assets": 93,
+      "failed": 0,
+      "initialTransportFailures": 2,
+      "targetedRetriesPassed": true
+    },
+    "publicApi": {
+      "cases": 8,
+      "passed": true,
+      "qaPersisted": false
+    },
+    "sitemaps": 6,
+    "browserDesktopAndMobile": true,
+    "deploymentFailureTests": 40,
+    "servicesActiveZeroRestarts": true,
+    "localPreviewProcessesStopped": true
+  },
+  "cache": {
+    "exactUrls": 29,
+    "categoryPrefixes": 5,
+    "acknowledged": true,
+    "hostnameRootPurge": false
+  },
+  "measurementLimits": [
+    "Counts start with this collection version. Earlier tab sessions are not an equivalent denominator.",
+    "Entry context is first observed measurement context; navigation before any measured interaction and blocked cookies can leave gaps.",
+    "Source/channel/device are not verified US human shoppers. Search landings, events, merchant clicks, orders and paid earnings remain separate.",
+    "No traffic recovery, conversion lift, fresh stock, or new hands-on product test is established by release acceptance."
+  ],
+  "evidenceSha256": {
+    "artifact.json": "f6f8f418a2f9f5b63913957584b0992282d125f21b74180ac573d27d7243c53b",
+    "local-acceptance.json": "ea91a3f06255f043c87afcc31f2c0da9f413813eaef8b7d06bb6cec49a3f26ef",
+    "local-api-acceptance.json": "55b1a365a2e31bdb33341626bb7924085c6a9eda19cff89a2f66545a7bc1f64b",
+    "local-browser-acceptance.json": "6b1537551087175fa44aed607658912dc192746b0f537322ea58ade1383cced8",
+    "origin-receipt.json": "c351bfce9f21e6dc30a3cb2b5da7e435c9859df1f62502f1159fdf06f1b16bdf",
+    "cache-receipt.json": "6a7cf1c5fa9f8e6e551609a0935b88781e4f0c0fa2a94c4f099e259cca30c150",
+    "public-acceptance-initial.json": "e2a70b6528574db590d70f2e3272da24cb4a12f59b68d490bdc0af6b8d093fa1",
+    "public-acceptance.json": "1f92068e3314d53588671962a89b2dbef1bfa2608bc9831c16fb5b4c036948f3",
+    "public-api-acceptance.json": "55b1a365a2e31bdb33341626bb7924085c6a9eda19cff89a2f66545a7bc1f64b",
+    "public-browser-acceptance.json": "2b42c427da3041c63e8d234a4e28bb88afb63a5b69425b612a960876a3ea68bf",
+    "final-health.json": "74530891ddd7e7e9e940143681d48c7712d445ecbb6f5ac24f76915d32a869b3"
+  }
+}

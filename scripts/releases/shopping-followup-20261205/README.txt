@@ -14,3 +14,7 @@ The existing dual-app controller retains 768 MiB forecast before any stop and 70
 Rollback: python3 scripts/releases/shopping-followup-20261205/deploy.py rollback
 
 After origin acceptance, refresh only the affected explicit page URLs and the /categories/ directory prefixes listed in purge files. Never use a hostname-root, zone or global purge. A prefix excludes the scheme and must not end at the hostname root. Then verify public pages, API QA responses, browser desktop/mobile paths and service health. Local checks currently cover 39 pages, 93 resources, six sitemap memberships and eight API cases; this is bounded release acceptance, not a repeat of the prior full content audit or evidence of SEO improvement.
+
+PUBLISHED: 2026-12-05T03:45:19.476003+00:00 UTC, deployed revision 946181363780bcd8bc797ba8b7677ff9ebf93c65. Origin and public acceptance each passed 39 pages, 93 static resources and six unchanged sitemap memberships. Two initial public transport failures were retained and passed targeted curl TLS rechecks; no certificate checks were bypassed. Eight public API cases passed with QA excluded from persistence. Both production services are active with zero restarts. See acceptance.json and its hashed evidence.
+
+Measurement context starts at the first observed interaction. Navigation before any measured event, and blocked cookies, can leave source or cross-host gaps; do not treat this as a census of all visits or a paid-order attribution system.

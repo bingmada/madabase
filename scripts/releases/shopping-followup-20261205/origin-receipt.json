@@ -1,0 +1,157 @@
+{
+  "revision": "946181363780bcd8bc797ba8b7677ff9ebf93c65",
+  "status": "origin-verified",
+  "startedAt": 1796442314.2379386,
+  "completedAt": 1796442319.4760034,
+  "forecast": {
+    "capacity": {
+      "passed": false,
+      "availableMiB": 243.80078125,
+      "sliceHeadroomMiB": "unlimited",
+      "requiredMiB": 704,
+      "candidateMiB": 512,
+      "reserveMiB": 192,
+      "pressureAvg10": 0.05,
+      "reasons": [
+        "Insufficient MemAvailable; swap does not count as candidate capacity."
+      ]
+    },
+    "reclaimedAnonymousMiB": 732.65625,
+    "projectedMiB": 976.45703125,
+    "requiredMiB": 768
+  },
+  "gates": {
+    "main": {
+      "passed": true,
+      "availableMiB": 964.25390625,
+      "sliceHeadroomMiB": "unlimited",
+      "requiredMiB": 704,
+      "candidateMiB": 512,
+      "reserveMiB": 192,
+      "pressureAvg10": 0.05,
+      "reasons": []
+    },
+    "affiliate": {
+      "passed": true,
+      "availableMiB": 891.15234375,
+      "sliceHeadroomMiB": "unlimited",
+      "requiredMiB": 704,
+      "candidateMiB": 512,
+      "reserveMiB": 192,
+      "pressureAvg10": 0.05,
+      "reasons": []
+    }
+  },
+  "verification": {
+    "main": {
+      "criticalPages": 2,
+      "hostSitemaps": 1,
+      "buildId": "-9uJHwJK-2OcmMmJ8Tbw6"
+    },
+    "affiliate": {
+      "criticalPages": 13,
+      "hostSitemaps": 5,
+      "buildId": "K42F_OpxqobGf11OnGuKq"
+    }
+  },
+  "shoppingApi": [
+    {
+      "app": "main",
+      "ok": true,
+      "persisted": false,
+      "validated": true,
+      "reason": "qa_visit"
+    },
+    {
+      "app": "affiliate",
+      "ok": true,
+      "persisted": false,
+      "validated": true,
+      "reason": "qa_visit"
+    }
+  ],
+  "currentPointersVerified": true,
+  "apps": {
+    "main": {
+      "old": "/srv/madabase-main/releases/platform-remediation-20261201-b9c89014c443d21861fe466978075c86486ab570",
+      "new": "/srv/madabase-main/releases/shopping-followup-20261205-946181363780bcd8bc797ba8b7677ff9ebf93c65",
+      "sha256": "df4f8f1fbf631a43d05b833f4c97000da4a38729ddd582ab4296378d04bd5a09",
+      "retainedAssets": 89
+    },
+    "affiliate": {
+      "old": "/srv/madabase-affiliate/releases/platform-remediation-20261201-b9c89014c443d21861fe466978075c86486ab570",
+      "new": "/srv/madabase-affiliate/releases/shopping-followup-20261205-946181363780bcd8bc797ba8b7677ff9ebf93c65",
+      "sha256": "f197ab025226e71754e44c03f9a54ad50f9749bcadb0f2ad3a4ecbb87ac248d8",
+      "retainedAssets": 287
+    }
+  },
+  "health": {
+    "main": [
+      "MainPID=874912",
+      "NRestarts=0",
+      "WorkingDirectory=/srv/madabase-main/releases/shopping-followup-20261205-946181363780bcd8bc797ba8b7677ff9ebf93c65",
+      "ActiveState=active"
+    ],
+    "affiliate": [
+      "MainPID=875028",
+      "NRestarts=0",
+      "WorkingDirectory=/srv/madabase-affiliate/releases/shopping-followup-20261205-946181363780bcd8bc797ba8b7677ff9ebf93c65",
+      "ActiveState=active"
+    ]
+  },
+  "retiredServices": {
+    "test": "inactive",
+    "tools": "inactive",
+    "wellness": "inactive"
+  },
+  "originAcceptance": {
+    "checked": 39,
+    "assetsChecked": 93,
+    "failed": 0,
+    "mode": "origin",
+    "sitemaps": [
+      {
+        "host": "baby.madabase.com",
+        "urls": 245,
+        "added": [],
+        "removed": [],
+        "errors": []
+      },
+      {
+        "host": "homeoffice.madabase.com",
+        "urls": 252,
+        "added": [],
+        "removed": [],
+        "errors": []
+      },
+      {
+        "host": "madabase.com",
+        "urls": 13,
+        "added": [],
+        "removed": [],
+        "errors": []
+      },
+      {
+        "host": "network.madabase.com",
+        "urls": 185,
+        "added": [],
+        "removed": [],
+        "errors": []
+      },
+      {
+        "host": "pets.madabase.com",
+        "urls": 194,
+        "added": [],
+        "removed": [],
+        "errors": []
+      },
+      {
+        "host": "smarthome.madabase.com",
+        "urls": 258,
+        "added": [],
+        "removed": [],
+        "errors": []
+      }
+    ]
+  }
+}

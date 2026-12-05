@@ -1,0 +1,18 @@
+{
+  "observedAt": "2026-12-05T03:54:42.343Z",
+  "source": "Read-only systemctl show in authorized Workbench UI",
+  "main": {
+    "MainPID": "874912",
+    "NRestarts": "0",
+    "ActiveState": "active"
+  },
+  "affiliate": {
+    "MainPID": "875028",
+    "NRestarts": "0",
+    "ActiveState": "active"
+  },
+  "expectedPids": {
+    "main": "874912",
+    "affiliate": "875028"
+  }
+}
