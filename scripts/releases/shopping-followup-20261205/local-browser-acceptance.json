@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "mainNineCardsEligibleAndFiveCategories": true,
+  "filterMesh": 7,
+  "comparisonTwoModels": true,
+  "referenceFlexispotSearchable": true,
+  "mobileViewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mobilePageNoHorizontalOverflow": true,
+  "comparisonTableScrollable": true,
+  "xfinityKeepCurrentBranch": true,
+  "decoPortRoutesRendered": true,
+  "aqaraP2Filter": true,
+  "qaFlag": true,
+  "merchantLinksNotClicked": true
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "host": "baby.madabase.com",
+    "added": [],
+    "removed": []
+  },
+  {
+    "host": "homeoffice.madabase.com",
+    "added": [],
+    "removed": []
+  },
+  {
+    "host": "madabase.com",
+    "added": [
+      "https://madabase.com"
+    ],
+    "removed": [
+      "https://madabase.com/"
+    ]
+  },
+  {
+    "host": "network.madabase.com",
+    "added": [],
+    "removed": []
+  },
+  {
+    "host": "pets.madabase.com",
+    "added": [],
+    "removed": []
+  },
+  {
+    "host": "smarthome.madabase.com",
+    "added": [],
+    "removed": []
+  }
+]
