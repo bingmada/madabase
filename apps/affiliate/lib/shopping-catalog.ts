@@ -135,7 +135,7 @@ export function shoppingChoicesForSite(site: SiteKey, category?: string): Shoppi
 
 export function allShoppingChoices(): ShoppingChoice[] {
   const sites: SiteKey[] = ["homeoffice", "network", "smarthome", "baby", "pet"];
-  const groups = sites.map(site => shoppingChoicesForSite(site));
+  const groups = sites.map(site => shoppingChoicesForSite(site).sort((a,b)=>Number(b.retailerLinkProvided)-Number(a.retailerLinkProvided)));
   // Interleave categories so the first screen is a useful cross-section, not a site-by-site dump.
   return Array.from({ length: Math.max(...groups.map(group => group.length)) }, (_, index) => groups.flatMap(group => group[index] ? [group[index]] : [])).flat().map(choice => {
     const host = `https://${choice.site === "pet" ? "pets" : choice.site}.madabase.com`;

@@ -1,5 +1,29 @@
 [
   {
+    "site": "network",
+    "title": "Deco BE63 vs BE67 vs BE85: Which Ports Do You Need?",
+    "href": "https://network.madabase.com/guides/deco-be63-vs-be67-vs-be85-buying-guide",
+    "summary": "Compare the US models by usable Ethernet ports, wired backhaul and equal pack sizes. Map your WAN and LAN before paying for 10GbE.",
+    "updatedAt": "2026-12-05",
+    "change": "Clarified the usable WAN/LAN port map and pack-size decision using current US specifications; retained the separate purchase identities and untested performance limits."
+  },
+  {
+    "site": "network",
+    "title": "Xfinity Bridge Mode: What Changes & When to Use It",
+    "href": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+    "summary": "Keep Xfinity routing, use your own router in bridge mode, or plan a separate modem. Compare the wiring and feature losses before changing settings.",
+    "updatedAt": "2026-12-05",
+    "change": "Added three wiring routes with separate gateway, bridge-mode and modem-replacement checks; rechecked Xfinity mode and feature limits."
+  },
+  {
+    "site": "smarthome",
+    "title": "Aqara M3 & Home Assistant: Bridge Setup and Missing Devices",
+    "href": "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide",
+    "summary": "Separate M3 Zigbee bridging from native Matter and FP2 HomeKit paths. Check missing devices and features before replacing a working integration.",
+    "updatedAt": "2026-12-05",
+    "change": "Separated Zigbee bridging, native Matter and FP2 paths; added missing-device checks while preserving exact-sensor evidence and untested entity limits."
+  },
+  {
     "site": "baby",
     "title": "Table Booster Seats: Chair Fit, Restraints & Buying Checks",
     "href": "https://baby.madabase.com/guides/table-booster-seats-buying-guide",

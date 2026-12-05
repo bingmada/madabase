@@ -5,6 +5,7 @@ import { reviewedNetworkComparison } from "./network-comparisons";
 import { networkPagePlan } from "./network-journeys";
 import { applySeoQualityImprovements } from "./seo-quality-improvements";
 import { applyReviewedGuideContent } from "./reviewed-guide-content";
+import { focusedShoppingGuide } from "./focused-shopping-guides";
 import { applyReviewedRoundupContent } from "./reviewed-roundup-content";
 import { addEditorialExpansionLinks, editorialExpansionGuides } from "./october-editorial-expansion";
 import { upgradeGuides } from "./upgrade-guides";
@@ -4339,6 +4340,7 @@ for (let index = 0; index < guides.length; index += 1) {
   guides[index] = addBottleWasherPilotLinks(applyReviewedGuideContent(applySeoQualityImprovements(addEditorialExpansionLinks({ ...repaired, sources: repaired.sources?.filter((source) => !isBlockedAmazonSource(repaired.site, source.url)) }))));
   const answer = guides[index].site === "network" ? networkPagePlan(`/guides/${guides[index].slug}`)?.answer : undefined;
   if (answer) guides[index] = {...guides[index],quickAnswer:answer,updatedAt:"November 7, 2026"};
+  guides[index] = focusedShoppingGuide(guides[index]);
 }
 
 const includeDrafts = process.env.AFFILIATE_INCLUDE_DRAFTS === "1";

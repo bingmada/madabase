@@ -2,32 +2,21 @@
 
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
-import { isQaVisit } from "../../../shared/analytics-traffic";
-import { commerceContextChannel, commercePage, exposureQualified, exposureStartedAt, knownAutomation, type CommerceEventType } from "@/lib/commerce-events";
+import { analyticsExcluded, shoppingSession } from "../../../shared/shopping-analytics";
+import { commercePage, exposureQualified, exposureStartedAt, type CommerceEventType } from "@/lib/commerce-events";
 
-type Entry = ReturnType<typeof commerceContextChannel>;
-type Session = {id:string;last:number;entry:Entry};
-let fallbackSession: Session | undefined;
 const delivered = new Set<string>();
 const pending = new Set<string>();
-function currentSession(): Session {
-  let session = fallbackSession;
-  try { session = JSON.parse(sessionStorage.getItem("madabase:commerce-session") || "null") ?? session; } catch { /* Storage is optional. */ }
-  if (!session || typeof session !== "object" || !/^[a-f0-9-]{36}$/.test(session.id) || !Number.isFinite(session.last) || !session.entry || Date.now() - session.last > 30*60*1000) session = {id:crypto.randomUUID(),last:Date.now(),entry:commerceContextChannel(document.referrer,location.search)};
-  session.last = Date.now(); fallbackSession = session;
-  try { sessionStorage.setItem("madabase:commerce-session",JSON.stringify(session)); } catch { /* In-memory session for this document. */ }
-  return session;
-}
 
 export function CommerceAnalytics({site,releaseId}: {site:string;releaseId:string}) {
   const path = usePathname();
   useEffect(() => {
-    if (!commercePage(path) || isQaVisit() || navigator.webdriver || knownAutomation(navigator.userAgent) || !location.hostname.endsWith(".madabase.com")) return;
+    if (!commercePage(path) || analyticsExcluded() || !location.hostname.endsWith(".madabase.com")) return;
     const device = /iPad|Tablet|Android(?!.*Mobile)/i.test(navigator.userAgent) ? "tablet" : /Mobile|iPhone/i.test(navigator.userAgent) ? "mobile" : "desktop";
     let stopped = false;
     async function emit(eventType: CommerceEventType, anchor?: HTMLAnchorElement) {
-      if (isQaVisit() || stopped) return;
-      const session = currentSession();
+      if (analyticsExcluded() || stopped) return;
+      const session = shoppingSession();
       const productSlug = anchor?.dataset.commerceProduct ?? "";
       const merchant = anchor?.dataset.commerceMerchant ?? "";
       const position = anchor?.dataset.commercePosition ?? "";
