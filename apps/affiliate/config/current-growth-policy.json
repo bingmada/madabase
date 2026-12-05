@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T11:49:33.643750+00:00",
+  "updatedAt": "2026-12-05",
   "mode": "focused-experiments",
-  "authorization": "Owner accepted the December 1 content/rule reset and explicitly deferred site retirement. This records this task scope, not standing authority for future publication or infrastructure changes.",
+  "authorization": "Owner explicitly authorized the December 5 shopping measurement, homepage cards/order and Xfinity/Deco/Aqara follow-up, including direct publication after validation. Site retirement and new merchants are outside this scope.",
   "activeSites": [
     "network",
     "smarthome",
@@ -345,41 +345,28 @@
     "record": "apps/affiliate/reports/portfolio-direction-2026-12-01/assessment.json"
   },
   "currentWork": {
-    "id": "platform-remediation-20261201",
-    "status": "published_verified",
+    "id": "shopping-followup-20261205",
+    "status": "implementing",
     "tasks": [
-      "Full audited-content repairs with retained evidence limits",
-      "Shared broad category/task/model selection and up-to-three comparison",
-      "Main search, shopping and editorial-update snapshots deployed with Affiliate",
-      "Regional purchase qualification and context-image replacement"
+      "First-party discovery, filtering, comparison and canonical model-open events joined to existing merchant clicks",
+      "Eligible-link-first broad category ordering and shorter cards retaining exact limits and reference models",
+      "Xfinity wiring routes, Deco WAN/LAN and pack choice, Aqara device path and missing-feature checks"
     ],
     "newIndexableUrls": 0,
     "newMerchants": 0,
     "siteRetirement": false,
-    "publication": {
-      "at": "2026-12-01T11:39:33.669676+00:00",
-      "verifiedAt": "2026-12-01T11:49:33.643750+00:00",
-      "clientTimeZone": "Asia/Shanghai",
-      "sourceRevision": "77ae27c3d764b1ea83dd429267424b402109b191",
-      "deployedRevision": "b9c89014c443d21861fe466978075c86486ab570",
-      "buildIds": {
-        "main": "kmQ1Pc-p9KaUnRX26Ppzr",
-        "affiliate": "Mdlu1fKVStwUXFj5MQfEY"
-      },
-      "receipt": "scripts/releases/platform-remediation-20261201/acceptance.json",
-      "measurementCaveat": "This broad UI/content release follows earlier December 1 D8/Xfinity titles and setup tools; later page-level changes cannot isolate those effects without a suitable comparison."
-    },
-    "priorExperiment": "setup-decisions-20261201 is retained in workHistory with its original review and investment decisions.",
+    "measure": [
+      "Qualified organic landings separately from raw search clicks",
+      "Anonymous discovery/filter/compare/model-open sessions",
+      "Retailer clicks with and without an observed prior canonical model open",
+      "Attributable orders and reported earnings separately"
+    ],
+    "measurementCaveat": "First-party browser sessions now cross Madabase hosts where cookies are available; older tab sessions are not an equivalent denominator. Content market is not visitor country. Review matching complete periods and identify QA/automation limits.",
+    "reviewTarget": "Around 2026-12-12, using available complete periods; low volume does not automatically extend investment.",
     "remainingGovernance": [
       "Claim-level model/region/revision provenance and invalidation across older prose."
     ],
-    "measure": [
-      "Qualified organic landings",
-      "Model filters and shortlist use where observable",
-      "Merchant clicks",
-      "Attributable orders and commission separately from clicks"
-    ],
-    "successClaim": "Publication and technical acceptance do not establish traffic recovery or earnings."
+    "successClaim": "A validated release does not establish traffic recovery, human US buyers or increased commission."
   },
   "automaticPublication": {
     "guardedActions": [
@@ -429,6 +416,43 @@
         "Attributable orders/commission, separately from clicks"
       ],
       "successClaim": "Publication, index requests and interactions do not establish traffic recovery or earnings."
+    },
+    {
+      "id": "platform-remediation-20261201",
+      "status": "published_verified",
+      "tasks": [
+        "Full audited-content repairs with retained evidence limits",
+        "Shared broad category/task/model selection and up-to-three comparison",
+        "Main search, shopping and editorial-update snapshots deployed with Affiliate",
+        "Regional purchase qualification and context-image replacement"
+      ],
+      "newIndexableUrls": 0,
+      "newMerchants": 0,
+      "siteRetirement": false,
+      "publication": {
+        "at": "2026-12-01T11:39:33.669676+00:00",
+        "verifiedAt": "2026-12-01T11:49:33.643750+00:00",
+        "clientTimeZone": "Asia/Shanghai",
+        "sourceRevision": "77ae27c3d764b1ea83dd429267424b402109b191",
+        "deployedRevision": "b9c89014c443d21861fe466978075c86486ab570",
+        "buildIds": {
+          "main": "kmQ1Pc-p9KaUnRX26Ppzr",
+          "affiliate": "Mdlu1fKVStwUXFj5MQfEY"
+        },
+        "receipt": "scripts/releases/platform-remediation-20261201/acceptance.json",
+        "measurementCaveat": "This broad UI/content release follows earlier December 1 D8/Xfinity titles and setup tools; later page-level changes cannot isolate those effects without a suitable comparison."
+      },
+      "priorExperiment": "setup-decisions-20261201 is retained in workHistory with its original review and investment decisions.",
+      "remainingGovernance": [
+        "Claim-level model/region/revision provenance and invalidation across older prose."
+      ],
+      "measure": [
+        "Qualified organic landings",
+        "Model filters and shortlist use where observable",
+        "Merchant clicks",
+        "Attributable orders and commission separately from clicks"
+      ],
+      "successClaim": "Publication and technical acceptance do not establish traffic recovery or earnings."
     }
   ]
 }

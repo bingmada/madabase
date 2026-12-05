@@ -21,9 +21,9 @@ export async function POST(request: Request) {
   if (payload.eventType !== "content_view" && !isPublishedCommerceClick(payload.site,payload.productSlug,payload.merchant)) {
     return NextResponse.json({ok:false,reason:"invalid_offer"},{status:400,headers});
   }
-  let qa = host === "localhost" || host === "127.0.0.1" || host.endsWith(".localhost");
+  let qa = host === "localhost" || host === "127.0.0.1" || host.endsWith(".localhost") || (request.headers.get("cookie") || "").split("; ").includes("madabase_qa=1");
   try {qa ||= hasQaParameters(new URL(request.headers.get("referer") || request.url).search);} catch { /* No valid referrer. */ }
-  if (qa || knownAutomation(request.headers.get("user-agent") || "")) return NextResponse.json({ok:true,persisted:false,validated:true,reason:qa?"qa_visit":"known_automation"},{headers});
+  if (qa || knownAutomation(request.headers.get("user-agent") || "") || request.headers.get("dnt")==="1" || request.headers.get("sec-gpc")==="1") return NextResponse.json({ok:true,persisted:false,validated:true,reason:qa?"qa_visit":"excluded_traffic"},{headers});
   if (!hasDatabaseUrl()) return NextResponse.json({ok:true,persisted:false,reason:"database_unavailable"},{status:202,headers});
   const id = createHash("sha256").update(JSON.stringify([payload.sessionId,payload.site,payload.path,payload.releaseId,payload.eventType,payload.productSlug,payload.merchant,payload.position])).digest("hex");
   try {

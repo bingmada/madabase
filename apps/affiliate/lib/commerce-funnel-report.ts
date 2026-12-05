@@ -1,4 +1,4 @@
-import type { CommerceEvent } from "./commerce-events";
+import { commerceEventTypes, type CommerceEvent } from "./commerce-events";
 type Row = CommerceEvent & {createdAt:string | Date};
 
 export function commerceFunnelReport(events: readonly Row[], start: string, end: string) {
@@ -7,6 +7,7 @@ export function commerceFunnelReport(events: readonly Row[], start: string, end:
   const pages = new Map<string,{dimensions:object;content:Set<string>;clicks:Set<string>}>();
   const buttons = new Map<string,{dimensions:object;views:Set<string>;clicks:Set<string>}>();
   for(const event of events) {
+    if(!commerceEventTypes.includes(event.eventType)) continue;
     const at = new Date(event.createdAt).getTime();
     if (at < from || at >= until || !Number.isFinite(at)) continue;
     const dimensions = {site:event.site,path:event.path,releaseId:event.releaseId,device:event.device,market:event.market,channel:event.channel,source:event.source,campaign:event.campaign};

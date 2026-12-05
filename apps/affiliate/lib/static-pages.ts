@@ -139,7 +139,7 @@ export function getStaticPages(site: SiteConfig): StaticPage[] {
         },
         {
           heading: "Shopping-path measurement",
-          body: "We use a random identifier in tab session storage to count content visits, visible shopping buttons and retailer clicks. A session expires after 30 minutes of inactivity. Records include the page path, exact product and merchant, button position, site version, broad device type and referral channel. We do not send calculator answers, form values, full referring URLs or search terms to this measurement system. You can clear tab storage through your browser controls.",
+          body: "An anonymous first-party madabase_journey cookie connects filters, comparisons, model-page visits, visible shopping buttons and retailer clicks across Madabase publications. It expires after 30 minutes without a measured interaction. Records include page paths, recorded product and merchant identifiers, button position, site version, coarse device type and referral channel. We do not send calculator answers, form values, full referring URLs or raw search terms to this measurement system. Do Not Track and Global Privacy Control disable this measurement. Blocking cookies can prevent visits across publications from being linked. A short-lived madabase_qa cookie and tab storage exclude verification visits. You can remove this storage in your browser.",
         },
         {
           heading: "Affiliate and external links",

@@ -2,6 +2,21 @@
   "description": "Substantive published changes. Dates describe the linked content change, not an automatic build or a stock check.",
   "entries": [
     {
+      "href": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "updatedAt": "2026-12-05",
+      "change": "Added three wiring routes with separate gateway, bridge-mode and modem-replacement checks; rechecked Xfinity mode and feature limits."
+    },
+    {
+      "href": "https://network.madabase.com/guides/deco-be63-vs-be67-vs-be85-buying-guide",
+      "updatedAt": "2026-12-05",
+      "change": "Clarified the usable WAN/LAN port map and pack-size decision using current US specifications; retained the separate purchase identities and untested performance limits."
+    },
+    {
+      "href": "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide",
+      "updatedAt": "2026-12-05",
+      "change": "Separated Zigbee bridging, native Matter and FP2 paths; added missing-device checks while preserving exact-sensor evidence and untested entity limits."
+    },
+    {
       "href": "https://network.madabase.com/guides/moca-splitter-filter-checklist",
       "updatedAt": "2026-10-21",
       "change": "Replaced age-based part replacement with documented compatibility checks; distinguished point-of-entry filtering from Ethernet power and added provider-specific DOCSIS boundaries."

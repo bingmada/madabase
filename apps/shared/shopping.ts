@@ -34,5 +34,6 @@ export function filterShoppingChoices(choices: ShoppingChoice[], filters: { site
     && (!filters.task || choice.task === filters.task)
     && (!filters.requirement || choice.requirements.some(requirement => requirement.id === filters.requirement))
     && (!filters.priceBand || choice.priceBand === filters.priceBand)
-    && terms.every(term => `${choice.name} ${choice.brand} ${choice.taskLabel}`.toLowerCase().includes(term)));
+    && terms.every(term => `${choice.name} ${choice.brand} ${choice.taskLabel}`.toLowerCase().includes(term)))
+    .sort((a,b)=>Number(b.retailerLinkProvided)-Number(a.retailerLinkProvided));
 }

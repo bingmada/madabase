@@ -6,6 +6,7 @@ import type { CSSProperties } from "react";
 import { DecisionReference } from "@/components/DecisionReference";
 import { GuideSetupDecision, setupModuleForGuide } from "@/components/GuideSetupDecision";
 import { DecisionWorkedExamples } from "@/components/DecisionWorkedExamples";
+import { FocusedGuideRoutes } from "@/components/FocusedGuideRoutes";
 import { GuideTaskAlternative } from "@/components/GuideTaskAlternative";
 import { GuideTaskPaths } from "@/components/GuideTaskPaths";
 import { taskGuidePaths } from "@/lib/task-guide-paths";
@@ -29,7 +30,6 @@ import { AmazonListingFreshness } from "@/components/AmazonCreatorsListing";
 import { JsonLd } from "@/components/JsonLd";
 import { BaseMarketEditionLinks } from "@/components/MarketExperience";
 import { SearchOpportunityBacklinks, SearchOpportunityBlock } from "@/components/SearchOpportunityBlock";
-import { TrackedCommerceLink } from "@/components/TrackedCommerceLink";
 import { findGuide, findProduct, findRoundup, findTool, siteGuideFamily, siteGuides } from "@/lib/content";
 import { effectiveContentUpdatedAt, findSearchOpportunity, reviewedSearchDescription, searchOpportunityMetaDescription } from "@/lib/search-opportunities";
 import { focusedSearchAnswer } from "@/lib/focused-content-recovery";
@@ -373,6 +373,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <p className="mt-3 leading-7 text-[var(--text)]">{directAnswer}</p>
         </section>
         <details className="guide-toc mt-6"><summary>On this page</summary><nav aria-label="Guide contents"><ul><li><a href="#guide-quick-answer">Quick answer</a></li>{guide.comparisonTable ? <li><a href="#guide-comparison">Decision table</a></li> : null}{setupModule ? <li><a href={setupModule === "xfinity" ? "#xfinity-setup-planner" : "#aqara-feature-check"}>{setupModule === "xfinity" ? "Build my setup checklist" : "Check my exact Aqara device"}</a></li> : null}{worksheetKind ? <li><a href="#fit-worksheet">Measurement worksheet</a></li> : null}{plannerTopic ? <li><a href="#compatibility-checker">Check my setup</a></li> : null}{plannerTopic === "mini-pcs" ? <li><a href="#parts-reference">Parts, quantities and exact-FRU steps</a></li> : null}{guide.sections.map((section, index) => <li key={`${index}-${section.heading}`}><a href={`#guide-section-${index + 1}`}>{buyerFacingHeading(section.heading)}</a></li>)}</ul></nav></details>
+        <FocusedGuideRoutes site={site.key} slug={guide.slug} />
         <GuideSetupDecision site={site.key} slug={guide.slug} />
         {plannerTopic ? <>
           <CompatibilityPlanner topic={plannerTopic as PlannerTopic} initialModel={miniPcProfiles.find((model) => model.guide === guide.slug)?.id} purchaseOptions={compatibilityPurchaseOptions(site.key, plannerTopic)} />

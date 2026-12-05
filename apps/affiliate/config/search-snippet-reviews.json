@@ -39,7 +39,7 @@
     "referenceDate": "November 1, 2026"
   },
   "smarthome:guide:aqara-hub-m3-home-assistant-matter-guide": {
-    "description": "Connect Aqara M3 to Home Assistant through Matter. Check bridge roles, IPv6, mDNS and Thread, and whether an existing hub already does the job."
+    "description": "Connect Aqara M3 to Home Assistant: choose Zigbee bridging or native Matter, check missing devices and features, and keep a working integration."
   },
   "network:guide:poe-vs-poe-plus-for-cameras-access-points": {
     "description": "Compare PoE and PoE+ power at the switch and device, the shared budget, camera or AP modes, and why watts do not establish link speed.",
