@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "mainFiltersAndTwoModelComparison": true,
+  "publicMobile": {
+    "body": 375,
+    "table": 581,
+    "width": 390
+  },
+  "threeFocusedGuidesNewRoutesVisible": true,
+  "qaFlag": true,
+  "merchantLinksNotClicked": true
+}
