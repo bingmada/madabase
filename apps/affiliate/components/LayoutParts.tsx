@@ -104,7 +104,7 @@ export function SiteChrome({ site, children }: { site: SiteConfig; children: Rea
               <Link className="hover:text-[var(--brand-strong)]" href="/methodology">
                 Methodology
               </Link>
-              <Link className="hover:text-[var(--brand-strong)]" href="/editorial-policy">
+              <Link className="hover:text-[var(--brand-strong)]" href="https://madabase.com/editorial-policy">
                 Editorial policy
               </Link>
               <Link className="hover:text-[var(--brand-strong)]" href="/affiliate-disclosure">

@@ -1,19 +1,51 @@
 [
   {
-    "site": "network",
-    "title": "Deco BE63 vs BE67 vs BE85: Which Ports Do You Need?",
-    "href": "https://network.madabase.com/guides/deco-be63-vs-be67-vs-be85-buying-guide",
-    "summary": "Compare the US models by usable Ethernet ports, wired backhaul and equal pack sizes. Map your WAN and LAN before paying for 10GbE.",
-    "updatedAt": "2026-12-05",
-    "change": "Clarified the usable WAN/LAN port map and pack-size decision using current US specifications; retained the separate purchase identities and untested performance limits."
+    "site": "baby",
+    "title": "Momcozy DeepClean D8 Bottle Washer, Sterilizer & Dryer",
+    "href": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
+    "summary": "Compare Momcozy D8 with a four-bottle washer by complete load, pump-part fit, drain routing and the exact US version before choosing.",
+    "updatedAt": "2026-12-07",
+    "change": "Added a batch planning check that keeps bottle and pump maximums separate and requires a drain route."
+  },
+  {
+    "site": "baby",
+    "title": "Papablic SafeguardPlus P8 Plus Bottle Washer",
+    "href": "https://baby.madabase.com/reviews/papablic-safeguardplus-p8-plus-bottle-washer",
+    "summary": "A filtered-water bottle washer to compare by complete load, external tank placement and drain-hose route. P8 Plus and the unfiltered P8 are different configurations.",
+    "updatedAt": "2026-12-07",
+    "change": "Documented US load layouts, filter configuration and external hoses; retail variant and performance remain unverified."
+  },
+  {
+    "site": "homeoffice",
+    "title": "Monitor Colorimeters: Do You Need One?",
+    "href": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide",
+    "summary": "Choose a monitor colorimeter by display technology, software support and the need to measure color, with Display Pro HL as a documented example.",
+    "updatedAt": "2026-12-07",
+    "change": "Merged ownership, optics care, software costs and fault diagnosis into the existing buying guide; retained source dates."
   },
   {
     "site": "network",
     "title": "Xfinity Bridge Mode: What Changes & When to Use It",
     "href": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
     "summary": "Keep Xfinity routing, use your own router in bridge mode, or plan a separate modem. Compare the wiring and feature losses before changing settings.",
+    "updatedAt": "2026-12-07",
+    "change": "Added a local cost worksheet using all-in bills and upfront equipment costs; unknown values remain unknown."
+  },
+  {
+    "site": "smarthome",
+    "title": "Robot Vacuum or Vacuum-Mop? Choose the Cleaning Routine First",
+    "href": "https://smarthome.madabase.com/guides/robot-vacuums-buying-guide",
+    "summary": "Choose reachable-floor pickup, damp mopping or your existing routine by floor permission, route access and the upkeep you can sustain.",
+    "updatedAt": "2026-12-07",
+    "change": "Moved floor-task and upkeep decisions ahead of the separate exact-model reference; retained all model and safety limits."
+  },
+  {
+    "site": "network",
+    "title": "Deco BE63 vs BE67 vs BE85: Which Ports Do You Need?",
+    "href": "https://network.madabase.com/guides/deco-be63-vs-be67-vs-be85-buying-guide",
+    "summary": "Compare the US models by usable Ethernet ports, wired backhaul and equal pack sizes. Map your WAN and LAN before paying for 10GbE.",
     "updatedAt": "2026-12-05",
-    "change": "Added three wiring routes with separate gateway, bridge-mode and modem-replacement checks; rechecked Xfinity mode and feature limits."
+    "change": "Clarified the usable WAN/LAN port map and pack-size decision using current US specifications; retained the separate purchase identities and untested performance limits."
   },
   {
     "site": "smarthome",
@@ -70,14 +102,6 @@
     "summary": "Choose by the whole disassembled feeding set, drain route and exact US version. The larger advertised bottle count is not a measured cleaning or speed advantage.",
     "updatedAt": "2026-11-29",
     "change": "Compared the two distinct washer models using documented load layouts, supplied-version fit checks, drainage and complete workflow limits."
-  },
-  {
-    "site": "baby",
-    "title": "Momcozy DeepClean D8 Bottle Washer, Sterilizer & Dryer",
-    "href": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
-    "summary": "Compare Momcozy D8 with a four-bottle washer by complete load, pump-part fit, drain routing and the exact US version before choosing.",
-    "updatedAt": "2026-11-29",
-    "change": "Added the exact D8/BW05 reference, conditional loading layouts, required drain route and unresolved complete-cycle evidence."
   },
   {
     "site": "homeoffice",

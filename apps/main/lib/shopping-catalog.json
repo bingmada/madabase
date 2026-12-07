@@ -2663,7 +2663,7 @@
     "caution": "Requires a suitable drain route; it is not a hose-free washer",
     "purchaseCheck": "Select US D8/BW05, ASIN B0H6Q2G76Z. It needs a drain hose. Match every detached feeding part to one permitted layout; the eight-bottle maximum does not include an assumed extra pump kit.",
     "retailerLinkProvided": true,
-    "revisedAt": "November 29, 2026",
+    "revisedAt": "December 7, 2026",
     "image": {
       "src": "https://baby.madabase.com/images/affiliate/momcozy-d8-load-decision.svg",
       "alt": "Editorial D8 decision diagram: choose one bottle or pump-part layout, check every part, and plan a drain route; not a product photograph",
@@ -2700,6 +2700,41 @@
         "value": "US power: 120 V / 60 Hz in the selected US listing and manufacturer support; match the appliance label · Drain: External hose; manufacturer describes a 0.75 m hose and no waste tank"
       }
     ]
+  },
+  {
+    "site": "pet",
+    "name": "PETKIT Eversweet 3 Pro — P4108",
+    "brand": "PETKIT",
+    "task": "fountain",
+    "taskLabel": "Choose a water fountain",
+    "priceBand": "$",
+    "summary": "A plug-in fountain with a wireless pump inside the bowl; its base still needs USB power.",
+    "bestFor": "A level indoor site with protected power and a regular water-check and cleaning routine",
+    "attributes": [
+      {
+        "key": "power",
+        "label": "Power",
+        "value": "Original P4108 sheet: 5 V / 2 W. USB power is required; the selected retail option excludes the adapter."
+      },
+      {
+        "key": "connections",
+        "label": "Controls",
+        "value": "Bluetooth; remote functions need a separately confirmed compatible PETKIT main device."
+      },
+      {
+        "key": "materials",
+        "label": "Care & suitability",
+        "value": "Keep the electrical base dry. Original instructions exclude pets under three months; pump revision and cleaning permissions must match."
+      }
+    ],
+    "requirements": [],
+    "id": "pet:family-wireless-pump-pet-fountains-b09qrh6l3m",
+    "category": "feeding",
+    "href": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-buying-guide",
+    "caution": "Skip if you need battery operation away from an outlet, expect a standalone Wi-Fi connection, cannot protect the cord or keep the electrical base dry, or need verified per-pet water-intake measurement. The reviewed original excludes pets under three months. An unresolved pump or revision claim is not approval for UVC, dishwasher cleaning or an unattended trip.",
+    "purchaseCheck": "Consider this exact plug-in P4108 when a level indoor site has a protected USB power route, the pet is within the original suitability limits, and you can inspect water, refill and clean it regularly. Match the received label, supplied pump and permitted 5 V power supply; check current seller, included parts and returns. Bluetooth control is sufficient unless a separately confirmed compatible PETKIT main device provides the remote function you need. Skip if you need battery operation away from an outlet, expect a standalone Wi-Fi connection, cannot protect the cord or keep the electrical base dry, or need verified per-pet water-intake measurement. The reviewed original excludes pets under three months. An unresolved pump or revision claim is not approval for UVC, dishwasher cleaning or an unattended trip.",
+    "retailerLinkProvided": true,
+    "revisedAt": "October 24, 2026"
   },
   {
     "id": "homeoffice:asus-zenscreen-mb16acv-portable-monitor",
@@ -2781,74 +2816,81 @@
     ]
   },
   {
-    "id": "baby:nanit-pro-smart-baby-monitor",
     "site": "baby",
-    "category": "sleep",
-    "name": "Nanit Essentials Smart Baby Monitor with Floor Stand",
-    "brand": "Nanit",
-    "href": "https://baby.madabase.com/reviews/nanit-pro-smart-baby-monitor",
-    "task": "monitor",
-    "taskLabel": "Choose a baby monitor",
+    "name": "Baby Brezza Bottle Washer Pro — Charcoal",
+    "brand": "Baby Brezza",
+    "task": "bottle-washer",
+    "taskLabel": "Wash bottles and pump parts",
     "priceBand": "$$$",
-    "summary": "A historical Nanit Essentials floor-stand bundle reference. Its exact purchase link remains paused; current camera/display choices and Insights terms do not establish this package's contents or renewal offer.",
-    "bestFor": "Comparing the floor-stand app workflow while exact bundle purchase is paused",
-    "caution": "Historical Essentials ASIN purchase remains paused",
-    "purchaseCheck": "The historical Essentials purchase remains paused. The separately named camera-and-floor-stand option has its own ASIN and package; it does not establish the old bundle's contents. Confirm mount, account access and renewing plan terms.",
-    "retailerLinkProvided": false,
-    "revisedAt": "November 2, 2026",
-    "image": {
-      "src": "https://baby.madabase.com/images/affiliate/baby-wifi-monitor-workflow-editorial.svg",
-      "alt": "Editorial diagram of a camera, Wi-Fi router and phone app; not an exact Nanit bundle image",
-      "role": "diagram"
-    },
-    "requirements": [],
+    "summary": "A tank-based bottle washer to compare when a drain hose cannot reach the sink.",
+    "bestFor": "A compatible four-bottle load with access to fill and empty separate tanks",
     "attributes": [
-      {
-        "key": "service",
-        "label": "Hub & ongoing costs",
-        "value": "Service: Historical Insights Sleep trial reference; no current trial duration or renewal amount established"
-      }
-    ]
-  },
-  {
-    "id": "homeoffice:flexispot-e7-mini-standing-desk",
-    "site": "homeoffice",
-    "category": "desks",
-    "name": "FlexiSpot E7 Mini Standing Desk",
-    "brand": "FlexiSpot",
-    "href": "https://homeoffice.madabase.com/reviews/flexispot-e7-mini-standing-desk",
-    "task": "desk",
-    "taskLabel": "Choose a standing desk",
-    "priceBand": "$$$",
-    "summary": "FlexiSpot E7 Mini dimensions, height range, load rating, presets, and the fit checks that matter in a bedroom, closet office, or narrow workstation. The original model has no verified Amazon purchase here; EGESD5B Black is a separately named fixed-foot option only when its own 47.2 × 23.6-inch footprint and 28.3–46.5-inch adjustment meet the task.",
-    "bestFor": "Bedrooms, closet offices, and narrow work corners",
-    "caution": "A compact top leaves limited room for two monitors, a printer, or large speakers",
-    "purchaseCheck": "The original B0F9X3FDYY identifies a HUANUO desk, not E7 Mini, so the original purchase remains paused. The separate fixed-foot EGESD5B Black has a 47.2 × 23.6-inch top and documented 28.3–46.5-inch adjustment. Skip it if the Mini’s narrower top or lower position is essential. Confirm its controller: the listing says four presets, while the manual shows three stored heights.",
-    "retailerLinkProvided": false,
-    "revisedAt": "November 2, 2026",
-    "requirements": [],
-    "attributes": [
-      {
-        "key": "size",
-        "label": "Size & fit",
-        "value": "Applicable desktop: Official page conflicts: 31.5–40 vs 31.5–45 in wide; 23.6–31.5 in deep; verify chosen top · Frame height: 22.8–48.4 in without desktop"
-      },
       {
         "key": "capacity",
         "label": "Capacity & limits",
-        "value": "Listed load capacity: 352 lb"
+        "value": "Maker lists up to four bottles. Mixed parts and wearable-pump racks need their own fit check."
+      },
+      {
+        "key": "power",
+        "label": "Installation & drainage",
+        "value": "Separate clean- and waste-water tanks; filling and emptying remain part of each routine."
       },
       {
         "key": "service",
-        "label": "Hub & ongoing costs",
-        "value": "Warranty: 15 years listed for frame/mechanisms/electronics; desktop coverage varies by material"
+        "label": "Ongoing care",
+        "value": "Dedicated detergent, filter and jet care; wearable-pump rack sold separately."
+      }
+    ],
+    "requirements": [
+      {
+        "id": "tank-drain",
+        "label": "Separate waste-water tank",
+        "field": "Drainage",
+        "value": "Tank-based Bottle Washer Pro; not the hose-draining ProWash360"
+      }
+    ],
+    "id": "baby:family-automatic-bottle-washers-b0ddlgjg5j",
+    "category": "feeding",
+    "href": "https://baby.madabase.com/guides/bottle-washer-vs-sterilizer-vs-dryer-guide",
+    "caution": "Confirm the supplied model, US power, exact rack and allowed parts. Wearable pump parts may need a separately sold rack. Include the required detergent, filter care, counter and tank access; a four-bottle headline does not settle your mixed load.",
+    "purchaseCheck": "Compare this tank-based washer when cleaning compatible bottles is the repeated bottleneck and a correctly loaded batch fits. The current link is the Charcoal washer, not the Sterilizer Dryer Advanced or the separate ProWash360. Confirm the supplied model, US power, exact rack and allowed parts. Wearable pump parts may need a separately sold rack. Include the required detergent, filter care, counter and tank access; a four-bottle headline does not settle your mixed load.",
+    "retailerLinkProvided": true,
+    "revisedAt": "December 7, 2026"
+  },
+  {
+    "site": "homeoffice",
+    "name": "Calibrite Display Pro HL — CCDIS3HL",
+    "brand": "Calibrite",
+    "task": "display-calibration",
+    "taskLabel": "Profile and validate a display",
+    "priceBand": "$$",
+    "summary": "A display colorimeter for a workflow that needs measured profiles and repeatable validation.",
+    "bestFor": "An editing workflow with a supported display, operating system and PROFILER version",
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connection",
+        "value": "USB-C with USB-A adapter; confirm current software and host requirements."
       },
       {
-        "key": "materials",
-        "label": "Materials & care",
-        "value": "Frame: T-shaped, high-strength steel"
+        "key": "capacity",
+        "label": "Documented measurement limit",
+        "value": "Maker lists up to 3,000 nits. This does not establish every HDR or hardware-calibration workflow."
+      },
+      {
+        "key": "service",
+        "label": "Software & service",
+        "value": "Check software tier, OS and regional warranty. The dated retailer observation involved an import offer."
       }
-    ]
+    ],
+    "requirements": [],
+    "id": "homeoffice:family-monitor-color-calibrators-b0c836nb5x",
+    "category": "desks",
+    "href": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide",
+    "caution": "Do not infer every HDR mode, display hardware-calibration path, software tier or US warranty from a 3,000-nit headline. The import return label is not a free-return guarantee. Pause when the needed software or regional service eligibility remains unresolved.",
+    "purchaseCheck": "Consider CCDIS3HL B0C836NB5X only when the exact display technology, required measurement range, chosen PROFILER version and supported OS fit the workflow. Current main Amazon.com offer was sold and shipped by Amazon Germany; confirm import, regional warranty, license and delivery terms. Do not infer every HDR mode, display hardware-calibration path, software tier or US warranty from a 3,000-nit headline. The import return label is not a free-return guarantee. Pause when the needed software or regional service eligibility remains unresolved.",
+    "retailerLinkProvided": true,
+    "revisedAt": "December 7, 2026"
   },
   {
     "id": "network:tp-link-tl-sg105-m2-2-5g-switch",
@@ -2952,49 +2994,49 @@
     ]
   },
   {
-    "id": "baby:summer-3dlite-convenience-stroller",
     "site": "baby",
-    "category": "travel",
-    "name": "Summer 3Dlite Convenience Stroller",
-    "brand": "Summer",
-    "href": "https://baby.madabase.com/reviews/summer-3dlite-convenience-stroller",
-    "task": "stroller",
-    "taskLabel": "Choose a travel stroller",
+    "name": "Ingenuity Deluxe Comfort — 16983-047",
+    "brand": "Ingenuity",
+    "task": "dining-booster",
+    "taskLabel": "Fit a dining booster to a chair",
     "priceBand": "$",
-    "summary": "A Summer/Ingenuity 3Dlite family reference with the exact ASIN purchase paused while model and manual applicability are checked. Current family pages do not establish the selected version's child limits or complete fold.",
-    "bestFor": "Checking exact 3Dlite instructions before any new purchase",
-    "caution": "Exact ASIN-to-manual applicability is unresolved; purchase paused",
-    "purchaseCheck": "The exact purchase remains paused until the selected model and applicable manual are matched. Do not borrow child limits or folded dimensions from another 3Dlite SKU.",
-    "retailerLinkProvided": false,
-    "revisedAt": "October 31, 2026",
-    "requirements": [],
+    "summary": "A chair-mounted dining booster to compare after checking the child, adult chair and restraint instructions.",
+    "bestFor": "A child and supporting chair that meet every condition in the supplied regional instructions",
     "attributes": [
       {
         "key": "size",
-        "label": "Size & fit",
-        "value": "Folded dimensions: Obtain all 3 measurements for the exact version and attached parts"
+        "label": "Fit",
+        "value": "Check the adult chair, unaided-sitting readiness and every model-specific child limit before purchase."
       },
       {
-        "key": "capacity",
-        "label": "Capacity & limits",
-        "value": "Child limits: Use the matched regional manual; no limits transferred from another SKU"
+        "key": "materials",
+        "label": "Attachment & use",
+        "value": "Both chair attachments and the child harness are required. The tray does not replace either restraint."
       }
-    ]
+    ],
+    "requirements": [],
+    "id": "baby:family-table-booster-seats-b0dqvh7fbm",
+    "category": "feeding",
+    "href": "https://baby.madabase.com/guides/table-booster-seats-buying-guide",
+    "caution": "Pause if readiness, regional instructions, chair fit, product notice or current seller/return terms remain unresolved. A tray and a sale offer do not resolve those conditions. Grey 16983-091 is a separate finish requiring its own identity and instruction checks.",
+    "purchaseCheck": "Consider this single 16983-047 dining booster only when the received original regional instructions match, the child and adult chair meet every condition, and both chair attachments and child harness can be used correctly. The November 1 selected Buy New offer was again shipped and sold by Amazon.com with expanded conditional free 90-day refund/replacement terms observed. Recheck current seller, eligibility, exceptions and delivery before ordering. Pause if readiness, regional instructions, chair fit, product notice or current seller/return terms remain unresolved. A tray and a sale offer do not resolve those conditions. Grey 16983-091 is a separate finish requiring its own identity and instruction checks.",
+    "retailerLinkProvided": true,
+    "revisedAt": "December 1, 2026"
   },
   {
-    "id": "homeoffice:uplift-v3-standing-desk",
+    "id": "homeoffice:flexispot-e7-mini-standing-desk",
     "site": "homeoffice",
     "category": "desks",
-    "name": "UPLIFT V3 Standing Desk",
-    "brand": "UPLIFT Desk",
-    "href": "https://homeoffice.madabase.com/reviews/uplift-v3-standing-desk",
+    "name": "FlexiSpot E7 Mini Standing Desk",
+    "brand": "FlexiSpot",
+    "href": "https://homeoffice.madabase.com/reviews/flexispot-e7-mini-standing-desk",
     "task": "desk",
     "taskLabel": "Choose a standing desk",
-    "priceBand": "$$$$",
-    "summary": "UPLIFT V3 frame dimensions, desktop range, height, capacity, cable management, and the trade-offs versus a compact standing desk. The original model has no verified Amazon purchase here; EGESD5B Black is a separately named fixed-foot option only when its own 47.2 × 23.6-inch footprint and 28.3–46.5-inch adjustment meet the task.",
-    "bestFor": "Long-term workstations with heavier monitors and accessories",
-    "caution": "Requires more room than a true compact desk",
-    "purchaseCheck": "UPLIFT V3 remains a configurable reference without a verified Amazon offer here. The separate fixed-foot EGESD5B Black has a 47.2 × 23.6-inch top and documented 28.3–46.5-inch adjustment. Skip it when the required surface, lower position or configuration exceeds those limits; UPLIFT’s load and warranty do not transfer. Confirm its controller: the listing says four presets, while the manual shows three stored heights.",
+    "priceBand": "$$$",
+    "summary": "FlexiSpot E7 Mini dimensions, height range, load rating, presets, and the fit checks that matter in a bedroom, closet office, or narrow workstation. The original model has no verified Amazon purchase here; EGESD5B Black is a separately named fixed-foot option only when its own 47.2 × 23.6-inch footprint and 28.3–46.5-inch adjustment meet the task.",
+    "bestFor": "Bedrooms, closet offices, and narrow work corners",
+    "caution": "A compact top leaves limited room for two monitors, a printer, or large speakers",
+    "purchaseCheck": "The original B0F9X3FDYY identifies a HUANUO desk, not E7 Mini, so the original purchase remains paused. The separate fixed-foot EGESD5B Black has a 47.2 × 23.6-inch top and documented 28.3–46.5-inch adjustment. Skip it if the Mini’s narrower top or lower position is essential. Confirm its controller: the listing says four presets, while the manual shows three stored heights.",
     "retailerLinkProvided": false,
     "revisedAt": "November 2, 2026",
     "requirements": [],
@@ -3002,12 +3044,22 @@
       {
         "key": "size",
         "label": "Size & fit",
-        "value": "Current desktop choices: 42–80 inches wide; 24 or 30 inches deep in current configurator"
+        "value": "Applicable desktop: Official page conflicts: 31.5–40 vs 31.5–45 in wide; 23.6–31.5 in deep; verify chosen top · Frame height: 22.8–48.4 in without desktop"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Listed load capacity: 352 lb"
       },
       {
         "key": "service",
         "label": "Hub & ongoing costs",
-        "value": "Warranty: 15 years advertised; check component, purchase and geography terms"
+        "value": "Warranty: 15 years listed for frame/mechanisms/electronics; desktop coverage varies by material"
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Frame: T-shaped, high-strength steel"
       }
     ]
   },
@@ -3114,59 +3166,62 @@
     ]
   },
   {
-    "id": "baby:ergobaby-omni-breeze-carrier",
+    "id": "baby:nanit-pro-smart-baby-monitor",
     "site": "baby",
-    "category": "travel",
-    "name": "Ergobaby Omni Breeze Baby Carrier",
-    "brand": "Ergobaby",
-    "href": "https://baby.madabase.com/reviews/ergobaby-omni-breeze-carrier",
-    "task": "carrier",
-    "taskLabel": "Choose a baby carrier",
-    "priceBand": "$$",
-    "summary": "An Omni Breeze Onyx Black reference with its exact purchase paused. The separately named Onyx Blooms option has its own ASIN and selection checks; no fit, cooling or comfort winner is established.",
-    "bestFor": "A structured carrying task with a documented eligible position and individual fit",
-    "caution": "Each carry position needs its own size, development and setup conditions",
-    "purchaseCheck": "The purchase option is a separately selected Omni Breeze Onyx Blooms, not the paused Onyx Black listing or a different Omni model. Keep the original Onyx Black purchase held until its own offer is verified. Match the selected carrier’s supplied regional instructions and the child’s position-specific size, development and fit requirements.",
-    "retailerLinkProvided": false,
-    "revisedAt": "December 1, 2026",
-    "requirements": [
-      {
-        "id": "outward-carry",
-        "label": "Outward carry mode (child fit checks apply)",
-        "field": "Front outward",
-        "value": "Manual: 14–about 30lb and strong, consistent head/neck control; confirm all fit checks"
-      }
-    ],
-    "attributes": [
-      {
-        "key": "materials",
-        "label": "Materials & care",
-        "value": "Material: SoftFlex mesh"
-      }
-    ]
-  },
-  {
-    "id": "homeoffice:branch-ergonomic-chair",
-    "site": "homeoffice",
-    "category": "ergonomics",
-    "name": "Branch Ergonomic Chair",
-    "brand": "Branch",
-    "href": "https://homeoffice.madabase.com/reviews/branch-ergonomic-chair",
-    "task": "chair",
-    "taskLabel": "Choose a desk chair",
-    "priceBand": "$$",
-    "summary": "Branch lists seven years for Ergonomic Chair components and three for fabric. Compare fit, authorized-seller proof and the $40 direct-purchase chair return fee before ordering. The old Branch Amazon link remains paused; HON Ignition2.0 Black is a separately named chair to compare by its actual model,seat material,dimensions,included controls and seller terms.",
-    "bestFor": "Remote workers upgrading from a dining chair",
-    "caution": "Not as deeply adjustable as premium Steelcase or Herman Miller models",
-    "purchaseCheck": "The former Branch ASIN B0GWGK4JFK still returns Page Not Found; the original Amazon link stays paused. Ergonomic Chair, Lite and Pro are different models. Measure seat and arm fit, confirm seller warranty eligibility and keep packaging. Branch's direct 30-day policy deducts $40 per chair; that is not the Amazon seller's return policy. The selected Black HON Ignition2.0 B06Y3PGPR2 has conflicting metadata: ModelHONI2MM2AMC10BT, PartHONI2M2AMLC10TK and two listed UPCs195540834045/888206730743. Confirm the actual supplied model,seat material,seat dimensions and included controls before choosing. Older I2M2 seat,dimension and care instructions do not establish the MM2 configuration; follow the received model/material instructions. The family control sheet does not promise every illustrated control.",
+    "category": "sleep",
+    "name": "Nanit Essentials Smart Baby Monitor with Floor Stand",
+    "brand": "Nanit",
+    "href": "https://baby.madabase.com/reviews/nanit-pro-smart-baby-monitor",
+    "task": "monitor",
+    "taskLabel": "Choose a baby monitor",
+    "priceBand": "$$$",
+    "summary": "A historical Nanit Essentials floor-stand bundle reference. Its exact purchase link remains paused; current camera/display choices and Insights terms do not establish this package's contents or renewal offer.",
+    "bestFor": "Comparing the floor-stand app workflow while exact bundle purchase is paused",
+    "caution": "Historical Essentials ASIN purchase remains paused",
+    "purchaseCheck": "The historical Essentials purchase remains paused. The separately named camera-and-floor-stand option has its own ASIN and package; it does not establish the old bundle's contents. Confirm mount, account access and renewing plan terms.",
     "retailerLinkProvided": false,
     "revisedAt": "November 2, 2026",
+    "image": {
+      "src": "https://baby.madabase.com/images/affiliate/baby-wifi-monitor-workflow-editorial.svg",
+      "alt": "Editorial diagram of a camera, Wi-Fi router and phone app; not an exact Nanit bundle image",
+      "role": "diagram"
+    },
     "requirements": [],
     "attributes": [
       {
         "key": "service",
         "label": "Hub & ongoing costs",
-        "value": "Warranty: Components: 7 years; fabric: 3 years; eligibility and exclusions apply · Direct return: Like-new in original packaging within 30 days of delivery; $40 per chair return shipping"
+        "value": "Service: Historical Insights Sleep trial reference; no current trial duration or renewal amount established"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:uplift-v3-standing-desk",
+    "site": "homeoffice",
+    "category": "desks",
+    "name": "UPLIFT V3 Standing Desk",
+    "brand": "UPLIFT Desk",
+    "href": "https://homeoffice.madabase.com/reviews/uplift-v3-standing-desk",
+    "task": "desk",
+    "taskLabel": "Choose a standing desk",
+    "priceBand": "$$$$",
+    "summary": "UPLIFT V3 frame dimensions, desktop range, height, capacity, cable management, and the trade-offs versus a compact standing desk. The original model has no verified Amazon purchase here; EGESD5B Black is a separately named fixed-foot option only when its own 47.2 × 23.6-inch footprint and 28.3–46.5-inch adjustment meet the task.",
+    "bestFor": "Long-term workstations with heavier monitors and accessories",
+    "caution": "Requires more room than a true compact desk",
+    "purchaseCheck": "UPLIFT V3 remains a configurable reference without a verified Amazon offer here. The separate fixed-foot EGESD5B Black has a 47.2 × 23.6-inch top and documented 28.3–46.5-inch adjustment. Skip it when the required surface, lower position or configuration exceeds those limits; UPLIFT’s load and warranty do not transfer. Confirm its controller: the listing says four presets, while the manual shows three stored heights.",
+    "retailerLinkProvided": false,
+    "revisedAt": "November 2, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Current desktop choices: 42–80 inches wide; 24 or 30 inches deep in current configurator"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Warranty: 15 years advertised; check component, purchase and geography terms"
       }
     ]
   },
@@ -3238,74 +3293,57 @@
     ]
   },
   {
-    "id": "baby:babybjorn-carrier-harmony",
+    "id": "baby:summer-3dlite-convenience-stroller",
     "site": "baby",
     "category": "travel",
-    "name": "BabyBjörn Carrier Harmony 3D Mesh",
-    "brand": "BabyBjörn",
-    "href": "https://baby.madabase.com/reviews/babybjorn-carrier-harmony",
-    "task": "carrier",
-    "taskLabel": "Choose a baby carrier",
-    "priceBand": "$$$",
-    "summary": "Harmony 3D Mesh guidance for front buckles, position-specific limits and a newborn-instruction conflict that needs exact-version confirmation. Its exact purchase remains paused; Omni Breeze Onyx Blooms is a separately named choice with its own fit and position conditions.",
-    "bestFor": "Soft structured mesh with front-access buckles",
-    "caution": "Unresolved newborn minimum and leg-strap differences in the linked US manual",
-    "purchaseCheck": "The separate Omni Breeze option does not provide Harmony’s front-buckle layout; compare the caregiver’s fastening access before choosing a different carrier. Resolve the exact US label and instructions before relying on newborn eligibility: the linked manual has differing 7/8 lb and leg-strap statements. Silver 3D Mesh identity and a current offer do not resolve that conflict. Outward and back limits remain separate.",
+    "name": "Summer 3Dlite Convenience Stroller",
+    "brand": "Summer",
+    "href": "https://baby.madabase.com/reviews/summer-3dlite-convenience-stroller",
+    "task": "stroller",
+    "taskLabel": "Choose a travel stroller",
+    "priceBand": "$",
+    "summary": "A Summer/Ingenuity 3Dlite family reference with the exact ASIN purchase paused while model and manual applicability are checked. Current family pages do not establish the selected version's child limits or complete fold.",
+    "bestFor": "Checking exact 3Dlite instructions before any new purchase",
+    "caution": "Exact ASIN-to-manual applicability is unresolved; purchase paused",
+    "purchaseCheck": "The exact purchase remains paused until the selected model and applicable manual are matched. Do not borrow child limits or folded dimensions from another 3Dlite SKU.",
     "retailerLinkProvided": false,
-    "revisedAt": "December 1, 2026",
-    "requirements": [
-      {
-        "id": "outward-carry",
-        "label": "Outward carry mode (child fit checks apply)",
-        "field": "Positions",
-        "value": "Front inward, front outward, and back carry"
-      }
-    ],
-    "attributes": [
-      {
-        "key": "capacity",
-        "label": "Capacity & limits",
-        "value": "Listed range: Current product page: 7–40 lb; linked US manual warning: 8–40 lb, while its chart says 7 lb. Resolve the exact version before newborn use."
-      },
-      {
-        "key": "connections",
-        "label": "Connections & controls",
-        "value": "Positions: Front inward, front outward, and back carry"
-      },
-      {
-        "key": "materials",
-        "label": "Materials & care",
-        "value": "Material: 3D mesh"
-      }
-    ]
-  },
-  {
-    "id": "homeoffice:ergear-48x24-electric-standing-desk",
-    "site": "homeoffice",
-    "category": "desks",
-    "name": "ErGear 48×24 Electric Standing Desk with Wheels",
-    "brand": "ErGear",
-    "href": "https://homeoffice.madabase.com/reviews/ergear-48x24-electric-standing-desk",
-    "task": "desk",
-    "taskLabel": "Choose a standing desk",
-    "priceBand": "$$",
-    "summary": "The original ErGear48×24 wheeled listing remains paused after dated unavailable observations. This guide keeps its mobility and room-fit checks separate from the named EGESD5B Black fixed-foot option for readers who do not need the desk to roll.",
-    "bestFor": "An original wheeled-desk reference; compare the separate fixed-foot option only for stationary use",
-    "caution": "The original wheeled listing is currently unavailable",
-    "purchaseCheck": "Original wheeled B0B6JJKSNM unavailable on October 31. The separate EGESD5B Black option uses fixed feet, not wheels; check actual top, height, controller, seller and returns.",
-    "retailerLinkProvided": false,
-    "revisedAt": "November 2, 2026",
+    "revisedAt": "October 31, 2026",
     "requirements": [],
     "attributes": [
       {
         "key": "size",
         "label": "Size & fit",
-        "value": "Desktop: 48 × 24 inches; split-board construction in the linked listing"
+        "value": "Folded dimensions: Obtain all 3 measurements for the exact version and attached parts"
       },
       {
-        "key": "connections",
-        "label": "Connections & controls",
-        "value": "Controls: Memory controller listed"
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Child limits: Use the matched regional manual; no limits transferred from another SKU"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:branch-ergonomic-chair",
+    "site": "homeoffice",
+    "category": "ergonomics",
+    "name": "Branch Ergonomic Chair",
+    "brand": "Branch",
+    "href": "https://homeoffice.madabase.com/reviews/branch-ergonomic-chair",
+    "task": "chair",
+    "taskLabel": "Choose a desk chair",
+    "priceBand": "$$",
+    "summary": "Branch lists seven years for Ergonomic Chair components and three for fabric. Compare fit, authorized-seller proof and the $40 direct-purchase chair return fee before ordering. The old Branch Amazon link remains paused; HON Ignition2.0 Black is a separately named chair to compare by its actual model,seat material,dimensions,included controls and seller terms.",
+    "bestFor": "Remote workers upgrading from a dining chair",
+    "caution": "Not as deeply adjustable as premium Steelcase or Herman Miller models",
+    "purchaseCheck": "The former Branch ASIN B0GWGK4JFK still returns Page Not Found; the original Amazon link stays paused. Ergonomic Chair, Lite and Pro are different models. Measure seat and arm fit, confirm seller warranty eligibility and keep packaging. Branch's direct 30-day policy deducts $40 per chair; that is not the Amazon seller's return policy. The selected Black HON Ignition2.0 B06Y3PGPR2 has conflicting metadata: ModelHONI2MM2AMC10BT, PartHONI2M2AMLC10TK and two listed UPCs195540834045/888206730743. Confirm the actual supplied model,seat material,seat dimensions and included controls before choosing. Older I2M2 seat,dimension and care instructions do not establish the MM2 configuration; follow the received model/material instructions. The family control sheet does not promise every illustrated control.",
+    "retailerLinkProvided": false,
+    "revisedAt": "November 2, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Warranty: Components: 7 years; fabric: 3 years; eligibility and exclusions apply · Direct return: Like-new in original packaging within 30 days of delivery; $40 per chair return shipping"
       }
     ]
   },
@@ -3377,44 +3415,64 @@
     ]
   },
   {
-    "id": "baby:babybjorn-carrier-mini-3d-mesh",
+    "id": "baby:ergobaby-omni-breeze-carrier",
     "site": "baby",
     "category": "travel",
-    "name": "BabyBjörn Carrier Mini 3D Mesh",
-    "brand": "BabyBjörn",
-    "href": "https://baby.madabase.com/reviews/babybjorn-carrier-mini-3d-mesh",
+    "name": "Ergobaby Omni Breeze Baby Carrier",
+    "brand": "Ergobaby",
+    "href": "https://baby.madabase.com/reviews/ergobaby-omni-breeze-carrier",
     "task": "carrier",
     "taskLabel": "Choose a baby carrier",
     "priceBand": "$$",
-    "summary": "Mini 3D Mesh guidance covering newborn minimums, front-only carrying and a current sales-page versus manual upper-limit difference. Its exact purchase remains paused; Omni Breeze Onyx Blooms is a separately named choice with its own fit and position conditions.",
-    "bestFor": "A documented front-carry routine within the exact Mini version’s size and fit limits",
-    "caution": "Current US page and linked manual list different upper limits",
-    "purchaseCheck": "The separate Omni Breeze option is a waist-belt, multi-position carrier, not the Mini’s compact front-only format. Match Gray-beige 3D Mesh and the supplied US label/manual before use. The current page lists 24 lb maximum while the linked manual lists 25 lb; do not extend a selection from the larger number. Check minimum length, leg straps, head support and outward readiness separately.",
+    "summary": "An Omni Breeze Onyx Black reference with its exact purchase paused. The separately named Onyx Blooms option has its own ASIN and selection checks; no fit, cooling or comfort winner is established.",
+    "bestFor": "A structured carrying task with a documented eligible position and individual fit",
+    "caution": "Each carry position needs its own size, development and setup conditions",
+    "purchaseCheck": "The purchase option is a separately selected Omni Breeze Onyx Blooms, not the paused Onyx Black listing or a different Omni model. Keep the original Onyx Black purchase held until its own offer is verified. Match the selected carrier’s supplied regional instructions and the child’s position-specific size, development and fit requirements.",
     "retailerLinkProvided": false,
     "revisedAt": "December 1, 2026",
     "requirements": [
       {
         "id": "outward-carry",
         "label": "Outward carry mode (child fit checks apply)",
-        "field": "Positions",
-        "value": "Front inward; outward after at least 5 months and independent upright head control. No back carry."
+        "field": "Front outward",
+        "value": "Manual: 14–about 30lb and strong, consistent head/neck control; confirm all fit checks"
       }
     ],
     "attributes": [
       {
-        "key": "capacity",
-        "label": "Capacity & limits",
-        "value": "Listed range: Current US page: 7–24 lb/21–30 in; linked 2026 US manual: 7–25 lb, minimum 21 in. Follow the matched label/manual and confirm discrepancies."
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Material: SoftFlex mesh"
+      }
+    ]
+  },
+  {
+    "id": "homeoffice:ergear-48x24-electric-standing-desk",
+    "site": "homeoffice",
+    "category": "desks",
+    "name": "ErGear 48×24 Electric Standing Desk with Wheels",
+    "brand": "ErGear",
+    "href": "https://homeoffice.madabase.com/reviews/ergear-48x24-electric-standing-desk",
+    "task": "desk",
+    "taskLabel": "Choose a standing desk",
+    "priceBand": "$$",
+    "summary": "The original ErGear48×24 wheeled listing remains paused after dated unavailable observations. This guide keeps its mobility and room-fit checks separate from the named EGESD5B Black fixed-foot option for readers who do not need the desk to roll.",
+    "bestFor": "An original wheeled-desk reference; compare the separate fixed-foot option only for stationary use",
+    "caution": "The original wheeled listing is currently unavailable",
+    "purchaseCheck": "Original wheeled B0B6JJKSNM unavailable on October 31. The separate EGESD5B Black option uses fixed feet, not wheels; check actual top, height, controller, seller and returns.",
+    "retailerLinkProvided": false,
+    "revisedAt": "November 2, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Desktop: 48 × 24 inches; split-board construction in the linked listing"
       },
       {
         "key": "connections",
         "label": "Connections & controls",
-        "value": "Positions: Front inward; outward after at least 5 months and independent upright head control. No back carry."
-      },
-      {
-        "key": "materials",
-        "label": "Materials & care",
-        "value": "Material: 3D mesh"
+        "value": "Controls: Memory controller listed"
       }
     ]
   },
@@ -3484,27 +3542,44 @@
     ]
   },
   {
-    "id": "baby:momcozy-purehug-baby-carrier",
+    "id": "baby:babybjorn-carrier-harmony",
     "site": "baby",
     "category": "travel",
-    "name": "Momcozy PureHug Baby Carrier",
-    "brand": "Momcozy",
-    "href": "https://baby.madabase.com/reviews/momcozy-purehug-baby-carrier",
+    "name": "BabyBjörn Carrier Harmony 3D Mesh",
+    "brand": "BabyBjörn",
+    "href": "https://baby.madabase.com/reviews/babybjorn-carrier-harmony",
     "task": "carrier",
     "taskLabel": "Choose a baby carrier",
-    "priceBand": "$",
-    "summary": "PureHug Black guidance covering the three-month starting condition, exact fabric/model checks and unresolved 44/45 lb and carry-mode wording in current manufacturer information. Its exact purchase remains paused; Omni Breeze Onyx Blooms is a separately named choice with its own fit and position conditions.",
-    "bestFor": "Checking the exact PureHug Black instructions before a three-month-plus front-carry plan",
-    "caution": "Current Black page gives differing 44/45 lb upper limits",
-    "purchaseCheck": "The separate Omni Breeze option is not a like-for-like PureHug budget or fabric choice; compare the actual carrying job and complete price. Pause the exact PureHug Black purchase until its model/manual, 44/45 lb upper limit and advertised back-mode instructions are resolved. A three-month floor remains separate from the 7 lb claim; do not substitute Air Mesh or infer newborn use.",
+    "priceBand": "$$$",
+    "summary": "Harmony 3D Mesh guidance for front buckles, position-specific limits and a newborn-instruction conflict that needs exact-version confirmation. Its exact purchase remains paused; Omni Breeze Onyx Blooms is a separately named choice with its own fit and position conditions.",
+    "bestFor": "Soft structured mesh with front-access buckles",
+    "caution": "Unresolved newborn minimum and leg-strap differences in the linked US manual",
+    "purchaseCheck": "The separate Omni Breeze option does not provide Harmony’s front-buckle layout; compare the caregiver’s fastening access before choosing a different carrier. Resolve the exact US label and instructions before relying on newborn eligibility: the linked manual has differing 7/8 lb and leg-strap statements. Silver 3D Mesh identity and a current offer do not resolve that conflict. Outward and back limits remain separate.",
     "retailerLinkProvided": false,
     "revisedAt": "December 1, 2026",
-    "requirements": [],
+    "requirements": [
+      {
+        "id": "outward-carry",
+        "label": "Outward carry mode (child fit checks apply)",
+        "field": "Positions",
+        "value": "Front inward, front outward, and back carry"
+      }
+    ],
     "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Listed range: Current product page: 7–40 lb; linked US manual warning: 8–40 lb, while its chart says 7 lb. Resolve the exact version before newborn use."
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Positions: Front inward, front outward, and back carry"
+      },
       {
         "key": "materials",
         "label": "Materials & care",
-        "value": "Care: Machine washable; follow the current care label"
+        "value": "Material: 3D mesh"
       }
     ]
   },
@@ -3572,32 +3647,44 @@
     ]
   },
   {
-    "id": "baby:bc-babycare-hexa-effortless-carrier",
+    "id": "baby:babybjorn-carrier-mini-3d-mesh",
     "site": "baby",
     "category": "travel",
-    "name": "Bc Babycare Hexa Effortless Carrier",
-    "brand": "Bc Babycare",
-    "href": "https://baby.madabase.com/reviews/bc-babycare-hexa-effortless-carrier",
+    "name": "BabyBjörn Carrier Mini 3D Mesh",
+    "brand": "BabyBjörn",
+    "href": "https://baby.madabase.com/reviews/babybjorn-carrier-mini-3d-mesh",
     "task": "carrier",
     "taskLabel": "Choose a baby carrier",
     "priceBand": "$$",
-    "summary": "Check Hexa's detachable hip seat, exact Stone Grey selection and unresolved child-limit conflict: the sales page starts at 8lb, while the linked manual warns 13.2lb minimum.",
-    "bestFor": "Resolving the exact manual, child limits and caregiver fit before considering a hip-seat carrier",
-    "caution": "The sales page and linked manual disagree on the minimum weight and maximum age; the exact purchase is paused.",
-    "purchaseCheck": "The separate Omni Breeze option does not provide Hexa’s detachable rigid hip seat or its standalone supported-seat task. Purchase paused: the sales page starts at 8lb while linked manual BC2402503KJ requires at least six months and 13.2lb. Resolve the exact supplied instructions and label before purchase or use; ordinary carrier returns require unused, unopened condition.",
+    "summary": "Mini 3D Mesh guidance covering newborn minimums, front-only carrying and a current sales-page versus manual upper-limit difference. Its exact purchase remains paused; Omni Breeze Onyx Blooms is a separately named choice with its own fit and position conditions.",
+    "bestFor": "A documented front-carry routine within the exact Mini version’s size and fit limits",
+    "caution": "Current US page and linked manual list different upper limits",
+    "purchaseCheck": "The separate Omni Breeze option is a waist-belt, multi-position carrier, not the Mini’s compact front-only format. Match Gray-beige 3D Mesh and the supplied US label/manual before use. The current page lists 24 lb maximum while the linked manual lists 25 lb; do not extend a selection from the larger number. Check minimum length, leg straps, head support and outward readiness separately.",
     "retailerLinkProvided": false,
     "revisedAt": "December 1, 2026",
-    "requirements": [],
+    "requirements": [
+      {
+        "id": "outward-carry",
+        "label": "Outward carry mode (child fit checks apply)",
+        "field": "Positions",
+        "value": "Front inward; outward after at least 5 months and independent upright head control. No back carry."
+      }
+    ],
     "attributes": [
       {
         "key": "capacity",
         "label": "Capacity & limits",
-        "value": "Official child range: Conflict: sales page 8–33lb; linked manual warning 13.2–33lb (6–15kg). Do not use the lower 8lb claim to override the manual."
+        "value": "Listed range: Current US page: 7–24 lb/21–30 in; linked 2026 US manual: 7–25 lb, minimum 21 in. Follow the matched label/manual and confirm discrepancies."
+      },
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Positions: Front inward; outward after at least 5 months and independent upright head control. No back carry."
       },
       {
         "key": "materials",
         "label": "Materials & care",
-        "value": "Material: Nylon/polyester/rayon-blend components with 3D mesh; see current care label"
+        "value": "Material: 3D mesh"
       }
     ]
   },
@@ -3653,47 +3740,27 @@
     "attributes": []
   },
   {
-    "id": "baby:bc-babycare-3-in-1-potty-chair",
+    "id": "baby:momcozy-purehug-baby-carrier",
     "site": "baby",
-    "category": "gear",
-    "name": "Bc Babycare 3-in-1 Potty Chair",
-    "brand": "Bc Babycare",
-    "href": "https://baby.madabase.com/reviews/bc-babycare-3-in-1-potty-chair",
-    "task": "daily-care",
-    "taskLabel": "Organize feeding and daily care",
-    "priceBand": "$$",
-    "summary": "A readiness-first review of the standalone potty, removable toilet reducer, and footrest modes, with the exact Soft Green Standard Set, 55lb limit, floor fit, splash guard, cleaning path, and direct-brand return terms kept separate.",
-    "bestFor": "Families wanting one cleanable chair that can later become a toilet reducer and bathroom footrest",
-    "caution": "The 6-month product label begins well before many children are developmentally ready for toilet training",
-    "purchaseCheck": "Purchase paused: complete assembly and mode-specific instructions have not been obtained for Soft Green Standard Set variant 47121956372726. Confirm the exact parts, permitted modes and toilet/floor fit before buying or using it. The six-month label and 55 lb sales-page claim do not establish readiness, stability or approval for every mode.",
+    "category": "travel",
+    "name": "Momcozy PureHug Baby Carrier",
+    "brand": "Momcozy",
+    "href": "https://baby.madabase.com/reviews/momcozy-purehug-baby-carrier",
+    "task": "carrier",
+    "taskLabel": "Choose a baby carrier",
+    "priceBand": "$",
+    "summary": "PureHug Black guidance covering the three-month starting condition, exact fabric/model checks and unresolved 44/45 lb and carry-mode wording in current manufacturer information. Its exact purchase remains paused; Omni Breeze Onyx Blooms is a separately named choice with its own fit and position conditions.",
+    "bestFor": "Checking the exact PureHug Black instructions before a three-month-plus front-carry plan",
+    "caution": "Current Black page gives differing 44/45 lb upper limits",
+    "purchaseCheck": "The separate Omni Breeze option is not a like-for-like PureHug budget or fabric choice; compare the actual carrying job and complete price. Pause the exact PureHug Black purchase until its model/manual, 44/45 lb upper limit and advertised back-mode instructions are resolved. A three-month floor remains separate from the 7 lb claim; do not substitute Air Mesh or infer newborn use.",
     "retailerLinkProvided": false,
-    "revisedAt": "October 31, 2026",
-    "image": {
-      "src": "https://baby.madabase.com/images/affiliate/bc-babycare-3-in-1-potty-chair.png",
-      "alt": "Exact Soft Green Bc Babycare 3-in-1 Potty Chair Standard Set, supplied through the authorized CJ product feed",
-      "role": "product"
-    },
+    "revisedAt": "December 1, 2026",
     "requirements": [],
     "attributes": [
       {
-        "key": "size",
-        "label": "Size & fit",
-        "value": "Dimensions and weight: 23.0 L × 12.0 W × 10.0 H in; 6.73 lb"
-      },
-      {
-        "key": "capacity",
-        "label": "Capacity & limits",
-        "value": "Weight capacity: Up to 55 lb"
-      },
-      {
-        "key": "service",
-        "label": "Hub & ongoing costs",
-        "value": "Returns: 14 days for all other items; customer-paid return shipping and unopened eligibility language"
-      },
-      {
         "key": "materials",
         "label": "Materials & care",
-        "value": "Materials: PP main body, PU cushion, TPE anti-slip components"
+        "value": "Care: Machine washable; follow the current care label"
       }
     ]
   },
@@ -3775,6 +3842,36 @@
     ]
   },
   {
+    "id": "baby:bc-babycare-hexa-effortless-carrier",
+    "site": "baby",
+    "category": "travel",
+    "name": "Bc Babycare Hexa Effortless Carrier",
+    "brand": "Bc Babycare",
+    "href": "https://baby.madabase.com/reviews/bc-babycare-hexa-effortless-carrier",
+    "task": "carrier",
+    "taskLabel": "Choose a baby carrier",
+    "priceBand": "$$",
+    "summary": "Check Hexa's detachable hip seat, exact Stone Grey selection and unresolved child-limit conflict: the sales page starts at 8lb, while the linked manual warns 13.2lb minimum.",
+    "bestFor": "Resolving the exact manual, child limits and caregiver fit before considering a hip-seat carrier",
+    "caution": "The sales page and linked manual disagree on the minimum weight and maximum age; the exact purchase is paused.",
+    "purchaseCheck": "The separate Omni Breeze option does not provide Hexa’s detachable rigid hip seat or its standalone supported-seat task. Purchase paused: the sales page starts at 8lb while linked manual BC2402503KJ requires at least six months and 13.2lb. Resolve the exact supplied instructions and label before purchase or use; ordinary carrier returns require unused, unopened condition.",
+    "retailerLinkProvided": false,
+    "revisedAt": "December 1, 2026",
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Official child range: Conflict: sales page 8–33lb; linked manual warning 13.2–33lb (6–15kg). Do not use the lower 8lb claim to override the manual."
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Material: Nylon/polyester/rayon-blend components with 3D mesh; see current care label"
+      }
+    ]
+  },
+  {
     "id": "network:reolink-rla-ps1-poe-switch",
     "site": "network",
     "category": "wired",
@@ -3796,6 +3893,51 @@
         "key": "connections",
         "label": "Connections & controls",
         "value": "PoE ports: Eight PoE+ ports; current maker overview/table conflict on data rate"
+      }
+    ]
+  },
+  {
+    "id": "baby:bc-babycare-3-in-1-potty-chair",
+    "site": "baby",
+    "category": "gear",
+    "name": "Bc Babycare 3-in-1 Potty Chair",
+    "brand": "Bc Babycare",
+    "href": "https://baby.madabase.com/reviews/bc-babycare-3-in-1-potty-chair",
+    "task": "daily-care",
+    "taskLabel": "Organize feeding and daily care",
+    "priceBand": "$$",
+    "summary": "A readiness-first review of the standalone potty, removable toilet reducer, and footrest modes, with the exact Soft Green Standard Set, 55lb limit, floor fit, splash guard, cleaning path, and direct-brand return terms kept separate.",
+    "bestFor": "Families wanting one cleanable chair that can later become a toilet reducer and bathroom footrest",
+    "caution": "The 6-month product label begins well before many children are developmentally ready for toilet training",
+    "purchaseCheck": "Purchase paused: complete assembly and mode-specific instructions have not been obtained for Soft Green Standard Set variant 47121956372726. Confirm the exact parts, permitted modes and toilet/floor fit before buying or using it. The six-month label and 55 lb sales-page claim do not establish readiness, stability or approval for every mode.",
+    "retailerLinkProvided": false,
+    "revisedAt": "October 31, 2026",
+    "image": {
+      "src": "https://baby.madabase.com/images/affiliate/bc-babycare-3-in-1-potty-chair.png",
+      "alt": "Exact Soft Green Bc Babycare 3-in-1 Potty Chair Standard Set, supplied through the authorized CJ product feed",
+      "role": "product"
+    },
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "size",
+        "label": "Size & fit",
+        "value": "Dimensions and weight: 23.0 L × 12.0 W × 10.0 H in; 6.73 lb"
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Weight capacity: Up to 55 lb"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Returns: 14 days for all other items; customer-paid return shipping and unopened eligibility language"
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Materials: PP main body, PU cushion, TPE anti-slip components"
       }
     ]
   },
@@ -3826,6 +3968,51 @@
         "key": "connections",
         "label": "Connections & controls",
         "value": "Ports: 1×10GbE, 1×2.5GbE, and 1×1GbE per unit · Backhaul: Wireless or Ethernet"
+      }
+    ]
+  },
+  {
+    "id": "baby:papablic-safeguardplus-p8-plus-bottle-washer",
+    "site": "baby",
+    "category": "feeding",
+    "name": "Papablic SafeguardPlus P8 Plus Bottle Washer",
+    "brand": "Papablic",
+    "href": "https://baby.madabase.com/reviews/papablic-safeguardplus-p8-plus-bottle-washer",
+    "task": "bottle-washer",
+    "taskLabel": "Wash bottles and pump parts",
+    "priceBand": "$$$",
+    "summary": "A filtered-water bottle washer to compare by complete load, external tank placement and drain-hose route. P8 Plus and the unfiltered P8 are different configurations.",
+    "bestFor": "A household that can fit one documented load and the complete hose-and-tank setup",
+    "caution": "Eight bottles and pump-set capacity are alternative layouts",
+    "purchaseCheck": "Reference model: match SafeguardPlus P8 Plus and its supplied US instructions. No verified Amazon variant or purchase button is provided. P8 and older Papablic washers must not inherit this specification.",
+    "retailerLinkProvided": false,
+    "revisedAt": "December 7, 2026",
+    "image": {
+      "src": "https://baby.madabase.com/images/affiliate/bottle-washer-layout-check.svg",
+      "alt": "Editorial diagram separating an eight-bottle layout from a pump layout; not a product photograph",
+      "role": "diagram"
+    },
+    "requirements": [],
+    "attributes": [
+      {
+        "key": "capacity",
+        "label": "Capacity & limits",
+        "value": "Loading: Alternative eight-bottle, two wearable-pump-set, or two manual-pump-set plus two-bottle diagrams; all detached parts need a permitted position"
+      },
+      {
+        "key": "power",
+        "label": "Power & installation",
+        "value": "US power: 120 V / 60 Hz, 760 W in the linked US manual; match the supplied appliance label · Drain: External hose to a suitable drain container or sink; follow the manual's routing limits"
+      },
+      {
+        "key": "service",
+        "label": "Hub & ongoing costs",
+        "value": "Filter care: Confirm the supplied filter and replacement instructions; life varies with use and water"
+      },
+      {
+        "key": "materials",
+        "label": "Materials & care",
+        "value": "Filter care: Confirm the supplied filter and replacement instructions; life varies with use and water"
       }
     ]
   },

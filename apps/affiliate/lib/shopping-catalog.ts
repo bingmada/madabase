@@ -1,4 +1,5 @@
-import { siteProducts } from "./content";
+import { siteGuides, siteProducts } from "./content";
+import { guideShoppingChoices } from "./guide-shopping-choices";
 import { editorialImageAlt, editorialImageForDisplay } from "./editorial-image";
 import type { Product, SiteKey } from "./types";
 import type { ShoppingChoice } from "../../shared/shopping";
@@ -128,9 +129,13 @@ function choiceFor(product: Product): ShoppingChoice {
 }
 
 export function shoppingChoicesForSite(site: SiteKey, category?: string): ShoppingChoice[] {
-  return siteProducts(site)
+  const products = siteProducts(site)
     .filter(product => product.publicationStatus !== "draft" && !product.discoveryExcluded && !product.sitemapExcluded && (!category || product.category === category))
     .map(choiceFor);
+  const formalAsins = new Set(siteProducts(site).map(product => product.asin).filter(Boolean));
+  const referenceGuides = siteGuides(site).filter(guide => !formalAsins.has(guide.decisionPurchase?.asin));
+  const references = guideShoppingChoices(site, referenceGuides).filter(choice => !category || choice.category === category);
+  return [...products, ...references.filter(choice => !products.some(product => product.id === choice.id))];
 }
 
 export function allShoppingChoices(): ShoppingChoice[] {
