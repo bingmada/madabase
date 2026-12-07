@@ -1,0 +1,54 @@
+{
+  "status": "origin-verified",
+  "revision": "5105df46d91ecf8a2154e1f2498e8c0258294975",
+  "startedAt": 1796631163.8567185,
+  "completedAt": 1796631169.8949952,
+  "activationSeconds": 6.0383,
+  "verification": {
+    "main": {
+      "criticalPages": 3,
+      "hostSitemaps": 1,
+      "buildId": "HH9RZtf4EUXEagaHpWxJB"
+    },
+    "affiliate": {
+      "criticalPages": 21,
+      "hostSitemaps": 5,
+      "buildId": "AHIEMbJrHZM7FStoHkTJ0"
+    }
+  },
+  "forecastProjectedMiB": 988.33203125,
+  "forecastRequiredMiB": 768,
+  "gates": {
+    "main": {
+      "passed": true,
+      "availableMiB": 979.31640625,
+      "requiredMiB": 704
+    },
+    "affiliate": {
+      "passed": true,
+      "availableMiB": 908.328125,
+      "requiredMiB": 704
+    }
+  },
+  "origin": {
+    "checked": 64,
+    "assetsChecked": 99,
+    "failed": 0,
+    "redirects": 6,
+    "sitemaps": 6
+  },
+  "originSha256": "801f33ab35308e3a2e56e8852174e33063635226f12730d0bc046b304096b66e",
+  "services": {
+    "main": {
+      "MainPID": 896765,
+      "NRestarts": 0,
+      "ActiveState": "active"
+    },
+    "affiliate": {
+      "MainPID": 896910,
+      "NRestarts": 0,
+      "ActiveState": "active"
+    }
+  },
+  "evidenceMethod": "Observed server command output via authorized Workbench terminal UI; full origin report retained on server at /var/tmp/madabase-operating-followup-20261207/origin-acceptance.json"
+}

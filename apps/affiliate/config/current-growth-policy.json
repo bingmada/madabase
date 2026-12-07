@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-07T08:31:58.509946+00:00",
   "mode": "focused-experiments",
   "authorization": "Owner explicitly authorized December 7 indexing/canonical repairs, integrating existing models into shopping comparison, focused page improvements, 1\u20132 verified new products and direct publication after checks. Site retirement and new merchants remain outside scope.",
   "activeSites": [
@@ -350,7 +350,27 @@
     "newIndexableUrls": 1,
     "consolidatedGuideUrls": 1,
     "sharedPolicyRedirects": 5,
-    "note": "Papablic P8 Plus is a documentation-only reference without a verified retail offer. Four existing guide models reuse their current URLs and commerce identities. Search performance is not inferred from technical acceptance."
+    "note": "Papablic P8 Plus is a documentation-only reference without a verified retail offer. Four existing guide models reuse their current URLs and commerce identities. Search performance is not inferred from technical acceptance.",
+    "id": "operating-followup-20261207",
+    "status": "published_verified",
+    "publication": {
+      "publishedAt": "2026-12-07T08:12:49.894995+00:00",
+      "verifiedAt": "2026-12-07T08:31:58.509946+00:00",
+      "sourceRevision": "dc19d29d50e865fa313643fd24f8dcd09ffa64dd",
+      "deployedRevision": "5105df46d91ecf8a2154e1f2498e8c0258294975",
+      "buildIds": {
+        "main": "HH9RZtf4EUXEagaHpWxJB",
+        "affiliate": "AHIEMbJrHZM7FStoHkTJ0"
+      }
+    },
+    "receipt": "scripts/releases/operating-followup-20261207/acceptance.json",
+    "measure": [
+      "GSC validation status, actual indexed canonical and subsequent US search impressions",
+      "Discovery/filter/compare/model-open sessions and observed retailer-click joins",
+      "Actual affiliate orders and commissions separately from clicks"
+    ],
+    "measurementCaveat": "December 5 and December 7 releases overlap; low samples and cross-host cookie gaps limit causal interpretation. Technical acceptance does not establish growth.",
+    "reviewTarget": "After two complete post-publication weeks, around December 21, 2026; repair verified faults immediately. No automatic expansion or site retirement."
   },
   "automaticPublication": {
     "guardedActions": [
@@ -437,6 +457,43 @@
         "Attributable orders and commission separately from clicks"
       ],
       "successClaim": "Publication and technical acceptance do not establish traffic recovery or earnings."
+    },
+    {
+      "id": "shopping-followup-20261205",
+      "status": "published_verified",
+      "tasks": [
+        "First-party discovery, filtering, comparison and canonical model-open events joined to existing merchant clicks",
+        "Eligible-link-first broad category ordering and shorter cards retaining exact limits and reference models",
+        "Xfinity wiring routes, Deco WAN/LAN and pack choice, Aqara device path and missing-feature checks"
+      ],
+      "newIndexableUrls": 0,
+      "newMerchants": 0,
+      "siteRetirement": false,
+      "measure": [
+        "Qualified organic landings separately from raw search clicks",
+        "Anonymous discovery/filter/compare/model-open sessions",
+        "Retailer clicks with and without an observed prior canonical model open",
+        "Attributable orders and reported earnings separately"
+      ],
+      "measurementCaveat": "First-party browser sessions now cross Madabase hosts where cookies are available; older tab sessions are not an equivalent denominator. Content market is not visitor country. Review matching complete periods and identify QA/automation limits.",
+      "reviewTarget": "Around 2026-12-12, using available complete periods; low volume does not automatically extend investment.",
+      "remainingGovernance": [
+        "Claim-level model/region/revision provenance and invalidation across older prose."
+      ],
+      "successClaim": "A validated release does not establish traffic recovery, human US buyers or increased commission.",
+      "publication": {
+        "at": "2026-12-05T03:45:19.476003+00:00",
+        "verifiedAt": "2026-12-05T03:57:00.510919+00:00",
+        "clientTimeZone": "Asia/Shanghai",
+        "sourceRevision": "8bcc13149af54a5c4e045a12f43cd1d4994cd254",
+        "deployedRevision": "946181363780bcd8bc797ba8b7677ff9ebf93c65",
+        "buildIds": {
+          "main": "-9uJHwJK-2OcmMmJ8Tbw6",
+          "affiliate": "K42F_OpxqobGf11OnGuKq"
+        },
+        "receipt": "scripts/releases/shopping-followup-20261205/acceptance.json",
+        "measurementCaveat": "New anonymous browser sessions and discovery events start with this release. Use matched complete periods; technical acceptance does not establish traffic recovery or earnings."
+      }
     }
   ]
 }
