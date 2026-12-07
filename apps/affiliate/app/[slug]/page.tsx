@@ -1,4 +1,4 @@
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { MarketHome } from "@/components/MarketExperience";
@@ -45,12 +45,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   }
   const page = findStaticPage(site, slug);
   if (!page) return {};
+  if (slug === "editorial-policy") return { ...pageMetadata(site, `/${slug}`, page.title, page.dek), alternates: { canonical: "https://madabase.com/editorial-policy" } };
   return pageMetadata(site, `/${slug}`, page.title, page.dek);
 }
 
 export default async function StaticPage({ params }: { params: Promise<{ slug: string }> }) {
   const site = await getCurrentSite();
   const { slug } = await params;
+  if (slug === "editorial-policy") permanentRedirect("https://madabase.com/editorial-policy");
   const market = getMarketByRouteSlug(slug);
   if (market && supportsMarketEditions(site.key) && marketHomeCopy[market.key][site.key]) {
     return <MarketHome site={site} market={market} />;

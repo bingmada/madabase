@@ -2,9 +2,29 @@
   "description": "Substantive published changes. Dates describe the linked content change, not an automatic build or a stock check.",
   "entries": [
     {
+      "href": "https://baby.madabase.com/reviews/papablic-safeguardplus-p8-plus-bottle-washer",
+      "updatedAt": "2026-12-07",
+      "change": "Documented US load layouts, filter configuration and external hoses; retail variant and performance remain unverified."
+    },
+    {
+      "href": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide",
+      "updatedAt": "2026-12-07",
+      "change": "Merged ownership, optics care, software costs and fault diagnosis into the existing buying guide; retained source dates."
+    },
+    {
+      "href": "https://smarthome.madabase.com/guides/robot-vacuums-buying-guide",
+      "updatedAt": "2026-12-07",
+      "change": "Moved floor-task and upkeep decisions ahead of the separate exact-model reference; retained all model and safety limits."
+    },
+    {
       "href": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
-      "updatedAt": "2026-12-05",
-      "change": "Added three wiring routes with separate gateway, bridge-mode and modem-replacement checks; rechecked Xfinity mode and feature limits."
+      "updatedAt": "2026-12-07",
+      "change": "Added a local cost worksheet using all-in bills and upfront equipment costs; unknown values remain unknown."
+    },
+    {
+      "href": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
+      "updatedAt": "2026-12-07",
+      "change": "Added a batch planning check that keeps bottle and pump maximums separate and requires a drain route."
     },
     {
       "href": "https://network.madabase.com/guides/deco-be63-vs-be67-vs-be85-buying-guide",
@@ -255,11 +275,6 @@
       "href": "https://smarthome.madabase.com/reviews/ultraloq-bolt-se-smart-lock",
       "updatedAt": "2026-12-01",
       "change": "Corrected the current operating-mode explanation: choose Wi-Fi or Matter over Thread on the matched hardware; the modes are not simultaneous."
-    },
-    {
-      "href": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
-      "updatedAt": "2026-11-29",
-      "change": "Added the exact D8/BW05 reference, conditional loading layouts, required drain route and unresolved complete-cycle evidence."
     },
     {
       "href": "https://baby.madabase.com/best/momcozy-deepclean-d8-vs-kleanpal-pro",

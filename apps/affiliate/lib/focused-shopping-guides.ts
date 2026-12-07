@@ -13,8 +13,8 @@ export function focusedShoppingGuide(guide:Guide):Guide {
   };
   if(guide.site==="network"&&guide.slug==="xfinity-gateway-bridge-mode-vs-own-router-guide") return {...guide,
     dek:"Keep Xfinity routing, use your own router in bridge mode, or plan a separate modem. Compare the wiring and feature losses before changing settings.",
-    updatedAt:"December 5, 2026",
-    editorialMethod:[...(guide.editorialMethod??[]),"December 5, 2026: Xfinity's current bridge-mode instructions rechecked. Added a three-route wiring summary and direct next steps; no account, service or equipment changes were made."],
+    updatedAt:"December 7, 2026",
+    editorialMethod:[...(guide.editorialMethod??[]),"December 7, 2026: added a local all-in bill and equipment-cost worksheet; no plan prices or customer-account eligibility are assumed.","December 5, 2026: Xfinity's current bridge-mode instructions rechecked. Added a three-route wiring summary and direct next steps; no account, service or equipment changes were made."],
   };
   if(guide.site==="smarthome"&&guide.slug==="aqara-hub-m3-home-assistant-matter-guide") return {...guide,
     title:"Aqara M3 & Home Assistant: Bridge Setup and Missing Devices",

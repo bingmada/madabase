@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T03:57:00.510919+00:00",
+  "updatedAt": "2026-12-07",
   "mode": "focused-experiments",
-  "authorization": "Owner explicitly authorized the December 5 shopping measurement, homepage cards/order and Xfinity/Deco/Aqara follow-up, including direct publication after validation. Site retirement and new merchants are outside this scope.",
+  "authorization": "Owner explicitly authorized December 7 indexing/canonical repairs, integrating existing models into shopping comparison, focused page improvements, 1\u20132 verified new products and direct publication after checks. Site retirement and new merchants remain outside scope.",
   "activeSites": [
     "network",
     "smarthome",
@@ -345,41 +345,12 @@
     "record": "apps/affiliate/reports/portfolio-direction-2026-12-01/assessment.json"
   },
   "currentWork": {
-    "id": "shopping-followup-20261205",
-    "status": "published_verified",
-    "tasks": [
-      "First-party discovery, filtering, comparison and canonical model-open events joined to existing merchant clicks",
-      "Eligible-link-first broad category ordering and shorter cards retaining exact limits and reference models",
-      "Xfinity wiring routes, Deco WAN/LAN and pack choice, Aqara device path and missing-feature checks"
-    ],
-    "newIndexableUrls": 0,
-    "newMerchants": 0,
-    "siteRetirement": false,
-    "measure": [
-      "Qualified organic landings separately from raw search clicks",
-      "Anonymous discovery/filter/compare/model-open sessions",
-      "Retailer clicks with and without an observed prior canonical model open",
-      "Attributable orders and reported earnings separately"
-    ],
-    "measurementCaveat": "First-party browser sessions now cross Madabase hosts where cookies are available; older tab sessions are not an equivalent denominator. Content market is not visitor country. Review matching complete periods and identify QA/automation limits.",
-    "reviewTarget": "Around 2026-12-12, using available complete periods; low volume does not automatically extend investment.",
-    "remainingGovernance": [
-      "Claim-level model/region/revision provenance and invalidation across older prose."
-    ],
-    "successClaim": "A validated release does not establish traffic recovery, human US buyers or increased commission.",
-    "publication": {
-      "at": "2026-12-05T03:45:19.476003+00:00",
-      "verifiedAt": "2026-12-05T03:57:00.510919+00:00",
-      "clientTimeZone": "Asia/Shanghai",
-      "sourceRevision": "8bcc13149af54a5c4e045a12f43cd1d4994cd254",
-      "deployedRevision": "946181363780bcd8bc797ba8b7677ff9ebf93c65",
-      "buildIds": {
-        "main": "-9uJHwJK-2OcmMmJ8Tbw6",
-        "affiliate": "K42F_OpxqobGf11OnGuKq"
-      },
-      "receipt": "scripts/releases/shopping-followup-20261205/acceptance.json",
-      "measurementCaveat": "New anonymous browser sessions and discovery events start with this release. Use matched complete periods; technical acceptance does not establish traffic recovery or earnings."
-    }
+    "release": "operating-followup-20261207",
+    "newProducts": 1,
+    "newIndexableUrls": 1,
+    "consolidatedGuideUrls": 1,
+    "sharedPolicyRedirects": 5,
+    "note": "Papablic P8 Plus is a documentation-only reference without a verified retail offer. Four existing guide models reuse their current URLs and commerce identities. Search performance is not inferred from technical acceptance."
   },
   "automaticPublication": {
     "guardedActions": [

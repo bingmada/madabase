@@ -4,7 +4,7 @@ import type { Guide, Product, Roundup } from "./types";
 const d8Slug = "momcozy-deepclean-d8-bottle-washer";
 const kleanPalSlug = "momcozy-kleanpal-pro-baby-bottle-washer";
 const comparisonSlug = "momcozy-deepclean-d8-vs-kleanpal-pro";
-const checkedAt = "November 27, 2026";
+const checkedAt = "December 7, 2026";
 const d8Source = {
   name: "Momcozy DeepClean D8: loading configurations and US voltage FAQ",
   url: "https://momcozy.com/products/momcozy-deepclean-baby-bottle-washer-d8",
@@ -35,7 +35,7 @@ export const bottleWasherPilotProducts: Product[] = [{
   category: "feeding",
   asin: "B0H6Q2G76Z",
   seoTitle: "Momcozy DeepClean D8 Guide: Load Fit, Drain Hose & US Model",
-  updatedAt: "November 29, 2026",
+  updatedAt: "December 7, 2026",
   mobileDecision: {
     fit: "Compare D8 for larger complete loads. Keep KleanPal Pro if your usual batch already fits.",
     check: "Needs a hose route to a sink. Choose one permitted bottle or pump layout.",
@@ -78,7 +78,7 @@ export const bottleWasherPilotProducts: Product[] = [{
     "Confirm D8/BW05, ASIN B0H6Q2G76Z and a US 120 V / 60 Hz label",
   ],
   purchaseCheck: "Select US D8/BW05, ASIN B0H6Q2G76Z. It needs a drain hose. Match every detached feeding part to one permitted layout; the eight-bottle maximum does not include an assumed extra pump kit.",
-  compareSlugs: [kleanPalSlug],
+  compareSlugs: [kleanPalSlug, "papablic-safeguardplus-p8-plus-bottle-washer"],
   editorialSections: [
     { heading: "Start with the complete load", body: "Place the usual disassembled feeding set on a clean surface and count bottles separately from their nipples, rings, caps and pump parts. Compare that inventory with the maker's chosen D8 layout. If every part has a permitted position with spray paths clear, the larger format may reduce split loads. A bottle count alone cannot establish that saving." },
     { heading: "The eight-bottle and pump layouts do different jobs", body: "The maker shows eight-bottle, four-bottle and example Air1, M9 and M5 pump configurations. It does not follow that any pump kit fits, or that a full pump set can be added to the maximum bottle load. Follow the instructions supplied with the US unit and the feeding-item maker's washing and heat limits." },

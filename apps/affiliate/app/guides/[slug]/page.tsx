@@ -1,3 +1,4 @@
+import { BottleLoadWorksheet, EquipmentCostWorksheet } from "@/components/PurchaseWorksheet";
 import Image from "next/image";
 import { networkEditorialNote } from "@/lib/network-journeys";
 import { NetworkContinuation, NetworkPageLead } from "@/components/NetworkJourney";
@@ -396,6 +397,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         ) : null}
         {site.key !== "network" ? <GuideDecisionTable table={guide.comparisonTable} /> : null}
         <DecisionWorkedExamples site={site.key} slug={slug} />
+        {site.key === "network" && slug === "xfinity-gateway-bridge-mode-vs-own-router-guide" ? <EquipmentCostWorksheet /> : null}
+        {site.key === "baby" && slug === "bottle-washer-vs-sterilizer-vs-dryer-guide" ? <BottleLoadWorksheet /> : null}
         {site.key !== "network" ? <GuideTaskPaths site={site.key} slug={guide.slug} /> : null}
         {guide.decisionPurchase && !plannerTopic && !taskOnly && decisionPurchaseIdentity && decisionPurchaseOffer ? (
           <aside className="mt-4 rounded-md border border-[var(--border)] bg-white p-5" aria-label={`Next step for ${guide.decisionPurchase.model}`} data-guide-decision-purchase="true">
@@ -407,7 +410,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           </aside>
         ) : null}
         <DecisionReference site={site.key} slug={guide.slug} />
-        <GuideTaskAlternative site={site.key} slug={guide.slug} />
+        {!(site.key === "smarthome" && slug === "robot-vacuums-buying-guide") ? <GuideTaskAlternative site={site.key} slug={guide.slug} /> : null}
         <GuideMerchant21Routes site={site.key} slug={guide.slug} />
         <GuideMerchant22Routes site={site.key} slug={guide.slug} />
         {site.key === "network" && guide.slug === "pass-through-ethernet-crimping-tools-buying-guide" && amazonFamilyIdentity && amazonFamilyOffer ? <aside className="mt-4 rounded-md border border-[var(--border)] p-4" aria-label="Exact crimper retailer option" data-guide-decision-purchase="true">
@@ -427,6 +430,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             </section>
           ))}
         </article>
+        {site.key === "smarthome" && slug === "robot-vacuums-buying-guide" ? <GuideTaskAlternative site={site.key} slug={guide.slug} /> : null}
         {site.key !== "network" && !plannerTopic && !requiresTopologyChoice && !taskOnly && (amazonFamilyBlock || (!amazonFamilyProduct && !cjFamilyAffiliateOffer && (topProduct || topRoundup || commerceProduct))) ? (
           <section
             className="mt-4 rounded-md border border-[var(--border)] bg-[var(--surface-muted)] p-4 sm:mt-5 sm:p-5"

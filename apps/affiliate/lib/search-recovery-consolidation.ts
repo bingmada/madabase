@@ -95,6 +95,7 @@ const consolidatedFamilyByKey = new Map(
 // shows they duplicate the same broad device-selection intent. Keep the live
 // exposure leader and route the weaker historical explainers into it.
 const standaloneGuideRedirects = new Map([
+  ["homeoffice:monitor-color-calibrators-ownership-cost-and-maintenance", "monitor-color-calibrators-buying-guide"],
   ["smarthome:matter-vs-thread-vs-zigbee", "matter-thread-wifi-zigbee-device-checklist"],
   ["smarthome:matter-over-thread-hub-checklist", "matter-thread-wifi-zigbee-device-checklist"],
 ]);

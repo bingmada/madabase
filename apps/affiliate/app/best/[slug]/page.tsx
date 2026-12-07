@@ -1,3 +1,4 @@
+import { BottleLoadWorksheet } from "@/components/PurchaseWorksheet";
 import { conciseOfferNote } from "@/lib/reader-copy";
 import Link from "next/link";
 import type { CSSProperties } from "react";
@@ -396,6 +397,7 @@ export default async function RoundupPage({ params }: { params: Promise<{ slug: 
               </section>
             ) : null}
             <DecisionWorkedExamples site={site.key} slug={slug} />
+        {site.key === "baby" && slug === "momcozy-deepclean-d8-vs-kleanpal-pro" ? <BottleLoadWorksheet /> : null}
             {roundup.sections?.map((section) => (
               <section className="panel p-5" key={section.heading}>
                 <h2 className="text-xl font-bold">{buyerFacingHeading(section.heading)}</h2>

@@ -1,3 +1,4 @@
+import { operatingGuide, operatingProducts } from "./operating-followup";
 import type { Guide, Product, Roundup, SiteKey, Tool } from "./types";
 import { withConciseReaderCopy } from "./reader-copy";
 import { cache } from "react";
@@ -4315,6 +4316,7 @@ products.push(...secondRoundAugust2026Products);
 guides.push(...secondRoundAugust2026Guides);
 products.push(...productExpansionPilot20260821Products);
 products.push(...bottleWasherPilotProducts);
+products.push(...operatingProducts);
 roundups.push(...bottleWasherPilotRoundups);
 roundups.push(...aggressivePortfolioRoundups);
 guides.push(...aggressivePortfolioGuides);
@@ -4342,6 +4344,10 @@ for (let index = 0; index < guides.length; index += 1) {
   if (answer) guides[index] = {...guides[index],quickAnswer:answer,updatedAt:"November 7, 2026"};
   guides[index] = focusedShoppingGuide(guides[index]);
 }
+
+// Merge only after every sibling has received its reviewed content.
+const reviewedGuides = [...guides];
+for (let index = 0; index < guides.length; index += 1) guides[index] = operatingGuide(guides[index], reviewedGuides);
 
 const includeDrafts = process.env.AFFILIATE_INCLUDE_DRAFTS === "1";
 

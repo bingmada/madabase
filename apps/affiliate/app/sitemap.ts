@@ -30,7 +30,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...(["homeoffice", "network"].includes(site.key) ? [{ path: "/compatibility", changeFrequency: "monthly" as const, priority: 0.8, lastModified: new Date("2026-10-19T00:00:00Z") }] : []),
     ...compatibilityTopics.filter((item) => item.site === site.key).map((item) => ({ path: `/compatibility/${item.id}`, changeFrequency: "monthly" as const, priority: 0.8, lastModified: new Date("2026-10-19T00:00:00Z") })),
     ...([]),
-    ...staticPageSlugs.map((slug) => ({ path: `/${slug}`, changeFrequency: "monthly" as const, priority: 0.45 })),
+    ...staticPageSlugs.filter(slug => slug !== "editorial-policy").map((slug) => ({ path: `/${slug}`, changeFrequency: "monthly" as const, priority: 0.45 })),
     ...site.categories.map((category) => ({
       path: `/categories/${category.slug}`,
       changeFrequency: "weekly" as const,

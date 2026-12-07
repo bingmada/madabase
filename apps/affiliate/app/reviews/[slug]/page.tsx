@@ -1,3 +1,4 @@
+import { BottleLoadWorksheet } from "@/components/PurchaseWorksheet";
 import { conciseOfferNote } from "@/lib/reader-copy";
 import Image from "next/image";
 import Link from "next/link";
@@ -294,6 +295,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                   <p>{product.whyItMatters}</p>
                 </>
               ) : null}
+              {site.key === "baby" && product.slug === "momcozy-deepclean-d8-bottle-washer" ? <BottleLoadWorksheet /> : null}
               {product.editorialSections?.map((section) => (
                 <section key={section.heading}>
                   <h2>{buyerFacingHeading(section.heading)}</h2>
