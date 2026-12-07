@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "host": "madabase.com",
+      "case": "qa",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "persisted": false,
+        "validated": true,
+        "reason": "qa_visit"
+      }
+    },
+    {
+      "host": "madabase.com",
+      "case": "invalid-model",
+      "status": 400,
+      "body": {
+        "ok": false,
+        "reason": "invalid_event"
+      }
+    },
+    {
+      "host": "madabase.com",
+      "case": "cross-origin",
+      "status": 403,
+      "body": {
+        "ok": false
+      }
+    },
+    {
+      "host": "madabase.com",
+      "case": "private-query",
+      "status": 400,
+      "body": {
+        "ok": false,
+        "reason": "invalid_event"
+      }
+    },
+    {
+      "host": "network.madabase.com",
+      "case": "qa",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "persisted": false,
+        "validated": true,
+        "reason": "qa_visit"
+      }
+    },
+    {
+      "host": "network.madabase.com",
+      "case": "invalid-model",
+      "status": 400,
+      "body": {
+        "ok": false,
+        "reason": "invalid_event"
+      }
+    },
+    {
+      "host": "network.madabase.com",
+      "case": "cross-origin",
+      "status": 403,
+      "body": {
+        "ok": false,
+        "reason": "origin_mismatch"
+      }
+    },
+    {
+      "host": "network.madabase.com",
+      "case": "private-query",
+      "status": 400,
+      "body": {
+        "ok": false,
+        "reason": "invalid_event"
+      }
+    }
+  ]
+}

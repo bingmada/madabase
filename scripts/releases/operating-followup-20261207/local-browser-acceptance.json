@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "shopping": {
+    "models": 126,
+    "bottleWasherFilter": 5,
+    "existingGuideModel": "Baby Brezza Bottle Washer Pro \u2014 Charcoal",
+    "comparedTo": "Papablic P8 Plus",
+    "guideHrefRetained": true,
+    "referenceNoRetailLink": true
+  },
+  "d8": {
+    "eightBottlesAndPumpParts": "capacity not additive; actual mixed fit remains unconfirmed",
+    "mobileDocumentWidth": 375,
+    "mobileScrollWidth": 375
+  },
+  "xfinity": {
+    "upfront": 200,
+    "currentMonthly": 100,
+    "proposedMonthly": 70,
+    "months": 24,
+    "netSaving": 520,
+    "paybackMonths": 7,
+    "mobileDocumentWidth": 375,
+    "mobileScrollWidth": 375
+  },
+  "viewportReset": true,
+  "merchantLinksFollowed": false,
+  "qaQuery": true
+}
