@@ -1,0 +1,258 @@
+{
+  "mainChecks": [
+    {
+      "host": "madabase.com",
+      "path": "/",
+      "markers": [
+        "Models with retailer links appear first",
+        "Key specifications",
+        "Model & buying options"
+      ],
+      "canonical": "https://madabase.com"
+    },
+    {
+      "host": "madabase.com",
+      "path": "/privacy",
+      "markers": [
+        "madabase_journey",
+        "30 minutes",
+        "Do Not Track"
+      ],
+      "canonical": "https://madabase.com/privacy"
+    },
+    {
+      "host": "madabase.com",
+      "path": "/editorial-policy",
+      "markers": [
+        "Research and assistance",
+        "topic sites"
+      ],
+      "canonical": "https://madabase.com/editorial-policy"
+    }
+  ],
+  "affiliateChecks": [
+    {
+      "host": "network.madabase.com",
+      "path": "/",
+      "markers": [
+        "Models with retailer links appear first",
+        "Add to comparison"
+      ],
+      "canonical": "https://network.madabase.com"
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/",
+      "markers": [
+        "Models with retailer links appear first",
+        "Add to comparison"
+      ],
+      "canonical": "https://smarthome.madabase.com"
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/",
+      "markers": [
+        "Models with retailer links appear first",
+        "Add to comparison"
+      ],
+      "canonical": "https://homeoffice.madabase.com"
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/",
+      "markers": [
+        "Models with retailer links appear first",
+        "Add to comparison"
+      ],
+      "canonical": "https://baby.madabase.com"
+    },
+    {
+      "host": "pets.madabase.com",
+      "path": "/",
+      "markers": [
+        "Models with retailer links appear first",
+        "Add to comparison"
+      ],
+      "canonical": "https://pets.madabase.com"
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "markers": [
+        "Which equipment is doing the routing?",
+        "Bridged gateway",
+        "Build my setup checklist",
+        "Does buying equipment pay back?"
+      ],
+      "canonical": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide"
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/guides/deco-be63-vs-be67-vs-be85-buying-guide",
+      "markers": [
+        "Which Ports Do You Need?",
+        "Choose the port path, then the pack",
+        "1\u00d7 10Gbps"
+      ],
+      "canonical": "https://network.madabase.com/guides/deco-be63-vs-be67-vs-be85-buying-guide"
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/guides/aqara-hub-m3-home-assistant-matter-guide",
+      "markers": [
+        "Bridge Setup and Missing Devices",
+        "Start with the device's own protocol",
+        "M3 appears, but a child device or feature is missing"
+      ],
+      "canonical": "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide"
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/privacy",
+      "markers": [
+        "madabase_journey",
+        "Do Not Track"
+      ],
+      "canonical": "https://network.madabase.com/privacy"
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/privacy",
+      "markers": [
+        "madabase_journey",
+        "Do Not Track"
+      ],
+      "canonical": "https://smarthome.madabase.com/privacy"
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/privacy",
+      "markers": [
+        "madabase_journey",
+        "Do Not Track"
+      ],
+      "canonical": "https://homeoffice.madabase.com/privacy"
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/privacy",
+      "markers": [
+        "madabase_journey",
+        "Do Not Track"
+      ],
+      "canonical": "https://baby.madabase.com/privacy"
+    },
+    {
+      "host": "pets.madabase.com",
+      "path": "/privacy",
+      "markers": [
+        "madabase_journey",
+        "Do Not Track"
+      ],
+      "canonical": "https://pets.madabase.com/privacy"
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/reviews/papablic-safeguardplus-p8-plus-bottle-washer",
+      "markers": [
+        "P8 Plus",
+        "PAPA328",
+        "No verified Amazon variant"
+      ],
+      "canonical": "https://baby.madabase.com/reviews/papablic-safeguardplus-p8-plus-bottle-washer",
+      "noMerchantCta": true
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/reviews/momcozy-deepclean-d8-bottle-washer",
+      "markers": [
+        "Would a larger D8 load change your routine?"
+      ],
+      "canonical": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer"
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/best/momcozy-deepclean-d8-vs-kleanpal-pro",
+      "markers": [
+        "Would a larger D8 load change your routine?"
+      ],
+      "canonical": "https://baby.madabase.com/best/momcozy-deepclean-d8-vs-kleanpal-pro"
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/guides/bottle-washer-vs-sterilizer-vs-dryer-guide",
+      "markers": [
+        "Where Papablic P8 Plus differs",
+        "Would a larger D8 load change your routine?"
+      ],
+      "canonical": "https://baby.madabase.com/guides/bottle-washer-vs-sterilizer-vs-dryer-guide"
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/guides/monitor-color-calibrators-buying-guide",
+      "markers": [
+        "Keep a small ownership record",
+        "Protect the optics"
+      ],
+      "canonical": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide"
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/guides/robot-vacuums-buying-guide",
+      "markers": [
+        "Choose the Cleaning Routine First",
+        "Walk the route before shopping"
+      ],
+      "canonical": "https://smarthome.madabase.com/guides/robot-vacuums-buying-guide"
+    },
+    {
+      "host": "pets.madabase.com",
+      "path": "/guides/wireless-pump-pet-fountains-buying-guide",
+      "markers": [
+        "P4108"
+      ],
+      "canonical": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-buying-guide"
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/guides/table-booster-seats-buying-guide",
+      "markers": [
+        "16983-047"
+      ],
+      "canonical": "https://baby.madabase.com/guides/table-booster-seats-buying-guide"
+    }
+  ],
+  "redirectChecks": [
+    {
+      "url": "https://network.madabase.com/editorial-policy",
+      "location": "https://madabase.com/editorial-policy",
+      "status": 308
+    },
+    {
+      "url": "https://smarthome.madabase.com/editorial-policy",
+      "location": "https://madabase.com/editorial-policy",
+      "status": 308
+    },
+    {
+      "url": "https://homeoffice.madabase.com/editorial-policy",
+      "location": "https://madabase.com/editorial-policy",
+      "status": 308
+    },
+    {
+      "url": "https://baby.madabase.com/editorial-policy",
+      "location": "https://madabase.com/editorial-policy",
+      "status": 308
+    },
+    {
+      "url": "https://pets.madabase.com/editorial-policy",
+      "location": "https://madabase.com/editorial-policy",
+      "status": 308
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-ownership-cost-and-maintenance",
+      "location": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide",
+      "status": 308
+    }
+  ]
+}

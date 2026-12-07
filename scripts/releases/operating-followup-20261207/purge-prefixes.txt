@@ -1,0 +1,5 @@
+baby.madabase.com/categories/
+network.madabase.com/categories/
+homeoffice.madabase.com/categories/
+smarthome.madabase.com/categories/
+pets.madabase.com/categories/
