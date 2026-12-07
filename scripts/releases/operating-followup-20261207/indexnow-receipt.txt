@@ -1,0 +1,34 @@
+IndexNow submission
+
+network (3)
+  https://network.madabase.com/
+  https://network.madabase.com/editorial-policy
+  https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide
+
+smarthome (3)
+  https://smarthome.madabase.com/
+  https://smarthome.madabase.com/editorial-policy
+  https://smarthome.madabase.com/guides/robot-vacuums-buying-guide
+
+homeoffice (4)
+  https://homeoffice.madabase.com/
+  https://homeoffice.madabase.com/editorial-policy
+  https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide
+  https://homeoffice.madabase.com/guides/monitor-color-calibrators-ownership-cost-and-maintenance
+
+baby (6)
+  https://baby.madabase.com/
+  https://baby.madabase.com/best/momcozy-deepclean-d8-vs-kleanpal-pro
+  https://baby.madabase.com/editorial-policy
+  https://baby.madabase.com/guides/bottle-washer-vs-sterilizer-vs-dryer-guide
+  https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer
+  https://baby.madabase.com/reviews/papablic-safeguardplus-p8-plus-bottle-washer
+
+pet (2)
+  https://pets.madabase.com/
+  https://pets.madabase.com/editorial-policy
+Submitted 3 URL(s) for network.madabase.com: HTTP 200
+Submitted 3 URL(s) for smarthome.madabase.com: HTTP 200
+Submitted 4 URL(s) for homeoffice.madabase.com: HTTP 200
+Submitted 6 URL(s) for baby.madabase.com: HTTP 200
+Submitted 2 URL(s) for pets.madabase.com: HTTP 200

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-07",
+  "google": {
+    "duplicateWithoutCanonical": {
+      "scope": "submitted pages",
+      "pages": 17,
+      "status": "Validation Started",
+      "started": "12/7/26"
+    },
+    "differentCanonical": {
+      "scope": "submitted pages",
+      "pages": 1,
+      "url": "https://homeoffice.madabase.com/editorial-policy",
+      "status": "Validation Started",
+      "started": "12/7/26"
+    },
+    "newPapablicPage": {
+      "status": "Indexing requested",
+      "message": "URL was added to a priority crawl queue"
+    }
+  },
+  "indexnow": {
+    "submittedUrls": 18,
+    "hosts": 5,
+    "allHttp200": true,
+    "receipt": "indexnow-receipt.txt"
+  },
+  "caveat": "Submission and validation start do not establish indexing, ranking or traffic improvement."
+}

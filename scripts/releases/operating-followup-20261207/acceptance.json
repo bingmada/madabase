@@ -1,0 +1,70 @@
+{
+  "status": "published_verified",
+  "publishedAt": "2026-12-07T08:12:49.894995+00:00",
+  "verifiedAt": "2026-12-07T08:31:58.509946+00:00",
+  "clientTimeZone": "Asia/Shanghai",
+  "sourceRevision": "dc19d29d50e865fa313643fd24f8dcd09ffa64dd",
+  "deployedRevision": "5105df46d91ecf8a2154e1f2498e8c0258294975",
+  "buildIds": {
+    "main": "HH9RZtf4EUXEagaHpWxJB",
+    "affiliate": "AHIEMbJrHZM7FStoHkTJ0"
+  },
+  "scope": {
+    "existingGuideModelsInShopping": 4,
+    "newDocumentationOnlyProduct": 1,
+    "newProductRetailOfferEnabled": false,
+    "guideConsolidations": 1,
+    "sharedPolicyRedirects": 5,
+    "siteRetirement": false,
+    "newMerchants": 0
+  },
+  "checks": {
+    "originPages": 64,
+    "publicPages": 64,
+    "resourcesEach": 99,
+    "redirects": 6,
+    "sitemaps": 6,
+    "publicApiCases": 8,
+    "controllerFailureInjectionCases": 40,
+    "failed": 0
+  },
+  "searchSubmission": "See search-submission-receipt.json; validation and request acceptance do not establish indexing or traffic improvement.",
+  "receipts": {
+    "artifact.json": {
+      "sha256": "6bf46058dca6e6f61dbe7926012a84e59c81a99a36f63d249236566cb7c111fb"
+    },
+    "bundle.json": {
+      "sha256": "5ce4489905959eddf0344d64ccb4ac2ee1390ada870db2e19f7e401e7bb6e6d2"
+    },
+    "origin-receipt.json": {
+      "sha256": "b382bb7c3b5f39277572bfc573a25ff8b168c566d44b1fbd4226dcd032a95b4f"
+    },
+    "local-acceptance.json": {
+      "sha256": "801f33ab35308e3a2e56e8852174e33063635226f12730d0bc046b304096b66e"
+    },
+    "local-api-acceptance.json": {
+      "sha256": "55b1a365a2e31bdb33341626bb7924085c6a9eda19cff89a2f66545a7bc1f64b"
+    },
+    "local-browser-acceptance.json": {
+      "sha256": "c9b1396e30661cce412225ff7a641379080c8a8cf5c5af2aab34d727eac03bd5"
+    },
+    "public-acceptance.json": {
+      "sha256": "e53d151aea6d471a39d2dfd61e84be8fac5e8cb92d2b3d610d8acebcf22783c1"
+    },
+    "public-api-acceptance.json": {
+      "sha256": "55b1a365a2e31bdb33341626bb7924085c6a9eda19cff89a2f66545a7bc1f64b"
+    },
+    "public-browser-acceptance.json": {
+      "sha256": "c5782b21250a29a91d46553e96840b708266e4f984417486022b2f38c742bd69"
+    },
+    "cache-receipt.json": {
+      "sha256": "e18979ef9146d0d1882aaf40464bf37fc86e6e70d8e728d2d0b180ca73394ad0"
+    },
+    "search-submission-receipt.json": {
+      "sha256": "0f583922f8976376fbc4099d4f657c7381f33f1ffe3d38c6a481e380174632d0"
+    },
+    "indexnow-receipt.txt": {
+      "sha256": "6d1e86a420e34c42cab211de5e37faf4606a213a0bba4c7868715a0c0e9a00e0"
+    }
+  }
+}
