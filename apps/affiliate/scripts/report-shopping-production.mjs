@@ -1,0 +1,19 @@
+// Aggregates in PostgreSQL; never exports raw session IDs or click records.
+import {createRequire} from "node:module";
+import path from "node:path";
+const [start,end,runtime]=process.argv.slice(2);
+if(!start||!end||!Number.isFinite(Date.parse(start))||!Number.isFinite(Date.parse(end))||Date.parse(start)>=Date.parse(end))throw new Error("Usage: report-shopping-production.mjs START_ISO END_EXCLUSIVE_ISO [runtime directory]");
+if(!process.env.DATABASE_URL)throw new Error("DATABASE_URL must come from the existing runtime environment");
+const require=createRequire(runtime?path.join(path.resolve(runtime),"server.js"):import.meta.url);
+const {Client}=require("pg");
+const client=new Client({connectionString:process.env.DATABASE_URL,connectionTimeoutMillis:5000,application_name:"madabase_readonly_shopping_report"});
+const base=`WITH e AS (SELECT * FROM "CommerceEvent" WHERE "createdAt">=$1::timestamptz AND "createdAt"<$2::timestamptz), measured AS (SELECT e.*,EXISTS(SELECT 1 FROM e o WHERE o."eventType"='shopping_model_open' AND o."sessionId"=e."sessionId" AND o."channel"=e."channel" AND o."source"=e."source" AND o."device"=e."device" AND o."productSlug"=e."site"||':'||e."productSlug" AND o."createdAt"<=e."createdAt") AS matched FROM e)`;
+try{
+ await client.connect();await client.query("BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY");
+ await client.query("SET LOCAL statement_timeout='15000ms'");await client.query("SET LOCAL lock_timeout='1000ms'");
+ const coverage=await client.query('SELECT "releaseId","eventType",COUNT(*)::int AS events,COUNT(DISTINCT "sessionId")::int AS sessions,MIN("createdAt") AS first,MAX("createdAt") AS last FROM "CommerceEvent" WHERE "createdAt">=$1::timestamptz AND "createdAt"<$2::timestamptz GROUP BY 1,2 ORDER BY 1,2',[start,end]);
+ const groups=await client.query(base+` SELECT channel,source,device,COUNT(DISTINCT "sessionId") FILTER(WHERE "eventType"='shopping_view')::int AS "discoverySessions",COUNT(DISTINCT "sessionId") FILTER(WHERE "eventType"='shopping_filter')::int AS "filteredSessions",COUNT(DISTINCT "sessionId") FILTER(WHERE "eventType"='shopping_compare_add')::int AS "comparisonSessions",COUNT(DISTINCT "sessionId") FILTER(WHERE "eventType"='shopping_model_open')::int AS "modelOpenSessions",COUNT(DISTINCT "sessionId") FILTER(WHERE "eventType"='affiliate_click' AND matched)::int AS "retailerClickSessionsAfterModelOpen",COUNT(DISTINCT "sessionId") FILTER(WHERE "eventType"='affiliate_click' AND NOT matched)::int AS "retailerClickSessionsWithoutObservedPriorModelOpen" FROM measured WHERE "eventType" LIKE 'shopping_%' OR "eventType"='affiliate_click' GROUP BY 1,2,3 ORDER BY 1,2,3`,[start,end]);
+ const daily=await client.query('SELECT ("createdAt" AT TIME ZONE \'UTC\')::date AS day,"eventType",COUNT(*)::int AS events,COUNT(DISTINCT "sessionId")::int AS sessions FROM "CommerceEvent" WHERE "createdAt">=$1::timestamptz AND "createdAt"<$2::timestamptz GROUP BY 1,2 ORDER BY 1,2',[start,end]);
+ await client.query("ROLLBACK");
+ console.log(JSON.stringify({generatedAt:new Date().toISOString(),period:{start,end,endExclusive:true,timeZone:"UTC"},readOnly:true,definitions:{scope:"First-party collected events, not verified humans or US visitors. Collection excludes known automation and QA, but does not prove all traffic human. No orders or revenue inferred.",attribution:"Matched click: same anonymous session, source, channel, device and canonical site:model; model open precedes retailer click within the interval. Direct content landings remain separate. Group participation overlaps and is not a closed conversion funnel.",versions:"Coverage includes release IDs; avoid treating different measurement versions or incomplete dates as directly comparable.",privacy:"Only aggregate counts; no raw sessions, IPs, referrers, search text or calculator answers."},coverage:coverage.rows,groups:groups.rows,daily:daily.rows},null,2));
+}finally{await client.end();}

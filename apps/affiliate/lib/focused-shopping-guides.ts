@@ -21,8 +21,8 @@ export function focusedShoppingGuide(guide:Guide):Guide {
     dek:"Separate M3 Zigbee bridging from native Matter and FP2 HomeKit paths. Check missing devices and features before replacing a working integration.",
     searchQuestion:"Should this device go through M3 or connect directly?",
     quickAnswer:"Use M3's Matter bridge for supported Aqara Zigbee devices. A native Matter device can join Home Assistant directly; a Thread model also needs a reachable Thread border router. FP2 follows the separately documented HomeKit path. If a device or feature is missing after adding M3, check its exact bridge exposure and Home Assistant support before resetting anything or buying another hub.",
-    updatedAt:"December 5, 2026",
-    editorialMethod:[...(guide.editorialMethod??[]),"December 5, 2026: current Home Assistant Matter bridge guidance and Aqara M3 developer documentation rechecked. Added route selection and missing-device checks. The earlier exact-sensor evidence dates and untested firmware/entity limits remain unchanged."],
+    updatedAt:"December 10, 2026",
+    editorialMethod:[...(guide.editorialMethod??[]),"December 5, 2026: current Home Assistant Matter bridge guidance and Aqara M3 developer documentation rechecked. Added route selection and missing-device checks. The earlier exact-sensor evidence dates and untested firmware/entity limits remain unchanged.","December 10, 2026: added the existing FP300 model to the device matrix after reviewing its official support-linked English manual. Separated protocol choice, mode-dependent controls and the settings/data-loss warning. Other sensors retain their earlier source dates; no new pairing, firmware compatibility or retailer check is claimed."],
   };
   return guide;
 }

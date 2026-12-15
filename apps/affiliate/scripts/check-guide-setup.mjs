@@ -34,12 +34,17 @@ assert.match(temperature.identity, /TH-S02D/);
 assert.match(temperature.notAssumed, /Pressure.*unverified/);
 assert.match(aqaraFeatureChecks.find(row => row.id === "door-t1").identity, /DW-S03D/);
 assert.match(aqaraFeatureChecks.find(row => row.id === "presence-fp2").path, /HomeKit Device/);
+// This exact document is linked from Aqara's official FP300 support page.
+// Do not admit arbitrary Shopify storefronts or CDN files as manufacturer sources.
+const officialExternalDocuments = new Set([
+  "https://cdn.shopify.com/s/files/1/0710/9220/7830/files/Presence_Multi-Sensor_FP300_User_Manual-EN.pdf?v=1762828282",
+]);
 for (const row of aqaraFeatureChecks) {
   assert.ok(row.path && row.verify && row.notAssumed && row.sources.length);
   for (const source of row.sources) {
     const url = new URL(source.href);
     assert.equal(url.protocol, "https:");
-    assert.ok(url.hostname.endsWith("aqara.com") || url.hostname === "www.home-assistant.io");
+    assert.ok(url.hostname === "aqara.com" || url.hostname.endsWith(".aqara.com") || url.hostname === "www.home-assistant.io" || officialExternalDocuments.has(url.href), `Unapproved manufacturer source: ${url.href}`);
   }
 }
 console.log(JSON.stringify({ passed: true, xfinityDecisions: cases.length, aqaraDocumentedPaths: aqaraFeatureChecks.length }));

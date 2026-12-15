@@ -1,0 +1,139 @@
+"""Read-only rendered acceptance; never follows merchant links or executes analytics JS."""
+import argparse
+import concurrent.futures
+import html
+import json
+import urllib.request
+import urllib.error
+import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
+
+HERE = Path(__file__).resolve().parent
+TAGS = {'network.madabase.com':'madabasenet-20','smarthome.madabase.com':'madabasesmart-20','homeoffice.madabase.com':'madabaseoffice-20','baby.madabase.com':'madabasebaby-20','pets.madabase.com':'madabasepets-20'}
+
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links, self.assets, self.jsonld, self.meta = [], [], [], {}
+        self.canonical, self.ld = None, False
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == 'a': self.links.append(attrs)
+        if tag == 'meta': self.meta[attrs.get('name')] = attrs.get('content', '')
+        if tag == 'link' and attrs.get('rel') == 'canonical': self.canonical = attrs.get('href')
+        if tag == 'link' and attrs.get('rel') == 'stylesheet': self.assets.append(attrs.get('href', ''))
+        if tag == 'script':
+            self.ld = attrs.get('type') == 'application/ld+json'
+            if attrs.get('src'): self.assets.append(attrs['src'])
+    def handle_data(self, data):
+        if self.ld: self.jsonld.append(data)
+    def handle_endtag(self, tag):
+        if tag == 'script': self.ld = False
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--origin-main')
+    parser.add_argument('--origin-affiliate')
+    parser.add_argument('--full', action='store_true')
+    parser.add_argument('--assets', action='store_true')
+    parser.add_argument('--output', required=True)
+    args = parser.parse_args()
+    if bool(args.origin_main) != bool(args.origin_affiliate): raise RuntimeError('Both origin bases required')
+    origin = bool(args.origin_main)
+    artifacts = json.loads((HERE/'artifact.json').read_text())['artifacts']
+    ledger = json.loads((HERE/'release-urls.json').read_text())
+    critical = ledger['mainChecks'] + ledger['affiliateChecks']
+    baseline = json.loads((HERE/'all-urls.json').read_text())
+    items = [{**row,'url':'https://'+row['host']+row['path']} for row in critical]
+    known = {row['url'] for row in items}
+    if args.full:
+        items.extend(row for row in baseline if row['url'] not in known)
+    def get(url):
+        parsed = urlsplit(url)
+        headers = {'User-Agent':'Madabase release QA/1.0 (read-only; no analytics JavaScript)'}
+        target = url
+        if origin:
+            base = args.origin_main if parsed.hostname == 'madabase.com' else args.origin_affiliate
+            target = base.rstrip('/') + parsed.path + (('?' + parsed.query) if parsed.query else '')
+            headers.update({'Host':parsed.netloc,'X-Forwarded-Host':parsed.netloc,'X-Forwarded-Proto':'https'})
+        opener = urllib.request.build_opener(urllib.request.ProxyHandler({})) if origin else urllib.request.build_opener()
+        with opener.open(urllib.request.Request(target,headers=headers),timeout=25) as response:
+            return response.status, response.read(), dict(response.headers)
+    def check(item):
+        errors=[]
+        url=item['url']; host=urlsplit(url).hostname
+        try:
+            status,raw,headers=get(url);body=raw.decode();decoded=html.unescape(body);page=Page();page.feed(body)
+            errors.extend('marker:'+m for m in item.get('markers',[]) if m not in decoded)
+            errors.extend('forbidden:'+m for m in item.get('negativeMarkers',[]) if m in decoded)
+            if page.canonical != item.get('canonical',url.split('?')[0]):errors.append('canonical')
+            noindex='noindex' in (page.meta.get('robots','')+' '+headers.get('X-Robots-Tag','')).lower()
+            if noindex != item.get('noindex',False):errors.append('indexability-changed')
+            if host != 'madabase.com' and artifacts['affiliate']['buildId'] not in body:errors.append('build-id')
+            for source in page.jsonld:
+                try:json.loads(source)
+                except ValueError:errors.append('jsonld-syntax')
+            merchant_positions=[]
+            for link in page.links:
+                target=urlsplit(link.get('href',''));query=parse_qs(target.query)
+                is_amazon=target.hostname=='amazon.com' or (target.hostname or '').endswith('.amazon.com')
+                if is_amazon and query.get('tag') and query['tag'] != [TAGS.get(host)]:errors.append('attribution')
+                if 'data-commerce-product' in link:
+                    merchant_positions.append(decoded.find('data-commerce-product="'+link['data-commerce-product']+'"'))
+                    if not {'sponsored','nofollow'}.issubset(link.get('rel','').split()):errors.append('purchase-rel')
+            if item.get('noMerchantCta') and merchant_positions:errors.append('paused-purchase-cta')
+            if item.get('scopeBeforeMerchant'):
+                positions=[decoded.find(m) for m in item['markers']]
+                if not merchant_positions or max(positions)>=min(merchant_positions):errors.append('scope-after-cta')
+            if not page.meta.get('description'):errors.append('missing-description')
+            return {'url':url,'status':status,'cache':headers.get('CF-Cache-Status'),'errors':sorted(set(errors)),'assets':page.assets if args.assets and url in known else []}
+        except Exception as exc:return {'url':url,'errors':[str(exc)],'assets':[]}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:results=list(pool.map(check,items))
+    membership=[]
+    for previous in json.loads((HERE/'sitemap-before.json').read_text()):
+        host=previous['host'];errors=[]
+        try:
+            status,raw,headers=get('https://'+host+'/sitemap.xml')
+            normalize=lambda u: u[:-1] if urlsplit(u).path == '/' else u
+            actual={normalize(n.text) for n in ET.fromstring(raw).findall('s:url/s:loc',{'s':'http://www.sitemaps.org/schemas/sitemap/0.9'})}
+            expected={normalize(u) for u in previous['urls']}
+            added=sorted(actual-expected);removed=sorted(expected-actual)
+            if added or removed:errors.append('sitemap-membership-changed')
+            if any('/search' in u for u in actual):errors.append('search-in-sitemap')
+            membership.append({'host':host,'urls':len(actual),'added':added,'removed':removed,'errors':errors})
+        except Exception as exc:membership.append({'host':host,'errors':[str(exc)]})
+    redirect_results=[]
+    class NoRedirect(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, req, fp, code, msg, headers, newurl): return None
+    for row in ledger.get('redirectChecks',[]):
+        url=row['url']; parsed=urlsplit(url); target=url; headers={'User-Agent':'Madabase release QA'}; errors=[]
+        if origin:
+            base=args.origin_main if parsed.hostname=='madabase.com' else args.origin_affiliate
+            target=base.rstrip('/')+parsed.path
+            headers.update({'Host':parsed.netloc,'X-Forwarded-Host':parsed.netloc,'X-Forwarded-Proto':'https'})
+        try:
+            opener=urllib.request.build_opener(urllib.request.ProxyHandler({}),NoRedirect()) if origin else urllib.request.build_opener(NoRedirect())
+            try:
+                with opener.open(urllib.request.Request(target,headers=headers),timeout=25) as response: status=response.status; location=response.headers.get('Location')
+            except urllib.error.HTTPError as response: status=response.code; location=response.headers.get('Location')
+            if location and location.startswith('/'): location='https://'+parsed.netloc+location
+            if status!=row['status'] or location!=row['location']:errors.append('redirect-mismatch')
+            redirect_results.append({'url':url,'status':status,'location':location,'errors':errors})
+        except Exception as exc:redirect_results.append({'url':url,'errors':[str(exc)]})
+    asset_results=[]
+    if args.assets:
+        assets={('https://'+urlsplit(row['url']).netloc+asset) if asset.startswith('/') else asset for row in results for asset in row['assets'] if '/_next/static/' in asset}
+        for url in sorted(assets):
+            try:
+                status,body,headers=get(url)
+                asset_results.append({'url':url,'status':status,'errors':[] if body else ['empty-asset']})
+            except Exception as exc:asset_results.append({'url':url,'errors':[str(exc)]})
+    for row in results:row.pop('assets',None)
+    failures=[r for r in results+membership+asset_results+redirect_results if r['errors']]
+    output={'mode':'origin' if origin else 'public','full':args.full,'buildIds':{a:v['buildId'] for a,v in artifacts.items()},'checked':len(results),'sitemaps':membership,'redirects':redirect_results,'assetsChecked':len(asset_results),'failed':len(failures),'failures':failures,'results':results,'assets':asset_results,'retailerLinksFollowed':False,'javascriptExecuted':False}
+    Path(args.output).write_text(json.dumps(output,indent=2)+'\n')
+    print(json.dumps({k:output[k] for k in ['mode','full','checked','assetsChecked','failed','failures']}),flush=True)
+    raise SystemExit(bool(failures))
+if __name__=='__main__':main()

@@ -9,7 +9,7 @@ import { itemListSchema, organizationSchema, pageMetadata, websiteSchema } from 
 import { shoppingChoicesForSite } from "@/lib/shopping-catalog";
 import { siteDecisionModules } from "@/lib/site-decision-modules";
 import { siteSearchDemandHomepagePriorities } from "@/lib/search-demand-priorities";
-import { siteSearchIndex } from "@/lib/site-search";
+import { librarySearch } from "@/lib/library-search";
 import { getCurrentSite } from "@/lib/sites";
 import { ShoppingBrowser } from "../../shared/ShoppingBrowser";
 
@@ -65,7 +65,7 @@ export default async function HomePage() {
             <h2 className="mt-3 text-3xl font-black">Have a question before you choose?</h2>
             <p className="mt-3 leading-7 text-[var(--muted)]">Find the model’s fit limits, care instructions, compatibility checks or a comparison of the options.</p>
           </div>
-          <div className="mt-6" id="reference-library"><CategoryBrowser site={site.key} entries={siteSearchIndex(site.key)} /></div>
+          <div className="mt-6" id="reference-library"><CategoryBrowser key={site.key} site={site.key} initial={librarySearch(site.key)} /></div>
           {featuredRoundups.length ? <div className="mt-10">
             <h3 className="text-xl font-bold">Buying comparisons</h3>
             <div className="mt-5 grid gap-4 md:grid-cols-2">{featuredRoundups.map(roundup => <RoundupCard key={roundup.slug} roundup={roundup} />)}</div>

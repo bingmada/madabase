@@ -3972,6 +3972,32 @@
   },
   {
     "site": "network",
+    "kind": "product",
+    "title": "eero 7 Mesh Wi-Fi Router",
+    "summary": "A dual-band Wi-Fi 7 reference for a 2.5GbE network. It has no 6 GHz radio, and two ports become one spare LAN connection after the internet handoff.",
+    "href": "https://network.madabase.com/reviews/amazon-eero-7-mesh-wifi-router",
+    "category": "wifi",
+    "aliases": [
+      "eero",
+      "",
+      ""
+    ]
+  },
+  {
+    "site": "network",
+    "kind": "product",
+    "title": "eero Pro 7 Mesh Wi-Fi Router",
+    "summary": "Compare Pro 7 when 6 GHz clients or a wired path above 2.5GbE justify the upgrade. Plan the single LAN port left after WAN before adding nodes.",
+    "href": "https://network.madabase.com/reviews/amazon-eero-pro-7-mesh-wifi-router",
+    "category": "wifi",
+    "aliases": [
+      "eero",
+      "",
+      ""
+    ]
+  },
+  {
+    "site": "network",
     "kind": "comparison",
     "title": "Mesh Wi-Fi for Apartments and Multi-Floor Homes",
     "summary": "Compare Deco, ASUS, eero and Orbi home mesh systems by useful node count, exact pack size, backhaul, port speed and layout limits.",
@@ -4121,6 +4147,14 @@
     "summary": "Compare easy-smart management with plug-and-play simplicity, including VLANs, QoS, port monitoring, fanless operation, gigabit limits, and model-number traps.",
     "href": "https://network.madabase.com/best/netgear-gs308e-vs-tp-link-tl-sg108",
     "category": "wired"
+  },
+  {
+    "site": "network",
+    "kind": "comparison",
+    "title": "eero 7 vs. eero Pro 7",
+    "summary": "Pro 7 adds 6 GHz and faster Ethernet. Both leave one LAN socket after WAN, so include any downstream switch and node links in the decision.",
+    "href": "https://network.madabase.com/best/eero-7-vs-eero-pro-7",
+    "category": "wifi"
   },
   {
     "site": "network",

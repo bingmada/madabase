@@ -240,6 +240,11 @@ export const networkPagePlans: NetworkPagePlan[] = [
     ["best-poe-switches-for-home-cameras-and-access-points","g:poe-switch-power-budget-calculator-guide","If endpoint standards and simultaneous allocations are not known.","r:tp-link-tl-sg1005p-vs-tl-sg108pe-vs-netgear-gs308epp","If the required management and powered-port count are established."],
     ["tp-link-tl-sg1005p-vs-tl-sg108pe-vs-netgear-gs308epp","g:poe-switch-power-budget-calculator-guide","If a candidate's shared budget still needs checking.","g:managed-vs-unmanaged-poe-switch-home-guide","If VLAN policy and the upstream gateway remain unresolved."],
   ]),
+  ...pages("reviews","mesh",[
+    ["amazon-eero-7-mesh-wifi-router","r:eero-7-vs-eero-pro-7","If choosing between 2.5GbE dual-band and 5GbE tri-band hardware.","/compatibility/ethernet","If a wired client, node or switch path needs counting."],
+    ["amazon-eero-pro-7-mesh-wifi-router","r:eero-7-vs-eero-pro-7","If choosing between 2.5GbE dual-band and 5GbE tri-band hardware.","/compatibility/ethernet","If a wired client, node or switch path needs counting."],
+  ]),
+  ...pages("best","mesh",[["eero-7-vs-eero-pro-7","t:mesh-node-and-backhaul-planner","If the required node count is still unknown.","/compatibility/ethernet","If the whole wired path or remaining ports need checking."]]),
   ...pages("tools","mesh",[
     ["wifi-coverage-estimator","g:router-placement-guide","If one useful router position has not been tested.","t:mesh-node-and-backhaul-planner","If separate floors or zones need a more explicit draft layout."],
     ["mesh-node-and-backhaul-planner","g:deco-be63-be67-two-pack-vs-three-pack","If the smallest test layout still needs validating against the real rooms.","r:best-mesh-wifi-for-apartments-and-homes","If you have a useful layout and need to compare the system formats."],

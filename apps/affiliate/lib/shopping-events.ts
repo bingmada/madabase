@@ -19,7 +19,7 @@ export function validateShoppingEvent(body: unknown, host:string, choices:readon
   if(type==="shopping_filter") {
     const [filter,value,...extra]=position.split(":");
     if(extra.length||!value) return;
-    const values:Record<string,string[]>={category:["all",...Object.keys(journeyHosts).filter(s=>s!=="main")],task:["all",...scoped.map(c=>c.task)],requirement:["all",...scoped.flatMap(c=>c.requirements.map(r=>r.id))],price:["all","$","$$","$$$","$$$$"],query:["entered","cleared"],reset:["all"]};
+    const values:Record<string,string[]>={category:["all",...Object.keys(journeyHosts).filter(s=>s!=="main")],task:["all",...scoped.map(c=>c.task)],requirement:["all",...scoped.flatMap(c=>c.requirements.map(r=>r.id))],price:["all","$","$$","$$$","$$$$"],"mesh-pack":["all","1","2","3"],"mesh-10g":["all","1","2"],query:["entered","cleared"],reset:["all"]};
     if(!values[filter]?.includes(value)) return;
   } else if(["shopping_view","shopping_compare_clear","shopping_more"].includes(type)&&position!=="browser") return;
   return {eventType:type,sessionId,site,path,...page,releaseId:shoppingRelease,device,channel,source,campaign,productSlug,merchant:"",position};

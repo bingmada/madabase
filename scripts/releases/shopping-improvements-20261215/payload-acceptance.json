@@ -1,0 +1,50 @@
+[
+  {
+    "site": "main",
+    "htmlBytes": 284845,
+    "gzipComputedBytes": 63512
+  },
+  {
+    "site": "network",
+    "htmlBytes": 96867,
+    "gzipComputedBytes": 21590
+  },
+  {
+    "site": "homeoffice",
+    "htmlBytes": 161584,
+    "gzipComputedBytes": 33305
+  },
+  {
+    "site": "smarthome",
+    "htmlBytes": 172003,
+    "gzipComputedBytes": 34264
+  },
+  {
+    "site": "baby",
+    "htmlBytes": 177819,
+    "gzipComputedBytes": 36808
+  },
+  {
+    "site": "pet",
+    "htmlBytes": 149102,
+    "gzipComputedBytes": 30653
+  },
+  {
+    "apiQuery": "site=smarthome&q=FP300",
+    "status": 200,
+    "bytes": 1524,
+    "cache": "private, no-store"
+  },
+  {
+    "apiQuery": "site=bad",
+    "status": 400,
+    "bytes": 35,
+    "cache": "private, no-store"
+  },
+  {
+    "apiQuery": "site=network&limit=99999",
+    "status": 400,
+    "bytes": 35,
+    "cache": "private, no-store"
+  }
+]

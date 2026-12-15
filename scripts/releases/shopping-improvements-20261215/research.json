@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-12-15",
+  "source": "Authenticated Bing Webmaster Tools Keyword Research UI",
+  "filters": {
+    "country": "United States",
+    "language": "All",
+    "device": "All",
+    "duration": "3 months",
+    "displayedPeriod": [
+      "2026-09-15",
+      "2026-12-12"
+    ]
+  },
+  "units": "Bing search impressions over the displayed period, not Google monthly search volume or Madabase site impressions",
+  "keywords": {
+    "eero pro 7": 2700,
+    "eero 7": 1300,
+    "momcozy bottle washer": 2600,
+    "roborock saros 10r": 677,
+    "deco be63": 157,
+    "aqara fp300": 105,
+    "levoit core 300s": 92
+  },
+  "competition": "Pro 7 top results include official eero, Amazon, Best Buy and major reviewers; higher demand is not lower competition.",
+  "decision": "Add two documentation-based network model references and one topology-focused comparison. Keep existing Momcozy content. No broad category expansion or demand-to-earnings extrapolation.",
+  "merchantVerification": "eero 7 Amazon US ASIN B0D954FD8R title, one-pack and Without eero Plus identity observed. After changing delivery preview from China to ZIP 10001, Amazon requested human verification. No CAPTCHA solved, no US deliverable seller/condition/offer asserted and no new retail CTA enabled."
+}

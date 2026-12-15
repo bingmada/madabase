@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "buildIds": {
+    "main": {
+      "buildId": "zpQJdyAQYuCtOV0Wwoasw",
+      "sha256": "8209f03453468392c70d5c0886a1dfaaa3b3d2d6b5963c3dd65db40322cfd964",
+      "bytes": 26274993,
+      "distDir": ".next-release",
+      "archivePath": "apps/main/.release/main-runtime.tgz",
+      "archiveFiles": 4922,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    },
+    "affiliate": {
+      "buildId": "jRUHE8Wm0lrU21-2VrNN_",
+      "sha256": "177c2384708a9022b8c4081a244b536a83d730463a0ca62a48ca55d5e7b72361",
+      "bytes": 59675489,
+      "distDir": ".next-release",
+      "archivePath": "apps/affiliate/.release/affiliate-runtime.tgz",
+      "archiveFiles": 6212,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    }
+  },
+  "comparison": {
+    "two10GFilter": [
+      "Orbi 970",
+      "Deco BE85"
+    ],
+    "reloadRestored": 2,
+    "differenceViewRemovedEqualPriceRow": true,
+    "copyFeedbackObserved": true,
+    "clipboardContentsNotIndependentlyEstablished": true
+  },
+  "library": {
+    "site": "smarthome",
+    "query": "FP300",
+    "results": 2,
+    "returnedModelAndComparison": true
+  },
+  "mobile": {
+    "requestedViewportWidth": 375,
+    "documentClientWidth": 360,
+    "documentScrollWidth": 360,
+    "comparisonBodyRows": 8,
+    "papablicRetailCtas": 0,
+    "papablicPausedBlocks": 0,
+    "papablicReferenceBlocks": 1,
+    "eeroPro7RetailCtas": 0,
+    "viewportReset": true
+  },
+  "qaParametersUsed": true
+}
