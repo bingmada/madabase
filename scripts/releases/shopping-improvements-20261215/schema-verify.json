@@ -1,0 +1,1 @@
+{"mode":"verify-rollback","beforeAllowed":["content_view","cta_view","affiliate_click","shopping_view","shopping_filter","shopping_compare_add","shopping_compare_remove","shopping_compare_clear","shopping_model_open","shopping_more"],"expanded":true,"validated":true,"verifiedEventTypes":10,"applicationRowsCommitted":0,"applicationRowsDeleted":0}

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "qaParametersUsed": true,
+  "comparison": {
+    "publicMainRestoredTwoModels": true,
+    "two10GFilterReturnedOrbi970AndBE85": true,
+    "differenceView": true,
+    "newEeroCardUsesUnverifiedPackLabel": true
+  },
+  "library": {
+    "site": "smarthome",
+    "query": "FP300",
+    "results": 2,
+    "modelAndComparison": true
+  },
+  "newComparison": {
+    "url": "https://network.madabase.com/best/eero-7-vs-eero-pro-7",
+    "mobileRequestedWidth": 375,
+    "documentClientWidth": 360,
+    "documentScrollWidth": 360,
+    "retailCtas": 0,
+    "consoleErrors": 0
+  },
+  "viewportReset": true
+}

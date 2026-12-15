@@ -1,0 +1,57 @@
+{
+  "status": "published_verified",
+  "publishedAt": "2026-12-15T06:21:04.724457+00:00",
+  "sourceRevision": "24b6e4b43b26730b660da463daf3546be2d64141",
+  "buildIds": {
+    "main": "zpQJdyAQYuCtOV0Wwoasw",
+    "affiliate": "jRUHE8Wm0lrU21-2VrNN_"
+  },
+  "localChecks": {
+    "pages": 1146,
+    "assets": 96,
+    "failed": 0
+  },
+  "productionChecks": {
+    "originPages": 27,
+    "publicPages": 27,
+    "publicAssets": 96,
+    "sitemaps": 6,
+    "failed": 0,
+    "apiCases": 8,
+    "browserDesktopAndMobile": true
+  },
+  "schema": {
+    "mode": "verify-rollback",
+    "beforeAllowed": [
+      "content_view",
+      "cta_view",
+      "affiliate_click",
+      "shopping_view",
+      "shopping_filter",
+      "shopping_compare_add",
+      "shopping_compare_remove",
+      "shopping_compare_clear",
+      "shopping_model_open",
+      "shopping_more"
+    ],
+    "expanded": true,
+    "validated": true,
+    "verifiedEventTypes": 10,
+    "applicationRowsCommitted": 0,
+    "applicationRowsDeleted": 0
+  },
+  "newProducts": 2,
+  "newIndexableUrls": 3,
+  "newRetailOffers": 0,
+  "indexNow": {
+    "urls": 3,
+    "httpStatus": 200,
+    "indexingNotEstablished": true
+  },
+  "cache": {
+    "homepagePublicResponses": "DYNAMIC",
+    "dashboardSignedOut": true,
+    "rulesNotChanged": true
+  },
+  "reporting": "Explicit UTC interpretation verified under Asia/Shanghai database session. CLI corrected after application activation; no application rebuild required. See production-shopping-report.json."
+}

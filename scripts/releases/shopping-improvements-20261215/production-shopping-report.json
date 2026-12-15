@@ -1,0 +1,208 @@
+{
+  "generatedAt": "2026-12-15T06:30:28.444Z",
+  "period": {
+    "start": "2026-12-05T00:00:00Z",
+    "end": "2026-12-15T00:00:00Z",
+    "endExclusive": true,
+    "timeZone": "UTC",
+    "timestampStorage": "UTC wall time; SQL boundaries and aggregate extrema explicitly converted"
+  },
+  "readOnly": true,
+  "definitions": {
+    "scope": "First-party collected events, not verified humans or US visitors. Collection excludes known automation and QA, but does not prove all traffic human. No orders or revenue inferred.",
+    "attribution": "Matched click: same anonymous session, source, channel, device and canonical site:model; model open precedes retailer click within the interval. Direct content landings remain separate. Group participation overlaps and is not a closed conversion funnel.",
+    "versions": "Coverage includes release IDs; avoid treating different measurement versions or incomplete dates as directly comparable.",
+    "privacy": "Only aggregate counts; no raw sessions, IPs, referrers, search text or calculator answers."
+  },
+  "coverage": [
+    {
+      "releaseId": "AHIEMbJrHZM7FStoHkTJ0",
+      "eventType": "affiliate_click",
+      "events": 1,
+      "sessions": 1,
+      "first": "2026-12-12T23:27:41.231Z",
+      "last": "2026-12-12T23:27:41.231Z"
+    },
+    {
+      "releaseId": "AHIEMbJrHZM7FStoHkTJ0",
+      "eventType": "content_view",
+      "events": 346,
+      "sessions": 346,
+      "first": "2026-12-07T09:04:51.077Z",
+      "last": "2026-12-14T23:34:04.708Z"
+    },
+    {
+      "releaseId": "AHIEMbJrHZM7FStoHkTJ0",
+      "eventType": "cta_view",
+      "events": 96,
+      "sessions": 77,
+      "first": "2026-12-07T17:44:53.040Z",
+      "last": "2026-12-14T22:24:25.780Z"
+    },
+    {
+      "releaseId": "K42F_OpxqobGf11OnGuKq",
+      "eventType": "content_view",
+      "events": 52,
+      "sessions": 50,
+      "first": "2026-12-05T07:17:34.130Z",
+      "last": "2026-12-07T05:31:53.853Z"
+    },
+    {
+      "releaseId": "K42F_OpxqobGf11OnGuKq",
+      "eventType": "cta_view",
+      "events": 10,
+      "sessions": 9,
+      "first": "2026-12-05T08:49:37.134Z",
+      "last": "2026-12-06T10:38:53.699Z"
+    },
+    {
+      "releaseId": "Mdlu1fKVStwUXFj5MQfEY",
+      "eventType": "content_view",
+      "events": 11,
+      "sessions": 11,
+      "first": "2026-12-05T01:17:05.090Z",
+      "last": "2026-12-05T03:13:33.618Z"
+    }
+  ],
+  "groups": [
+    {
+      "channel": "direct",
+      "source": "direct",
+      "device": "desktop",
+      "discoverySessions": 0,
+      "filteredSessions": 0,
+      "comparisonSessions": 0,
+      "modelOpenSessions": 0,
+      "retailerClickSessionsAfterModelOpen": 0,
+      "retailerClickSessionsWithoutObservedPriorModelOpen": 1
+    }
+  ],
+  "daily": [
+    {
+      "day": "2026-12-05",
+      "eventType": "content_view",
+      "events": 28,
+      "sessions": 28
+    },
+    {
+      "day": "2026-12-05",
+      "eventType": "cta_view",
+      "events": 5,
+      "sessions": 5
+    },
+    {
+      "day": "2026-12-06",
+      "eventType": "content_view",
+      "events": 26,
+      "sessions": 26
+    },
+    {
+      "day": "2026-12-06",
+      "eventType": "cta_view",
+      "events": 5,
+      "sessions": 4
+    },
+    {
+      "day": "2026-12-07",
+      "eventType": "content_view",
+      "events": 16,
+      "sessions": 14
+    },
+    {
+      "day": "2026-12-07",
+      "eventType": "cta_view",
+      "events": 4,
+      "sessions": 1
+    },
+    {
+      "day": "2026-12-08",
+      "eventType": "content_view",
+      "events": 32,
+      "sessions": 32
+    },
+    {
+      "day": "2026-12-08",
+      "eventType": "cta_view",
+      "events": 4,
+      "sessions": 3
+    },
+    {
+      "day": "2026-12-09",
+      "eventType": "content_view",
+      "events": 59,
+      "sessions": 59
+    },
+    {
+      "day": "2026-12-09",
+      "eventType": "cta_view",
+      "events": 3,
+      "sessions": 2
+    },
+    {
+      "day": "2026-12-10",
+      "eventType": "content_view",
+      "events": 36,
+      "sessions": 36
+    },
+    {
+      "day": "2026-12-10",
+      "eventType": "cta_view",
+      "events": 8,
+      "sessions": 7
+    },
+    {
+      "day": "2026-12-11",
+      "eventType": "content_view",
+      "events": 27,
+      "sessions": 27
+    },
+    {
+      "day": "2026-12-11",
+      "eventType": "cta_view",
+      "events": 12,
+      "sessions": 10
+    },
+    {
+      "day": "2026-12-12",
+      "eventType": "affiliate_click",
+      "events": 1,
+      "sessions": 1
+    },
+    {
+      "day": "2026-12-12",
+      "eventType": "content_view",
+      "events": 51,
+      "sessions": 51
+    },
+    {
+      "day": "2026-12-12",
+      "eventType": "cta_view",
+      "events": 28,
+      "sessions": 21
+    },
+    {
+      "day": "2026-12-13",
+      "eventType": "content_view",
+      "events": 60,
+      "sessions": 60
+    },
+    {
+      "day": "2026-12-13",
+      "eventType": "cta_view",
+      "events": 15,
+      "sessions": 15
+    },
+    {
+      "day": "2026-12-14",
+      "eventType": "content_view",
+      "events": 74,
+      "sessions": 74
+    },
+    {
+      "day": "2026-12-14",
+      "eventType": "cta_view",
+      "events": 22,
+      "sessions": 18
+    }
+  ]
+}

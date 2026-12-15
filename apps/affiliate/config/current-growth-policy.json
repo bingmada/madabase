@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-15T06:42:29.515627+00:00",
   "mode": "focused-experiments",
   "authorization": "Owner authorized the December 15 assessment improvements, appropriate additions, validation and direct production publication. Operator skill is advisory; use evidence and professional judgment. No recurring quota or site retirement.",
   "activeSites": [
@@ -346,7 +346,7 @@
   },
   "currentWork": {
     "id": "shopping-improvements-20261215",
-    "status": "implementing",
+    "status": "published_verified",
     "newProducts": 2,
     "newIndexableUrls": 3,
     "scope": [
@@ -356,7 +356,22 @@
       "Read-only production shopping report",
       "eero 7 / Pro 7 documentation and comparison"
     ],
-    "note": "New eero pages have no verified US retail CTA. Search demand is Bing US three-month impressions, not Google monthly search volume."
+    "note": "New eero pages have no verified US retail CTA. Search demand is Bing US three-month impressions, not Google monthly search volume.",
+    "release": "shopping-improvements-20261215",
+    "publication": {
+      "publishedAt": "2026-12-15T06:21:04.724457+00:00",
+      "sourceRevision": "24b6e4b43b26730b660da463daf3546be2d64141",
+      "buildIds": {
+        "main": "zpQJdyAQYuCtOV0Wwoasw",
+        "affiliate": "jRUHE8Wm0lrU21-2VrNN_"
+      }
+    },
+    "receipt": "scripts/releases/shopping-improvements-20261215/acceptance.md",
+    "measure": [
+      "UTC complete-period shopping events after the allowlist repair; retain the historical collection gap",
+      "US search impressions for exact eero models and the topology comparison",
+      "Qualified retailer clicks after an exact US merchant offer is verified"
+    ]
   },
   "automaticPublication": {
     "guardedActions": [

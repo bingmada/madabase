@@ -1,0 +1,109 @@
+{
+  "revision": "24b6e4b43b26730b660da463daf3546be2d64141",
+  "status": "origin-verified",
+  "apps": {
+    "main": {
+      "old": "/srv/madabase-main/releases/operating-followup-20261207-5105df46d91ecf8a2154e1f2498e8c0258294975",
+      "new": "/srv/madabase-main/releases/shopping-improvements-20261215-24b6e4b43b26730b660da463daf3546be2d64141",
+      "sha256": "8209f03453468392c70d5c0886a1dfaaa3b3d2d6b5963c3dd65db40322cfd964",
+      "retainedAssets": 112,
+      "unitBeforeSha256": "68de47c5597c5750f8887e51400059863df94973c820d64cc82c45f185c1889f",
+      "unitAfterSha256": "2d498458c0728a5168d3064e42becdc3c6f317c251cee4407afa82cb6af2c85d",
+      "baselinePid": "896765",
+      "runtimeHashes": {
+        "start.mjs": "334b479e23f36c2b21eadfaae42b8a59d3ab93a89dab430fc36dd8a06ff99714",
+        "apps/main/server.js": "c58b586b387ee6903dfc89c40d537571555866e977cdecb683b2cc550420c21e",
+        "apps/main/.next-release/BUILD_ID": "278423386d947f624820ea05eae5d3cd2010b2f5911a2ee778fc7d4ba7b123a5"
+      }
+    },
+    "affiliate": {
+      "old": "/srv/madabase-affiliate/releases/operating-followup-20261207-5105df46d91ecf8a2154e1f2498e8c0258294975",
+      "new": "/srv/madabase-affiliate/releases/shopping-improvements-20261215-24b6e4b43b26730b660da463daf3546be2d64141",
+      "sha256": "177c2384708a9022b8c4081a244b536a83d730463a0ca62a48ca55d5e7b72361",
+      "retainedAssets": 331,
+      "unitBeforeSha256": "94c099702f0e270cdeacb0d96de44261dad97229655645886d643b5f89a1b462",
+      "unitAfterSha256": "388425ba8515607a9ce6b7d1e7b10b2761f4dc64840520ea54c1a55dddbca4c7",
+      "baselinePid": "896910",
+      "runtimeHashes": {
+        "start.mjs": "118dc9aa63cab00f7ab1a2baf1f90678f2e251255b620c0e63bb52dd9c700201",
+        "apps/affiliate/server.js": "0089e8a2bf7b5e3d1bf7a47f92d3eec7da410b2f1daf0b14a9c08a2431679471",
+        "apps/affiliate/.next-release/BUILD_ID": "95b0d731497057ef4635ec18556c1ed7a42080315e8e16a2ba8a0e1eb2c24c8a"
+      },
+      "currentSymlink": {
+        "path": "/srv/madabase-affiliate/current",
+        "previousTarget": "/srv/madabase-affiliate/releases/operating-followup-20261207-5105df46d91ecf8a2154e1f2498e8c0258294975"
+      }
+    }
+  },
+  "startedAt": 1797315659.0749578,
+  "forecast": {
+    "capacity": {
+      "passed": false,
+      "availableMiB": 268.27734375,
+      "sliceHeadroomMiB": "unlimited",
+      "requiredMiB": 704,
+      "candidateMiB": 512,
+      "reserveMiB": 192,
+      "pressureAvg10": 0,
+      "reasons": [
+        "Insufficient MemAvailable; swap does not count as candidate capacity."
+      ]
+    },
+    "reclaimedAnonymousMiB": 792.04296875,
+    "projectedMiB": 1060.3203125,
+    "requiredMiB": 768
+  },
+  "retiredServicesLeftStopped": true,
+  "gates": {
+    "main": {
+      "passed": true,
+      "availableMiB": 1041.95703125,
+      "sliceHeadroomMiB": "unlimited",
+      "requiredMiB": 704,
+      "candidateMiB": 512,
+      "reserveMiB": 192,
+      "pressureAvg10": 0.18,
+      "reasons": []
+    },
+    "affiliate": {
+      "passed": true,
+      "availableMiB": 961.41796875,
+      "sliceHeadroomMiB": "unlimited",
+      "requiredMiB": 704,
+      "candidateMiB": 512,
+      "reserveMiB": 192,
+      "pressureAvg10": 0.18,
+      "reasons": []
+    }
+  },
+  "verification": {
+    "main": {
+      "criticalPages": 3,
+      "hostSitemaps": 1,
+      "buildId": "zpQJdyAQYuCtOV0Wwoasw"
+    },
+    "affiliate": {
+      "criticalPages": 24,
+      "hostSitemaps": 5,
+      "buildId": "jRUHE8Wm0lrU21-2VrNN_"
+    }
+  },
+  "shoppingApi": [
+    {
+      "app": "main",
+      "ok": true,
+      "persisted": false,
+      "validated": true,
+      "reason": "qa_visit"
+    },
+    {
+      "app": "affiliate",
+      "ok": true,
+      "persisted": false,
+      "validated": true,
+      "reason": "qa_visit"
+    }
+  ],
+  "completedAt": 1797315664.724457,
+  "currentPointersVerified": true
+}
