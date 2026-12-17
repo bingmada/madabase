@@ -64,6 +64,7 @@
     "generate:breadth-draft-images": "node scripts/generate-breadth-draft-images.mjs",
     "publish:amazon-families": "node scripts/publish-amazon-family-products.mjs",
     "report:affiliate-clicks": "node scripts/report-affiliate-clicks.mjs",
+    "check:click-reconciliation": "node scripts/check-click-reconciliation.mjs",
     "indexnow:preview": "node scripts/submit-indexnow.mjs",
     "indexnow:submit": "node scripts/submit-indexnow.mjs --submit",
     "pinterest:queue": "node scripts/export-pinterest-queue.mjs",

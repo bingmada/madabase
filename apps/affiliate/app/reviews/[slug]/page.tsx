@@ -123,7 +123,12 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
     ...identityCandidateSpecs.filter((row) => !isTechnicalSpec(row)),
   ].slice(0, 2);
   const comparisonRows = [product, ...comparisonProducts].slice(0, 4);
-  const purchaseChecks = beforeYouBuyChecks(site.key);
+  const referenceOnly = product.referenceOnly === true;
+  const purchaseChecks = referenceOnly ? [
+    "Match the exact model and regional appliance label to its supplied instructions.",
+    "Allow for the complete load, water supply, drain route and lid opening.",
+    "Confirm permitted washing and heat exposure for each bottle or pump part.",
+  ] : beforeYouBuyChecks(site.key);
 
   return (
     <main className="section">
@@ -149,6 +154,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                   ) : null}
                 </div>
                 <h1 className={`mt-3 font-black leading-tight ${mobileDecision ? "text-3xl sm:text-4xl" : "text-4xl"}`}>{pageTitle}</h1>
+                {site.key==="smarthome" && ["tapo-p110m-energy-monitoring-smart-plug","tapo-p125m-matter-smart-plug"].includes(product.slug) && <Link className="mt-3 block font-bold underline" href="/guides/tapo-p125m-vs-p110m">Compare both Tapo Matter plugs →</Link>}
                 {commerceProduct && commerceOffer ? (
                   <div className="mt-4 rounded-md border border-[var(--border)] bg-white p-4" aria-label="First-screen retailer option" data-first-viewport-commerce="true">
                     {mobileDecision ? (
@@ -170,11 +176,12 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                   <div
                     className="mt-4 rounded-md border border-amber-300 bg-amber-50 p-4 text-sm leading-6 text-amber-950"
                     aria-label="First-screen retailer status"
-                    data-commerce-paused="true"
+                    data-commerce-paused={referenceOnly ? undefined : "true"}
+                    data-commerce-reference={referenceOnly ? "true" : undefined}
                     data-first-viewport-commerce="true"
                   >
-                    <p className="text-xs font-bold uppercase">Exact retailer link paused</p>
-                    <p className="mt-2 font-semibold">The exact product listing is being rechecked. No unrelated product is substituted.</p>
+                    <p className="text-xs font-bold uppercase">{referenceOnly ? "Documentation reference" : "Exact retailer link paused"}</p>
+                    <p className="mt-2 font-semibold">{referenceOnly ? "No verified US purchase link is provided. Compare the documented loading, hose and filter requirements below." : "The exact product listing is being rechecked. No unrelated product is substituted."}</p>
                   </div>
                 )}
                 <p className={`mt-5 text-lg leading-8 text-[var(--muted)] ${mobileDecision ? "hidden md:block" : ""}`}>{buyerFacingSummary(product.summary)}</p>
@@ -203,7 +210,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                       {!product.purchaseCheck ? ` Recorded reference: ${offerBlock.observedListing}.` : null}
                     </p>
                   </div>
-                ) : !commerceOffer && product.offers.length === 0 && product.purchaseCheck ? (
+                ) : !referenceOnly && !commerceOffer && product.offers.length === 0 && product.purchaseCheck ? (
                   <div
                     className="mt-5 rounded-md border border-amber-300 bg-amber-50 p-4 text-sm leading-6 text-amber-950"
                     data-commerce-paused="true"
@@ -516,11 +523,11 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
           </article>
           <ProductSidebar>
             <div className="panel p-5" id="buying-options" data-sticky-commerce-suppress={product.offers.length > 0 || commerceOffer ? "" : undefined}>
-              <h2 className="text-xl font-bold">Buying options</h2>
+              <h2 className="text-xl font-bold">{referenceOnly ? "Buying status" : "Buying options"}</h2>
               <div className="mt-4 space-y-3">
                 {product.offers.length === 0 && !commerceOffer ? (
                   <p className="text-sm leading-6 text-[var(--muted)]">
-                    {product.purchaseCheck ?? (offerBlock
+                    {referenceOnly ? "This model has no verified US purchase link here. See the separately identified alternatives and manufacturer sources in this guide." : product.purchaseCheck ?? (offerBlock
                       ? "No purchase button is shown while the exact Amazon product identity or availability is unresolved."
                       : "Buying links are being updated.")}
                   </p>
@@ -557,7 +564,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                 ))}
               </ul>
             </div> : null}
-            <div className="panel p-5">
+            {!referenceOnly ? <div className="panel p-5">
               <h2 className="text-xl font-bold">Specs</h2>
               <dl className="mt-4 divide-y divide-[var(--border)]">
                 {productSpecificationEntriesForDisplay(product)
@@ -569,7 +576,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                   </div>
                   ))}
               </dl>
-            </div>
+            </div> : null}
           </ProductSidebar>
         </div>
       </div>

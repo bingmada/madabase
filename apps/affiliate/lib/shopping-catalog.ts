@@ -1,5 +1,6 @@
 import { siteGuides, siteProducts } from "./content";
 import { guideShoppingChoices } from "./guide-shopping-choices";
+import { meshShoppingFacts } from "./mesh-shopping";
 import { editorialImageAlt, editorialImageForDisplay } from "./editorial-image";
 import type { Product, SiteKey } from "./types";
 import type { ShoppingChoice } from "../../shared/shopping";
@@ -125,6 +126,7 @@ function choiceFor(product: Product): ShoppingChoice {
     retailerLinkProvided: product.offers.length > 0, revisedAt: product.updatedAt,
     ...(!contextOnly && src ? { image: { src, alt, role: diagram ? "diagram" as const : "product" as const } } : {}),
     requirements: requirementsFor(product), attributes: attributesFor(product),
+    ...(meshShoppingFacts(product) ? {mesh:meshShoppingFacts(product)} : {}),
   };
 }
 

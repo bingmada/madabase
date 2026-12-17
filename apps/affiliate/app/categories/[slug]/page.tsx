@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { NetworkCategory } from "@/components/NetworkHome";
 import { CategoryBrowser } from "@/components/CategoryBrowser";
-import { siteSearchIndex } from "@/lib/site-search";
+import { librarySearch } from "@/lib/library-search";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { BaseMarketEditionLinks } from "@/components/MarketExperience";
@@ -197,7 +197,7 @@ export default async function CategoryPage({
         </section>
         <div className="mt-7"><ShoppingBrowser choices={choices} initialSite={site.key} title={`Find & compare ${category.name.toLowerCase()} models`} /></div>
         <BaseMarketEditionLinks site={site} basePath={`/categories/${slug}`} />
-        <div className="mt-10" id="reference-library"><CategoryBrowser site={site.key} entries={siteSearchIndex(site.key).filter(entry => entry.category === slug)} /></div>
+        <div className="mt-10" id="reference-library"><CategoryBrowser key={`${site.key}:${slug}`} site={site.key} category={slug} initial={librarySearch(site.key,{category:slug})} /></div>
         <section className="mt-10" aria-labelledby="category-guides-heading">
           <div className="max-w-2xl">
             <p className="eyebrow">Comparisons and guides</p>

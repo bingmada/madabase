@@ -317,10 +317,11 @@ export const topicClusterGuides: Guide[] = [
   {
     site: "smarthome",
     slug: "tapo-p125m-vs-p110m",
-    title: "Tapo P110M vs P125M: Energy Monitoring or Matter?",
-    dek: "Compare Tapo P110M vs P125M by energy monitoring, Matter control, outlet fit, pack options, electrical limits, and model-number details.",
+    title: "Tapo P110M vs P125M — Which Matter Plug Tracks Energy?",
+    dek: "Both US plugs support Matter over 2.4 GHz Wi-Fi. Choose P110M for energy readings in the Tapo app or P125M for compact on/off control.",
     category: "automation",
-    updatedAt: "July 11, 2026",
+    quickAnswer: "Both US plugs support Matter over 2.4 GHz Wi-Fi. Choose P110M for energy readings in the Tapo app or P125M for compact on/off control.",
+    updatedAt: "December 17, 2026",
     relatedProducts: ["tapo-p110m-energy-monitoring-smart-plug", "tapo-p125m-matter-smart-plug"],
     relatedRoundups: ["matter-starter-kit-hub-sensor-smart-plug"],
     sources: [
@@ -328,9 +329,9 @@ export const topicClusterGuides: Guide[] = [
       { name: "Tapo P110M", url: "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p110m/", note: "Official P110M features." },
     ],
     sections: [
-      { heading: "P125M leads with compact Matter control", body: "It fits ordinary on-and-off automations where outlet clearance and ecosystem compatibility matter more than usage data." },
-      { heading: "P110M adds energy monitoring", body: "Choose it when power history, estimates, or identifying a device's consumption is the actual goal. Confirm regional feature support in the current listing and app." },
-      { heading: "Model and pack count belong in the title", body: "P125, P125M, P110, and P110M are not interchangeable. Verify the M suffix, ASIN, electrical rating, and number of plugs before comparing price." },
+      { heading: "Will both plugs fit my outlet?", body: "Check the space beside your existing adapter and the depth behind furniture. Both plugs use 2.4 GHz Wi-Fi. For Matter setup, check the controller required by your platform. A Thread border router alone does not add control." },
+      { heading: "Can my controller see power and energy?", body: "P110M is the choice for energy history in Tapo. A working on/off tile in another app only confirms switching. Check for the specific wattage or kWh reading after pairing, including the integration and firmware version." },
+      { heading: "How should I compare pack prices?", body: "P125, P125M, P110, and P110M are not interchangeable. Check the M suffix and item count. If you only need two outlets, compare the total cost for those two uses. An unused fourth plug adds no savings." },
       { heading: "Neither plug approves every appliance", body: "Check running and startup loads and follow the maker's restrictions, especially for heaters, motors, compressors, and safety-critical devices." },
     ],
   },

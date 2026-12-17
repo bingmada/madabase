@@ -107,6 +107,8 @@ import { breadthDraft120PlusGuides } from "./breadth-draft-120-plus-content";
 import { productExpansionPilot20260821Products } from "./product-expansion-pilot-20260821-content";
 import { addBottleWasherPilotLinks, bottleWasherPilotProducts, bottleWasherPilotRoundups } from "./bottle-washer-pilot-content";
 
+import {eero7Products,eero7Roundups} from "./eero-7-content";
+
 export const products: Product[] = [
   {
     site: "pet",
@@ -4316,7 +4318,8 @@ products.push(...secondRoundAugust2026Products);
 guides.push(...secondRoundAugust2026Guides);
 products.push(...productExpansionPilot20260821Products);
 products.push(...bottleWasherPilotProducts);
-products.push(...operatingProducts);
+products.push(...operatingProducts, ...eero7Products);
+roundups.push(...eero7Roundups);
 roundups.push(...bottleWasherPilotRoundups);
 roundups.push(...aggressivePortfolioRoundups);
 guides.push(...aggressivePortfolioGuides);
@@ -4341,7 +4344,7 @@ for (let index = 0; index < guides.length; index += 1) {
   )));
   guides[index] = addBottleWasherPilotLinks(applyReviewedGuideContent(applySeoQualityImprovements(addEditorialExpansionLinks({ ...repaired, sources: repaired.sources?.filter((source) => !isBlockedAmazonSource(repaired.site, source.url)) }))));
   const answer = guides[index].site === "network" ? networkPagePlan(`/guides/${guides[index].slug}`)?.answer : undefined;
-  if (answer) guides[index] = {...guides[index],quickAnswer:answer,updatedAt:"November 7, 2026"};
+  if (answer) guides[index] = {...guides[index],quickAnswer:answer,updatedAt:guides[index].slug==="deco-be63-ethernet-backhaul-setup" ? guides[index].updatedAt : "November 7, 2026"};
   guides[index] = focusedShoppingGuide(guides[index]);
 }
 

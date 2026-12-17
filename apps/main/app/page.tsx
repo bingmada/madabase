@@ -79,6 +79,8 @@ export default function HomePage() {
       </section>
 
       <section className="section"><div className="shell"><p className="eyebrow">Compatibility and upgrades</p><h2>Start with the equipment you already own.</h2><div className="discovery-grid">
+        <article className="discovery-card"><h3><a href="https://network.madabase.com/guides/deco-be63-ethernet-backhaul-setup">Plan Deco Ethernet backhaul →</a></h3><p>Trace the router or access point path and save a port-by-port checklist.</p></article>
+        <article className="discovery-card"><h3><a href="https://smarthome.madabase.com/guides/tapo-p125m-vs-p110m">Tapo P110M or P125M? →</a></h3><p>Compare two Matter plugs by energy readings, outlet space and pack size.</p></article>
         <article className="discovery-card"><h3><a href="https://homeoffice.madabase.com/compatibility">Displays, docks, monitor arms and Tiny PCs →</a></h3><p>Check the host, installation conditions and missing parts before choosing an upgrade.</p></article>
         <article className="discovery-card"><h3><a href="https://network.madabase.com/compatibility/ethernet">NAS and Ethernet bottlenecks →</a></h3><p>Map link-rate limits and the switch ports needed by the complete setup.</p></article>
       </div></div></section>

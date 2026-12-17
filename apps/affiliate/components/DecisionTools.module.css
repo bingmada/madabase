@@ -1,0 +1,265 @@
+.guide {
+  max-width: 56rem;
+  margin: auto;
+  padding: 1.8rem 0 3.5rem;
+  color: var(--text);
+  line-height: 1.6;
+}
+.guide h1,
+.guide h2,
+.guide h3 {
+  font-weight: 800;
+  line-height: 1.18;
+  text-wrap: balance;
+  letter-spacing: -0.025em;
+}
+.guide h1 {
+  font-size: clamp(1.65rem, 4vw, 2.55rem);
+  margin: 0.55rem 0 0.75rem;
+}
+.guide h2 {
+  font-size: clamp(1.25rem, 3vw, 1.65rem);
+}
+.guide h3 {
+  font-size: 1.16rem;
+}
+.guide a {
+  color: var(--brand-strong);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.guide p {
+  margin: 0.5rem 0 1rem;
+}
+.guide small,
+.note {
+  color: var(--muted);
+  font-size: 0.875rem;
+  display: block;
+}
+.guide :is(button, select, a):focus-visible,
+.result:focus {
+  outline: 3px solid var(--brand);
+  outline-offset: 3px;
+}
+.guide :is(section, div) {
+  scroll-margin-top: 7rem;
+}
+.fields,
+.examples,
+.models {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.panel,
+.models article,
+.examples figure {
+  background: white;
+  padding: clamp(0.9rem, 3vw, 1.6rem);
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  min-width: 0;
+}
+.panel {
+  margin: 1.5rem 0;
+  border-top: 4px solid var(--brand);
+}
+.fields {
+  margin: 1rem 0;
+  align-items: end;
+}
+.fields label {
+  min-width: 0;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+.fields select,
+.panel textarea {
+  display: block;
+  width: 100%;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.65rem 0.5rem;
+  margin-top: 0.35rem;
+  background: white;
+  border: 1px solid #82958f;
+  border-radius: 7px;
+  text-overflow: ellipsis;
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+.actions button,
+.guide .modelLink {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 46px;
+  line-height: 1.35;
+  font-weight: 700;
+  color: var(--brand-strong);
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  text-decoration: none;
+}
+.actions button:first-child,
+.guide .modelLink {
+  background: var(--brand-strong);
+  color: white;
+  border-color: var(--brand-strong);
+}
+.actions button:hover,
+.guide .modelLink:hover {
+  background: var(--brand);
+  color: white;
+}
+.models {
+  margin: 1rem 0;
+}
+.models article {
+  display: flex;
+  flex-direction: column;
+  border-top: 4px solid var(--brand);
+}
+.models article:last-child {
+  border-top-color: var(--accent);
+}
+.models svg {
+  color: var(--brand-strong);
+}
+.models h2,
+.models small {
+  margin: 0.5rem 0;
+}
+.models p {
+  flex: 1;
+}
+.models .modelLink {
+  padding: 0.5rem 0.15rem;
+}
+.result {
+  background: var(--brand-soft);
+  padding: 1rem;
+  border-radius: 9px;
+  margin: 1.25rem 0;
+}
+.result[data-decision="adjust"],
+.result[data-decision="unknown"],
+.result[data-decision="verify"] {
+  background: #fff4dd;
+}
+.result > div {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+.section {
+  margin: 2rem 0;
+}
+.section h2 {
+  margin-bottom: 1rem;
+}
+.section h3 {
+  margin-top: 1.25rem;
+}
+.section li + li {
+  margin-top: 0.55rem;
+}
+.examples figure {
+  background: #132e38;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 1rem;
+}
+.examples h3 {
+  margin: 0;
+}
+.examples figcaption {
+  margin-top: auto;
+  font-size: 0.95rem;
+}
+.guide .path {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 1rem 0;
+  gap: 1.25rem;
+}
+.guide .path li {
+  position: relative;
+  width: 100%;
+  max-width: 23rem;
+  text-align: center;
+  padding: 0.52rem;
+  border-radius: 7px;
+  background: white;
+  color: #163640;
+  font-size: 0.95rem;
+  font-weight: 750;
+  margin: 0;
+  border: 1px solid #7bb4b0;
+}
+.guide .path li:last-child {
+  background: #b9f2e1;
+}
+.path li + li::before {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 1.25rem;
+  bottom: 100%;
+  left: 50%;
+  background: #63b4a9;
+}
+@media (max-width: 639px) {
+  .guide {
+    padding-top: 1rem;
+  }
+  .fields,
+  .examples {
+    grid-template-columns: 1fr;
+  }
+  .models {
+    gap: 0.5rem;
+  }
+  .models article {
+    padding: 0.65rem;
+  }
+  .models :is(p, strong) {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+  .models strong {
+    min-height: 2.8em;
+  }
+  .models .modelLink {
+    font-size: clamp(0.77rem, 3.55vw, 1rem);
+  }
+  .actions button:first-child {
+    flex-grow: 1;
+  }
+}
+@media print {
+  .guide form,
+  .actions {
+    display: none;
+  }
+  .examples figure {
+    color: black;
+    background: white;
+  }
+  .result,
+  .examples figure {
+    break-inside: avoid;
+  }
+}

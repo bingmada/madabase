@@ -39,6 +39,17 @@ export const aqaraFeatureChecks = [
     sources: [{ label: "Aqara T1 model and measurements", href: "https://www.aqara.com/en/product/temperature-and-humidity-sensor-t1/temperature-and-humidity-sensor-t1-specs/" }],
   },
   {
+    id: "presence-fp300", name: "Presence Multi-Sensor FP300", identity: "FP300 · choose Matter over Thread or Aqara Zigbee",
+    checkedAt: "December 10, 2026",
+    path: "For native Matter, use Home Assistant's Matter path with a Matter controller and reachable Thread border router. M3 is not required solely as a Zigbee-to-Matter bridge for that route. For Aqara Zigbee, pair to a supported Aqara hub and check the exact child-device exposure before relying on its M3 Matter bridge.",
+    documented: "Aqara documents presence, temperature, humidity and ambient-light sensing. The manual labels detection-range adjustment and manual AI Spatial Learning as Zigbee-mode controls; Matter mode performs spatial learning automatically.",
+    verify: "Record the selected protocol and versions. Check presence and absence, then each environmental reading needed by your automation in Home Assistant. Confirm settings in the actual integration before moving a working rule.",
+    changeWarning: "Switching Thread/Zigbee protocols clears device settings and data according to the FP300 manual. Save the working configuration and plan to check pairing and automations again before making that change.",
+    notAssumed: "The sensor's measurements do not guarantee every entity or control through an M3 bridge or another integration. Manual learning, detection-range and reporting controls are not established as Home Assistant controls. No pairing, detection-reliability or battery-life test is claimed here.",
+    modelHref: "/reviews/aqara-presence-multi-sensor-fp300",
+    sources: [{ label: "Aqara FP300 support and current manual links", href: "https://store-support.aqara.com/products/multi-presence-sensor-fp300" }, { label: "FP300 English manual: controller roles and protocol switching", href: "https://cdn.shopify.com/s/files/1/0710/9220/7830/files/Presence_Multi-Sensor_FP300_User_Manual-EN.pdf?v=1762828282" }, { label: "Home Assistant Matter path", href: homeAssistantMatter }],
+  },
+  {
     id: "presence-fp2", name: "Presence Sensor FP2", identity: "FP2 · Wi-Fi / HomeKit path in the cited manual",
     path: "Investigate Home Assistant's HomeKit Device integration. Aqara's FP2 manual describes Home Assistant use without another hub; this is a different path from M3 Zigbee bridging.",
     documented: "The FP2 manual describes multiple exposed presence sensors and setup in Aqara Home.",
