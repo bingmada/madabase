@@ -1,4 +1,5 @@
 "use client";
+import {trackShopping} from "../../../shared/shopping-analytics";
 import { TinyFruResolver } from "./TinyFruResolver";
 import { compareDocks, dockParts, networkDecision } from "@/lib/setup-decisions";
 import { PartsBudget, type PartsWorksheet } from "./PartsBudget";
@@ -106,7 +107,7 @@ export function CompatibilityPlanner({ topic, initialModel = "", purchaseOptions
       setComparison(compared); setDockRequest(input);
       if (input.dock === "compare") {
         setResult(compared.noBuy ? {status:"conditional",title:"Keep the display route you already use",context:`${macProfiles.find((item) => item.id === input.mac)?.name} · ${input.screens} displays · ${input.mode}`,reasons:["You confirmed the current setup runs this display mode and workload. The optional comparisons below do not establish a need to replace it."],checklist:["Reuse working cables and power connections. Assess a new dock only for an additional function you actually need."],sources:macProfiles.find((item) => item.id === input.mac)?.sources ?? [],noBuy:compared.noBuy} : null);
-        discoveryEvent("compatibility_complete","docks:compared"); return;
+        trackShopping("decision_complete","compared"); discoveryEvent("compatibility_complete","docks:compared"); return;
       }
       next = {...checkDock(input),parts:dockParts(input),noBuy:compared.noBuy};
     } else if (topic === "monitor-arms") {
@@ -114,7 +115,7 @@ export function CompatibilityPlanner({ topic, initialModel = "", purchaseOptions
       if (monitor) next.sources.push(monitor.source);
     } else if (topic === "mini-pcs") next = planMiniPc({ model: str("model"), task: str("task"), pcie: str("pcie"), hasKit: str("hasKit"), ramGb: num("ramGb"), modules: [num("module1",-1),num("module2",-1)],storageNeed:str("storageNeed"),storageReady:str("storageReady") });
     else next = networkDecision({ pc:num("pc"), adapter:num("adapter"), switchRate:num("switchRate",1), nas:num("nas",1), devices:num("devices",1), ports:num("ports",1), uplinks:num("uplinks"),path:str("path"),routerLan:num("routerLan",1),routerWan:num("routerWan",1),internet:num("internet",1),target:num("target"),cable:str("cable") });
-    setResult(next); discoveryEvent("compatibility_complete", `${topic}:${next.status}`);
+    setResult(next); trackShopping("decision_complete",next.status); discoveryEvent("compatibility_complete", `${topic}:${next.status}`);
   }
   function chooseDock(id: string) {
     if (!dockRequest || !comparison) return;

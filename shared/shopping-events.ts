@@ -1,6 +1,9 @@
 export const shoppingRelease = "shopping-20261205";
-export const shoppingEventTypes = ["shopping_view", "shopping_filter", "shopping_compare_add", "shopping_compare_remove", "shopping_compare_clear", "shopping_model_open", "shopping_more"] as const;
+export const decisionRelease = "decision-20261217";
+export const shoppingEventTypes = ["shopping_view", "shopping_filter", "shopping_compare_add", "shopping_compare_remove", "shopping_compare_clear", "shopping_model_open", "shopping_more", "decision_complete", "decision_save", "decision_view"] as const;
 export type ShoppingEventType = typeof shoppingEventTypes[number];
+export const eventRelease = (type:ShoppingEventType, position:string) =>
+  type.startsWith("decision_") || position==="tapo-choice" ? decisionRelease : shoppingRelease;
 export const automationAgent = /bot\b|crawler|spider|headless|lighthouse|pagespeed|prerender|preview|facebookexternalhit|slurp|madabase.*\bqa\b/i;
 export const journeyHosts: Record<string, string> = {main:"madabase.com",homeoffice:"homeoffice.madabase.com",network:"network.madabase.com",smarthome:"smarthome.madabase.com",baby:"baby.madabase.com",pet:"pets.madabase.com"};
 export type JourneyEntry = {channel:string;source:string;campaign:string};

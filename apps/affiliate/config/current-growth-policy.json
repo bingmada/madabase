@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T08:31:58.509946+00:00",
+  "updatedAt": "2026-12-15T06:42:29.515627+00:00",
   "mode": "focused-experiments",
-  "authorization": "Owner explicitly authorized December 7 indexing/canonical repairs, integrating existing models into shopping comparison, focused page improvements, 1\u20132 verified new products and direct publication after checks. Site retirement and new merchants remain outside scope.",
+  "authorization": "Owner authorized the December 15 assessment improvements, appropriate additions, validation and direct production publication. Operator skill is advisory; use evidence and professional judgment. No recurring quota or site retirement.",
   "activeSites": [
     "network",
     "smarthome",
@@ -345,32 +345,33 @@
     "record": "apps/affiliate/reports/portfolio-direction-2026-12-01/assessment.json"
   },
   "currentWork": {
-    "release": "operating-followup-20261207",
-    "newProducts": 1,
-    "newIndexableUrls": 1,
-    "consolidatedGuideUrls": 1,
-    "sharedPolicyRedirects": 5,
-    "note": "Papablic P8 Plus is a documentation-only reference without a verified retail offer. Four existing guide models reuse their current URLs and commerce identities. Search performance is not inferred from technical acceptance.",
-    "id": "operating-followup-20261207",
+    "id": "shopping-improvements-20261215",
     "status": "published_verified",
+    "newProducts": 2,
+    "newIndexableUrls": 3,
+    "scope": [
+      "Mesh filters and saved comparison links",
+      "Compact server-searched reference library",
+      "FP300 matrix and Papablic documentation presentation",
+      "Read-only production shopping report",
+      "eero 7 / Pro 7 documentation and comparison"
+    ],
+    "note": "New eero pages have no verified US retail CTA. Search demand is Bing US three-month impressions, not Google monthly search volume.",
+    "release": "shopping-improvements-20261215",
     "publication": {
-      "publishedAt": "2026-12-07T08:12:49.894995+00:00",
-      "verifiedAt": "2026-12-07T08:31:58.509946+00:00",
-      "sourceRevision": "dc19d29d50e865fa313643fd24f8dcd09ffa64dd",
-      "deployedRevision": "5105df46d91ecf8a2154e1f2498e8c0258294975",
+      "publishedAt": "2026-12-15T06:21:04.724457+00:00",
+      "sourceRevision": "24b6e4b43b26730b660da463daf3546be2d64141",
       "buildIds": {
-        "main": "HH9RZtf4EUXEagaHpWxJB",
-        "affiliate": "AHIEMbJrHZM7FStoHkTJ0"
+        "main": "zpQJdyAQYuCtOV0Wwoasw",
+        "affiliate": "jRUHE8Wm0lrU21-2VrNN_"
       }
     },
-    "receipt": "scripts/releases/operating-followup-20261207/acceptance.json",
+    "receipt": "scripts/releases/shopping-improvements-20261215/acceptance.md",
     "measure": [
-      "GSC validation status, actual indexed canonical and subsequent US search impressions",
-      "Discovery/filter/compare/model-open sessions and observed retailer-click joins",
-      "Actual affiliate orders and commissions separately from clicks"
-    ],
-    "measurementCaveat": "December 5 and December 7 releases overlap; low samples and cross-host cookie gaps limit causal interpretation. Technical acceptance does not establish growth.",
-    "reviewTarget": "After two complete post-publication weeks, around December 21, 2026; repair verified faults immediately. No automatic expansion or site retirement."
+      "UTC complete-period shopping events after the allowlist repair; retain the historical collection gap",
+      "US search impressions for exact eero models and the topology comparison",
+      "Qualified retailer clicks after an exact US merchant offer is verified"
+    ]
   },
   "automaticPublication": {
     "guardedActions": [
@@ -495,5 +496,33 @@
         "measurementCaveat": "New anonymous browser sessions and discovery events start with this release. Use matched complete periods; technical acceptance does not establish traffic recovery or earnings."
       }
     }
-  ]
+  ],
+  "previousWork": {
+    "release": "operating-followup-20261207",
+    "newProducts": 1,
+    "newIndexableUrls": 1,
+    "consolidatedGuideUrls": 1,
+    "sharedPolicyRedirects": 5,
+    "note": "Papablic P8 Plus is a documentation-only reference without a verified retail offer. Four existing guide models reuse their current URLs and commerce identities. Search performance is not inferred from technical acceptance.",
+    "id": "operating-followup-20261207",
+    "status": "published_verified",
+    "publication": {
+      "publishedAt": "2026-12-07T08:12:49.894995+00:00",
+      "verifiedAt": "2026-12-07T08:31:58.509946+00:00",
+      "sourceRevision": "dc19d29d50e865fa313643fd24f8dcd09ffa64dd",
+      "deployedRevision": "5105df46d91ecf8a2154e1f2498e8c0258294975",
+      "buildIds": {
+        "main": "HH9RZtf4EUXEagaHpWxJB",
+        "affiliate": "AHIEMbJrHZM7FStoHkTJ0"
+      }
+    },
+    "receipt": "scripts/releases/operating-followup-20261207/acceptance.json",
+    "measure": [
+      "GSC validation status, actual indexed canonical and subsequent US search impressions",
+      "Discovery/filter/compare/model-open sessions and observed retailer-click joins",
+      "Actual affiliate orders and commissions separately from clicks"
+    ],
+    "measurementCaveat": "December 5 and December 7 releases overlap; low samples and cross-host cookie gaps limit causal interpretation. Technical acceptance does not establish growth.",
+    "reviewTarget": "After two complete post-publication weeks, around December 21, 2026; repair verified faults immediately. No automatic expansion or site retirement."
+  }
 }

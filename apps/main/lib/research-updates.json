@@ -1,5 +1,45 @@
 [
   {
+    "site": "network",
+    "title": "Deco BE63 Ethernet Backhaul — Router or AP Mode?",
+    "href": "https://network.madabase.com/guides/deco-be63-ethernet-backhaul-setup",
+    "summary": "In router mode, wire each satellite behind the main Deco. In access point mode, the main Deco and satellites can share a router LAN with DHCP.",
+    "updatedAt": "2026-12-17",
+    "change": "Check your routing mode, count LAN and switch ports, and save a Deco wiring plan."
+  },
+  {
+    "site": "smarthome",
+    "title": "Tapo P110M vs P125M — Which Matter Plug Tracks Energy?",
+    "href": "https://smarthome.madabase.com/guides/tapo-p125m-vs-p110m",
+    "summary": "Both US plugs support Matter over 2.4 GHz Wi-Fi. Choose P110M for energy readings in the Tapo app or P125M for compact on/off control.",
+    "updatedAt": "2026-12-17",
+    "change": "Compare both US Matter plugs, check outlet fit and pack size, and open the exact model."
+  },
+  {
+    "site": "network",
+    "title": "eero 7 vs. eero Pro 7",
+    "href": "https://network.madabase.com/best/eero-7-vs-eero-pro-7",
+    "summary": "Pro 7 adds 6 GHz and faster Ethernet. Both leave one LAN socket after WAN, so include any downstream switch and node links in the decision.",
+    "updatedAt": "2026-12-15",
+    "change": "Compared bands, ports remaining after WAN and switch topology without a performance ranking."
+  },
+  {
+    "site": "network",
+    "title": "eero 7 Mesh Wi-Fi Router",
+    "href": "https://network.madabase.com/reviews/amazon-eero-7-mesh-wifi-router",
+    "summary": "A dual-band Wi-Fi 7 reference for a 2.5GbE network. It has no 6 GHz radio, and two ports become one spare LAN connection after the internet handoff.",
+    "updatedAt": "2026-12-15",
+    "change": "Added dual-band and two-port hardware reference; US retail offer remains unverified."
+  },
+  {
+    "site": "network",
+    "title": "eero Pro 7 Mesh Wi-Fi Router",
+    "href": "https://network.madabase.com/reviews/amazon-eero-pro-7-mesh-wifi-router",
+    "summary": "Compare Pro 7 when 6 GHz clients or a wired path above 2.5GbE justify the upgrade. Plan the single LAN port left after WAN before adding nodes.",
+    "updatedAt": "2026-12-15",
+    "change": "Added tri-band and 5GbE hardware reference; US retail offer remains unverified."
+  },
+  {
     "site": "baby",
     "title": "Momcozy DeepClean D8 Bottle Washer, Sterilizer & Dryer",
     "href": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",

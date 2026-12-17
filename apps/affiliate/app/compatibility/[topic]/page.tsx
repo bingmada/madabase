@@ -22,6 +22,7 @@ export default async function CompatibilityPage({ params }: { params: Promise<{ 
     <nav className="discovery-chips" aria-label="On this page"><a href="#compatibility-checker">Check my setup</a><a href="#reference">Read the reference</a><a href="#decision-notes">Buying decisions</a><a href="#sources">Sources</a></nav>
     <section className="discovery-card"><h2>The practical answer</h2><p>{item.answer}</p></section>
     <CompatibilityPlanner topic={item.id as PlannerTopic} purchaseOptions={compatibilityPurchaseOptions(site.key, item.id)} />
+    {site.key==="network" && item.id==="ethernet" && <p className="my-4"><Link className="font-bold text-[var(--brand-strong)] underline" href="/guides/deco-be63-ethernet-backhaul-setup">Connecting Deco satellites? Check router and AP wiring →</Link></p>}
     <CompatibilityLibrary topic={item.id as PlannerTopic} />
     <section id="decision-notes"><h2>Decisions the specifications alone do not settle</h2>{item.sections.map((section) => <section key={section.heading}><h2>{section.heading}</h2><p>{section.body}</p></section>)}</section>
     <section><h2>Common questions</h2>{item.faqs.map((faq) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</section>

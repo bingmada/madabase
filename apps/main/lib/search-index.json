@@ -2623,11 +2623,11 @@
   {
     "site": "network",
     "kind": "guide",
-    "title": "Deco BE63 Ethernet Backhaul: 2.5Gbps Switch Setup",
-    "summary": "Keep Deco BE63 backhaul at 2.5Gbps by checking every port, switch, wall jack, cable, topology, and loop before blaming Wi-Fi 7.",
+    "title": "Deco BE63 Ethernet Backhaul — Router or AP Mode?",
+    "summary": "In router mode, wire each satellite behind the main Deco. In access point mode, the main Deco and satellites can share a router LAN with DHCP.",
     "href": "https://network.madabase.com/guides/deco-be63-ethernet-backhaul-setup",
     "category": "wifi",
-    "searchText": " Add all Deco nodes to the same network before wiring them. In router mode, connect satellites directly to the main Deco's LAN side or through a downstream switch, avoiding loops. Test one satellite first and check every negotiated link; a slower switch or cable limits that branch. Set up every node in the app first TP-Link instructs users to add the Deco units to the same mesh network before connecting Ethernet between them. Confirm that each satellite works wirelessly and appears in the app before changing the backhaul path. Wire from the LAN side of the main Deco In router mode, the modem or ONT connects to the main Deco's WAN/LAN port. A satellite should then connect to another port on the main Deco or to a switch that is downstream of the main Deco's LAN side. A switch can distribute the wired path A compatible switch can sit between the main Deco and multiple satellite units. Draw the physical path first and avoid connecting the same network segments in a way that creates an Ethernet loop. Check the negotiated link at every step The BE63 has auto-sensing 2.5Gbps WAN/LAN ports, but the path runs only as fast as its slowest switch, wall jack, cable, or adapter. A gigabit switch creates a gigabit backhaul even when both Deco ports support 2.5Gbps. Test one wired satellite before wiring all of them Connect one satellite, confirm its status and client performance, then add the remaining wired nodes. This makes a bad cable, wall termination, or switch port easier to identify."
+    "searchText": " In router mode, wire each satellite behind the main Deco. In access point mode, the main Deco and satellites can share a router LAN with DHCP. Set up every node in the app first TP-Link instructs users to add the Deco units to the same mesh network before connecting Ethernet between them. Confirm that each satellite works wirelessly and appears in the app before changing the backhaul path. Router mode starts at the main Deco LAN In router mode, the modem or ONT connects to the main Deco's WAN/LAN port. A satellite should then connect to another port on the main Deco or to a switch that is downstream of the main Deco's LAN side. AP mode keeps the gateway in charge Keep DHCP active on the upstream router. For example, with a BGW320-500 routing and both Decos on its LAN, the satellite can use its own LAN cable. If a switch feeds both nodes, count one uplink plus a port for each node. A switch can distribute the wired path A compatible switch can sit between the main Deco and multiple satellite units. Draw the physical path first and avoid connecting the same network segments in a way that creates an Ethernet loop. Check the negotiated link at every step The BE63 has auto-sensing 2.5Gbps WAN/LAN ports, but the path runs only as fast as its slowest switch, wall jack, cable, or adapter. A gigabit switch creates a gigabit backhaul even when both Deco ports support 2.5Gbps. Test one wired satellite before wiring all of them Connect one satellite, confirm its status and client performance, then add the remaining wired nodes. This makes a bad cable, wall termination, or switch port easier to identify."
   },
   {
     "site": "network",
@@ -3972,6 +3972,32 @@
   },
   {
     "site": "network",
+    "kind": "product",
+    "title": "eero 7 Mesh Wi-Fi Router",
+    "summary": "A dual-band Wi-Fi 7 reference for a 2.5GbE network. It has no 6 GHz radio, and two ports become one spare LAN connection after the internet handoff.",
+    "href": "https://network.madabase.com/reviews/amazon-eero-7-mesh-wifi-router",
+    "category": "wifi",
+    "aliases": [
+      "eero",
+      "",
+      ""
+    ]
+  },
+  {
+    "site": "network",
+    "kind": "product",
+    "title": "eero Pro 7 Mesh Wi-Fi Router",
+    "summary": "Compare Pro 7 when 6 GHz clients or a wired path above 2.5GbE justify the upgrade. Plan the single LAN port left after WAN before adding nodes.",
+    "href": "https://network.madabase.com/reviews/amazon-eero-pro-7-mesh-wifi-router",
+    "category": "wifi",
+    "aliases": [
+      "eero",
+      "",
+      ""
+    ]
+  },
+  {
+    "site": "network",
     "kind": "comparison",
     "title": "Mesh Wi-Fi for Apartments and Multi-Floor Homes",
     "summary": "Compare Deco, ASUS, eero and Orbi home mesh systems by useful node count, exact pack size, backhaul, port speed and layout limits.",
@@ -4125,6 +4151,14 @@
   {
     "site": "network",
     "kind": "comparison",
+    "title": "eero 7 vs. eero Pro 7",
+    "summary": "Pro 7 adds 6 GHz and faster Ethernet. Both leave one LAN socket after WAN, so include any downstream switch and node links in the decision.",
+    "href": "https://network.madabase.com/best/eero-7-vs-eero-pro-7",
+    "category": "wifi"
+  },
+  {
+    "site": "network",
+    "kind": "comparison",
     "title": "Deco Wi-Fi 7 Mesh for Wired Backhaul",
     "summary": "Choose Deco BE25, BE63, or BE67 by Ethernet port count, 6GHz needs, pack size, switch speed, and the WAN-to-satellite path the home can actually use.",
     "href": "https://network.madabase.com/best/best-deco-wifi-7-mesh-for-wired-backhaul",
@@ -4257,11 +4291,11 @@
   {
     "site": "smarthome",
     "kind": "guide",
-    "title": "Tapo P110M vs P125M: Energy Monitoring or Matter?",
-    "summary": "Compare Tapo P110M vs P125M by energy monitoring, Matter control, outlet fit, pack options, electrical limits, and model-number details.",
+    "title": "Tapo P110M vs P125M — Which Matter Plug Tracks Energy?",
+    "summary": "Both US plugs support Matter over 2.4 GHz Wi-Fi. Choose P110M for energy readings in the Tapo app or P125M for compact on/off control.",
     "href": "https://smarthome.madabase.com/guides/tapo-p125m-vs-p110m",
     "category": "automation",
-    "searchText": "  P125M leads with compact Matter control It fits ordinary on-and-off automations where outlet clearance and ecosystem compatibility matter more than usage data. P110M adds energy monitoring Choose it when power history, estimates, or identifying a device's consumption is the actual goal. Confirm regional feature support in the current listing and app. Model and pack count belong in the title P125, P125M, P110, and P110M are not interchangeable. Verify the M suffix, ASIN, electrical rating, and number of plugs before comparing price. Neither plug approves every appliance Check running and startup loads and follow the maker's restrictions, especially for heaters, motors, compressors, and safety-critical devices."
+    "searchText": " Both US plugs support Matter over 2.4 GHz Wi-Fi. Choose P110M for energy readings in the Tapo app or P125M for compact on/off control. Will both plugs fit my outlet? Check the space beside your existing adapter and the depth behind furniture. Both plugs use 2.4 GHz Wi-Fi. For Matter setup, check the controller required by your platform. A Thread border router alone does not add control. Can my controller see power and energy? P110M is the choice for energy history in Tapo. A working on/off tile in another app only confirms switching. Check for the specific wattage or kWh reading after pairing, including the integration and firmware version. How should I compare pack prices? P125, P125M, P110, and P110M are not interchangeable. Check the M suffix and item count. If you only need two outlets, compare the total cost for those two uses. An unused fourth plug adds no savings. Neither plug approves every appliance Check running and startup loads and follow the maker's restrictions, especially for heaters, motors, compressors, and safety-critical devices."
   },
   {
     "site": "smarthome",
