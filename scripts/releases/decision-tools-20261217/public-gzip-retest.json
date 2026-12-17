@@ -1,0 +1,237 @@
+{
+  "checked": 36,
+  "failed": [
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/106-ce7580fea23cf6e8.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/app/layout-6744d157ed29ea7f.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/489-7239d0684fc3678d.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/489-7239d0684fc3678d.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/page-496b86d5f43194e1.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/reviews/%5Bslug%5D/page-d6e9d5bd7319d8eb.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/489-7239d0684fc3678d.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/106-ce7580fea23cf6e8.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/app/layout-6744d157ed29ea7f.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    }
+  ],
+  "results": [
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/106-ce7580fea23cf6e8.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/489-7239d0684fc3678d.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/layout-6744d157ed29ea7f.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/page-496b86d5f43194e1.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/reviews/%5Bslug%5D/page-d6e9d5bd7319d8eb.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/webpack-9b3e901c7580afca.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/106-ce7580fea23cf6e8.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/489-7239d0684fc3678d.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/572-0bc30c611b1022fc.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/app/layout-6744d157ed29ea7f.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/css/59e5146ad72a3c7b.css",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/489-7239d0684fc3678d.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/664-6d821dc1aacb6b48.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/app/layout-b3c477b6f3c406fa.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/106-ce7580fea23cf6e8.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/489-7239d0684fc3678d.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/572-0bc30c611b1022fc.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/layout-6744d157ed29ea7f.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/page-496b86d5f43194e1.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/reviews/%5Bslug%5D/page-d6e9d5bd7319d8eb.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/106-ce7580fea23cf6e8.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/489-7239d0684fc3678d.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/572-0bc30c611b1022fc.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/app/layout-6744d157ed29ea7f.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/app/page-496b86d5f43194e1.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/webpack-9b3e901c7580afca.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/106-ce7580fea23cf6e8.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/489-7239d0684fc3678d.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/app/layout-6744d157ed29ea7f.js",
+      "error": "IncompleteRead(0 bytes read)",
+      "matches": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/app/reviews/%5Bslug%5D/page-d6e9d5bd7319d8eb.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/webpack-9b3e901c7580afca.js",
+      "status": 200,
+      "matches": true
+    }
+  ]
+}

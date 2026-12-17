@@ -1,0 +1,58 @@
+[
+  {
+    "url": "https://network.madabase.com/guides/deco-be63-ethernet-backhaul-setup",
+    "unlisted": [],
+    "keyTargets": [],
+    "title": "Deco BE63 Ethernet Backhaul \u2014 Router or AP Mode?",
+    "h1": 1,
+    "description": "In router mode, wire each satellite behind the main Deco. In access point mode, the main Deco and satellites can share a router LAN with DHCP.",
+    "mainDestinations": 9
+  },
+  {
+    "url": "https://smarthome.madabase.com/guides/tapo-p125m-vs-p110m",
+    "unlisted": [],
+    "keyTargets": [],
+    "title": "Tapo P110M vs P125M \u2014 Which Matter Plug Tracks Energy?",
+    "h1": 1,
+    "description": "Both US plugs support Matter over 2.4 GHz Wi-Fi. Choose P110M for energy readings in the Tapo app or P125M for compact on/off control.",
+    "mainDestinations": 6
+  },
+  {
+    "url": "https://madabase.com/",
+    "unlisted": [
+      "https://madabase.com/search"
+    ],
+    "keyTargets": [
+      "https://network.madabase.com/guides/deco-be63-ethernet-backhaul-setup",
+      "https://smarthome.madabase.com/guides/tapo-p125m-vs-p110m"
+    ],
+    "title": "Madabase | Independent buying research",
+    "h1": 1,
+    "description": "Independent buying research for connected homes, better workspaces, family care, pet care.",
+    "mainDestinations": 30
+  },
+  {
+    "url": "https://smarthome.madabase.com/",
+    "unlisted": [
+      "https://smarthome.madabase.com/search"
+    ],
+    "keyTargets": [
+      "https://smarthome.madabase.com/guides/tapo-p125m-vs-p110m"
+    ],
+    "title": "Dwellwise Picks",
+    "h1": 1,
+    "description": "Research-based smart lock, doorbell, thermostat, and home-automation comparisons with compatibility, subscription, wiring, and ecosystem checks kept visible.",
+    "mainDestinations": 51
+  },
+  {
+    "url": "https://network.madabase.com/",
+    "unlisted": [],
+    "keyTargets": [
+      "https://network.madabase.com/guides/deco-be63-ethernet-backhaul-setup"
+    ],
+    "title": "Signalwise Picks",
+    "h1": 1,
+    "description": "Home network buying notes, router comparisons, mesh Wi-Fi guides, Ethernet planning tools, and practical setup checklists.",
+    "mainDestinations": 21
+  }
+]

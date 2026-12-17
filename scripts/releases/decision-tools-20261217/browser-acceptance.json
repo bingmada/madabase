@@ -1,0 +1,43 @@
+{
+  "scope": "Local extracted releases and public URLs with madabase-qa=release, Chrome desktop and simulated 390 by 844 viewport. No merchant visit.",
+  "public": {
+    "deco": {
+      "path": "/guides/deco-be63-ethernet-backhaul-setup",
+      "mobileAvailableWidth": 375,
+      "mobileDocumentWidth": 375,
+      "accessPoint": "BGW320 routing, main BE63 and two wired satellites, one client and gateway uplink. Five switch ports fit exactly. Four ports show one missing.",
+      "staleResultCleared": true,
+      "sharedPlan": "Restored a locally copied router-mode plan on the public site, showed the misplaced satellites warning and copied back the identical fragment without the QA query.",
+      "consoleErrors": 0
+    },
+    "tapo": {
+      "path": "/guides/tapo-p125m-vs-p110m",
+      "mobileAvailableWidth": 375,
+      "mobileDocumentWidth": 375,
+      "modelLinksBottomCssPx": 743.63,
+      "outcomes": [
+        "check outlet and load",
+        "choose P125M",
+        "choose P110M",
+        "check third-party readings",
+        "keep current device"
+      ],
+      "reviews": {
+        "/reviews/tapo-p125m-matter-smart-plug": "/dp/B0BXMNJDW3",
+        "/reviews/tapo-p110m-energy-monitoring-smart-plug": "/dp/B0DKG52WQ4"
+      },
+      "consoleErrors": 0
+    }
+  },
+  "local": {
+    "checklistDownloadEvent": true,
+    "modelRoutesVerified": true,
+    "roundTrips": 5184,
+    "controllerSimulations": 40
+  },
+  "limitations": [
+    "Hardware behavior was not tested on physical units.",
+    "Retailer ASIN destinations were inspected on Madabase. Seller, price and stock were not confirmed.",
+    "QA excludes event persistence. The database write validation rolled back."
+  ]
+}
