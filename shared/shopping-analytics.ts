@@ -1,5 +1,5 @@
 import { isQaVisit } from "./analytics-traffic";
-import { automationAgent, journeyEntry, journeyHosts, shoppingPage, shoppingRelease, validJourneySession, type JourneySession, type ShoppingEventType } from "./shopping-events";
+import { automationAgent, journeyEntry, journeyHosts, shoppingPage, eventRelease, validJourneySession, type JourneySession, type ShoppingEventType } from "./shopping-events";
 
 let fallback: JourneySession | undefined;
 const sent=new Set<string>(), pending=new Set<string>();
@@ -29,7 +29,7 @@ export function trackShopping(eventType: ShoppingEventType, position: string, pr
   const local=location.hostname==="localhost"||location.hostname==="127.0.0.1";
   if(!site&&!local || !shoppingPage(location.pathname)) return;
   const session=shoppingSession();
-  const payload={eventType,sessionId:session.id,site:site??"main",path:location.pathname,releaseId:shoppingRelease,device:/iPad|Tablet|Android(?!.*Mobile)/i.test(navigator.userAgent)?"tablet":/Mobile|iPhone/i.test(navigator.userAgent)?"mobile":"desktop",...session.entry,productSlug:productId,merchant:"",position};
+  const payload={eventType,sessionId:session.id,site:site??"main",path:location.pathname,releaseId:eventRelease(eventType,position),device:/iPad|Tablet|Android(?!.*Mobile)/i.test(navigator.userAgent)?"tablet":/Mobile|iPhone/i.test(navigator.userAgent)?"mobile":"desktop",...session.entry,productSlug:productId,merchant:"",position};
   const key=JSON.stringify([session.id,payload.site,payload.path,eventType,productId,position]);
   if(sent.has(key)||pending.has(key)) return;
   pending.add(key);

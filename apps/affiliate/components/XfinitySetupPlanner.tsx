@@ -1,4 +1,6 @@
 "use client";
+import Link from "next/link";
+import {trackShopping} from "../../../shared/shopping-analytics";
 
 import { useRef, useState, type FormEvent } from "react";
 import { discoveryEvent } from "../../shared/SearchControls";
@@ -20,13 +22,15 @@ export function XfinitySetupPlanner() {
     event.preventDefault();
     const next = xfinitySetupPlan(answers);
     setResult(next); setCopyStatus(""); setCopyFallback("");
+    const outcome: Record<string,string> = {"keep-gateway":"keep","coverage-first":"coverage","bridge-plan":"bridge","replacement-plan":"replace","access-point":"ap"};
+    trackShopping("decision_complete",outcome[next.id]??"verify");
     discoveryEvent("setup_plan_complete", `xfinity:${next.id}`);
     requestAnimationFrame(() => resultRef.current?.focus({ preventScroll: true }));
   }
   async function copy() {
     if (!result) return;
     const text = [result.title, result.summary, ...result.steps, `Reference: ${xfinitySource}`, "Documentation checked December 1, 2026; verify current service and equipment before changing settings."].join("\n\n");
-    try { await navigator.clipboard.writeText(text); setCopyStatus("Checklist copied."); }
+    try { await navigator.clipboard.writeText(text); setCopyStatus("Checklist copied."); trackShopping("decision_save","copy"); }
     catch { setCopyFallback(text); setCopyStatus("Select and copy the checklist below."); }
     discoveryEvent("setup_plan_copy", `xfinity:${result.id}`);
   }
@@ -57,6 +61,10 @@ export function XfinitySetupPlanner() {
       <h3>{result.title}</h3><p>{result.summary}</p><ol>{result.steps.map(step => <li key={step}>{step}</li>)}</ol>
       <button className="decision-button" type="button" onClick={copy}>Copy this checklist</button><p role="status" className="evidence-note">{copyStatus}</p>
       {copyFallback ? <label className="checklist-copy">Your checklist<textarea readOnly value={copyFallback} rows={8} /></label> : null}
+      {result.id==="keep-gateway" && <p>Keep the gateway and leave bridge mode off. No additional router is needed for this goal.</p>}
+      {result.id==="coverage-first" && <p><Link href="/guides/mesh-wifi-node-placement-guide">Check node placement in the weak room →</Link></p>}
+      {["bridge-plan","access-point"].includes(result.id) && <p><Link href="/guides/deco-be63-ethernet-backhaul-setup">Using a Deco? Check the Ethernet wiring for this mode →</Link></p>}
+      {result.id==="replacement-plan" && <p><Link href="/guides/mesh-wifi-vs-single-router-guide">After checking modem approval, size the router for your home →</Link></p>}
       <p><a href={xfinitySource}>Read Xfinity&apos;s current bridge-mode instructions →</a></p>
     </div> : null}
     <p className="evidence-note mt-4">Planning guidance; no network settings are changed. Answers stay in this page. Analytics records the result category, not your answers. <a href={xfinitySource}>Xfinity documentation</a> checked December 1, 2026. The comparison below also works without the planner.</p>

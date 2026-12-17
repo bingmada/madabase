@@ -2,6 +2,16 @@
   "description": "Substantive published changes. Dates describe the linked content change, not an automatic build or a stock check.",
   "entries": [
     {
+      "href": "https://network.madabase.com/guides/deco-be63-ethernet-backhaul-setup",
+      "updatedAt": "2026-12-17",
+      "change": "Check your routing mode, count LAN and switch ports, and save a Deco wiring plan."
+    },
+    {
+      "href": "https://smarthome.madabase.com/guides/tapo-p125m-vs-p110m",
+      "updatedAt": "2026-12-17",
+      "change": "Compare both US Matter plugs, check outlet fit and pack size, and open the exact model."
+    },
+    {
       "href": "https://network.madabase.com/reviews/amazon-eero-7-mesh-wifi-router",
       "updatedAt": "2026-12-15",
       "change": "Added dual-band and two-port hardware reference; US retail offer remains unverified."

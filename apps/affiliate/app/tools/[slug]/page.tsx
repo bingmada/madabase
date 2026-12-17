@@ -93,6 +93,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
             </div>
           </section>
         ) : null}
+        {site.key==="network" && slug==="mesh-node-and-backhaul-planner" && <p className="my-4"><Link className="font-bold text-[var(--brand-strong)] underline" href="/guides/deco-be63-ethernet-backhaul-setup">Connecting Deco satellites? Check router and AP wiring →</Link></p>}
         {site.key === "network" ? <NetworkContinuation path={`/tools/${slug}`} /> : <div className="mt-8 grid gap-4 sm:grid-cols-2">
           {tool.relatedRoundups.map((slug) => {
             const roundup = findRoundup(site.key, slug);

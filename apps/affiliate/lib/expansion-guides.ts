@@ -387,13 +387,15 @@ export const expansionGuides: Guide[] = [
   {
     site: "network",
     slug: "deco-be63-ethernet-backhaul-setup",
-    title: "Deco BE63 Ethernet Backhaul: 2.5Gbps Switch Setup",
-    dek: "Keep Deco BE63 backhaul at 2.5Gbps by checking every port, switch, wall jack, cable, topology, and loop before blaming Wi-Fi 7.",
+    title: "Deco BE63 Ethernet Backhaul — Router or AP Mode?",
+    dek: "In router mode, wire each satellite behind the main Deco. In access point mode, the main Deco and satellites can share a router LAN with DHCP.",
     category: "wifi",
-    updatedAt: "August 8, 2026",
+    updatedAt: "December 17, 2026",
     relatedProducts: ["tp-link-deco-be63-wifi-7-mesh"],
     relatedRoundups: ["best-mesh-wifi-for-apartments-and-homes", "best-wired-networking-upgrades"],
     sources: [
+      { name: "AT&T IP Passthrough", url: "https://www.att.com/support/article/internet/KM1322413/", note: "Check the selected downstream device on AT&T equipment." },
+      { name: "Xfinity bridge mode", url: "https://www.xfinity.com/support/articles/wireless-gateway-enable-disable-bridge-mode", note: "Service restrictions and gateway settings." },
       {
         name: "TP-Link Ethernet Backhaul FAQ",
         url: "https://www.tp-link.com/us/support/faq/1794/",
@@ -407,7 +409,8 @@ export const expansionGuides: Guide[] = [
     ],
     sections: [
       { heading: "Set up every node in the app first", body: "TP-Link instructs users to add the Deco units to the same mesh network before connecting Ethernet between them. Confirm that each satellite works wirelessly and appears in the app before changing the backhaul path." },
-      { heading: "Wire from the LAN side of the main Deco", body: "In router mode, the modem or ONT connects to the main Deco's WAN/LAN port. A satellite should then connect to another port on the main Deco or to a switch that is downstream of the main Deco's LAN side." },
+      { heading: "Router mode starts at the main Deco LAN", body: "In router mode, the modem or ONT connects to the main Deco's WAN/LAN port. A satellite should then connect to another port on the main Deco or to a switch that is downstream of the main Deco's LAN side." },
+      { heading: "AP mode keeps the gateway in charge", body: "Keep DHCP active on the upstream router. For example, with a BGW320-500 routing and both Decos on its LAN, the satellite can use its own LAN cable. If a switch feeds both nodes, count one uplink plus a port for each node." },
       { heading: "A switch can distribute the wired path", body: "A compatible switch can sit between the main Deco and multiple satellite units. Draw the physical path first and avoid connecting the same network segments in a way that creates an Ethernet loop." },
       { heading: "Check the negotiated link at every step", body: "The BE63 has auto-sensing 2.5Gbps WAN/LAN ports, but the path runs only as fast as its slowest switch, wall jack, cable, or adapter. A gigabit switch creates a gigabit backhaul even when both Deco ports support 2.5Gbps." },
       { heading: "Test one wired satellite before wiring all of them", body: "Connect one satellite, confirm its status and client performance, then add the remaining wired nodes. This makes a bad cable, wall termination, or switch port easier to identify." },

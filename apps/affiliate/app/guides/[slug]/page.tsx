@@ -1,3 +1,6 @@
+import { DecoTool, TapoTool } from "@/components/DecisionTools";
+import decision from "@/components/DecisionTools.module.css";
+import { decoPath, tapoPath, ports } from "@/lib/decision-tools";
 import { BottleLoadWorksheet, EquipmentCostWorksheet } from "@/components/PurchaseWorksheet";
 import Image from "next/image";
 import { networkEditorialNote } from "@/lib/network-journeys";
@@ -245,6 +248,44 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     rawGuide,
     rawGuide.familySlug ? siteGuideFamily(site.key, rawGuide.familySlug) : [rawGuide],
   );
+  const path = `/guides/${guide.slug}`;
+  const deco = site.key === "network" && path === decoPath;
+  if (deco || (site.key === "smarthome" && path === tapoPath)) {
+    return (
+      <main className="shell">
+        <JsonLd data={breadcrumbSchema(site, [{ name: "Home", path: "/" }, { name: guide.title, path }])} />
+        <JsonLd data={guideSchema(site, guide)} />
+        <div className={decision.guide}>
+          {deco ? <NetworkPageLead path={path} /> : <Link className="eyebrow" href="/categories/automation">Smart home · Automation</Link>}
+          <h1>{guide.title}</h1>
+          <p id="guide-quick-answer">{guide.quickAnswer}</p>
+          {deco ? <DecoTool /> : <TapoTool />}
+          <section className={decision.section}>
+            <h2>{deco ? "Set up and test each link" : "Before ordering a US plug"}</h2>
+            {guide.sections.map((s, i) => <div id={`guide-section-${i+1}`} key={s.heading}><h3>{s.heading}</h3><p>{s.body}</p></div>)}
+            {deco ? <ul>
+              <li>Sharing the four BE63 sockets? <Link href="/guides/deco-be63-multigig-ports-guide">Assign WAN, LAN and backhaul ports →</Link></li>
+              <li>Unsure which hop slows a wired device? <Link href="/compatibility/ethernet">Check Ethernet link rates →</Link></li>
+              <li>Confirmed a port speed limit? <Link href="/guides/deco-be63-vs-be67-vs-be85-buying-guide">Compare BE63, BE67 and BE85 port layouts →</Link></li>
+            </ul> : <ul>
+              <li><Link href="/guides/tapo-p110m-home-assistant-energy-monitoring">Check energy readings in Home Assistant →</Link></li>
+              <li><Link href="/guides/matter-controller-vs-thread-border-router">Check your Matter controller →</Link></li>
+            </ul>}
+          </section>
+          {deco && <NetworkContinuation path={path} />}
+          <section className={decision.section} id="sources">
+            <h2>Sources and scope</h2>
+            <p>US specification review by the <Link href="/about">{site.name} editorial desk</Link> · Updated {guide.updatedAt}. These checks use published documentation. We have not tested your equipment or verified current retail availability.</p>
+            <ul>
+              {guide.sources?.map(s => <li key={s.url}><a href={s.url}>{s.name}</a> · {s.note}</li>)}
+              {deco && <li>TP-Link US port specifications {Object.keys(ports).map(m => <a key={m} className="inline-block mx-2" href={`https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-${m.toLowerCase()}/`}>{m}</a>)}</li>}
+            </ul>
+          </section>
+          <BaseMarketEditionLinks site={site} basePath={path} />
+        </div>
+      </main>
+    );
+  }
   const tailoredGuide = Boolean(guide.decisionLayout || focusedSearchAnswer(site.key, "guide", slug));
   const setupModule = setupModuleForGuide(site.key, guide.slug);
   const authoredTaskPaths = taskGuidePaths(site.key, guide.slug);
