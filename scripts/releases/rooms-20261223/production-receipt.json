@@ -1,0 +1,70 @@
+{
+  "revision": "a007dea4a3537ea2544007578520fe0db65c80de",
+  "branch": "codex/rooms-deploy-20261223",
+  "localSource": "d463dc864c3e687075e9a9ac9fefe02e3bca519c",
+  "priorRuntime": "232a274eb7cc47b6405155a0d6037859d9e05cca",
+  "activatedAt": "2026-12-23T17:23:38+08:00",
+  "delivery": "Both archives built locally. The server fetched the pinned Git revision, checked SHA256, extracted and activated both packages. No remote build or dependency installation.",
+  "remoteHeadVerified": true,
+  "serverHeadVerified": true,
+  "packageDigestsVerified": true,
+  "builds": {
+    "main": {
+      "buildId": "xqg6pxmZooew3JO4agWRI",
+      "sha256": "b1dd0f1bd95fea598551e10dcdecabd92f8669bfb0c70e7e4ebe46e27c4275cd",
+      "bytes": 32686428,
+      "distDir": ".next-release",
+      "archivePath": "apps/main/.release/main-runtime.tgz",
+      "archiveFiles": 5058,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    },
+    "affiliate": {
+      "buildId": "HAVevvQ63ZvyupQ9garAK",
+      "sha256": "adf7ce46b71e399d400790a35fb186c87f865d9df7009de66ec7f59db0439ed1",
+      "bytes": 65245247,
+      "distDir": ".next-release",
+      "archivePath": "apps/affiliate/.release/affiliate-runtime.tgz",
+      "archiveFiles": 6344,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    }
+  },
+  "origin": {
+    "status": "origin-verified",
+    "currentPointersVerified": true,
+    "active": [
+      "main",
+      "affiliate"
+    ],
+    "restartCounts": [
+      0,
+      0
+    ],
+    "recoveryTimer": "inactive",
+    "criticalPages": 33,
+    "hostSitemaps": 6
+  },
+  "public": {
+    "criticalPages": 33,
+    "affectedPagesAndResources": 81,
+    "sitemaps": 6,
+    "redirects": 6,
+    "failed": 0,
+    "studioAssets": 27,
+    "matchingScriptsAndStyles": 122,
+    "qaShoppingApiChecks": 16,
+    "qaCommerceApiChecks": 40,
+    "housePins": 5,
+    "roomPins": 16,
+    "retailerLinksFollowed": false,
+    "browserPath": "Tapped house plus to Deco BE63. Opened Home network from the category rail, then the switch plus to TL-SG105-M2. Links led to the exact Amazon US listing. Two previously visited pages displayed older content until a refresh. A repeated normal navigation showed the updated product page."
+  },
+  "local": {
+    "pagesCompared": 1146,
+    "unexpectedSeoChanges": 0,
+    "observation": "At 390 by 844 CSS pixels all 16 pin destinations offered visible matching retail actions. The bottom of the TL-SG105-M2 purchase link moved from y=5837 to y=465.",
+    "wiringCases": 5184,
+    "deploymentTests": 40
+  }
+}

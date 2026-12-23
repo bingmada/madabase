@@ -1,0 +1,297 @@
+{
+  "mode": "public",
+  "full": false,
+  "buildIds": {
+    "main": "xqg6pxmZooew3JO4agWRI",
+    "affiliate": "HAVevvQ63ZvyupQ9garAK"
+  },
+  "checked": 33,
+  "sitemaps": [
+    {
+      "host": "baby.madabase.com",
+      "urls": 245,
+      "added": [],
+      "removed": [],
+      "errors": []
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "urls": 250,
+      "added": [],
+      "removed": [],
+      "errors": []
+    },
+    {
+      "host": "madabase.com",
+      "urls": 13,
+      "added": [],
+      "removed": [],
+      "errors": []
+    },
+    {
+      "host": "network.madabase.com",
+      "urls": 187,
+      "added": [],
+      "removed": [],
+      "errors": []
+    },
+    {
+      "host": "pets.madabase.com",
+      "urls": 193,
+      "added": [],
+      "removed": [],
+      "errors": []
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "urls": 257,
+      "added": [],
+      "removed": [],
+      "errors": []
+    }
+  ],
+  "redirects": [
+    {
+      "url": "https://network.madabase.com/editorial-policy",
+      "status": 308,
+      "location": "https://madabase.com/editorial-policy",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/editorial-policy",
+      "status": 308,
+      "location": "https://madabase.com/editorial-policy",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/editorial-policy",
+      "status": 308,
+      "location": "https://madabase.com/editorial-policy",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/editorial-policy",
+      "status": 308,
+      "location": "https://madabase.com/editorial-policy",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/editorial-policy",
+      "status": 308,
+      "location": "https://madabase.com/editorial-policy",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide",
+      "errors": []
+    }
+  ],
+  "assetsChecked": 0,
+  "failed": 0,
+  "failures": [],
+  "results": [
+    {
+      "url": "https://madabase.com/",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/privacy",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/editorial-policy",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/guides/deco-be63-vs-be67-vs-be85-buying-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/privacy",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/privacy",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/privacy",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/privacy",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/privacy",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/papablic-safeguardplus-p8-plus-bottle-washer",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/best/momcozy-deepclean-d8-vs-kleanpal-pro",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/bottle-washer-vs-sterilizer-vs-dryer-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/robot-vacuums-buying-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-buying-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-buying-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/amazon-eero-7-mesh-wifi-router",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/amazon-eero-pro-7-mesh-wifi-router",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/best/eero-7-vs-eero-pro-7",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/guides/deco-be63-ethernet-backhaul-setup",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/tapo-p125m-vs-p110m",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/tapo-p110m-energy-monitoring-smart-plug",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/tapo-p125m-matter-smart-plug",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/compatibility/ethernet",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/tools/mesh-node-and-backhaul-planner",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    }
+  ],
+  "assets": [],
+  "retailerLinksFollowed": false,
+  "javascriptExecuted": false
+}
