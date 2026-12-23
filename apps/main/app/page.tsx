@@ -1,3 +1,4 @@
+import { StudioHome, InFocus } from "@/components/StudioHome";
 import Link from "next/link";
 import { ArrowRight, Check, Compass, FileCheck2, RefreshCw } from "lucide-react";
 import { JsonLd } from "@/components/JsonLd";
@@ -11,13 +12,7 @@ import { pageMetadata, siteDescription, siteName, siteUrl } from "@/lib/seo";
 
 export const metadata = pageMetadata(`${siteName} | Independent buying research`, siteDescription);
 
-const shoppingCategories = [
-  { number: "01", name: "Home office", description: "Desks, chairs, monitor arms, docks and video calls.", href: "https://homeoffice.madabase.com/", action: "Build your workspace" },
-  { number: "02", name: "Home networking", description: "Wi-Fi coverage, mesh, modems, switches and backup power.", href: "https://network.madabase.com/", action: "Plan your network" },
-  { number: "03", name: "Smart home", description: "Locks, doorbells, water alerts, sensors and heating controls.", href: "https://smarthome.madabase.com/", action: "Choose an upgrade" },
-  { number: "04", name: "Baby gear", description: "Bottle care, carriers, travel strollers and monitors.", href: "https://baby.madabase.com/", action: "Find gear for your routine" },
-  { number: "05", name: "Pet care", description: "Feeders, fountains, litter care, cameras and air purifiers.", href: "https://pets.madabase.com/", action: "Plan everyday pet care" },
-];
+
 
 const decisionPaths = [
   {
@@ -56,18 +51,8 @@ export default function HomePage() {
       <JsonLd data={organization} />
       <JsonLd data={website} />
 
-      <section className="shop-hero">
-        <div className="shell">
-          <p className="shop-eyebrow">Madabase · independent buying research</p>
-          <h1>Find gear that fits your home.</h1>
-          <p>Choose a category, narrow the job, and compare specific models. See what fits, what needs checking, and when to keep what you already own.</p>
-          <div className="shop-hero-actions"><a href="#choose-products">Find &amp; compare models ↓</a><Link href="/search">Search a model or question</Link></div>
-          <div className="shop-category-grid" id="categories">{shoppingCategories.map(category => <article className="shop-category-card" key={category.name}>
-            <p className="shop-eyebrow">{category.number}</p><h2>{category.name}</h2><p>{category.description}</p>
-            <a href={category.href}>{category.action} →</a>
-          </article>)}</div>
-        </div>
-      </section>
+      <StudioHome />
+      <InFocus />
       <div className="shell"><ShoppingBrowser choices={shoppingCatalog as ShoppingChoice[]} title="Find a model for the job" /></div>
 
       <section className="signal-strip" aria-label="Editorial principles">

@@ -1,3 +1,4 @@
+import { ModelScene } from "@/components/ModelScene";
 import { BottleLoadWorksheet } from "@/components/PurchaseWorksheet";
 import { conciseOfferNote } from "@/lib/reader-copy";
 import Image from "next/image";
@@ -245,6 +246,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
               <div>
                 {contextArtwork ? (
                   <section className="min-w-0 rounded-md border border-[var(--border)] bg-white p-5" aria-label="Model identity and key specifications" data-product-identity-panel="true">
+                    <ModelScene product={product}/>
                     <p className="text-xs font-bold uppercase tracking-wide text-[var(--muted)]">{product.brand}</p>
                     <h2 className="mt-2 break-words text-xl font-bold leading-7">{displayName}</h2>
                     <dl className="mt-4 divide-y divide-[var(--border)] text-sm leading-6">

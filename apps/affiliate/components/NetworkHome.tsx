@@ -1,3 +1,4 @@
+import {RoomCover} from "./RoomCover";
 import Link from "next/link";
 import { ShoppingBrowser } from "../../shared/ShoppingBrowser";
 import { shoppingChoicesForSite } from "@/lib/shopping-catalog";
@@ -22,9 +23,9 @@ export function NetworkHome({site,market}:{site:SiteConfig;market?:MarketProfile
   const copy=market?marketHomeCopy[market.key].network:undefined;
   return <main className="network-home" lang="en">
     <JsonLd data={itemListSchema(site,"Home network decision paths",starts.map(item=>({name:item.title,path:item.path})))} />
-    <section className="network-home-intro shell">
-      <div><p className="eyebrow">Signalwise Picks · a Madabase publication</p><h1>Find the weak link in your home network.</h1><p className="network-dek">Find the failed room or connection. Check the equipment you own and choose the smallest useful change.</p>{!market && <nav className="discovery-chips" aria-label="Wiring tools"><Link href="/guides/deco-be63-ethernet-backhaul-setup">Check Deco wiring →</Link><Link href="/compatibility">All compatibility checks →</Link></nav>}</div>
-    </section>
+    {market?<section className="network-home-intro shell">
+      <div><p className="eyebrow">Signalwise Picks · a Madabase publication</p><h1>Find the weak link in your home network.</h1><p className="network-dek">Find the failed room or connection. Check the equipment you own and choose the smallest useful change.</p></div>
+    </section>:<RoomCover site={site} title="Find the weak link in your home network." detail="Find the failed room or connection. Check the equipment you own and choose the smallest useful change."/>}
     {market?<div className="shell"><NetworkRegionalScope market={market}/>{copy?<section className="network-method" lang={market.languageTag}><div><h2>{copy.title}</h2><p>{copy.intro}</p><ul className="mt-4 list-disc space-y-2 pl-5 text-sm">{copy.focus.map(item=><li key={item}>{item}</li>)}</ul></div></section>:null}</div>:null}
     <section className="shell network-home-section" id="network-tasks" aria-labelledby="network-tasks-title"><div className="network-section-title"><p className="eyebrow">Start with what is happening</p><h2 id="network-tasks-title">What needs to work?</h2></div><div className="network-task-grid">{starts.map(item=><Link className="network-task-card" data-network-task={item.tag.toLowerCase()} href={networkEditionPath(item.path,market)} key={item.path}><span className="network-task-number">{item.number} / {item.tag}</span><h3>{item.title}</h3><p>{item.body}</p><span className="network-card-action">Start here →</span></Link>)}</div></section>
     {!market ? <div className="shell"><ShoppingBrowser choices={shoppingChoicesForSite("network")} initialSite="network" title="Compare home-network equipment" compact /></div> : null}
