@@ -1,0 +1,697 @@
+.roomShop {
+  padding-top: clamp(12px, 2vw, 40px);
+}
+.shopTitle,
+.spotHeader,
+.spotHeader > div,
+.spotLine,
+.spotRail,
+.helpRail strong,
+.pickDot,
+.pickDot span {
+  display: flex;
+  align-items: center;
+}
+.shopTitle,
+.spotHeader,
+.helpRail strong {
+  justify-content: space-between;
+}
+.shopTitle {
+  align-items: flex-end;
+  margin-bottom: clamp(20px, 2.1vw, 38px);
+}
+.shopTitle .roomName {
+  font-size: clamp(46px, 5.1vw, 96px);
+  line-height: 0.99;
+  margin-top: 11px;
+}
+.backRooms {
+  color: var(--muted);
+}
+.backRooms {
+  width: fit-content;
+}
+.backRooms svg {
+  width: 16px;
+  height: 16px;
+}
+.backRooms:hover,
+.spotCopy h2 a:hover,
+.helpRail a:hover strong {
+  color: var(--accent);
+}
+.viewGear {
+  margin-bottom: 7px;
+}
+.spotLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.76fr) minmax(340px, 1fr);
+  align-items: center;
+  gap: 4.8vw;
+}
+.sceneBox {
+  overflow: hidden;
+  border-radius: 23px;
+  isolation: isolate;
+  background: var(--hover);
+  position: relative;
+}
+.stageImage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1672/941;
+  animation: enterRoom 1s cubic-bezier(0.2, 0.7, 0.16, 1) both;
+}
+.stageImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@keyframes enterRoom {
+  from {
+    transform: scale(1.07);
+  }
+}
+.pickDot {
+  padding: 0;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  height: 46px;
+  width: 46px;
+  justify-content: center;
+  border-radius: 50%;
+  z-index: 1;
+}
+.pickDot span {
+  justify-content: center;
+  border-radius: 50%;
+  height: 28px;
+  width: 28px;
+  color: #10172a;
+  background: white;
+  box-shadow:
+    0 0 0 6px #ffffff33,
+    0 2px 11px #14203055;
+  transition:
+    background-color 0.27s,
+    transform 0.33s;
+}
+.pickDot svg {
+  width: 16px;
+  height: 16px;
+  stroke-width: 2.6;
+  transition: transform 0.35s;
+}
+.pickDot:hover svg {
+  transform: rotate(90deg);
+}
+.pickDot[aria-pressed="true"] span {
+  background: var(--orange);
+  transform: scale(1.18);
+}
+.pickDot[aria-pressed="true"]:after {
+  content: "";
+  border: 1px solid #fff;
+  inset: 3px;
+  border-radius: 100%;
+  position: absolute;
+  animation: echo 2.5s infinite;
+}
+.sceneCaption {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  padding: 6px 10px;
+  background: #11172bbd;
+  border-radius: 100px;
+  font: 500 10px Plex;
+  color: white;
+  text-transform: uppercase;
+}
+.spotHeader {
+  margin-bottom: clamp(13px, 2vw, 42px);
+}
+.spotHeader .st-meta {
+  gap: 10px;
+}
+.spotHeader .st-meta i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.spotHeader > div {
+  gap: 8px;
+}
+.spotHeader .room-ico {
+  width: 39px;
+  height: 39px;
+}
+.spotHeader svg {
+  width: 18px;
+  height: 18px;
+}
+.spotCopy {
+  animation: arrive 0.4s cubic-bezier(0.2, 0.9, 0.3, 1) both;
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+}
+.spotCopy h2 {
+  font-size: clamp(36px, 3.7vw, 72px);
+  letter-spacing: -0.065em;
+  line-height: 1.02;
+  margin: 10px 0 14px;
+  text-wrap: balance;
+}
+.spotCopy .st-meta,
+.spotRail button[aria-pressed="true"] small {
+  color: var(--accent);
+}
+.spotCopy > p:last-child {
+  font-size: clamp(15px, 1.14vw, 19px);
+  max-width: 41ch;
+  line-height: 1.55;
+  letter-spacing: -0.018em;
+  color: var(--muted);
+}
+.spotLine {
+  gap: 17px;
+  margin: 24px 0 12px;
+  flex-wrap: wrap;
+}
+.spotLine .st-textLink {
+  font-size: 14px;
+  gap: 6px;
+}
+.spotLine .room-buy {
+  gap: 12px;
+  padding: 13px 20px;
+  min-height: 50px;
+}
+.spotLine svg,
+.helpRail svg {
+  width: 17px;
+  height: 17px;
+}
+
+.spotRail {
+  border-top: 1px solid var(--hair);
+  margin-top: clamp(24px, 3.1vw, 54px);
+}
+.spotRail button {
+  position: relative;
+  flex: 1;
+  color: var(--muted);
+  padding: 20px 4px 18px;
+  font: 550 clamp(16px, 1.45vw, 26px) Space;
+  letter-spacing: -0.04em;
+}
+.spotRail small {
+  font: 500 12px Plex;
+  display: inline-block;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+.spotRail button:before {
+  position: absolute;
+  content: "";
+  top: -1px;
+  left: 0;
+  right: 0;
+  background: var(--accent);
+  height: 2px;
+  transform: scaleX(0);
+  transition: transform 0.35s;
+}
+.spotRail button[aria-pressed="true"]:before {
+  transform: scaleX(1);
+}
+.spotRail button[aria-pressed="true"],
+.spotRail button:hover {
+  color: var(--fg);
+}
+.helpRail {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: clamp(16px, 2vw, 39px);
+}
+.helpRail a {
+  background: var(--panel);
+  padding: 22px 25px;
+  border-radius: 16px;
+  transition: background 0.33s;
+}
+.helpRail a:hover {
+  background: var(--hover);
+}
+.helpRail .st-meta {
+  color: var(--accent);
+}
+.helpRail strong {
+  gap: 10px;
+  margin-top: 10px;
+  font: 550 clamp(18px, 1.48vw, 27px)/1.2 Space;
+  letter-spacing: -0.04em;
+}
+@media (max-width: 1130px) {
+  .spotLayout {
+    gap: 3.4vw;
+    grid-template-columns: minmax(0, 1.45fr) minmax(312px, 1fr);
+  }
+  .spotLine {
+    gap: 13px;
+  }
+  .spotLine .room-buy {
+    padding: 12px 15px;
+    font-size: 14px;
+  }
+  .spotLine .st-textLink {
+    font-size: 13px;
+  }
+  .spotHeader {
+    margin-bottom: 9px;
+  }
+  .helpRail a {
+    padding: 19px;
+  }
+  .sceneBox {
+    border-radius: 16px;
+  }
+}
+@media (max-width: 890px) {
+  .roomShop {
+    padding-top: 16px;
+  }
+  .spotLayout {
+    display: block;
+  }
+  .spotDetails {
+    margin-top: 18px;
+    position: relative;
+  }
+  .spotHeader {
+    position: absolute;
+    top: -9px;
+    right: 0;
+    z-index: 2;
+  }
+  .spotHeader .st-meta {
+    display: none;
+  }
+  .spotHeader .room-ico {
+    width: 36px;
+    height: 36px;
+  }
+  .spotCopy h2 {
+    font-size: clamp(30px, 6.6vw, 42px);
+    max-width: 85%;
+    margin: 13px 0 6px;
+  }
+  .spotCopy > p:last-child {
+    max-width: 56ch;
+    font-size: 14px;
+  }
+  .spotLine {
+    margin: 14px 0 10px;
+    gap: 16px;
+  }
+  .spotLine .room-buy {
+    min-height: 44px;
+  }
+  .spotRail {
+    margin-top: 19px;
+  }
+  .spotRail button {
+    font-size: 15px;
+    padding: 14px 0;
+  }
+  .spotRail small {
+    display: block;
+    margin: 0 0 3px;
+    font-size: 10px;
+  }
+  .viewGear {
+    font-size: 13px;
+    gap: 4px;
+    margin: 0 0 2px;
+  }
+  .viewGear svg {
+    width: 15px;
+    height: 15px;
+  }
+  .shopTitle {
+    gap: 6px;
+  }
+  .shopTitle .roomName {
+    font-size: clamp(34px, 8.85vw, 55px);
+  }
+  .shopTitle .st-meta {
+    font-size: 10px;
+    gap: 6px;
+    white-space: nowrap;
+  }
+  .helpRail {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .helpRail a {
+    padding: 15px 19px;
+  }
+  .helpRail strong {
+    margin-top: 5px;
+  }
+}
+@media (max-width: 600px) {
+  .stageImage {
+    width: 133%;
+    margin-left: -33%;
+  }
+  .pickDot {
+    width: 38px;
+    height: 38px;
+  }
+  .pickDot span {
+    width: 21px;
+    height: 21px;
+    box-shadow: 0 0 0 4px #ffffff55;
+  }
+  .pickDot svg {
+    width: 13px;
+    height: 13px;
+  }
+  .sceneCaption {
+    bottom: 9px;
+    left: calc(24.81% + 9px);
+    font-size: 8px;
+  }
+  .spotRail button {
+    font-size: clamp(12px, 3.5vw, 16px);
+  }
+  .spotLine {
+    flex-wrap: wrap;
+  }
+  .spotLine .st-textLink,
+  .spotLine .room-buy {
+    white-space: nowrap;
+  }
+  .spotCopy h2 {
+    max-width: 100%;
+  }
+  .spotHeader .room-ico {
+    width: 34px;
+    height: 34px;
+  }
+  .viewGear {
+    white-space: nowrap;
+  }
+  .shopTitle {
+    position: relative;
+  }
+  .viewGear {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 11px;
+  }
+  .shopTitle .roomName {
+    font-size: clamp(36px, 10vw, 58px);
+    margin-top: 15px;
+  }
+}
+@media (max-width: 365px) {
+  .spotLine {
+    gap: 9px;
+  }
+  .spotLine .room-buy {
+    font-size: 12px;
+    padding-inline: 11px;
+    gap: 6px;
+  }
+  .spotLine .st-textLink {
+    font-size: 12px;
+  }
+  .shopTitle .st-meta {
+    font-size: 9px;
+  }
+  .spotRail button {
+    font-size: 11px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stageImage,
+  .spotCopy,
+  .pickDot:after {
+    animation: none !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .spotHeader .room-ico {
+    width: 36px;
+    height: 36px;
+  }
+  .spotRail button {
+    min-height: 55px;
+  }
+  .spotLine .st-textLink {
+    min-height: 43px;
+  }
+  .roomShop .spotLine .room-buy {
+    min-height: 44px;
+  }
+  .spotDetails .spotLine .st-textLink {
+    font-size: 13px;
+  }
+}
+@media (max-width: 365px) {
+  .shopTitle span.spotZone {
+    display: none;
+  }
+  .spotDetails .spotLine .room-buy {
+    padding: 11px 10px;
+    gap: 4px;
+    font-size: 12px;
+  }
+  .spotDetails .spotLine .st-textLink {
+    font-size: 11px;
+    gap: 2px;
+  }
+  .spotDetails .spotLine svg {
+    width: 14px;
+  }
+  .spotDetails .spotLine {
+    gap: 9px;
+  }
+}
+
+.roomName,
+.roomNext strong {
+  font-family: Space, Manrope, sans-serif;
+  font-weight: 610;
+  letter-spacing: -0.065em;
+}
+.roomShop button {
+  cursor: pointer;
+}
+.room-ico {
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--hair);
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+.room-ico:hover {
+  background: var(--hover);
+}
+.roomShop .pickDot {
+  background: transparent;
+  border: 0;
+}
+.roomShop .pickDot[aria-pressed="true"] span {
+  background: var(--orange);
+}
+@keyframes echoRoom {
+  0% {
+    opacity: 0;
+    transform: scale(0.75);
+  }
+  22% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.55);
+  }
+}
+.pickDot[aria-pressed="true"]:after {
+  animation-name: echoRoom;
+}
+body .roomShop .spotLine {
+  row-gap: 6px;
+}
+.spotLine > .inline-flex {
+  display: contents;
+}
+.spotLine [data-commission-slot],
+.spotLine [data-storefront-scope] {
+  order: 3;
+  flex-basis: 100%;
+}
+.spotLine [data-commission-slot]:empty {
+  display: none;
+}
+.spotLine :is([data-page-commission-disclosure], [data-storefront-scope]) {
+  font:
+    500 12px/1.45 Manrope,
+    sans-serif;
+  margin: 0;
+  color: var(--muted);
+}
+body .room-buy {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 750;
+  text-decoration: none;
+  gap: 7px;
+  min-height: 44px;
+}
+body .room-buy-card {
+  font-size: 14px;
+  padding: 11px 16px;
+}
+body .shop-card-actions .room-buy {
+  align-self: stretch;
+}
+.shop-card-actions [data-storefront-scope],
+.shop-comparison [data-storefront-scope] {
+  font:
+    500 12px/1.4 Manrope,
+    sans-serif;
+}
+.shop-comparison .inline-flex:has(.room-buy) {
+  display: flex;
+  margin-bottom: 10px;
+}
+body .shop-comparison:not(:has(table)) h2 {
+  font-size: clamp(19px, 1.8vw, 27px);
+}
+body .shop-comparison:not(:has(table)) {
+  padding-block: 20px;
+}
+.helpRail svg {
+  flex-shrink: 0;
+}
+.helpRail p,
+.roomFocus p {
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.roomFocus {
+  padding-top: clamp(36px, 4vw, 72px);
+}
+.roomFocus h1,
+.roomJournal h2 {
+  font-size: clamp(29px, 3vw, 53px);
+}
+.roomFocus .st-links {
+  margin-top: 17px;
+}
+.roomJournal {
+  padding: clamp(40px, 5vw, 84px) 0;
+}
+.roomNext {
+  position: relative;
+  display: flex;
+  isolation: isolate;
+  flex-direction: column;
+  color: white;
+  padding: clamp(28px, 5.5vw, 90px) 5%;
+  border-radius: 21px;
+  overflow: hidden;
+  margin-top: 36px;
+}
+.roomNext img,
+.roomNext:after {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  z-index: -2;
+  transition: transform 0.8s;
+}
+.roomNext:after {
+  content: "";
+  background: linear-gradient(90deg, #090e25eb, #090e2533);
+  z-index: -1;
+}
+.roomNext:hover img {
+  transform: scale(1.04);
+}
+.roomNext span {
+  font:
+    500 13px Plex,
+    monospace;
+  text-transform: uppercase;
+}
+.roomNext strong {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-size: clamp(30px, 5vw, 91px);
+  line-height: 1.25;
+}
+.roomNext svg {
+  width: 0.7em;
+  height: 0.7em;
+}
+@media (max-width: 890px) {
+  .helpRail p {
+    font-size: 14px;
+    margin-top: 6px;
+  }
+  .spotHeader {
+    top: -6px;
+  }
+  .spotCopy h2 {
+    padding-top: 5px;
+  }
+  .spotCopy .st-meta {
+    min-height: 22px;
+  }
+  .roomFocus .st-links {
+    gap: 12px 20px;
+  }
+  .roomFocus p {
+    font-size: 14px;
+  }
+  .roomShop .spotLine {
+    column-gap: 12px;
+  }
+  .spotLine .room-buy {
+    gap: 6px;
+    padding-inline: 13px;
+  }
+  .spotLine [data-storefront-scope],
+  .spotLine [data-page-commission-disclosure] {
+    font-size: 11px;
+  }
+}
+@media (max-width: 365px) {
+  .roomShop .spotLine {
+    column-gap: 8px;
+  }
+  .spotLine .room-buy {
+    font-size: 12px;
+    padding-inline: 8px;
+  }
+}

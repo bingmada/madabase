@@ -1,0 +1,188 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "host": "madabase.com",
+      "case": "qa",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "persisted": false,
+        "validated": true,
+        "reason": "qa_visit"
+      }
+    },
+    {
+      "host": "madabase.com",
+      "case": "invalid-model",
+      "status": 400,
+      "body": {
+        "ok": false,
+        "reason": "invalid_event"
+      }
+    },
+    {
+      "host": "madabase.com",
+      "case": "cross-origin",
+      "status": 403,
+      "body": {
+        "ok": false
+      }
+    },
+    {
+      "host": "madabase.com",
+      "case": "private-query",
+      "status": 400,
+      "body": {
+        "ok": false,
+        "reason": "invalid_event"
+      }
+    },
+    {
+      "host": "network.madabase.com",
+      "case": "qa",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "persisted": false,
+        "validated": true,
+        "reason": "qa_visit"
+      }
+    },
+    {
+      "host": "network.madabase.com",
+      "case": "invalid-model",
+      "status": 400,
+      "body": {
+        "ok": false,
+        "reason": "invalid_event"
+      }
+    },
+    {
+      "host": "network.madabase.com",
+      "case": "cross-origin",
+      "status": 403,
+      "body": {
+        "ok": false,
+        "reason": "origin_mismatch"
+      }
+    },
+    {
+      "host": "network.madabase.com",
+      "case": "private-query",
+      "status": 400,
+      "body": {
+        "ok": false,
+        "reason": "invalid_event"
+      }
+    },
+    {
+      "host": "network.madabase.com",
+      "case": "qa",
+      "event": "decision_view",
+      "position": "landing",
+      "model": "",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "persisted": false,
+        "validated": true,
+        "reason": "qa_visit"
+      }
+    },
+    {
+      "host": "network.madabase.com",
+      "case": "qa",
+      "event": "decision_complete",
+      "position": "adjust",
+      "model": "",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "persisted": false,
+        "validated": true,
+        "reason": "qa_visit"
+      }
+    },
+    {
+      "host": "network.madabase.com",
+      "case": "qa",
+      "event": "decision_save",
+      "position": "link",
+      "model": "",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "persisted": false,
+        "validated": true,
+        "reason": "qa_visit"
+      }
+    },
+    {
+      "host": "network.madabase.com",
+      "case": "wrong-choice",
+      "event": "decision_complete",
+      "position": "p125m",
+      "model": "",
+      "status": 400,
+      "body": {
+        "ok": false,
+        "reason": "invalid_event"
+      }
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "case": "qa",
+      "event": "decision_complete",
+      "position": "keep",
+      "model": "",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "persisted": false,
+        "validated": true,
+        "reason": "qa_visit"
+      }
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "case": "qa",
+      "event": "shopping_model_open",
+      "position": "tapo-choice",
+      "model": "smarthome:tapo-p110m-energy-monitoring-smart-plug",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "persisted": false,
+        "validated": true,
+        "reason": "qa_visit"
+      }
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "case": "qa",
+      "event": "shopping_model_open",
+      "position": "tapo-choice",
+      "model": "smarthome:tapo-p125m-matter-smart-plug",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "persisted": false,
+        "validated": true,
+        "reason": "qa_visit"
+      }
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "case": "wrong-choice",
+      "event": "shopping_model_open",
+      "position": "tapo-choice",
+      "model": "smarthome:aqara-hub-m3",
+      "status": 400,
+      "body": {
+        "ok": false,
+        "reason": "invalid_event"
+      }
+    }
+  ]
+}
