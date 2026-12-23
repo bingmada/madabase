@@ -53,6 +53,8 @@ if len(sys.argv)>3:
     diff=collections.defaultdict(list)
     authorized=collections.defaultdict(set)
     counts=collections.Counter()
+    network_spots=json.loads((base/'room-catalog.json').read_text())['network.madabase.com']['spots']
+    extra_detail={f'https://network.madabase.com/reviews/{slug}' for slug in network_spots}
     for u,row in old.items():
         page=urlsplit(u)
         if page.path.startswith(('/reviews/','/guides/')):
@@ -68,6 +70,10 @@ if len(sys.argv)>3:
                 added=after-before
                 page=urlsplit(u)
                 eligible=page.path in ('','/') or page.path.startswith(('/categories/','/best/'))
+                if u in extra_detail:
+                    # One second placement of the identical existing product, never an alternative.
+                    eligible=sum(added.values())==1 and set(added)<=set(before)
+                    if not eligible:diff['networkPrimary'].append(u)
                 if before-after or (added and (not eligible or set(added)-authorized[page.netloc])):
                     diff[k].append(u)
                 if added:counts[page.netloc]+=sum(added.values())

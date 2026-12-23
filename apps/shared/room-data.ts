@@ -1,4 +1,4 @@
-import type { SiteKey } from "./types";
+import type { Room } from "./studio-rooms";
 
 type Scene = {
   zone: string;
@@ -12,7 +12,7 @@ type Scene = {
   ][];
   resources: [section: string, question: string, path: string, hint: string][];
 };
-export const scenes: Record<SiteKey, Scene> = {
+export const scenes: Record<Room, Scene> = {
   smarthome: {
     zone: "Entryway",
     spots: [

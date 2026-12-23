@@ -24,7 +24,11 @@ const icons = {
   pet: PawPrint,
 };
 
-export function StudioHome() {
+export function StudioHome({
+  featured,
+}: {
+  featured: ({ name: string; href: string } | null)[];
+}) {
   const [active, setActive] = useState(0);
   const room = rooms[active];
   function hover(i: number) {
@@ -111,16 +115,20 @@ export function StudioHome() {
               <a
                 className={`st-pin ${active === i ? "st-active" : ""} ${r.x > 56 ? "st-toLeft" : ""}`}
                 key={r.id}
-                href={r.url}
+                href={featured[i]?.href ?? r.url}
                 style={{ "--x": r.x + "%", "--y": r.y + "%" } as CSSProperties}
-                aria-label={`Explore ${r.title}`}
+                aria-label={
+                  featured[i]
+                    ? `View ${featured[i].name} · ${r.title} details and buying options`
+                    : `Explore ${r.title}`
+                }
                 {...hover(i)}
               >
                 <span className="st-target">
                   <Plus />
                 </span>
                 <span className="st-tag">
-                  {r.title}
+                  {featured[i]?.name ?? r.title}
                   <ArrowUpRight />
                 </span>
               </a>

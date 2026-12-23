@@ -6,7 +6,7 @@ import type { SiteConfig } from "@/lib/sites";
 import { shoppingChoicesForSite } from "@/lib/shopping-catalog";
 import { siteGuides } from "@/lib/content";
 import { catalogPurchases } from "@/lib/catalog-purchase";
-import { scenes } from "@/lib/room-data";
+import { scenes } from "../../shared/room-data";
 import { RoomShowcase } from "./RoomShowcase";
 
 export function RoomCover({
