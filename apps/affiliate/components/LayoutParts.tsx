@@ -12,6 +12,9 @@ import { PageCommissionDisclosure } from "./PageCommissionDisclosure";
 import { NetworkChrome } from "./NetworkChrome";
 
 import { StudioHeader } from "../../shared/StudioHeader";
+import { AffiliateButton } from "./AffiliateButton";
+import { catalogPurchases } from "@/lib/catalog-purchase";
+import { shoppingChoicesForSite } from "@/lib/shopping-catalog";
 import { RoomCover } from "./RoomCover";
 
 export function SiteChrome({ site, children }: { site: SiteConfig; children: React.ReactNode }) {
@@ -143,6 +146,7 @@ export function DecisionModules({ modules }: { modules: SiteDecisionModule[] }) 
 }
 
 export function ProductCard({ product }: { product: Product }) {
+  const purchase = catalogPurchases(product.site, shoppingChoicesForSite(product.site))[`${product.site}:${product.slug}`];
   const displayName = product.name;
   const displayImage = editorialImageForDisplay(hasRejectedListingIdentity(product) ? product.image : product.amazonImage ?? product.image);
   const isDiagram = displayImage.split(/[?#]/)[0].endsWith(".svg") && Boolean(product.imageAlt?.startsWith("Editorial "));
@@ -167,6 +171,7 @@ export function ProductCard({ product }: { product: Product }) {
         <p className="mt-3 text-sm font-semibold text-[var(--brand-strong)]">Best for: {product.bestFor}</p>
         <p className="mt-2 text-sm leading-6 text-[var(--muted)]">Main caution: {product.cons[0]}</p>
         <div className="mt-5 flex flex-wrap gap-2">
+          {purchase && product.offers.some(o => o.url === purchase.offer.url) ? <AffiliateButton {...purchase} position="roundup-card" appearance="card" resolveCreatorsListing={false} /> : null}
           <Link className="button-secondary" href={`/reviews/${product.slug}`}>
             Compare fit and trade-offs
             <ArrowRight aria-hidden="true" size={16} />

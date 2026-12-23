@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { type ReactNode, useEffect, useRef, useState } from "react";
 import {SaveModel} from "./StudioHeader";
 import art from "./studio-art.json";
 import {Baby,House,Monitor,PawPrint,Router} from "lucide-react";
@@ -15,8 +15,9 @@ function ModelArt({choice}:{choice: ShoppingChoice}){
   </>;
 }
 
-export function ShoppingBrowser({ choices, title = "Find the right model", initialSite = "", compact = false }: {
+export function ShoppingBrowser({ choices, title = "Find the right model", initialSite = "", compact = false, renderPurchaseAction }: {
   choices: ShoppingChoice[]; title?: string; initialSite?: string; compact?: boolean;
+  renderPurchaseAction?: (id:string, position:"catalog-card"|"catalog-comparison")=>ReactNode;
 }) {
   const [selection,setSelection] = useState(() => emptyShoppingSelection(initialSite));
   const [restored,setRestored] = useState(false);
@@ -92,7 +93,7 @@ export function ShoppingBrowser({ choices, title = "Find the right model", initi
       <div className="shop-card-body"><p className="shop-eyebrow">{shoppingSiteNames[choice.site]} · {choice.priceBand}</p><h3><a href={choice.href} onClick={()=>openModel(choice,"title")}>{choice.name}</a></h3><p className="shop-card-fit">{choice.bestFor}</p><dl><div><dt>Check first</dt><dd>{choice.caution||choice.purchaseCheck}</dd></div>{choice.mesh?<div><dt>Selected pack &amp; main router</dt><dd>{choice.mesh.pack?`${choice.mesh.pack} ${choice.mesh.pack===1?"unit":"units"}`:choice.mesh.packLabel??"Pack not established"} · {choice.mesh.ports}</dd></div>:null}{requirement?choice.requirements.filter(r=>r.id===requirement).map(r=><div key={r.id}><dt>{r.label}</dt><dd>{r.field}: {r.value}</dd></div>):null}</dl>
       {choice.attributes.length?<details className="shop-card-specs"><summary>Key specifications</summary><dl>{choice.attributes.slice(0,2).map(attribute=><div key={attribute.key}><dt>{attribute.label}</dt><dd>{attribute.value}</dd></div>)}</dl></details>:null}
       {!choice.retailerLinkProvided?<p className="shop-held">Reference model · no verified retailer link provided.</p>:null}
-      <div className="shop-card-actions"><label className="shop-compare-check"><input type="checkbox" checked={selected.includes(choice.id)} onChange={()=>toggle(choice)} /> Add to comparison</label><a href={choice.href} onClick={()=>openModel(choice,"card")}>{choice.retailerLinkProvided?"Model & buying options →":"Reference & alternatives →"}</a></div></div>
+      <div className="shop-card-actions">{renderPurchaseAction?.(choice.id,"catalog-card")}<label className="shop-compare-check"><input type="checkbox" checked={selected.includes(choice.id)} onChange={()=>toggle(choice)} /> Add to comparison</label><a href={choice.href} onClick={()=>openModel(choice,"card")}>{choice.retailerLinkProvided?renderPurchaseAction?"View full guide →":"Model & buying options →":"Reference & alternatives →"}</a></div></div>
     </article>)}</div>
     {results.length>limit?<button className="shop-more" type="button" onClick={()=>{setLimit(limit+9);trackShopping("shopping_more","browser");}}>Show more models</button>:null}
     <section id="model-comparison" className="shop-comparison" aria-label="Your model comparison">
@@ -105,7 +106,7 @@ export function ShoppingBrowser({ choices, title = "Find the right model", initi
         <p className="shop-table-hint">Swipe sideways to compare models. The row labels stay in view.</p>
         <div className="shop-table-wrap" tabIndex={0} aria-label="Model comparison, scroll horizontally if needed"><table><thead><tr><th scope="col">What matters</th>{compared.map(c=><th scope="col" key={c.id}><a href={c.href} onClick={()=>openModel(c,"comparison")}>{c.name}</a><button type="button" aria-label={`Remove ${c.name} from comparison`} onClick={()=>{change({selected:selected.filter(id=>id!==c.id)});setNotice("");trackShopping("shopping_compare_remove","comparison",c.id);}}>Remove</button></th>)}</tr></thead><tbody>
           {rows.map(row=><tr key={row.key}><th scope="row">{row.label}</th>{row.values.map((value,index)=><td key={compared[index].id}>{value}</td>)}</tr>)}
-          <tr><th scope="row">Details &amp; buying route</th>{compared.map(c=><td key={c.id}><a className="shop-text-link" href={c.href} onClick={()=>openModel(c,"comparison")}>{c.retailerLinkProvided?"Model & buying options →":"Reference & alternatives →"}</a><details className="shop-fit-details"><summary>Full fit checks &amp; sources</summary><p>{c.purchaseCheck||c.caution}</p>{c.mesh?<p><a href={c.mesh.source} target="_blank" rel="noopener noreferrer">Port-map source</a> · checked {c.mesh.checkedAt}. This configuration’s documented ports; no throughput test.</p>:null}<p>{c.revisedAt?`Guide revised ${c.revisedAt}.`:"See the guide’s source dates."}</p></details></td>)}</tr>
+          <tr><th scope="row">Details &amp; buying route</th>{compared.map(c=><td key={c.id}>{renderPurchaseAction?.(c.id,"catalog-comparison")}<a className="shop-text-link" href={c.href} onClick={()=>openModel(c,"comparison")}>{c.retailerLinkProvided?renderPurchaseAction?"View full guide →":"Model & buying options →":"Reference & alternatives →"}</a><details className="shop-fit-details"><summary>Full fit checks &amp; sources</summary><p>{c.purchaseCheck||c.caution}</p>{c.mesh?<p><a href={c.mesh.source} target="_blank" rel="noopener noreferrer">Port-map source</a> · checked {c.mesh.checkedAt}. This configuration’s documented ports; no throughput test.</p>:null}<p>{c.revisedAt?`Guide revised ${c.revisedAt}.`:"See the guide’s source dates."}</p></details></td>)}</tr>
         </tbody></table></div>
       </>}
     </section>

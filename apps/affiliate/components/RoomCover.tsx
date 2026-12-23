@@ -1,8 +1,13 @@
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown, ArrowRight, ArrowUpRight } from "lucide-react";
-import { rooms, mainUrl, decoPath, tapoPath } from "../../shared/studio-rooms";
+import { ArrowDown, ArrowRight, ArrowUpRight, ArrowLeft } from "lucide-react";
+import { rooms, mainUrl } from "../../shared/studio-rooms";
 import type { SiteConfig } from "@/lib/sites";
 import { shoppingChoicesForSite } from "@/lib/shopping-catalog";
+import { siteGuides } from "@/lib/content";
+import { catalogPurchases } from "@/lib/catalog-purchase";
+import { scenes } from "@/lib/room-data";
+import { RoomShowcase } from "./RoomShowcase";
 
 export function RoomCover({
   site,
@@ -14,60 +19,126 @@ export function RoomCover({
   detail: string;
 }) {
   const room = rooms.find((r) => r.id === site.key)!;
+  const scene = scenes[site.key];
+  const choices = shoppingChoicesForSite(site.key);
+  const purchases = catalogPurchases(site.key, choices);
+  const spots = scene.spots.flatMap(([slug, x, y, label, name, fit]) => {
+    const id = site.key + ":" + slug;
+    const choice = choices.find((c) => c.id === id);
+    const purchase = purchases[id];
+    return choice && purchase
+      ? [{ x, y, label, name, fit, href: choice.href, purchase }]
+      : [];
+  });
   const network = site.key === "network";
   return (
-    <section className="st-room-cover">
-      <div
-        className="st-room-image"
-        style={{ backgroundImage: `url(/studio/${room.id}.webp)` }}
-      />
-      <div className="st-wrap st-room-inner">
-        <a className="st-meta" href={mainUrl + "/#categories"}>
-          All rooms <ArrowUpRight size={14} />
+    <section className="roomShop st-wrap">
+      <div className="shopTitle">
+        <div>
+          <a className="backRooms st-meta" href={mainUrl + "/#categories"}>
+            <ArrowLeft />
+            All rooms <span className="spotZone">/ {scene.zone}</span>
+          </a>
+          <div className="roomName">
+            {room.title}
+            <span className="st-dot">.</span>
+          </div>
+        </div>
+        <a className="st-textLink viewGear" href="#choose-products">
+          All {choices.length} models <ArrowDown size={18} />
         </a>
-        <div className="st-meta">
-          {room.place} &nbsp; / &nbsp; {shoppingChoicesForSite(site.key).length}{" "}
-          models
-        </div>
-        <div className="st-room-title">
-          {room.title}
-          <span className="st-dot">.</span>
-        </div>
+      </div>
+      <RoomShowcase
+        image={`/studio/${room.id}.webp`}
+        zone={scene.zone}
+        spots={spots}
+      />
+      <nav aria-label="Questions to check before buying" className="helpRail">
+        {scene.resources.map(([label, question, path, hint]) => (
+          <Link href={path} key={path}>
+            <span className="st-meta">{label}</span>
+            <strong>
+              {question}
+              <ArrowUpRight aria-hidden />
+            </strong>
+            <p>{hint}</p>
+          </Link>
+        ))}
+      </nav>
+      <div className="roomFocus">
         <h1>{title}</h1>
         <p>{detail}</p>
-        <div className="st-calls">
-          <a className="st-action" href="#choose-products">
-            Find &amp; compare models <ArrowDown size={18} />
-          </a>
-          <a
-            className="st-textLink"
-            href={network ? "#network-tasks" : "#guides"}
-          >
-            {network ? "Troubleshoot" : "Guides & setup help"}{" "}
-            <ArrowRight size={17} />
-          </a>
-        </div>
         <nav
           aria-label={`Browse ${room.title} categories`}
           className="st-links"
         >
           {network && (
             <>
-              <a href={decoPath}>Check Deco wiring →</a>
+              <a href="#network-tasks">Troubleshoot →</a>
               <Link href="/compatibility">All compatibility checks →</Link>
             </>
-          )}
-          {site.key === "smarthome" && (
-            <a href={tapoPath}>Compare Tapo P110M and P125M →</a>
           )}
           {site.categories.map((c) => (
             <a href={`/categories/${c.slug}`} key={c.slug}>
               {c.name} →
             </a>
           ))}
-          {network && <a href="#guides">Guides →</a>}
+          <a href="#tools">Planning tools →</a>
+          <a href="#guides">Guides →</a>
         </nav>
       </div>
+    </section>
+  );
+}
+
+export function RoomJournal({ site }: { site: SiteConfig }) {
+  const latest = siteGuides(site.key)
+    .filter(
+      (g) =>
+        !g.discoveryExcluded &&
+        !g.sitemapExcluded &&
+        g.publicationStatus !== "draft" &&
+        g.updatedAt &&
+        Number.isFinite(Date.parse(g.updatedAt)),
+    )
+    .sort((a, b) => Date.parse(b.updatedAt!) - Date.parse(a.updatedAt!))
+    .slice(0, 3);
+  const next =
+    rooms[(rooms.findIndex((r) => r.id === site.key) + 1) % rooms.length];
+  return (
+    <section className="st-wrap roomJournal" aria-label="More to explore">
+      {latest.length > 0 && (
+        <>
+          <h2>
+            Recently updated<span className="st-dot">.</span>
+          </h2>
+          <div className="helpRail">
+            {latest.map((g) => (
+              <Link href={`/guides/${g.slug}`} key={g.slug}>
+                <span className="st-meta">{g.updatedAt}</span>
+                <strong>
+                  {g.title}
+                  <ArrowUpRight aria-hidden />
+                </strong>
+                <p>{g.dek}</p>
+              </Link>
+            ))}
+          </div>
+        </>
+      )}
+      <a className="roomNext" href={next.url}>
+        <Image
+          src={`/studio/${next.id}.webp`}
+          width={1672}
+          height={941}
+          unoptimized
+          alt=""
+        />
+        <span>Next room</span>
+        <strong>
+          {next.title} <ArrowRight aria-hidden />
+        </strong>
+      </a>
     </section>
   );
 }

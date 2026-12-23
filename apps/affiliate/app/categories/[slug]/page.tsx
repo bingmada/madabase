@@ -8,7 +8,7 @@ import { BaseMarketEditionLinks } from "@/components/MarketExperience";
 import { RoundupCard } from "@/components/LayoutParts";
 import { siteGuides, siteRoundups, siteTools } from "@/lib/content";
 import { shoppingChoicesForSite } from "@/lib/shopping-catalog";
-import { ShoppingBrowser } from "../../../../shared/ShoppingBrowser";
+import { SiteShoppingBrowser as ShoppingBrowser } from "@/components/SiteShoppingBrowser";
 import { breadcrumbSchema, itemListSchema, pageMetadata } from "@/lib/seo";
 import { prioritizeBySearchDemand, siteSearchDemandPriorities } from "@/lib/search-demand-priorities";
 import { getCurrentSite } from "@/lib/sites";
