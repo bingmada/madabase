@@ -1,42 +1,15 @@
 import Link from "next/link";
-import { ArrowUpRight, Menu } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { publications } from "@/lib/content";
 
-const primaryLinks = [
-  { href: "/#categories", label: "Categories" },
-  { href: "/#choose-products", label: "Compare models" },
-  { href: "/search", label: "Search" },
-  { href: "/research", label: "Latest research" },
-  { href: "/guides", label: "Decision guides" },
-  { href: "/methodology", label: "Methodology" },
-];
+import { StudioHeader, Wordmark } from "../../shared/StudioHeader";
 
 export function Logo() {
-  return (
-    <Link className="brand" href="/" aria-label="Madabase home">
-      <span className="brand-mark" aria-hidden="true"><span>M</span></span>
-      <span>Madabase</span>
-    </Link>
-  );
+  return <Link href="/" aria-label="Madabase home"><Wordmark /></Link>;
 }
 
 export function Header() {
-  return (
-    <header className="site-header">
-      <div className="shell header-inner">
-        <Logo />
-        <nav className="desktop-nav" aria-label="Primary navigation">
-          {primaryLinks.map((item) => <Link href={item.href} key={item.href}>{item.label}</Link>)}
-        </nav>
-        <details className="mobile-menu">
-          <summary aria-label="Open navigation"><Menu size={20} aria-hidden="true" /></summary>
-          <nav aria-label="Mobile navigation">
-            {primaryLinks.map((item) => <Link href={item.href} key={item.href}>{item.label}</Link>)}
-          </nav>
-        </details>
-      </div>
-    </header>
-  );
+  return <StudioHeader nav={[["Guides","/guides"],["Compare","/#choose-products"],["Research","/research"],["Categories","/#categories"],["Methodology","/methodology"]]} />;
 }
 
 export function Footer() {

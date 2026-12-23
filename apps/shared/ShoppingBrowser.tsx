@@ -1,8 +1,19 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import {SaveModel} from "./StudioHeader";
+import art from "./studio-art.json";
+import {Baby,House,Monitor,PawPrint,Router} from "lucide-react";
 import Image from "next/image";
 import { emptyShoppingSelection, filterShoppingChoices, readShoppingSelection, shoppingComparisonRows, shoppingSelectionSearch, shoppingSiteNames, type ShoppingChoice, type ShoppingSelection } from "./shopping";
 import { trackShopping } from "../../shared/shopping-analytics";
+
+function ModelArt({choice}:{choice: ShoppingChoice}){
+  const file=(art as Record<string,string>)[choice.id];
+  const Icon=({homeoffice:Monitor,network:Router,baby:Baby,pet:PawPrint,smarthome:House})[choice.site]??House;
+  return file?<><Image src={"/studio/"+file} fill alt="" unoptimized/><span>Room illustration</span></>:<>
+    <div className="st-schematic"><div className="st-orb"/><div className="st-part"><Icon/></div></div><span>{choice.taskLabel}</span>
+  </>;
+}
 
 export function ShoppingBrowser({ choices, title = "Find the right model", initialSite = "", compact = false }: {
   choices: ShoppingChoice[]; title?: string; initialSite?: string; compact?: boolean;
@@ -77,7 +88,7 @@ export function ShoppingBrowser({ choices, title = "Find the right model", initi
     {task==="mesh"?<p className="shop-mesh-note">Count WAN, node links and wired clients separately. Port filters omit unknown configurations; a port rate is not measured throughput. <a href="https://network.madabase.com/guides/deco-be63-vs-be67-vs-be85-buying-guide">See the port-path examples →</a></p>:null}
     {!results.length?<div className="shop-empty"><h3>No documented match for these filters</h3><p>Try another task or fewer filters. A missing model does not establish incompatibility.</p><button type="button" onClick={()=>{change({task:"",requirement:"",priceBand:"",query:"",meshPack:"",meshTenGig:""});filterEvent("reset","all");}}>Clear task and model filters</button></div>:null}
     <div className="shop-grid">{results.slice(0,limit).map(choice=><article className="shop-card" key={choice.id}>
-      {choice.image?<a href={choice.href} className="shop-model-image" onClick={()=>openModel(choice,"image")}><Image src={choice.image.src} alt={choice.image.alt} unoptimized={choice.image.src.startsWith("https://")} width={440} height={240} sizes="(min-width:1000px) 340px, (min-width:700px) 46vw, 90vw" />{choice.image.role==="diagram"?<span>Fit diagram</span>:null}</a>:<div className="shop-model-identity"><span>{choice.brand}</span><small>{choice.taskLabel}</small></div>}
+      <div className="st-art"><SaveModel href={choice.href} name={choice.name}/>{choice.image?<a href={choice.href} aria-label={choice.name} className="shop-model-image" onClick={()=>openModel(choice,"image")}><Image src={choice.image.src} alt={choice.image.alt} unoptimized={choice.image.src.startsWith("https://")} width={440} height={240} sizes="(min-width:1000px) 340px, (min-width:700px) 46vw, 90vw" />{choice.image.role==="diagram"?<span>Fit diagram</span>:null}</a>:<a className="shop-model-image st-illustration" href={choice.href} onClick={()=>openModel(choice,"image")} aria-label={choice.name}><ModelArt choice={choice}/></a>}</div>
       <div className="shop-card-body"><p className="shop-eyebrow">{shoppingSiteNames[choice.site]} · {choice.priceBand}</p><h3><a href={choice.href} onClick={()=>openModel(choice,"title")}>{choice.name}</a></h3><p className="shop-card-fit">{choice.bestFor}</p><dl><div><dt>Check first</dt><dd>{choice.caution||choice.purchaseCheck}</dd></div>{choice.mesh?<div><dt>Selected pack &amp; main router</dt><dd>{choice.mesh.pack?`${choice.mesh.pack} ${choice.mesh.pack===1?"unit":"units"}`:choice.mesh.packLabel??"Pack not established"} · {choice.mesh.ports}</dd></div>:null}{requirement?choice.requirements.filter(r=>r.id===requirement).map(r=><div key={r.id}><dt>{r.label}</dt><dd>{r.field}: {r.value}</dd></div>):null}</dl>
       {choice.attributes.length?<details className="shop-card-specs"><summary>Key specifications</summary><dl>{choice.attributes.slice(0,2).map(attribute=><div key={attribute.key}><dt>{attribute.label}</dt><dd>{attribute.value}</dd></div>)}</dl></details>:null}
       {!choice.retailerLinkProvided?<p className="shop-held">Reference model · no verified retailer link provided.</p>:null}
