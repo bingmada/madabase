@@ -1,6 +1,6 @@
-import {RoomCover} from "./RoomCover";
+import {RoomCover, RoomJournal} from "./RoomCover";
 import Link from "next/link";
-import { ShoppingBrowser } from "../../shared/ShoppingBrowser";
+import { SiteShoppingBrowser as ShoppingBrowser } from "@/components/SiteShoppingBrowser";
 import { shoppingChoicesForSite } from "@/lib/shopping-catalog";
 import { JsonLd } from "./JsonLd";
 import { SearchForm } from "../../shared/SearchControls";
@@ -35,6 +35,7 @@ export function NetworkHome({site,market}:{site:SiteConfig;market?:MarketProfile
     <section className="network-home-band" id="tools"><div className="shell network-home-section"><div><p className="eyebrow">Planning tools</p><h2>Use your measurements.</h2><p>Tools produce a layout or link-rate check to verify. They do not certify coverage, application speed or a retailer&apos;s offer.</p></div><div className="network-tool-list">{["/tools/mesh-node-and-backhaul-planner","/compatibility/ethernet"].map(path=>{const item=networkEntry(path)!;return <Link href={networkEditionPath(path,market)} key={path}><span>{item.title} →</span><p>{item.description}</p></Link>;})}</div></div></section>
     <section className="shell network-home-section"><div className="network-section-title"><p className="eyebrow">Installation and specialist references</p><h2>Find the matching component and procedure.</h2><p>For a defined installation task, check the exact equipment, supported tools and required evidence before ordering.</p></div><div className="network-reference-grid">{networkTopics.filter(t=>["cabling","fiber","racks","access-points","shared-devices"].includes(t.id)).map(topic=><Link key={topic.id} href={networkTopicPath(topic.id)}><h3>{topic.name} →</h3><p>{topic.intro}</p></Link>)}</div></section>
     <section className="shell network-home-section network-method"><div><p className="eyebrow">How these decisions are made</p><h2>Specifications, sources and unresolved checks stay together.</h2><p>Model notes use manufacturer documentation and attributed research. Listed speeds and coverage remain conditional claims. Keep equipment that meets the job; pause when the model, power or service requirements are unknown.</p></div><Link className="network-text-link" href="/methodology">Read the research method →</Link></section>
+    {!market && <RoomJournal site={site} />}
   </main>;
 }
 

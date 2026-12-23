@@ -22,6 +22,7 @@ export function AffiliateButton({
   sticky = firstViewport,
   stickyStartId,
   modelLabel,
+  appearance,
 }: {
   site: SiteKey;
   product: AffiliateProductIdentity;
@@ -33,6 +34,7 @@ export function AffiliateButton({
   sticky?: boolean;
   stickyStartId?: string;
   modelLabel?: string;
+  appearance?: "room" | "card";
 }) {
   const amazonMarket: AmazonMarketKey = market ?? "us";
   const isAmazon = offer.merchant.toLowerCase().includes("amazon");
@@ -51,7 +53,7 @@ export function AffiliateButton({
   const networkUsListing = site === "network" && isAmazon && /^https:\/\/(?:www\.)?amazon\.com\//i.test(href);
   const amazonLabel = networkUsListing ? "Amazon US" : "Amazon";
   const merchantName = offer.merchant.replace(/\s+via\s+CJ$/i, "");
-  const visibleLabel = isAmazon
+  const visibleLabel = appearance ? `Check price at ${isAmazon ? "Amazon US" : merchantName}` : isAmazon
     ? modelLabel ? `Check ${modelLabel} on ${amazonLabel}` : `Check current price & availability on ${amazonLabel}`
     : `Check current price & availability at ${merchantName}`;
   const purchaseLink = useRef<HTMLAnchorElement>(null);
@@ -95,7 +97,7 @@ export function AffiliateButton({
   const primaryButton = (
     <a
       ref={sticky ? purchaseLink : undefined}
-      className="button-primary"
+      className={appearance ? `button-primary room-buy room-buy-${appearance}` : "button-primary"}
       data-commerce-product={product.slug}
       data-commerce-merchant={offer.merchant}
       data-commerce-position={position}

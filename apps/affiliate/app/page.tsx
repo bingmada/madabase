@@ -1,3 +1,4 @@
+import { RoomJournal } from "@/components/RoomCover";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { DecisionModules, Hero, RoundupCard, TrustBar } from "@/components/LayoutParts";
@@ -11,7 +12,7 @@ import { siteDecisionModules } from "@/lib/site-decision-modules";
 import { siteSearchDemandHomepagePriorities } from "@/lib/search-demand-priorities";
 import { librarySearch } from "@/lib/library-search";
 import { getCurrentSite } from "@/lib/sites";
-import { ShoppingBrowser } from "../../shared/ShoppingBrowser";
+import { SiteShoppingBrowser as ShoppingBrowser } from "@/components/SiteShoppingBrowser";
 
 function newestAndFoundational<T extends { slug: string }>(items: T[], newestCount: number, foundationalCount: number) {
   const candidates = [...items.slice(-newestCount).reverse(), ...items.slice(0, foundationalCount)];
@@ -98,6 +99,7 @@ export default async function HomePage() {
         </div>
       </section> : null}
       <DecisionModules modules={decisionModules} />
+      <RoomJournal site={site} />
     </main>
   );
 }

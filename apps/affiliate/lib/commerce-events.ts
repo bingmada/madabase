@@ -25,6 +25,7 @@ export function commerceSiteMatchesHost(site: string, host: string) {
 }
 
 export function commercePage(path: string) {
+  if (path === "/") return { pageType: "home", market: "us" };
   const match = /^\/(?:(en-gb|en-ca|de-de|nl-nl)\/)?(guides|reviews|best|tools|compatibility|categories|products)\/([a-z0-9-]+)\/?$/.exec(path);
   return match ? {pageType:match[2],market:localeMarkets[match[1]] ?? "us"} : undefined;
 }

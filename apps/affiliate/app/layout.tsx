@@ -5,6 +5,7 @@ import "./network.css";
 import "../../shared/discovery.css";
 import "../../shared/shopping.css";
 import "../../shared/studio.css";
+import "./rooms.css";
 import { StudioPreferences } from "../../shared/StudioPreferences";
 import { SiteChrome } from "@/components/LayoutParts";
 import { ClarityAnalytics } from "@/components/ClarityAnalytics";
