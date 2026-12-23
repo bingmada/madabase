@@ -11,12 +11,12 @@ class Page(HTMLParser):
     def __init__(self):
         super().__init__()
         self.links=[]
-        self.pins=0
+        self.pins=[]
         self.release=None
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag=="html":self.release=a.get("data-commerce-release")
-        if tag=="button" and a.get("class")=="pickDot":self.pins+=1
+        if tag=="a" and a.get("class")=="pickDot":self.pins.append(a.get("href"))
         if tag=="a":self.links.append(a)
 
 def check(host):
@@ -35,7 +35,18 @@ def check(host):
     assert status==200,(host,status)
     page=Page()
     page.feed(html)
-    assert page.pins==len(spec["spots"]) and page.release,(host,page.pins,page.release)
+    assert page.pins==["/reviews/"+slug for slug in spec["spots"]] and page.release,(host,page.pins,page.release)
+    for path,slug in zip(page.pins,spec["spots"]):
+        status,html=request(path+"?madabase-qa=release")
+        details=Page()
+        details.feed(html)
+        assert status==200 and details.release==page.release,(host,path,status)
+        products=[a for a in details.links if a.get("data-commerce-product")]
+        assert products and products[0]["data-commerce-product"]==slug,(host,path,"wrong primary model")
+        offer=products[0]
+        assert offer.get("data-first-viewport-affiliate")=="true",(host,path,"missing primary purchase button")
+        assert hashlib.sha256(offer["href"].encode()).hexdigest()==spec["destinations"][slug],(host,path,"wrong merchant")
+        assert offer["target"]=="_blank" and "sponsored" in offer["rel"].split(),path
     for path in spec["paths"]:assert any(a["href"]==path for a in page.links),path
     links=[a for a in page.links if a.get("data-commerce-position") in ("room-feature","catalog-card")]
     for link in links:
@@ -56,8 +67,16 @@ def check(host):
             if bad:assert status==400 and not result["ok"],(host,status,result)
             else:assert status==200 and result.get("validated") and result.get("persisted")==False and result.get("reason")=="qa_visit",(host,status,result)
             checks.append([api,position,"invalid" if bad else "qa",status])
-    return dict(host=host,pins=page.pins,verifiedLinks=len(links),checks=checks)
+    return dict(host=host,pins=len(page.pins),productPages=page.pins,verifiedLinks=len(links),checks=checks)
 with ThreadPoolExecutor(max_workers=3) as pool:rows=list(pool.map(check,inventory))
-result=dict(passed=True,mode="local" if port else "public",sites=rows)
+main="http://127.0.0.1:"+str(port-1) if port else "https://madabase.com"
+req=urllib.request.Request(main+"/?madabase-qa=release",headers={"Host":"madabase.com","User-Agent":"Madabase QA bot/1.0"})
+opener=urllib.request.build_opener(urllib.request.ProxyHandler({})) if port else urllib.request.build_opener()
+house=Page()
+with opener.open(req,timeout=25) as response:house.feed(response.read().decode())
+featured=[a["href"] for a in house.links if "st-pin" in a.get("class","").split()]
+assert sorted(featured)==sorted("https://"+h+"/reviews/"+s["spots"][0] for h,s in inventory.items()),featured
+for host in inventory:assert any(a["href"]=="https://"+host+"/" for a in house.links),host
+result=dict(housePins=featured,passed=True,mode="local" if port else "public",sites=rows)
 Path(sys.argv[1]).write_text(json.dumps(result,indent=2)+"\n")
 print(len(rows),"homes,",sum(r["pins"] for r in rows),"spots,",sum(len(r["checks"]) for r in rows),"API checks")

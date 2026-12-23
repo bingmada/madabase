@@ -572,6 +572,7 @@ html[data-theme="day"] .st-intro .st-lead {
     0 0 26px #ffab4c88;
 }
 .st-pin.st-active .st-tag {
+  pointer-events: auto;
   opacity: 1;
   transform: none;
 }
@@ -1059,6 +1060,9 @@ html[data-motion="off"] :after {
     font-size: 11px;
     padding: 6px 10px;
     gap: 5px;
+  }
+  .st-pin:nth-last-child(2) .st-tag {
+    transform: translateX(-66%) !important;
   }
   .st-pin:last-child .st-tag {
     transform: translateX(-76%) !important;

@@ -1,6 +1,6 @@
 "use client";
 import Image from "next/image";
-import { ArrowLeft, ArrowRight, Check, Plus } from "lucide-react";
+import { ArrowLeft, ArrowRight, Plus } from "lucide-react";
 import { useState } from "react";
 import type { CatalogPurchase } from "@/lib/catalog-purchase";
 import { AffiliateButton } from "./AffiliateButton";
@@ -43,22 +43,21 @@ export function RoomShowcase({
               unoptimized
             />
             {spots.map((item, i) => (
-              <button
-                type="button"
+              <a
                 className="pickDot"
                 key={item.href}
+                href={item.href}
                 style={{ left: item.x + "%", top: item.y + "%" }}
-                onClick={() => setSelected(i)}
-                aria-controls="room-choice"
-                aria-label={`Show ${item.label.toLowerCase()} · ${item.name}`}
-                aria-pressed={index === i}
+                title={item.name}
+                aria-label={`View ${item.name} · ${item.label.toLowerCase()} details and buying options`}
+                data-active={index === i}
               >
                 <span>
-                  {i === index ? <Check aria-hidden /> : <Plus aria-hidden />}
+                  <Plus aria-hidden />
                 </span>
-              </button>
+              </a>
             ))}
-            <span className="sceneCaption">Room illustration</span>
+            <span className="sceneCaption">Illustration · + opens product</span>
           </div>
         </div>
         <div className="spotDetails">

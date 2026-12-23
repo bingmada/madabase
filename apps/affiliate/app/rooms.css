@@ -103,14 +103,18 @@
   stroke-width: 2.6;
   transition: transform 0.35s;
 }
-.pickDot:hover svg {
-  transform: rotate(90deg);
-}
-.pickDot[aria-pressed="true"] span {
+.pickDot:is(:hover, :focus-visible) span {
   background: var(--orange);
   transform: scale(1.18);
 }
-.pickDot[aria-pressed="true"]:after {
+.pickDot:hover svg {
+  transform: rotate(90deg);
+}
+.pickDot[data-active="true"] span {
+  background: var(--orange);
+  transform: scale(1.18);
+}
+.pickDot[data-active="true"]:after {
   content: "";
   border: 1px solid #fff;
   inset: 3px;
@@ -119,6 +123,7 @@
   animation: echo 2.5s infinite;
 }
 .sceneCaption {
+  pointer-events: none;
   position: absolute;
   bottom: 15px;
   left: 15px;
@@ -513,7 +518,7 @@
   background: transparent;
   border: 0;
 }
-.roomShop .pickDot[aria-pressed="true"] span {
+.roomShop .pickDot[data-active="true"] span {
   background: var(--orange);
 }
 @keyframes echoRoom {
@@ -529,7 +534,7 @@
     transform: scale(1.55);
   }
 }
-.pickDot[aria-pressed="true"]:after {
+.pickDot[data-active="true"]:after {
   animation-name: echoRoom;
 }
 body .roomShop .spotLine {
@@ -694,4 +699,32 @@ body .shop-comparison:not(:has(table)) {
     font-size: 12px;
     padding-inline: 8px;
   }
+}
+
+.room-product-option {
+  display: flow-root;
+  margin: 18px 0;
+  padding: clamp(16px, 2vw, 24px);
+  border: 1px solid var(--hair);
+  border-radius: 16px;
+  background: var(--panel);
+  line-height: 1.45;
+}
+.room-product-option > p {
+  margin: 6px 0 14px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.room-product-option > p a {
+  color: var(--accent);
+  font-weight: 700;
+}
+.room-product-option .room-buy {
+  padding: 12px 18px;
+  font-size: 15px;
+}
+.room-product-option
+  :is([data-page-commission-disclosure], [data-storefront-scope]) {
+  font-size: 12px;
+  line-height: 1.45;
 }
