@@ -56,7 +56,7 @@
 .panel,
 .models article,
 .examples figure {
-  background: white;
+  background: var(--panel);
   padding: clamp(0.9rem, 3vw, 1.6rem);
   border-radius: 14px;
   border: 1px solid var(--border);
@@ -84,7 +84,7 @@
   font-weight: 500;
   padding: 0.65rem 0.5rem;
   margin-top: 0.35rem;
-  background: white;
+  background: var(--panel);
   border: 1px solid #82958f;
   border-radius: 7px;
   text-overflow: ellipsis;
@@ -112,14 +112,14 @@
 }
 .actions button:first-child,
 .guide .modelLink {
-  background: var(--brand-strong);
-  color: white;
+  background: var(--orange);
+  color: #14172b;
   border-color: var(--brand-strong);
 }
 .actions button:hover,
 .guide .modelLink:hover {
-  background: var(--brand);
-  color: white;
+  background: var(--orange);
+  color: #14172b;
 }
 .models {
   margin: 1rem 0;
@@ -154,7 +154,7 @@
 .result[data-decision="adjust"],
 .result[data-decision="unknown"],
 .result[data-decision="verify"] {
-  background: #fff4dd;
+  background: var(--accent-soft);
 }
 .result > div {
   font-variant-numeric: tabular-nums;
@@ -173,7 +173,7 @@
   margin-top: 0.55rem;
 }
 .examples figure {
-  background: #132e38;
+  background: #152442;
   color: white;
   display: flex;
   flex-direction: column;
@@ -202,7 +202,7 @@
   text-align: center;
   padding: 0.52rem;
   border-radius: 7px;
-  background: white;
+  background: #fff;
   color: #163640;
   font-size: 0.95rem;
   font-weight: 750;
@@ -256,10 +256,92 @@
   }
   .examples figure {
     color: black;
-    background: white;
+    background: var(--panel);
   }
   .result,
   .examples figure {
     break-inside: avoid;
+  }
+}
+
+.guide h1 {
+  font-size: clamp(2.05rem, 4.5vw, 4rem);
+  font-weight: 580;
+  letter-spacing: -0.06em;
+  line-height: 1.06;
+}
+.models article {
+  position: relative;
+  transition:
+    background 0.3s,
+    border-color 0.3s;
+  isolation: isolate;
+}
+.models article:is(:hover, :focus-within, [data-picked="true"]) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.models svg {
+  width: 60px;
+  height: 60px;
+  padding: 12px;
+  background: var(--hover);
+  border-radius: 18px;
+  transition: transform 0.42s;
+}
+.models article:hover svg {
+  transform: rotate(-7deg) scale(1.06);
+}
+.models .modelLink::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.models .modelLink,
+.actions button {
+  border-radius: 30px;
+}
+.examples h3 {
+  color: white;
+}
+.result {
+  animation: signal 0.36s ease-out;
+}
+.result .path li {
+  animation: signal 0.52s ease-out backwards;
+}
+.result .path li:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.result .path li:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.result .path li:nth-child(n + 4) {
+  animation-delay: 0.45s;
+}
+.path li + li:after {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: calc(50% - 2.5px);
+  background: #ffa356;
+  box-shadow: 0 0 9px #ffb054;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  animation: flow 1.9s linear infinite;
+}
+@keyframes flow {
+  from {
+    transform: translateY(-14px);
+  }
+  to {
+    transform: translateY(2px);
+  }
+}
+@keyframes signal {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
   }
 }

@@ -1,0 +1,9 @@
+# Madabase Studio, 23 December 2026
+
+Release baseline is 482a3813f752ccca165b2bb96b4834caab6903cd. Build the two standalone packages locally with Node 20, main first and affiliate second. The Linux Sharp source must match the affiliate lockfile. Run record-artifacts.py and extract each archive into a fresh local directory. Start both packages on loopback and set MADABASE_AFFILIATE_INTERNAL_ORIGIN on the main process to the extracted affiliate server.
+
+Run compare-pages.py PORT OUTPUT on the baseline and then compare-pages.py PORT OUTPUT BASELINE_JSON seo-parity.json against the new packages. The comparison checks indexability, status, page metadata, canonical and alternate URLs, H1, JSON-LD, retailer links and dropped navigation destinations. Run verify-release.py with both origins, --full and --assets, verify-shopping-api.py against the same two origins and verify-studio.py OUTPUT PORT for the illustrated assets and fonts.
+
+Run check-catalog.mjs with a checkout of the preceding release as its argument. This covers 129 product records, 128 visible choices (including four existing guide destinations) and 170 network entries. The old check-shopping-remediation fixture targets a 126-product catalog and fails the same count assertion on the preceding commit. Retain this historical fixture unchanged. Use check-shopping-improvements.mjs, check-shopping-journey.mjs, check-decision-tools.mjs and the catalog comparison for this release.
+
+Only pull the pinned Git release on the server. In /var/tmp/madabase-studio-src-20261223 the detached checkout is repo. Run prepare.sh with the full verified SHA, then launch.py --revision with the same SHA after preparation succeeds. The service controller retains the previous releases and arms a recovery timer. No build, installation, schema migration or change to retired services is part of this release. Verify transaction.json, the running units and the public hosts after activation.

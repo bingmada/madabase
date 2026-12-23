@@ -1,0 +1,2191 @@
+{
+  "checked": 364,
+  "failed": 0,
+  "failures": [],
+  "assets": [
+    {
+      "url": "https://madabase.com/studio/baby-bottle-sterilizer-dryer-realistic.webp",
+      "size": 79338,
+      "ok": true,
+      "sha256": "ac45dd6598bae263fd9bb53217cf2a36c083993b96e5fe9ae17bcd4902f83d3f"
+    },
+    {
+      "url": "https://madabase.com/studio/baby-brezza-smart-bottle-warmer-editorial.webp",
+      "size": 36394,
+      "ok": true,
+      "sha256": "6f0b38a804a2af06bed59662029fc4d236ce8fdf4cc1681abf31b3c3172014bf"
+    },
+    {
+      "url": "https://madabase.com/studio/baby-carrier-realistic.webp",
+      "size": 226908,
+      "ok": true,
+      "sha256": "26654afbbc47f74d49d3d37dac7948ced72fd28dae65a0152d01992c3683f1a6"
+    },
+    {
+      "url": "https://madabase.com/studio/baby-philips-avent-scf358-bottle-warmer-editorial.webp",
+      "size": 42392,
+      "ok": true,
+      "sha256": "059a34ae4680b90eeae29a1b4dacd57a7f85c8779332abdd182408064acb7af5"
+    },
+    {
+      "url": "https://madabase.com/studio/baby-second-round-editorial.webp",
+      "size": 82490,
+      "ok": true,
+      "sha256": "2e6d8e182c5ee198f87cb64b0a314187926725806d5cf27894ab8008e2cef85e"
+    },
+    {
+      "url": "https://madabase.com/studio/baby-travel-stroller-realistic.webp",
+      "size": 138706,
+      "ok": true,
+      "sha256": "5ffc94570704fca23a8c2831b50ae2392fb7b593898cbec390434a6010c1fb2c"
+    },
+    {
+      "url": "https://madabase.com/studio/baby.webp",
+      "size": 111388,
+      "ok": true,
+      "sha256": "daf40886d034374d1c2df62099267091f840dd73c45312cd349e277a16b9484a"
+    },
+    {
+      "url": "https://madabase.com/studio/category-baby-feeding-editorial-v2.webp",
+      "size": 144920,
+      "ok": true,
+      "sha256": "4d5f549dc77a4cecfb4fe5be049af8d1a827a43d0cc118f8c04b8e8d2d8c59f1"
+    },
+    {
+      "url": "https://madabase.com/studio/category-baby-sleep-editorial-v2.webp",
+      "size": 91780,
+      "ok": true,
+      "sha256": "15a9bec29cb3e398f69d2fc27ba1ccc41596552aa2a769df5fa8b43705cdc4d4"
+    },
+    {
+      "url": "https://madabase.com/studio/category-homeoffice-desks-editorial-v2.webp",
+      "size": 82472,
+      "ok": true,
+      "sha256": "9c1c17612e53a62401b5169aa65728a859d80c835fccb0ea85a2158fc5a3728f"
+    },
+    {
+      "url": "https://madabase.com/studio/category-homeoffice-ergonomics-editorial-v2.webp",
+      "size": 108940,
+      "ok": true,
+      "sha256": "a8a5e316e69185390c8ed939544212681f1a7f4c805ec3c1681aa714b8dd3f56"
+    },
+    {
+      "url": "https://madabase.com/studio/category-homeoffice-meetings-editorial-v2.webp",
+      "size": 96586,
+      "ok": true,
+      "sha256": "47914822e9add18b469cdc07303255a22b9dfbcf0c209952213bf401c93c49e4"
+    },
+    {
+      "url": "https://madabase.com/studio/category-network-wifi-editorial-v2.webp",
+      "size": 55560,
+      "ok": true,
+      "sha256": "47a7338e6ad04a76b907ce85889538202b168e69d2cd7e6e24527abdd1f7af4c"
+    },
+    {
+      "url": "https://madabase.com/studio/category-network-wired-editorial-v2.webp",
+      "size": 143732,
+      "ok": true,
+      "sha256": "8f8346ea7a10506ce6a6c27187d3ad5349750a64dc081501d282a3e13e20ce9f"
+    },
+    {
+      "url": "https://madabase.com/studio/category-pet-comfort-editorial-v2.webp",
+      "size": 113838,
+      "ok": true,
+      "sha256": "dcd4e2fbc40974908421cefa304ee0dddbdda0895314f5df9ed3b7dd411ad5cd"
+    },
+    {
+      "url": "https://madabase.com/studio/category-pet-feeding-editorial-v2.webp",
+      "size": 158806,
+      "ok": true,
+      "sha256": "72b74a1c4e8e381adc652cf4a8ac49246ae0659208b3e857b968eb28626dfc27"
+    },
+    {
+      "url": "https://madabase.com/studio/category-pet-home-care-editorial-v2.webp",
+      "size": 131594,
+      "ok": true,
+      "sha256": "19529d055273dc0e125656ee9b8abd3677eab0ea6fa16c9d353b8fe23b7e1459"
+    },
+    {
+      "url": "https://madabase.com/studio/category-smarthome-automation-editorial-v2.webp",
+      "size": 71540,
+      "ok": true,
+      "sha256": "5cff3f7b8a3293d90bb11a51e5d694dfa81fd3d8c7d791762c5034dd802c9b8e"
+    },
+    {
+      "url": "https://madabase.com/studio/day-1536.webp",
+      "size": 339626,
+      "ok": true,
+      "sha256": "d836fa9ccf50821f6b1babe39f19f97f5d1dcf95f24052e680de623769ea9c92"
+    },
+    {
+      "url": "https://madabase.com/studio/day-800.webp",
+      "size": 102204,
+      "ok": true,
+      "sha256": "80227f0d4c25216d2b583deaafc5fe7f7ca8dfc8ea16ab380f7c291dfe6bc0a3"
+    },
+    {
+      "url": "https://madabase.com/studio/grotesk.woff2",
+      "size": 22288,
+      "ok": true,
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+    },
+    {
+      "url": "https://madabase.com/studio/homeoffice-desk-light-realistic.webp",
+      "size": 73248,
+      "ok": true,
+      "sha256": "801c4261a677b7e11140dbeb636bb146d6d3b15dca3ff094d7a58ce58c832f88"
+    },
+    {
+      "url": "https://madabase.com/studio/homeoffice-dual-monitor-dock-editorial-realistic.webp",
+      "size": 92242,
+      "ok": true,
+      "sha256": "da010b7ee71c60d1bb1f6e4a8e8245c5699da838c2174d7465d5df2ee67458a5"
+    },
+    {
+      "url": "https://madabase.com/studio/homeoffice-ergear-48x24-standing-desk-realistic.webp",
+      "size": 150284,
+      "ok": true,
+      "sha256": "72c3824bbf67163dea17ef915b39c351123bbc03c551d86d3698a5aafefb046f"
+    },
+    {
+      "url": "https://madabase.com/studio/homeoffice-insta360-link-2-editorial.webp",
+      "size": 36544,
+      "ok": true,
+      "sha256": "cb944b32ffa09eb6af5bbe88dc09e9eda71bd25981252ed9942914c25ab066ae"
+    },
+    {
+      "url": "https://madabase.com/studio/homeoffice-logitech-mx-brio-editorial.webp",
+      "size": 41566,
+      "ok": true,
+      "sha256": "45f7ff98f95f421cc712404cf448480d925923ed7ad51c4d539841c2db0f1474"
+    },
+    {
+      "url": "https://madabase.com/studio/homeoffice-monitor-arm-realistic.webp",
+      "size": 80506,
+      "ok": true,
+      "sha256": "cf996f38e949dea23cdb066b39e9f7b4a88eaf051fe52f1f28aa866a29d26a9c"
+    },
+    {
+      "url": "https://madabase.com/studio/homeoffice-urevo-smart-walking-pad-realistic.webp",
+      "size": 180154,
+      "ok": true,
+      "sha256": "c33691394eebae1ea1b83a5447acf24e5bf688f9a0ed35a02c79a1ba3f5e6589"
+    },
+    {
+      "url": "https://madabase.com/studio/homeoffice.webp",
+      "size": 82440,
+      "ok": true,
+      "sha256": "989eaa7c08e18a8c88667eacc41e4d6406a8d9641dac3607baa0ad3047be1e6f"
+    },
+    {
+      "url": "https://madabase.com/studio/house-1536.webp",
+      "size": 303952,
+      "ok": true,
+      "sha256": "b1461484ea9d065b3c3eeddc409b3c93c82e8ef040f81f2c004f578dde9399df"
+    },
+    {
+      "url": "https://madabase.com/studio/house-800.webp",
+      "size": 91716,
+      "ok": true,
+      "sha256": "e0c713541f3d03b0dc8ad65bb1e46a259116f40cde5d8b1606e0c8fb06184f36"
+    },
+    {
+      "url": "https://madabase.com/studio/manrope.woff2",
+      "size": 24532,
+      "ok": true,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+    },
+    {
+      "url": "https://madabase.com/studio/network-cable-modem-realistic.webp",
+      "size": 89216,
+      "ok": true,
+      "sha256": "1b41d37c63c939107fb4725c7e2fa95f20c7b7d8c6760f09e65df7a1ba0bba89"
+    },
+    {
+      "url": "https://madabase.com/studio/network-ethernet-adapter-realistic.webp",
+      "size": 137666,
+      "ok": true,
+      "sha256": "fd954e5ff36af45ea2e114bf95fa140cb1a70973b9c2bca61009dc3f02fb9e02"
+    },
+    {
+      "url": "https://madabase.com/studio/network-ethernet-switch-realistic.webp",
+      "size": 133316,
+      "ok": true,
+      "sha256": "6ae21e92cd81ebf2954a30206218cb410be904c1d14a54261c2545f1a0c1fb2f"
+    },
+    {
+      "url": "https://madabase.com/studio/network-mesh-router-generic-realistic.webp",
+      "size": 60066,
+      "ok": true,
+      "sha256": "655999cee76c750e75b6e39bbf9007b197c20be7d3427a9cedc769120f40898c"
+    },
+    {
+      "url": "https://madabase.com/studio/network-moca-kit-realistic.webp",
+      "size": 109216,
+      "ok": true,
+      "sha256": "92a6b9fb507baf6a9c6304a7476d591ae481c19cf306a6c6ef3f111c67805171"
+    },
+    {
+      "url": "https://madabase.com/studio/network-netgear-ms305-editorial-realistic.webp",
+      "size": 49780,
+      "ok": true,
+      "sha256": "34f472799aac34755c6baa446ccaa2b46e3e3660724f482ed825de29b82dbd61"
+    },
+    {
+      "url": "https://madabase.com/studio/network-poe-switch-realistic.webp",
+      "size": 94378,
+      "ok": true,
+      "sha256": "ff3f26fd1d51fcdd46b094b0c41da590280cf1aafc69437503fa63a7de32b1a0"
+    },
+    {
+      "url": "https://madabase.com/studio/network-router-ups-editorial-realistic.webp",
+      "size": 84756,
+      "ok": true,
+      "sha256": "568877ba583e16a408af66e13e71ef8f2548cbe4895da69fad714cab6e7d8317"
+    },
+    {
+      "url": "https://madabase.com/studio/network-tp-link-deco-be25-wifi-7-mesh-realistic.webp",
+      "size": 60066,
+      "ok": true,
+      "sha256": "655999cee76c750e75b6e39bbf9007b197c20be7d3427a9cedc769120f40898c"
+    },
+    {
+      "url": "https://madabase.com/studio/network-tp-link-deco-be63-wifi-7-mesh-realistic.webp",
+      "size": 49860,
+      "ok": true,
+      "sha256": "9fab7c3a03dfb193609eeff09c172b17d072148d2a14fce2e3d917bc77681341"
+    },
+    {
+      "url": "https://madabase.com/studio/network-tp-link-deco-be67-wifi-7-mesh-realistic.webp",
+      "size": 96532,
+      "ok": true,
+      "sha256": "e45a44f6d42120c7a76f86be2a015e81bcace4b986ffd1085ab1199f00125a8a"
+    },
+    {
+      "url": "https://madabase.com/studio/network-tp-link-deco-be85-wifi-7-mesh-realistic.webp",
+      "size": 87744,
+      "ok": true,
+      "sha256": "0e377c638963f3e2985bb03d7cc3b162a3a32979aa33f9ee797b1e7849a6a341"
+    },
+    {
+      "url": "https://madabase.com/studio/network-tp-link-tl-sg105-m2-editorial-realistic.webp",
+      "size": 81266,
+      "ok": true,
+      "sha256": "9bec9237321cba3b9e9ad7f349eccb2c368bcdd6ea54adb71dfcd4ab9e25bcea"
+    },
+    {
+      "url": "https://madabase.com/studio/network.webp",
+      "size": 120530,
+      "ok": true,
+      "sha256": "634b13e4ae941cfeb300e958e59ed4e37b111a8e9e0a3ca05a2b744e21b3045e"
+    },
+    {
+      "url": "https://madabase.com/studio/pet-air-purifier-realistic.webp",
+      "size": 216982,
+      "ok": true,
+      "sha256": "404989f851eef265d11913934e2b150efc3e21d52dd58b5ca560086729900d74"
+    },
+    {
+      "url": "https://madabase.com/studio/pet-furbo-360-dog-camera-editorial-realistic.webp",
+      "size": 109448,
+      "ok": true,
+      "sha256": "40fd6bc8340ce1a01821ae67a2304d4291110aa7e586f7e9b4984310ab345d25"
+    },
+    {
+      "url": "https://madabase.com/studio/pet-neakasa-m1-litter-box-editorial.webp",
+      "size": 55850,
+      "ok": true,
+      "sha256": "52783d8fb6ebf8ff8ab8e936aa0a43a137c8377f7cb4f9cb6cfe90bcd2534d81"
+    },
+    {
+      "url": "https://madabase.com/studio/pet-petkit-puramax-2-editorial.webp",
+      "size": 95042,
+      "ok": true,
+      "sha256": "dce2c86371bdc2552cfd8cb082aa86ae87e1742780071fb126fd91a9701dff9e"
+    },
+    {
+      "url": "https://madabase.com/studio/pet-smart-feeder-realistic.webp",
+      "size": 67882,
+      "ok": true,
+      "sha256": "1fd6ea5808fab54e41c9469624dddd91c77a74d0071bcc6c38e12cbe9058d971"
+    },
+    {
+      "url": "https://madabase.com/studio/pet.webp",
+      "size": 81950,
+      "ok": true,
+      "sha256": "9bc983192ce46a7af5b0d5173272d76908bb37d5aef74b650a4caf640ba3831d"
+    },
+    {
+      "url": "https://madabase.com/studio/plex.woff2",
+      "size": 14904,
+      "ok": true,
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    {
+      "url": "https://madabase.com/studio/smarthome-aqara-fp2-editorial.webp",
+      "size": 76804,
+      "ok": true,
+      "sha256": "d9afc9bda98af27b7a11180ddaeaeee43c91d3f7bfc26b01ab008770f99db6fd"
+    },
+    {
+      "url": "https://madabase.com/studio/smarthome-aqara-fp300-editorial.webp",
+      "size": 41224,
+      "ok": true,
+      "sha256": "60efde2a7787d168dcb373da27c5a9e453c49ab80c7eea1cdf54848b3247b7b5"
+    },
+    {
+      "url": "https://madabase.com/studio/smarthome-aqara-hub-m3-realistic.webp",
+      "size": 119372,
+      "ok": true,
+      "sha256": "174ddcf3dc5dc925c20198138d88ad042818c0a0b07541333950389adb5abca7"
+    },
+    {
+      "url": "https://madabase.com/studio/smarthome-contact-sensor-protocol-guide-realistic.webp",
+      "size": 57428,
+      "ok": true,
+      "sha256": "b68dbbdc76c3bb6ed4e052f3e6ef9640f4e55262adea2c2693bff156b62f4a36"
+    },
+    {
+      "url": "https://madabase.com/studio/smarthome-smart-lock-realistic.webp",
+      "size": 42810,
+      "ok": true,
+      "sha256": "395dec1435112115539c187adb38f08d2daf4d9f6c123a0ee4b12173834a58ab"
+    },
+    {
+      "url": "https://madabase.com/studio/smarthome-smart-thermostat-realistic.webp",
+      "size": 51146,
+      "ok": true,
+      "sha256": "435c65fe6ed5ee99cc735be25d9503986d51f30c528e34657aa663897fd63a90"
+    },
+    {
+      "url": "https://madabase.com/studio/smarthome-video-doorbell-realistic.webp",
+      "size": 74600,
+      "ok": true,
+      "sha256": "5859a8cca4f2c40700e8a7884b489150c559a92d52cbf58e81e6aa8fc2821770"
+    },
+    {
+      "url": "https://madabase.com/studio/smarthome-water-leak-kit-realistic.webp",
+      "size": 118556,
+      "ok": true,
+      "sha256": "bff6f8a5a5d7b78daa14f47574e8e32521cea82c06b1036f80ce844e86d3863c"
+    },
+    {
+      "url": "https://madabase.com/studio/smarthome-water-valve-inline-editorial-realistic.webp",
+      "size": 116092,
+      "ok": true,
+      "sha256": "17702e2470496d96dfcc4c498592e8120d9e4b5fe89e77f7d2906638f5605e78"
+    },
+    {
+      "url": "https://madabase.com/studio/smarthome-water-valve-retrofit-editorial-realistic.webp",
+      "size": 91772,
+      "ok": true,
+      "sha256": "04800a5472485eaecc3cf953c731d26b7565b846850ddc84aeb22181d40b41ad"
+    },
+    {
+      "url": "https://madabase.com/studio/smarthome.webp",
+      "size": 98016,
+      "ok": true,
+      "sha256": "9c79959d728fc405a4b9d723db39143883142326a4eca778106fa66e45f5cf56"
+    },
+    {
+      "url": "https://network.madabase.com/studio/baby-bottle-sterilizer-dryer-realistic.webp",
+      "size": 79338,
+      "ok": true,
+      "sha256": "ac45dd6598bae263fd9bb53217cf2a36c083993b96e5fe9ae17bcd4902f83d3f"
+    },
+    {
+      "url": "https://network.madabase.com/studio/baby-brezza-smart-bottle-warmer-editorial.webp",
+      "size": 36394,
+      "ok": true,
+      "sha256": "6f0b38a804a2af06bed59662029fc4d236ce8fdf4cc1681abf31b3c3172014bf"
+    },
+    {
+      "url": "https://network.madabase.com/studio/baby-carrier-realistic.webp",
+      "size": 226908,
+      "ok": true,
+      "sha256": "26654afbbc47f74d49d3d37dac7948ced72fd28dae65a0152d01992c3683f1a6"
+    },
+    {
+      "url": "https://network.madabase.com/studio/baby-philips-avent-scf358-bottle-warmer-editorial.webp",
+      "size": 42392,
+      "ok": true,
+      "sha256": "059a34ae4680b90eeae29a1b4dacd57a7f85c8779332abdd182408064acb7af5"
+    },
+    {
+      "url": "https://network.madabase.com/studio/baby-second-round-editorial.webp",
+      "size": 82490,
+      "ok": true,
+      "sha256": "2e6d8e182c5ee198f87cb64b0a314187926725806d5cf27894ab8008e2cef85e"
+    },
+    {
+      "url": "https://network.madabase.com/studio/baby-travel-stroller-realistic.webp",
+      "size": 138706,
+      "ok": true,
+      "sha256": "5ffc94570704fca23a8c2831b50ae2392fb7b593898cbec390434a6010c1fb2c"
+    },
+    {
+      "url": "https://network.madabase.com/studio/baby.webp",
+      "size": 111388,
+      "ok": true,
+      "sha256": "daf40886d034374d1c2df62099267091f840dd73c45312cd349e277a16b9484a"
+    },
+    {
+      "url": "https://network.madabase.com/studio/category-baby-feeding-editorial-v2.webp",
+      "size": 144920,
+      "ok": true,
+      "sha256": "4d5f549dc77a4cecfb4fe5be049af8d1a827a43d0cc118f8c04b8e8d2d8c59f1"
+    },
+    {
+      "url": "https://network.madabase.com/studio/category-baby-sleep-editorial-v2.webp",
+      "size": 91780,
+      "ok": true,
+      "sha256": "15a9bec29cb3e398f69d2fc27ba1ccc41596552aa2a769df5fa8b43705cdc4d4"
+    },
+    {
+      "url": "https://network.madabase.com/studio/category-homeoffice-desks-editorial-v2.webp",
+      "size": 82472,
+      "ok": true,
+      "sha256": "9c1c17612e53a62401b5169aa65728a859d80c835fccb0ea85a2158fc5a3728f"
+    },
+    {
+      "url": "https://network.madabase.com/studio/category-homeoffice-ergonomics-editorial-v2.webp",
+      "size": 108940,
+      "ok": true,
+      "sha256": "a8a5e316e69185390c8ed939544212681f1a7f4c805ec3c1681aa714b8dd3f56"
+    },
+    {
+      "url": "https://network.madabase.com/studio/category-homeoffice-meetings-editorial-v2.webp",
+      "size": 96586,
+      "ok": true,
+      "sha256": "47914822e9add18b469cdc07303255a22b9dfbcf0c209952213bf401c93c49e4"
+    },
+    {
+      "url": "https://network.madabase.com/studio/category-network-wifi-editorial-v2.webp",
+      "size": 55560,
+      "ok": true,
+      "sha256": "47a7338e6ad04a76b907ce85889538202b168e69d2cd7e6e24527abdd1f7af4c"
+    },
+    {
+      "url": "https://network.madabase.com/studio/category-network-wired-editorial-v2.webp",
+      "size": 143732,
+      "ok": true,
+      "sha256": "8f8346ea7a10506ce6a6c27187d3ad5349750a64dc081501d282a3e13e20ce9f"
+    },
+    {
+      "url": "https://network.madabase.com/studio/category-pet-comfort-editorial-v2.webp",
+      "size": 113838,
+      "ok": true,
+      "sha256": "dcd4e2fbc40974908421cefa304ee0dddbdda0895314f5df9ed3b7dd411ad5cd"
+    },
+    {
+      "url": "https://network.madabase.com/studio/category-pet-feeding-editorial-v2.webp",
+      "size": 158806,
+      "ok": true,
+      "sha256": "72b74a1c4e8e381adc652cf4a8ac49246ae0659208b3e857b968eb28626dfc27"
+    },
+    {
+      "url": "https://network.madabase.com/studio/category-pet-home-care-editorial-v2.webp",
+      "size": 131594,
+      "ok": true,
+      "sha256": "19529d055273dc0e125656ee9b8abd3677eab0ea6fa16c9d353b8fe23b7e1459"
+    },
+    {
+      "url": "https://network.madabase.com/studio/category-smarthome-automation-editorial-v2.webp",
+      "size": 71540,
+      "ok": true,
+      "sha256": "5cff3f7b8a3293d90bb11a51e5d694dfa81fd3d8c7d791762c5034dd802c9b8e"
+    },
+    {
+      "url": "https://network.madabase.com/studio/grotesk.woff2",
+      "size": 22288,
+      "ok": true,
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+    },
+    {
+      "url": "https://network.madabase.com/studio/homeoffice-desk-light-realistic.webp",
+      "size": 73248,
+      "ok": true,
+      "sha256": "801c4261a677b7e11140dbeb636bb146d6d3b15dca3ff094d7a58ce58c832f88"
+    },
+    {
+      "url": "https://network.madabase.com/studio/homeoffice-dual-monitor-dock-editorial-realistic.webp",
+      "size": 92242,
+      "ok": true,
+      "sha256": "da010b7ee71c60d1bb1f6e4a8e8245c5699da838c2174d7465d5df2ee67458a5"
+    },
+    {
+      "url": "https://network.madabase.com/studio/homeoffice-ergear-48x24-standing-desk-realistic.webp",
+      "size": 150284,
+      "ok": true,
+      "sha256": "72c3824bbf67163dea17ef915b39c351123bbc03c551d86d3698a5aafefb046f"
+    },
+    {
+      "url": "https://network.madabase.com/studio/homeoffice-insta360-link-2-editorial.webp",
+      "size": 36544,
+      "ok": true,
+      "sha256": "cb944b32ffa09eb6af5bbe88dc09e9eda71bd25981252ed9942914c25ab066ae"
+    },
+    {
+      "url": "https://network.madabase.com/studio/homeoffice-logitech-mx-brio-editorial.webp",
+      "size": 41566,
+      "ok": true,
+      "sha256": "45f7ff98f95f421cc712404cf448480d925923ed7ad51c4d539841c2db0f1474"
+    },
+    {
+      "url": "https://network.madabase.com/studio/homeoffice-monitor-arm-realistic.webp",
+      "size": 80506,
+      "ok": true,
+      "sha256": "cf996f38e949dea23cdb066b39e9f7b4a88eaf051fe52f1f28aa866a29d26a9c"
+    },
+    {
+      "url": "https://network.madabase.com/studio/homeoffice-urevo-smart-walking-pad-realistic.webp",
+      "size": 180154,
+      "ok": true,
+      "sha256": "c33691394eebae1ea1b83a5447acf24e5bf688f9a0ed35a02c79a1ba3f5e6589"
+    },
+    {
+      "url": "https://network.madabase.com/studio/homeoffice.webp",
+      "size": 82440,
+      "ok": true,
+      "sha256": "989eaa7c08e18a8c88667eacc41e4d6406a8d9641dac3607baa0ad3047be1e6f"
+    },
+    {
+      "url": "https://network.madabase.com/studio/manrope.woff2",
+      "size": 24532,
+      "ok": true,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+    },
+    {
+      "url": "https://network.madabase.com/studio/network-cable-modem-realistic.webp",
+      "size": 89216,
+      "ok": true,
+      "sha256": "1b41d37c63c939107fb4725c7e2fa95f20c7b7d8c6760f09e65df7a1ba0bba89"
+    },
+    {
+      "url": "https://network.madabase.com/studio/network-ethernet-adapter-realistic.webp",
+      "size": 137666,
+      "ok": true,
+      "sha256": "fd954e5ff36af45ea2e114bf95fa140cb1a70973b9c2bca61009dc3f02fb9e02"
+    },
+    {
+      "url": "https://network.madabase.com/studio/network-ethernet-switch-realistic.webp",
+      "size": 133316,
+      "ok": true,
+      "sha256": "6ae21e92cd81ebf2954a30206218cb410be904c1d14a54261c2545f1a0c1fb2f"
+    },
+    {
+      "url": "https://network.madabase.com/studio/network-mesh-router-generic-realistic.webp",
+      "size": 60066,
+      "ok": true,
+      "sha256": "655999cee76c750e75b6e39bbf9007b197c20be7d3427a9cedc769120f40898c"
+    },
+    {
+      "url": "https://network.madabase.com/studio/network-moca-kit-realistic.webp",
+      "size": 109216,
+      "ok": true,
+      "sha256": "92a6b9fb507baf6a9c6304a7476d591ae481c19cf306a6c6ef3f111c67805171"
+    },
+    {
+      "url": "https://network.madabase.com/studio/network-netgear-ms305-editorial-realistic.webp",
+      "size": 49780,
+      "ok": true,
+      "sha256": "34f472799aac34755c6baa446ccaa2b46e3e3660724f482ed825de29b82dbd61"
+    },
+    {
+      "url": "https://network.madabase.com/studio/network-poe-switch-realistic.webp",
+      "size": 94378,
+      "ok": true,
+      "sha256": "ff3f26fd1d51fcdd46b094b0c41da590280cf1aafc69437503fa63a7de32b1a0"
+    },
+    {
+      "url": "https://network.madabase.com/studio/network-router-ups-editorial-realistic.webp",
+      "size": 84756,
+      "ok": true,
+      "sha256": "568877ba583e16a408af66e13e71ef8f2548cbe4895da69fad714cab6e7d8317"
+    },
+    {
+      "url": "https://network.madabase.com/studio/network-tp-link-deco-be25-wifi-7-mesh-realistic.webp",
+      "size": 60066,
+      "ok": true,
+      "sha256": "655999cee76c750e75b6e39bbf9007b197c20be7d3427a9cedc769120f40898c"
+    },
+    {
+      "url": "https://network.madabase.com/studio/network-tp-link-deco-be63-wifi-7-mesh-realistic.webp",
+      "size": 49860,
+      "ok": true,
+      "sha256": "9fab7c3a03dfb193609eeff09c172b17d072148d2a14fce2e3d917bc77681341"
+    },
+    {
+      "url": "https://network.madabase.com/studio/network-tp-link-deco-be67-wifi-7-mesh-realistic.webp",
+      "size": 96532,
+      "ok": true,
+      "sha256": "e45a44f6d42120c7a76f86be2a015e81bcace4b986ffd1085ab1199f00125a8a"
+    },
+    {
+      "url": "https://network.madabase.com/studio/network-tp-link-deco-be85-wifi-7-mesh-realistic.webp",
+      "size": 87744,
+      "ok": true,
+      "sha256": "0e377c638963f3e2985bb03d7cc3b162a3a32979aa33f9ee797b1e7849a6a341"
+    },
+    {
+      "url": "https://network.madabase.com/studio/network-tp-link-tl-sg105-m2-editorial-realistic.webp",
+      "size": 81266,
+      "ok": true,
+      "sha256": "9bec9237321cba3b9e9ad7f349eccb2c368bcdd6ea54adb71dfcd4ab9e25bcea"
+    },
+    {
+      "url": "https://network.madabase.com/studio/network.webp",
+      "size": 120530,
+      "ok": true,
+      "sha256": "634b13e4ae941cfeb300e958e59ed4e37b111a8e9e0a3ca05a2b744e21b3045e"
+    },
+    {
+      "url": "https://network.madabase.com/studio/pet-air-purifier-realistic.webp",
+      "size": 216982,
+      "ok": true,
+      "sha256": "404989f851eef265d11913934e2b150efc3e21d52dd58b5ca560086729900d74"
+    },
+    {
+      "url": "https://network.madabase.com/studio/pet-furbo-360-dog-camera-editorial-realistic.webp",
+      "size": 109448,
+      "ok": true,
+      "sha256": "40fd6bc8340ce1a01821ae67a2304d4291110aa7e586f7e9b4984310ab345d25"
+    },
+    {
+      "url": "https://network.madabase.com/studio/pet-neakasa-m1-litter-box-editorial.webp",
+      "size": 55850,
+      "ok": true,
+      "sha256": "52783d8fb6ebf8ff8ab8e936aa0a43a137c8377f7cb4f9cb6cfe90bcd2534d81"
+    },
+    {
+      "url": "https://network.madabase.com/studio/pet-petkit-puramax-2-editorial.webp",
+      "size": 95042,
+      "ok": true,
+      "sha256": "dce2c86371bdc2552cfd8cb082aa86ae87e1742780071fb126fd91a9701dff9e"
+    },
+    {
+      "url": "https://network.madabase.com/studio/pet-smart-feeder-realistic.webp",
+      "size": 67882,
+      "ok": true,
+      "sha256": "1fd6ea5808fab54e41c9469624dddd91c77a74d0071bcc6c38e12cbe9058d971"
+    },
+    {
+      "url": "https://network.madabase.com/studio/pet.webp",
+      "size": 81950,
+      "ok": true,
+      "sha256": "9bc983192ce46a7af5b0d5173272d76908bb37d5aef74b650a4caf640ba3831d"
+    },
+    {
+      "url": "https://network.madabase.com/studio/plex.woff2",
+      "size": 14904,
+      "ok": true,
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    {
+      "url": "https://network.madabase.com/studio/smarthome-aqara-fp2-editorial.webp",
+      "size": 76804,
+      "ok": true,
+      "sha256": "d9afc9bda98af27b7a11180ddaeaeee43c91d3f7bfc26b01ab008770f99db6fd"
+    },
+    {
+      "url": "https://network.madabase.com/studio/smarthome-aqara-fp300-editorial.webp",
+      "size": 41224,
+      "ok": true,
+      "sha256": "60efde2a7787d168dcb373da27c5a9e453c49ab80c7eea1cdf54848b3247b7b5"
+    },
+    {
+      "url": "https://network.madabase.com/studio/smarthome-aqara-hub-m3-realistic.webp",
+      "size": 119372,
+      "ok": true,
+      "sha256": "174ddcf3dc5dc925c20198138d88ad042818c0a0b07541333950389adb5abca7"
+    },
+    {
+      "url": "https://network.madabase.com/studio/smarthome-contact-sensor-protocol-guide-realistic.webp",
+      "size": 57428,
+      "ok": true,
+      "sha256": "b68dbbdc76c3bb6ed4e052f3e6ef9640f4e55262adea2c2693bff156b62f4a36"
+    },
+    {
+      "url": "https://network.madabase.com/studio/smarthome-smart-lock-realistic.webp",
+      "size": 42810,
+      "ok": true,
+      "sha256": "395dec1435112115539c187adb38f08d2daf4d9f6c123a0ee4b12173834a58ab"
+    },
+    {
+      "url": "https://network.madabase.com/studio/smarthome-smart-thermostat-realistic.webp",
+      "size": 51146,
+      "ok": true,
+      "sha256": "435c65fe6ed5ee99cc735be25d9503986d51f30c528e34657aa663897fd63a90"
+    },
+    {
+      "url": "https://network.madabase.com/studio/smarthome-video-doorbell-realistic.webp",
+      "size": 74600,
+      "ok": true,
+      "sha256": "5859a8cca4f2c40700e8a7884b489150c559a92d52cbf58e81e6aa8fc2821770"
+    },
+    {
+      "url": "https://network.madabase.com/studio/smarthome-water-leak-kit-realistic.webp",
+      "size": 118556,
+      "ok": true,
+      "sha256": "bff6f8a5a5d7b78daa14f47574e8e32521cea82c06b1036f80ce844e86d3863c"
+    },
+    {
+      "url": "https://network.madabase.com/studio/smarthome-water-valve-inline-editorial-realistic.webp",
+      "size": 116092,
+      "ok": true,
+      "sha256": "17702e2470496d96dfcc4c498592e8120d9e4b5fe89e77f7d2906638f5605e78"
+    },
+    {
+      "url": "https://network.madabase.com/studio/smarthome-water-valve-retrofit-editorial-realistic.webp",
+      "size": 91772,
+      "ok": true,
+      "sha256": "04800a5472485eaecc3cf953c731d26b7565b846850ddc84aeb22181d40b41ad"
+    },
+    {
+      "url": "https://network.madabase.com/studio/smarthome.webp",
+      "size": 98016,
+      "ok": true,
+      "sha256": "9c79959d728fc405a4b9d723db39143883142326a4eca778106fa66e45f5cf56"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/baby-bottle-sterilizer-dryer-realistic.webp",
+      "size": 79338,
+      "ok": true,
+      "sha256": "ac45dd6598bae263fd9bb53217cf2a36c083993b96e5fe9ae17bcd4902f83d3f"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/baby-brezza-smart-bottle-warmer-editorial.webp",
+      "size": 36394,
+      "ok": true,
+      "sha256": "6f0b38a804a2af06bed59662029fc4d236ce8fdf4cc1681abf31b3c3172014bf"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/baby-carrier-realistic.webp",
+      "size": 226908,
+      "ok": true,
+      "sha256": "26654afbbc47f74d49d3d37dac7948ced72fd28dae65a0152d01992c3683f1a6"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/baby-philips-avent-scf358-bottle-warmer-editorial.webp",
+      "size": 42392,
+      "ok": true,
+      "sha256": "059a34ae4680b90eeae29a1b4dacd57a7f85c8779332abdd182408064acb7af5"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/baby-second-round-editorial.webp",
+      "size": 82490,
+      "ok": true,
+      "sha256": "2e6d8e182c5ee198f87cb64b0a314187926725806d5cf27894ab8008e2cef85e"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/baby-travel-stroller-realistic.webp",
+      "size": 138706,
+      "ok": true,
+      "sha256": "5ffc94570704fca23a8c2831b50ae2392fb7b593898cbec390434a6010c1fb2c"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/baby.webp",
+      "size": 111388,
+      "ok": true,
+      "sha256": "daf40886d034374d1c2df62099267091f840dd73c45312cd349e277a16b9484a"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/category-baby-feeding-editorial-v2.webp",
+      "size": 144920,
+      "ok": true,
+      "sha256": "4d5f549dc77a4cecfb4fe5be049af8d1a827a43d0cc118f8c04b8e8d2d8c59f1"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/category-baby-sleep-editorial-v2.webp",
+      "size": 91780,
+      "ok": true,
+      "sha256": "15a9bec29cb3e398f69d2fc27ba1ccc41596552aa2a769df5fa8b43705cdc4d4"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/category-homeoffice-desks-editorial-v2.webp",
+      "size": 82472,
+      "ok": true,
+      "sha256": "9c1c17612e53a62401b5169aa65728a859d80c835fccb0ea85a2158fc5a3728f"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/category-homeoffice-ergonomics-editorial-v2.webp",
+      "size": 108940,
+      "ok": true,
+      "sha256": "a8a5e316e69185390c8ed939544212681f1a7f4c805ec3c1681aa714b8dd3f56"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/category-homeoffice-meetings-editorial-v2.webp",
+      "size": 96586,
+      "ok": true,
+      "sha256": "47914822e9add18b469cdc07303255a22b9dfbcf0c209952213bf401c93c49e4"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/category-network-wifi-editorial-v2.webp",
+      "size": 55560,
+      "ok": true,
+      "sha256": "47a7338e6ad04a76b907ce85889538202b168e69d2cd7e6e24527abdd1f7af4c"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/category-network-wired-editorial-v2.webp",
+      "size": 143732,
+      "ok": true,
+      "sha256": "8f8346ea7a10506ce6a6c27187d3ad5349750a64dc081501d282a3e13e20ce9f"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/category-pet-comfort-editorial-v2.webp",
+      "size": 113838,
+      "ok": true,
+      "sha256": "dcd4e2fbc40974908421cefa304ee0dddbdda0895314f5df9ed3b7dd411ad5cd"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/category-pet-feeding-editorial-v2.webp",
+      "size": 158806,
+      "ok": true,
+      "sha256": "72b74a1c4e8e381adc652cf4a8ac49246ae0659208b3e857b968eb28626dfc27"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/category-pet-home-care-editorial-v2.webp",
+      "size": 131594,
+      "ok": true,
+      "sha256": "19529d055273dc0e125656ee9b8abd3677eab0ea6fa16c9d353b8fe23b7e1459"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/category-smarthome-automation-editorial-v2.webp",
+      "size": 71540,
+      "ok": true,
+      "sha256": "5cff3f7b8a3293d90bb11a51e5d694dfa81fd3d8c7d791762c5034dd802c9b8e"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/grotesk.woff2",
+      "size": 22288,
+      "ok": true,
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/homeoffice-desk-light-realistic.webp",
+      "size": 73248,
+      "ok": true,
+      "sha256": "801c4261a677b7e11140dbeb636bb146d6d3b15dca3ff094d7a58ce58c832f88"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/homeoffice-dual-monitor-dock-editorial-realistic.webp",
+      "size": 92242,
+      "ok": true,
+      "sha256": "da010b7ee71c60d1bb1f6e4a8e8245c5699da838c2174d7465d5df2ee67458a5"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/homeoffice-ergear-48x24-standing-desk-realistic.webp",
+      "size": 150284,
+      "ok": true,
+      "sha256": "72c3824bbf67163dea17ef915b39c351123bbc03c551d86d3698a5aafefb046f"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/homeoffice-insta360-link-2-editorial.webp",
+      "size": 36544,
+      "ok": true,
+      "sha256": "cb944b32ffa09eb6af5bbe88dc09e9eda71bd25981252ed9942914c25ab066ae"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/homeoffice-logitech-mx-brio-editorial.webp",
+      "size": 41566,
+      "ok": true,
+      "sha256": "45f7ff98f95f421cc712404cf448480d925923ed7ad51c4d539841c2db0f1474"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/homeoffice-monitor-arm-realistic.webp",
+      "size": 80506,
+      "ok": true,
+      "sha256": "cf996f38e949dea23cdb066b39e9f7b4a88eaf051fe52f1f28aa866a29d26a9c"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/homeoffice-urevo-smart-walking-pad-realistic.webp",
+      "size": 180154,
+      "ok": true,
+      "sha256": "c33691394eebae1ea1b83a5447acf24e5bf688f9a0ed35a02c79a1ba3f5e6589"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/homeoffice.webp",
+      "size": 82440,
+      "ok": true,
+      "sha256": "989eaa7c08e18a8c88667eacc41e4d6406a8d9641dac3607baa0ad3047be1e6f"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/manrope.woff2",
+      "size": 24532,
+      "ok": true,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/network-cable-modem-realistic.webp",
+      "size": 89216,
+      "ok": true,
+      "sha256": "1b41d37c63c939107fb4725c7e2fa95f20c7b7d8c6760f09e65df7a1ba0bba89"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/network-ethernet-adapter-realistic.webp",
+      "size": 137666,
+      "ok": true,
+      "sha256": "fd954e5ff36af45ea2e114bf95fa140cb1a70973b9c2bca61009dc3f02fb9e02"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/network-ethernet-switch-realistic.webp",
+      "size": 133316,
+      "ok": true,
+      "sha256": "6ae21e92cd81ebf2954a30206218cb410be904c1d14a54261c2545f1a0c1fb2f"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/network-mesh-router-generic-realistic.webp",
+      "size": 60066,
+      "ok": true,
+      "sha256": "655999cee76c750e75b6e39bbf9007b197c20be7d3427a9cedc769120f40898c"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/network-moca-kit-realistic.webp",
+      "size": 109216,
+      "ok": true,
+      "sha256": "92a6b9fb507baf6a9c6304a7476d591ae481c19cf306a6c6ef3f111c67805171"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/network-netgear-ms305-editorial-realistic.webp",
+      "size": 49780,
+      "ok": true,
+      "sha256": "34f472799aac34755c6baa446ccaa2b46e3e3660724f482ed825de29b82dbd61"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/network-poe-switch-realistic.webp",
+      "size": 94378,
+      "ok": true,
+      "sha256": "ff3f26fd1d51fcdd46b094b0c41da590280cf1aafc69437503fa63a7de32b1a0"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/network-router-ups-editorial-realistic.webp",
+      "size": 84756,
+      "ok": true,
+      "sha256": "568877ba583e16a408af66e13e71ef8f2548cbe4895da69fad714cab6e7d8317"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/network-tp-link-deco-be25-wifi-7-mesh-realistic.webp",
+      "size": 60066,
+      "ok": true,
+      "sha256": "655999cee76c750e75b6e39bbf9007b197c20be7d3427a9cedc769120f40898c"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/network-tp-link-deco-be63-wifi-7-mesh-realistic.webp",
+      "size": 49860,
+      "ok": true,
+      "sha256": "9fab7c3a03dfb193609eeff09c172b17d072148d2a14fce2e3d917bc77681341"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/network-tp-link-deco-be67-wifi-7-mesh-realistic.webp",
+      "size": 96532,
+      "ok": true,
+      "sha256": "e45a44f6d42120c7a76f86be2a015e81bcace4b986ffd1085ab1199f00125a8a"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/network-tp-link-deco-be85-wifi-7-mesh-realistic.webp",
+      "size": 87744,
+      "ok": true,
+      "sha256": "0e377c638963f3e2985bb03d7cc3b162a3a32979aa33f9ee797b1e7849a6a341"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/network-tp-link-tl-sg105-m2-editorial-realistic.webp",
+      "size": 81266,
+      "ok": true,
+      "sha256": "9bec9237321cba3b9e9ad7f349eccb2c368bcdd6ea54adb71dfcd4ab9e25bcea"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/network.webp",
+      "size": 120530,
+      "ok": true,
+      "sha256": "634b13e4ae941cfeb300e958e59ed4e37b111a8e9e0a3ca05a2b744e21b3045e"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/pet-air-purifier-realistic.webp",
+      "size": 216982,
+      "ok": true,
+      "sha256": "404989f851eef265d11913934e2b150efc3e21d52dd58b5ca560086729900d74"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/pet-furbo-360-dog-camera-editorial-realistic.webp",
+      "size": 109448,
+      "ok": true,
+      "sha256": "40fd6bc8340ce1a01821ae67a2304d4291110aa7e586f7e9b4984310ab345d25"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/pet-neakasa-m1-litter-box-editorial.webp",
+      "size": 55850,
+      "ok": true,
+      "sha256": "52783d8fb6ebf8ff8ab8e936aa0a43a137c8377f7cb4f9cb6cfe90bcd2534d81"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/pet-petkit-puramax-2-editorial.webp",
+      "size": 95042,
+      "ok": true,
+      "sha256": "dce2c86371bdc2552cfd8cb082aa86ae87e1742780071fb126fd91a9701dff9e"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/pet-smart-feeder-realistic.webp",
+      "size": 67882,
+      "ok": true,
+      "sha256": "1fd6ea5808fab54e41c9469624dddd91c77a74d0071bcc6c38e12cbe9058d971"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/pet.webp",
+      "size": 81950,
+      "ok": true,
+      "sha256": "9bc983192ce46a7af5b0d5173272d76908bb37d5aef74b650a4caf640ba3831d"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/plex.woff2",
+      "size": 14904,
+      "ok": true,
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/smarthome-aqara-fp2-editorial.webp",
+      "size": 76804,
+      "ok": true,
+      "sha256": "d9afc9bda98af27b7a11180ddaeaeee43c91d3f7bfc26b01ab008770f99db6fd"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/smarthome-aqara-fp300-editorial.webp",
+      "size": 41224,
+      "ok": true,
+      "sha256": "60efde2a7787d168dcb373da27c5a9e453c49ab80c7eea1cdf54848b3247b7b5"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/smarthome-aqara-hub-m3-realistic.webp",
+      "size": 119372,
+      "ok": true,
+      "sha256": "174ddcf3dc5dc925c20198138d88ad042818c0a0b07541333950389adb5abca7"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/smarthome-contact-sensor-protocol-guide-realistic.webp",
+      "size": 57428,
+      "ok": true,
+      "sha256": "b68dbbdc76c3bb6ed4e052f3e6ef9640f4e55262adea2c2693bff156b62f4a36"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/smarthome-smart-lock-realistic.webp",
+      "size": 42810,
+      "ok": true,
+      "sha256": "395dec1435112115539c187adb38f08d2daf4d9f6c123a0ee4b12173834a58ab"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/smarthome-smart-thermostat-realistic.webp",
+      "size": 51146,
+      "ok": true,
+      "sha256": "435c65fe6ed5ee99cc735be25d9503986d51f30c528e34657aa663897fd63a90"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/smarthome-video-doorbell-realistic.webp",
+      "size": 74600,
+      "ok": true,
+      "sha256": "5859a8cca4f2c40700e8a7884b489150c559a92d52cbf58e81e6aa8fc2821770"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/smarthome-water-leak-kit-realistic.webp",
+      "size": 118556,
+      "ok": true,
+      "sha256": "bff6f8a5a5d7b78daa14f47574e8e32521cea82c06b1036f80ce844e86d3863c"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/smarthome-water-valve-inline-editorial-realistic.webp",
+      "size": 116092,
+      "ok": true,
+      "sha256": "17702e2470496d96dfcc4c498592e8120d9e4b5fe89e77f7d2906638f5605e78"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/smarthome-water-valve-retrofit-editorial-realistic.webp",
+      "size": 91772,
+      "ok": true,
+      "sha256": "04800a5472485eaecc3cf953c731d26b7565b846850ddc84aeb22181d40b41ad"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/smarthome.webp",
+      "size": 98016,
+      "ok": true,
+      "sha256": "9c79959d728fc405a4b9d723db39143883142326a4eca778106fa66e45f5cf56"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/baby-bottle-sterilizer-dryer-realistic.webp",
+      "size": 79338,
+      "ok": true,
+      "sha256": "ac45dd6598bae263fd9bb53217cf2a36c083993b96e5fe9ae17bcd4902f83d3f"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/baby-brezza-smart-bottle-warmer-editorial.webp",
+      "size": 36394,
+      "ok": true,
+      "sha256": "6f0b38a804a2af06bed59662029fc4d236ce8fdf4cc1681abf31b3c3172014bf"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/baby-carrier-realistic.webp",
+      "size": 226908,
+      "ok": true,
+      "sha256": "26654afbbc47f74d49d3d37dac7948ced72fd28dae65a0152d01992c3683f1a6"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/baby-philips-avent-scf358-bottle-warmer-editorial.webp",
+      "size": 42392,
+      "ok": true,
+      "sha256": "059a34ae4680b90eeae29a1b4dacd57a7f85c8779332abdd182408064acb7af5"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/baby-second-round-editorial.webp",
+      "size": 82490,
+      "ok": true,
+      "sha256": "2e6d8e182c5ee198f87cb64b0a314187926725806d5cf27894ab8008e2cef85e"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/baby-travel-stroller-realistic.webp",
+      "size": 138706,
+      "ok": true,
+      "sha256": "5ffc94570704fca23a8c2831b50ae2392fb7b593898cbec390434a6010c1fb2c"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/baby.webp",
+      "size": 111388,
+      "ok": true,
+      "sha256": "daf40886d034374d1c2df62099267091f840dd73c45312cd349e277a16b9484a"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/category-baby-feeding-editorial-v2.webp",
+      "size": 144920,
+      "ok": true,
+      "sha256": "4d5f549dc77a4cecfb4fe5be049af8d1a827a43d0cc118f8c04b8e8d2d8c59f1"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/category-baby-sleep-editorial-v2.webp",
+      "size": 91780,
+      "ok": true,
+      "sha256": "15a9bec29cb3e398f69d2fc27ba1ccc41596552aa2a769df5fa8b43705cdc4d4"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/category-homeoffice-desks-editorial-v2.webp",
+      "size": 82472,
+      "ok": true,
+      "sha256": "9c1c17612e53a62401b5169aa65728a859d80c835fccb0ea85a2158fc5a3728f"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/category-homeoffice-ergonomics-editorial-v2.webp",
+      "size": 108940,
+      "ok": true,
+      "sha256": "a8a5e316e69185390c8ed939544212681f1a7f4c805ec3c1681aa714b8dd3f56"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/category-homeoffice-meetings-editorial-v2.webp",
+      "size": 96586,
+      "ok": true,
+      "sha256": "47914822e9add18b469cdc07303255a22b9dfbcf0c209952213bf401c93c49e4"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/category-network-wifi-editorial-v2.webp",
+      "size": 55560,
+      "ok": true,
+      "sha256": "47a7338e6ad04a76b907ce85889538202b168e69d2cd7e6e24527abdd1f7af4c"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/category-network-wired-editorial-v2.webp",
+      "size": 143732,
+      "ok": true,
+      "sha256": "8f8346ea7a10506ce6a6c27187d3ad5349750a64dc081501d282a3e13e20ce9f"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/category-pet-comfort-editorial-v2.webp",
+      "size": 113838,
+      "ok": true,
+      "sha256": "dcd4e2fbc40974908421cefa304ee0dddbdda0895314f5df9ed3b7dd411ad5cd"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/category-pet-feeding-editorial-v2.webp",
+      "size": 158806,
+      "ok": true,
+      "sha256": "72b74a1c4e8e381adc652cf4a8ac49246ae0659208b3e857b968eb28626dfc27"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/category-pet-home-care-editorial-v2.webp",
+      "size": 131594,
+      "ok": true,
+      "sha256": "19529d055273dc0e125656ee9b8abd3677eab0ea6fa16c9d353b8fe23b7e1459"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/category-smarthome-automation-editorial-v2.webp",
+      "size": 71540,
+      "ok": true,
+      "sha256": "5cff3f7b8a3293d90bb11a51e5d694dfa81fd3d8c7d791762c5034dd802c9b8e"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/grotesk.woff2",
+      "size": 22288,
+      "ok": true,
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/homeoffice-desk-light-realistic.webp",
+      "size": 73248,
+      "ok": true,
+      "sha256": "801c4261a677b7e11140dbeb636bb146d6d3b15dca3ff094d7a58ce58c832f88"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/homeoffice-dual-monitor-dock-editorial-realistic.webp",
+      "size": 92242,
+      "ok": true,
+      "sha256": "da010b7ee71c60d1bb1f6e4a8e8245c5699da838c2174d7465d5df2ee67458a5"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/homeoffice-ergear-48x24-standing-desk-realistic.webp",
+      "size": 150284,
+      "ok": true,
+      "sha256": "72c3824bbf67163dea17ef915b39c351123bbc03c551d86d3698a5aafefb046f"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/homeoffice-insta360-link-2-editorial.webp",
+      "size": 36544,
+      "ok": true,
+      "sha256": "cb944b32ffa09eb6af5bbe88dc09e9eda71bd25981252ed9942914c25ab066ae"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/homeoffice-logitech-mx-brio-editorial.webp",
+      "size": 41566,
+      "ok": true,
+      "sha256": "45f7ff98f95f421cc712404cf448480d925923ed7ad51c4d539841c2db0f1474"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/homeoffice-monitor-arm-realistic.webp",
+      "size": 80506,
+      "ok": true,
+      "sha256": "cf996f38e949dea23cdb066b39e9f7b4a88eaf051fe52f1f28aa866a29d26a9c"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/homeoffice-urevo-smart-walking-pad-realistic.webp",
+      "size": 180154,
+      "ok": true,
+      "sha256": "c33691394eebae1ea1b83a5447acf24e5bf688f9a0ed35a02c79a1ba3f5e6589"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/homeoffice.webp",
+      "size": 82440,
+      "ok": true,
+      "sha256": "989eaa7c08e18a8c88667eacc41e4d6406a8d9641dac3607baa0ad3047be1e6f"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/manrope.woff2",
+      "size": 24532,
+      "ok": true,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/network-cable-modem-realistic.webp",
+      "size": 89216,
+      "ok": true,
+      "sha256": "1b41d37c63c939107fb4725c7e2fa95f20c7b7d8c6760f09e65df7a1ba0bba89"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/network-ethernet-adapter-realistic.webp",
+      "size": 137666,
+      "ok": true,
+      "sha256": "fd954e5ff36af45ea2e114bf95fa140cb1a70973b9c2bca61009dc3f02fb9e02"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/network-ethernet-switch-realistic.webp",
+      "size": 133316,
+      "ok": true,
+      "sha256": "6ae21e92cd81ebf2954a30206218cb410be904c1d14a54261c2545f1a0c1fb2f"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/network-mesh-router-generic-realistic.webp",
+      "size": 60066,
+      "ok": true,
+      "sha256": "655999cee76c750e75b6e39bbf9007b197c20be7d3427a9cedc769120f40898c"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/network-moca-kit-realistic.webp",
+      "size": 109216,
+      "ok": true,
+      "sha256": "92a6b9fb507baf6a9c6304a7476d591ae481c19cf306a6c6ef3f111c67805171"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/network-netgear-ms305-editorial-realistic.webp",
+      "size": 49780,
+      "ok": true,
+      "sha256": "34f472799aac34755c6baa446ccaa2b46e3e3660724f482ed825de29b82dbd61"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/network-poe-switch-realistic.webp",
+      "size": 94378,
+      "ok": true,
+      "sha256": "ff3f26fd1d51fcdd46b094b0c41da590280cf1aafc69437503fa63a7de32b1a0"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/network-router-ups-editorial-realistic.webp",
+      "size": 84756,
+      "ok": true,
+      "sha256": "568877ba583e16a408af66e13e71ef8f2548cbe4895da69fad714cab6e7d8317"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/network-tp-link-deco-be25-wifi-7-mesh-realistic.webp",
+      "size": 60066,
+      "ok": true,
+      "sha256": "655999cee76c750e75b6e39bbf9007b197c20be7d3427a9cedc769120f40898c"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/network-tp-link-deco-be63-wifi-7-mesh-realistic.webp",
+      "size": 49860,
+      "ok": true,
+      "sha256": "9fab7c3a03dfb193609eeff09c172b17d072148d2a14fce2e3d917bc77681341"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/network-tp-link-deco-be67-wifi-7-mesh-realistic.webp",
+      "size": 96532,
+      "ok": true,
+      "sha256": "e45a44f6d42120c7a76f86be2a015e81bcace4b986ffd1085ab1199f00125a8a"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/network-tp-link-deco-be85-wifi-7-mesh-realistic.webp",
+      "size": 87744,
+      "ok": true,
+      "sha256": "0e377c638963f3e2985bb03d7cc3b162a3a32979aa33f9ee797b1e7849a6a341"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/network-tp-link-tl-sg105-m2-editorial-realistic.webp",
+      "size": 81266,
+      "ok": true,
+      "sha256": "9bec9237321cba3b9e9ad7f349eccb2c368bcdd6ea54adb71dfcd4ab9e25bcea"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/network.webp",
+      "size": 120530,
+      "ok": true,
+      "sha256": "634b13e4ae941cfeb300e958e59ed4e37b111a8e9e0a3ca05a2b744e21b3045e"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/pet-air-purifier-realistic.webp",
+      "size": 216982,
+      "ok": true,
+      "sha256": "404989f851eef265d11913934e2b150efc3e21d52dd58b5ca560086729900d74"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/pet-furbo-360-dog-camera-editorial-realistic.webp",
+      "size": 109448,
+      "ok": true,
+      "sha256": "40fd6bc8340ce1a01821ae67a2304d4291110aa7e586f7e9b4984310ab345d25"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/pet-neakasa-m1-litter-box-editorial.webp",
+      "size": 55850,
+      "ok": true,
+      "sha256": "52783d8fb6ebf8ff8ab8e936aa0a43a137c8377f7cb4f9cb6cfe90bcd2534d81"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/pet-petkit-puramax-2-editorial.webp",
+      "size": 95042,
+      "ok": true,
+      "sha256": "dce2c86371bdc2552cfd8cb082aa86ae87e1742780071fb126fd91a9701dff9e"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/pet-smart-feeder-realistic.webp",
+      "size": 67882,
+      "ok": true,
+      "sha256": "1fd6ea5808fab54e41c9469624dddd91c77a74d0071bcc6c38e12cbe9058d971"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/pet.webp",
+      "size": 81950,
+      "ok": true,
+      "sha256": "9bc983192ce46a7af5b0d5173272d76908bb37d5aef74b650a4caf640ba3831d"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/plex.woff2",
+      "size": 14904,
+      "ok": true,
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/smarthome-aqara-fp2-editorial.webp",
+      "size": 76804,
+      "ok": true,
+      "sha256": "d9afc9bda98af27b7a11180ddaeaeee43c91d3f7bfc26b01ab008770f99db6fd"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/smarthome-aqara-fp300-editorial.webp",
+      "size": 41224,
+      "ok": true,
+      "sha256": "60efde2a7787d168dcb373da27c5a9e453c49ab80c7eea1cdf54848b3247b7b5"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/smarthome-aqara-hub-m3-realistic.webp",
+      "size": 119372,
+      "ok": true,
+      "sha256": "174ddcf3dc5dc925c20198138d88ad042818c0a0b07541333950389adb5abca7"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/smarthome-contact-sensor-protocol-guide-realistic.webp",
+      "size": 57428,
+      "ok": true,
+      "sha256": "b68dbbdc76c3bb6ed4e052f3e6ef9640f4e55262adea2c2693bff156b62f4a36"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/smarthome-smart-lock-realistic.webp",
+      "size": 42810,
+      "ok": true,
+      "sha256": "395dec1435112115539c187adb38f08d2daf4d9f6c123a0ee4b12173834a58ab"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/smarthome-smart-thermostat-realistic.webp",
+      "size": 51146,
+      "ok": true,
+      "sha256": "435c65fe6ed5ee99cc735be25d9503986d51f30c528e34657aa663897fd63a90"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/smarthome-video-doorbell-realistic.webp",
+      "size": 74600,
+      "ok": true,
+      "sha256": "5859a8cca4f2c40700e8a7884b489150c559a92d52cbf58e81e6aa8fc2821770"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/smarthome-water-leak-kit-realistic.webp",
+      "size": 118556,
+      "ok": true,
+      "sha256": "bff6f8a5a5d7b78daa14f47574e8e32521cea82c06b1036f80ce844e86d3863c"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/smarthome-water-valve-inline-editorial-realistic.webp",
+      "size": 116092,
+      "ok": true,
+      "sha256": "17702e2470496d96dfcc4c498592e8120d9e4b5fe89e77f7d2906638f5605e78"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/smarthome-water-valve-retrofit-editorial-realistic.webp",
+      "size": 91772,
+      "ok": true,
+      "sha256": "04800a5472485eaecc3cf953c731d26b7565b846850ddc84aeb22181d40b41ad"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/smarthome.webp",
+      "size": 98016,
+      "ok": true,
+      "sha256": "9c79959d728fc405a4b9d723db39143883142326a4eca778106fa66e45f5cf56"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/baby-bottle-sterilizer-dryer-realistic.webp",
+      "size": 79338,
+      "ok": true,
+      "sha256": "ac45dd6598bae263fd9bb53217cf2a36c083993b96e5fe9ae17bcd4902f83d3f"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/baby-brezza-smart-bottle-warmer-editorial.webp",
+      "size": 36394,
+      "ok": true,
+      "sha256": "6f0b38a804a2af06bed59662029fc4d236ce8fdf4cc1681abf31b3c3172014bf"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/baby-carrier-realistic.webp",
+      "size": 226908,
+      "ok": true,
+      "sha256": "26654afbbc47f74d49d3d37dac7948ced72fd28dae65a0152d01992c3683f1a6"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/baby-philips-avent-scf358-bottle-warmer-editorial.webp",
+      "size": 42392,
+      "ok": true,
+      "sha256": "059a34ae4680b90eeae29a1b4dacd57a7f85c8779332abdd182408064acb7af5"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/baby-second-round-editorial.webp",
+      "size": 82490,
+      "ok": true,
+      "sha256": "2e6d8e182c5ee198f87cb64b0a314187926725806d5cf27894ab8008e2cef85e"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/baby-travel-stroller-realistic.webp",
+      "size": 138706,
+      "ok": true,
+      "sha256": "5ffc94570704fca23a8c2831b50ae2392fb7b593898cbec390434a6010c1fb2c"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/baby.webp",
+      "size": 111388,
+      "ok": true,
+      "sha256": "daf40886d034374d1c2df62099267091f840dd73c45312cd349e277a16b9484a"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/category-baby-feeding-editorial-v2.webp",
+      "size": 144920,
+      "ok": true,
+      "sha256": "4d5f549dc77a4cecfb4fe5be049af8d1a827a43d0cc118f8c04b8e8d2d8c59f1"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/category-baby-sleep-editorial-v2.webp",
+      "size": 91780,
+      "ok": true,
+      "sha256": "15a9bec29cb3e398f69d2fc27ba1ccc41596552aa2a769df5fa8b43705cdc4d4"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/category-homeoffice-desks-editorial-v2.webp",
+      "size": 82472,
+      "ok": true,
+      "sha256": "9c1c17612e53a62401b5169aa65728a859d80c835fccb0ea85a2158fc5a3728f"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/category-homeoffice-ergonomics-editorial-v2.webp",
+      "size": 108940,
+      "ok": true,
+      "sha256": "a8a5e316e69185390c8ed939544212681f1a7f4c805ec3c1681aa714b8dd3f56"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/category-homeoffice-meetings-editorial-v2.webp",
+      "size": 96586,
+      "ok": true,
+      "sha256": "47914822e9add18b469cdc07303255a22b9dfbcf0c209952213bf401c93c49e4"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/category-network-wifi-editorial-v2.webp",
+      "size": 55560,
+      "ok": true,
+      "sha256": "47a7338e6ad04a76b907ce85889538202b168e69d2cd7e6e24527abdd1f7af4c"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/category-network-wired-editorial-v2.webp",
+      "size": 143732,
+      "ok": true,
+      "sha256": "8f8346ea7a10506ce6a6c27187d3ad5349750a64dc081501d282a3e13e20ce9f"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/category-pet-comfort-editorial-v2.webp",
+      "size": 113838,
+      "ok": true,
+      "sha256": "dcd4e2fbc40974908421cefa304ee0dddbdda0895314f5df9ed3b7dd411ad5cd"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/category-pet-feeding-editorial-v2.webp",
+      "size": 158806,
+      "ok": true,
+      "sha256": "72b74a1c4e8e381adc652cf4a8ac49246ae0659208b3e857b968eb28626dfc27"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/category-pet-home-care-editorial-v2.webp",
+      "size": 131594,
+      "ok": true,
+      "sha256": "19529d055273dc0e125656ee9b8abd3677eab0ea6fa16c9d353b8fe23b7e1459"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/category-smarthome-automation-editorial-v2.webp",
+      "size": 71540,
+      "ok": true,
+      "sha256": "5cff3f7b8a3293d90bb11a51e5d694dfa81fd3d8c7d791762c5034dd802c9b8e"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/grotesk.woff2",
+      "size": 22288,
+      "ok": true,
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/homeoffice-desk-light-realistic.webp",
+      "size": 73248,
+      "ok": true,
+      "sha256": "801c4261a677b7e11140dbeb636bb146d6d3b15dca3ff094d7a58ce58c832f88"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/homeoffice-dual-monitor-dock-editorial-realistic.webp",
+      "size": 92242,
+      "ok": true,
+      "sha256": "da010b7ee71c60d1bb1f6e4a8e8245c5699da838c2174d7465d5df2ee67458a5"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/homeoffice-ergear-48x24-standing-desk-realistic.webp",
+      "size": 150284,
+      "ok": true,
+      "sha256": "72c3824bbf67163dea17ef915b39c351123bbc03c551d86d3698a5aafefb046f"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/homeoffice-insta360-link-2-editorial.webp",
+      "size": 36544,
+      "ok": true,
+      "sha256": "cb944b32ffa09eb6af5bbe88dc09e9eda71bd25981252ed9942914c25ab066ae"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/homeoffice-logitech-mx-brio-editorial.webp",
+      "size": 41566,
+      "ok": true,
+      "sha256": "45f7ff98f95f421cc712404cf448480d925923ed7ad51c4d539841c2db0f1474"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/homeoffice-monitor-arm-realistic.webp",
+      "size": 80506,
+      "ok": true,
+      "sha256": "cf996f38e949dea23cdb066b39e9f7b4a88eaf051fe52f1f28aa866a29d26a9c"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/homeoffice-urevo-smart-walking-pad-realistic.webp",
+      "size": 180154,
+      "ok": true,
+      "sha256": "c33691394eebae1ea1b83a5447acf24e5bf688f9a0ed35a02c79a1ba3f5e6589"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/homeoffice.webp",
+      "size": 82440,
+      "ok": true,
+      "sha256": "989eaa7c08e18a8c88667eacc41e4d6406a8d9641dac3607baa0ad3047be1e6f"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/manrope.woff2",
+      "size": 24532,
+      "ok": true,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/network-cable-modem-realistic.webp",
+      "size": 89216,
+      "ok": true,
+      "sha256": "1b41d37c63c939107fb4725c7e2fa95f20c7b7d8c6760f09e65df7a1ba0bba89"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/network-ethernet-adapter-realistic.webp",
+      "size": 137666,
+      "ok": true,
+      "sha256": "fd954e5ff36af45ea2e114bf95fa140cb1a70973b9c2bca61009dc3f02fb9e02"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/network-ethernet-switch-realistic.webp",
+      "size": 133316,
+      "ok": true,
+      "sha256": "6ae21e92cd81ebf2954a30206218cb410be904c1d14a54261c2545f1a0c1fb2f"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/network-mesh-router-generic-realistic.webp",
+      "size": 60066,
+      "ok": true,
+      "sha256": "655999cee76c750e75b6e39bbf9007b197c20be7d3427a9cedc769120f40898c"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/network-moca-kit-realistic.webp",
+      "size": 109216,
+      "ok": true,
+      "sha256": "92a6b9fb507baf6a9c6304a7476d591ae481c19cf306a6c6ef3f111c67805171"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/network-netgear-ms305-editorial-realistic.webp",
+      "size": 49780,
+      "ok": true,
+      "sha256": "34f472799aac34755c6baa446ccaa2b46e3e3660724f482ed825de29b82dbd61"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/network-poe-switch-realistic.webp",
+      "size": 94378,
+      "ok": true,
+      "sha256": "ff3f26fd1d51fcdd46b094b0c41da590280cf1aafc69437503fa63a7de32b1a0"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/network-router-ups-editorial-realistic.webp",
+      "size": 84756,
+      "ok": true,
+      "sha256": "568877ba583e16a408af66e13e71ef8f2548cbe4895da69fad714cab6e7d8317"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/network-tp-link-deco-be25-wifi-7-mesh-realistic.webp",
+      "size": 60066,
+      "ok": true,
+      "sha256": "655999cee76c750e75b6e39bbf9007b197c20be7d3427a9cedc769120f40898c"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/network-tp-link-deco-be63-wifi-7-mesh-realistic.webp",
+      "size": 49860,
+      "ok": true,
+      "sha256": "9fab7c3a03dfb193609eeff09c172b17d072148d2a14fce2e3d917bc77681341"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/network-tp-link-deco-be67-wifi-7-mesh-realistic.webp",
+      "size": 96532,
+      "ok": true,
+      "sha256": "e45a44f6d42120c7a76f86be2a015e81bcace4b986ffd1085ab1199f00125a8a"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/network-tp-link-deco-be85-wifi-7-mesh-realistic.webp",
+      "size": 87744,
+      "ok": true,
+      "sha256": "0e377c638963f3e2985bb03d7cc3b162a3a32979aa33f9ee797b1e7849a6a341"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/network-tp-link-tl-sg105-m2-editorial-realistic.webp",
+      "size": 81266,
+      "ok": true,
+      "sha256": "9bec9237321cba3b9e9ad7f349eccb2c368bcdd6ea54adb71dfcd4ab9e25bcea"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/network.webp",
+      "size": 120530,
+      "ok": true,
+      "sha256": "634b13e4ae941cfeb300e958e59ed4e37b111a8e9e0a3ca05a2b744e21b3045e"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/pet-air-purifier-realistic.webp",
+      "size": 216982,
+      "ok": true,
+      "sha256": "404989f851eef265d11913934e2b150efc3e21d52dd58b5ca560086729900d74"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/pet-furbo-360-dog-camera-editorial-realistic.webp",
+      "size": 109448,
+      "ok": true,
+      "sha256": "40fd6bc8340ce1a01821ae67a2304d4291110aa7e586f7e9b4984310ab345d25"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/pet-neakasa-m1-litter-box-editorial.webp",
+      "size": 55850,
+      "ok": true,
+      "sha256": "52783d8fb6ebf8ff8ab8e936aa0a43a137c8377f7cb4f9cb6cfe90bcd2534d81"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/pet-petkit-puramax-2-editorial.webp",
+      "size": 95042,
+      "ok": true,
+      "sha256": "dce2c86371bdc2552cfd8cb082aa86ae87e1742780071fb126fd91a9701dff9e"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/pet-smart-feeder-realistic.webp",
+      "size": 67882,
+      "ok": true,
+      "sha256": "1fd6ea5808fab54e41c9469624dddd91c77a74d0071bcc6c38e12cbe9058d971"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/pet.webp",
+      "size": 81950,
+      "ok": true,
+      "sha256": "9bc983192ce46a7af5b0d5173272d76908bb37d5aef74b650a4caf640ba3831d"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/plex.woff2",
+      "size": 14904,
+      "ok": true,
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/smarthome-aqara-fp2-editorial.webp",
+      "size": 76804,
+      "ok": true,
+      "sha256": "d9afc9bda98af27b7a11180ddaeaeee43c91d3f7bfc26b01ab008770f99db6fd"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/smarthome-aqara-fp300-editorial.webp",
+      "size": 41224,
+      "ok": true,
+      "sha256": "60efde2a7787d168dcb373da27c5a9e453c49ab80c7eea1cdf54848b3247b7b5"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/smarthome-aqara-hub-m3-realistic.webp",
+      "size": 119372,
+      "ok": true,
+      "sha256": "174ddcf3dc5dc925c20198138d88ad042818c0a0b07541333950389adb5abca7"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/smarthome-contact-sensor-protocol-guide-realistic.webp",
+      "size": 57428,
+      "ok": true,
+      "sha256": "b68dbbdc76c3bb6ed4e052f3e6ef9640f4e55262adea2c2693bff156b62f4a36"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/smarthome-smart-lock-realistic.webp",
+      "size": 42810,
+      "ok": true,
+      "sha256": "395dec1435112115539c187adb38f08d2daf4d9f6c123a0ee4b12173834a58ab"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/smarthome-smart-thermostat-realistic.webp",
+      "size": 51146,
+      "ok": true,
+      "sha256": "435c65fe6ed5ee99cc735be25d9503986d51f30c528e34657aa663897fd63a90"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/smarthome-video-doorbell-realistic.webp",
+      "size": 74600,
+      "ok": true,
+      "sha256": "5859a8cca4f2c40700e8a7884b489150c559a92d52cbf58e81e6aa8fc2821770"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/smarthome-water-leak-kit-realistic.webp",
+      "size": 118556,
+      "ok": true,
+      "sha256": "bff6f8a5a5d7b78daa14f47574e8e32521cea82c06b1036f80ce844e86d3863c"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/smarthome-water-valve-inline-editorial-realistic.webp",
+      "size": 116092,
+      "ok": true,
+      "sha256": "17702e2470496d96dfcc4c498592e8120d9e4b5fe89e77f7d2906638f5605e78"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/smarthome-water-valve-retrofit-editorial-realistic.webp",
+      "size": 91772,
+      "ok": true,
+      "sha256": "04800a5472485eaecc3cf953c731d26b7565b846850ddc84aeb22181d40b41ad"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/smarthome.webp",
+      "size": 98016,
+      "ok": true,
+      "sha256": "9c79959d728fc405a4b9d723db39143883142326a4eca778106fa66e45f5cf56"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/baby-bottle-sterilizer-dryer-realistic.webp",
+      "size": 79338,
+      "ok": true,
+      "sha256": "ac45dd6598bae263fd9bb53217cf2a36c083993b96e5fe9ae17bcd4902f83d3f"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/baby-brezza-smart-bottle-warmer-editorial.webp",
+      "size": 36394,
+      "ok": true,
+      "sha256": "6f0b38a804a2af06bed59662029fc4d236ce8fdf4cc1681abf31b3c3172014bf"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/baby-carrier-realistic.webp",
+      "size": 226908,
+      "ok": true,
+      "sha256": "26654afbbc47f74d49d3d37dac7948ced72fd28dae65a0152d01992c3683f1a6"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/baby-philips-avent-scf358-bottle-warmer-editorial.webp",
+      "size": 42392,
+      "ok": true,
+      "sha256": "059a34ae4680b90eeae29a1b4dacd57a7f85c8779332abdd182408064acb7af5"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/baby-second-round-editorial.webp",
+      "size": 82490,
+      "ok": true,
+      "sha256": "2e6d8e182c5ee198f87cb64b0a314187926725806d5cf27894ab8008e2cef85e"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/baby-travel-stroller-realistic.webp",
+      "size": 138706,
+      "ok": true,
+      "sha256": "5ffc94570704fca23a8c2831b50ae2392fb7b593898cbec390434a6010c1fb2c"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/baby.webp",
+      "size": 111388,
+      "ok": true,
+      "sha256": "daf40886d034374d1c2df62099267091f840dd73c45312cd349e277a16b9484a"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/category-baby-feeding-editorial-v2.webp",
+      "size": 144920,
+      "ok": true,
+      "sha256": "4d5f549dc77a4cecfb4fe5be049af8d1a827a43d0cc118f8c04b8e8d2d8c59f1"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/category-baby-sleep-editorial-v2.webp",
+      "size": 91780,
+      "ok": true,
+      "sha256": "15a9bec29cb3e398f69d2fc27ba1ccc41596552aa2a769df5fa8b43705cdc4d4"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/category-homeoffice-desks-editorial-v2.webp",
+      "size": 82472,
+      "ok": true,
+      "sha256": "9c1c17612e53a62401b5169aa65728a859d80c835fccb0ea85a2158fc5a3728f"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/category-homeoffice-ergonomics-editorial-v2.webp",
+      "size": 108940,
+      "ok": true,
+      "sha256": "a8a5e316e69185390c8ed939544212681f1a7f4c805ec3c1681aa714b8dd3f56"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/category-homeoffice-meetings-editorial-v2.webp",
+      "size": 96586,
+      "ok": true,
+      "sha256": "47914822e9add18b469cdc07303255a22b9dfbcf0c209952213bf401c93c49e4"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/category-network-wifi-editorial-v2.webp",
+      "size": 55560,
+      "ok": true,
+      "sha256": "47a7338e6ad04a76b907ce85889538202b168e69d2cd7e6e24527abdd1f7af4c"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/category-network-wired-editorial-v2.webp",
+      "size": 143732,
+      "ok": true,
+      "sha256": "8f8346ea7a10506ce6a6c27187d3ad5349750a64dc081501d282a3e13e20ce9f"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/category-pet-comfort-editorial-v2.webp",
+      "size": 113838,
+      "ok": true,
+      "sha256": "dcd4e2fbc40974908421cefa304ee0dddbdda0895314f5df9ed3b7dd411ad5cd"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/category-pet-feeding-editorial-v2.webp",
+      "size": 158806,
+      "ok": true,
+      "sha256": "72b74a1c4e8e381adc652cf4a8ac49246ae0659208b3e857b968eb28626dfc27"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/category-pet-home-care-editorial-v2.webp",
+      "size": 131594,
+      "ok": true,
+      "sha256": "19529d055273dc0e125656ee9b8abd3677eab0ea6fa16c9d353b8fe23b7e1459"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/category-smarthome-automation-editorial-v2.webp",
+      "size": 71540,
+      "ok": true,
+      "sha256": "5cff3f7b8a3293d90bb11a51e5d694dfa81fd3d8c7d791762c5034dd802c9b8e"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/grotesk.woff2",
+      "size": 22288,
+      "ok": true,
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/homeoffice-desk-light-realistic.webp",
+      "size": 73248,
+      "ok": true,
+      "sha256": "801c4261a677b7e11140dbeb636bb146d6d3b15dca3ff094d7a58ce58c832f88"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/homeoffice-dual-monitor-dock-editorial-realistic.webp",
+      "size": 92242,
+      "ok": true,
+      "sha256": "da010b7ee71c60d1bb1f6e4a8e8245c5699da838c2174d7465d5df2ee67458a5"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/homeoffice-ergear-48x24-standing-desk-realistic.webp",
+      "size": 150284,
+      "ok": true,
+      "sha256": "72c3824bbf67163dea17ef915b39c351123bbc03c551d86d3698a5aafefb046f"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/homeoffice-insta360-link-2-editorial.webp",
+      "size": 36544,
+      "ok": true,
+      "sha256": "cb944b32ffa09eb6af5bbe88dc09e9eda71bd25981252ed9942914c25ab066ae"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/homeoffice-logitech-mx-brio-editorial.webp",
+      "size": 41566,
+      "ok": true,
+      "sha256": "45f7ff98f95f421cc712404cf448480d925923ed7ad51c4d539841c2db0f1474"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/homeoffice-monitor-arm-realistic.webp",
+      "size": 80506,
+      "ok": true,
+      "sha256": "cf996f38e949dea23cdb066b39e9f7b4a88eaf051fe52f1f28aa866a29d26a9c"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/homeoffice-urevo-smart-walking-pad-realistic.webp",
+      "size": 180154,
+      "ok": true,
+      "sha256": "c33691394eebae1ea1b83a5447acf24e5bf688f9a0ed35a02c79a1ba3f5e6589"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/homeoffice.webp",
+      "size": 82440,
+      "ok": true,
+      "sha256": "989eaa7c08e18a8c88667eacc41e4d6406a8d9641dac3607baa0ad3047be1e6f"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/manrope.woff2",
+      "size": 24532,
+      "ok": true,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/network-cable-modem-realistic.webp",
+      "size": 89216,
+      "ok": true,
+      "sha256": "1b41d37c63c939107fb4725c7e2fa95f20c7b7d8c6760f09e65df7a1ba0bba89"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/network-ethernet-adapter-realistic.webp",
+      "size": 137666,
+      "ok": true,
+      "sha256": "fd954e5ff36af45ea2e114bf95fa140cb1a70973b9c2bca61009dc3f02fb9e02"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/network-ethernet-switch-realistic.webp",
+      "size": 133316,
+      "ok": true,
+      "sha256": "6ae21e92cd81ebf2954a30206218cb410be904c1d14a54261c2545f1a0c1fb2f"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/network-mesh-router-generic-realistic.webp",
+      "size": 60066,
+      "ok": true,
+      "sha256": "655999cee76c750e75b6e39bbf9007b197c20be7d3427a9cedc769120f40898c"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/network-moca-kit-realistic.webp",
+      "size": 109216,
+      "ok": true,
+      "sha256": "92a6b9fb507baf6a9c6304a7476d591ae481c19cf306a6c6ef3f111c67805171"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/network-netgear-ms305-editorial-realistic.webp",
+      "size": 49780,
+      "ok": true,
+      "sha256": "34f472799aac34755c6baa446ccaa2b46e3e3660724f482ed825de29b82dbd61"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/network-poe-switch-realistic.webp",
+      "size": 94378,
+      "ok": true,
+      "sha256": "ff3f26fd1d51fcdd46b094b0c41da590280cf1aafc69437503fa63a7de32b1a0"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/network-router-ups-editorial-realistic.webp",
+      "size": 84756,
+      "ok": true,
+      "sha256": "568877ba583e16a408af66e13e71ef8f2548cbe4895da69fad714cab6e7d8317"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/network-tp-link-deco-be25-wifi-7-mesh-realistic.webp",
+      "size": 60066,
+      "ok": true,
+      "sha256": "655999cee76c750e75b6e39bbf9007b197c20be7d3427a9cedc769120f40898c"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/network-tp-link-deco-be63-wifi-7-mesh-realistic.webp",
+      "size": 49860,
+      "ok": true,
+      "sha256": "9fab7c3a03dfb193609eeff09c172b17d072148d2a14fce2e3d917bc77681341"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/network-tp-link-deco-be67-wifi-7-mesh-realistic.webp",
+      "size": 96532,
+      "ok": true,
+      "sha256": "e45a44f6d42120c7a76f86be2a015e81bcace4b986ffd1085ab1199f00125a8a"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/network-tp-link-deco-be85-wifi-7-mesh-realistic.webp",
+      "size": 87744,
+      "ok": true,
+      "sha256": "0e377c638963f3e2985bb03d7cc3b162a3a32979aa33f9ee797b1e7849a6a341"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/network-tp-link-tl-sg105-m2-editorial-realistic.webp",
+      "size": 81266,
+      "ok": true,
+      "sha256": "9bec9237321cba3b9e9ad7f349eccb2c368bcdd6ea54adb71dfcd4ab9e25bcea"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/network.webp",
+      "size": 120530,
+      "ok": true,
+      "sha256": "634b13e4ae941cfeb300e958e59ed4e37b111a8e9e0a3ca05a2b744e21b3045e"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/pet-air-purifier-realistic.webp",
+      "size": 216982,
+      "ok": true,
+      "sha256": "404989f851eef265d11913934e2b150efc3e21d52dd58b5ca560086729900d74"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/pet-furbo-360-dog-camera-editorial-realistic.webp",
+      "size": 109448,
+      "ok": true,
+      "sha256": "40fd6bc8340ce1a01821ae67a2304d4291110aa7e586f7e9b4984310ab345d25"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/pet-neakasa-m1-litter-box-editorial.webp",
+      "size": 55850,
+      "ok": true,
+      "sha256": "52783d8fb6ebf8ff8ab8e936aa0a43a137c8377f7cb4f9cb6cfe90bcd2534d81"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/pet-petkit-puramax-2-editorial.webp",
+      "size": 95042,
+      "ok": true,
+      "sha256": "dce2c86371bdc2552cfd8cb082aa86ae87e1742780071fb126fd91a9701dff9e"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/pet-smart-feeder-realistic.webp",
+      "size": 67882,
+      "ok": true,
+      "sha256": "1fd6ea5808fab54e41c9469624dddd91c77a74d0071bcc6c38e12cbe9058d971"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/pet.webp",
+      "size": 81950,
+      "ok": true,
+      "sha256": "9bc983192ce46a7af5b0d5173272d76908bb37d5aef74b650a4caf640ba3831d"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/plex.woff2",
+      "size": 14904,
+      "ok": true,
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/smarthome-aqara-fp2-editorial.webp",
+      "size": 76804,
+      "ok": true,
+      "sha256": "d9afc9bda98af27b7a11180ddaeaeee43c91d3f7bfc26b01ab008770f99db6fd"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/smarthome-aqara-fp300-editorial.webp",
+      "size": 41224,
+      "ok": true,
+      "sha256": "60efde2a7787d168dcb373da27c5a9e453c49ab80c7eea1cdf54848b3247b7b5"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/smarthome-aqara-hub-m3-realistic.webp",
+      "size": 119372,
+      "ok": true,
+      "sha256": "174ddcf3dc5dc925c20198138d88ad042818c0a0b07541333950389adb5abca7"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/smarthome-contact-sensor-protocol-guide-realistic.webp",
+      "size": 57428,
+      "ok": true,
+      "sha256": "b68dbbdc76c3bb6ed4e052f3e6ef9640f4e55262adea2c2693bff156b62f4a36"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/smarthome-smart-lock-realistic.webp",
+      "size": 42810,
+      "ok": true,
+      "sha256": "395dec1435112115539c187adb38f08d2daf4d9f6c123a0ee4b12173834a58ab"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/smarthome-smart-thermostat-realistic.webp",
+      "size": 51146,
+      "ok": true,
+      "sha256": "435c65fe6ed5ee99cc735be25d9503986d51f30c528e34657aa663897fd63a90"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/smarthome-video-doorbell-realistic.webp",
+      "size": 74600,
+      "ok": true,
+      "sha256": "5859a8cca4f2c40700e8a7884b489150c559a92d52cbf58e81e6aa8fc2821770"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/smarthome-water-leak-kit-realistic.webp",
+      "size": 118556,
+      "ok": true,
+      "sha256": "bff6f8a5a5d7b78daa14f47574e8e32521cea82c06b1036f80ce844e86d3863c"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/smarthome-water-valve-inline-editorial-realistic.webp",
+      "size": 116092,
+      "ok": true,
+      "sha256": "17702e2470496d96dfcc4c498592e8120d9e4b5fe89e77f7d2906638f5605e78"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/smarthome-water-valve-retrofit-editorial-realistic.webp",
+      "size": 91772,
+      "ok": true,
+      "sha256": "04800a5472485eaecc3cf953c731d26b7565b846850ddc84aeb22181d40b41ad"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/smarthome.webp",
+      "size": 98016,
+      "ok": true,
+      "sha256": "9c79959d728fc405a4b9d723db39143883142326a4eca778106fa66e45f5cf56"
+    }
+  ]
+}

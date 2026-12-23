@@ -4,6 +4,8 @@ import "./globals.css";
 import "./network.css";
 import "../../shared/discovery.css";
 import "../../shared/shopping.css";
+import "../../shared/studio.css";
+import { StudioPreferences } from "../../shared/StudioPreferences";
 import { SiteChrome } from "@/components/LayoutParts";
 import { ClarityAnalytics } from "@/components/ClarityAnalytics";
 import { CommerceAnalytics } from "@/components/CommerceAnalytics";
@@ -42,8 +44,9 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   const clarityProjectId = process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID ?? "xlte5zsd33";
 
   return (
-    <html lang={market?.languageTag ?? "en-US"} data-commerce-release={commerceReleaseId()}>
+    <html suppressHydrationWarning lang={market?.languageTag ?? "en-US"} data-commerce-release={commerceReleaseId()}>
       <head>
+        <StudioPreferences />
         {/* @ts-expect-error Impact verification requires its non-standard meta value attribute. */}
         <meta name="impact-site-verification" value="ba96bb1e-788f-4f05-80ec-38b7ceb8d31a" />
         <meta name="msvalidate.01" content="1925B816DE0B8EE2EF64514E52A1D382" />

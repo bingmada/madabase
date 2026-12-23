@@ -1,4 +1,4 @@
-import { ArrowRight, CheckCircle2, Menu, Scale, Search, ShieldCheck } from "lucide-react";
+import { ArrowRight, CheckCircle2, Scale, Search, ShieldCheck } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { buyerFacingSummary } from "@/lib/conversion-copy";
@@ -8,88 +8,23 @@ import type { SiteDecisionModule } from "@/lib/site-decision-modules";
 import type { SiteConfig } from "@/lib/sites";
 import type { Product, Roundup } from "@/lib/types";
 import { TaskNavigation } from "./TaskNavigation";
-import { NavigationDisclosure } from "./NavigationDisclosure";
 import { PageCommissionDisclosure } from "./PageCommissionDisclosure";
-import { SearchForm } from "../../shared/SearchControls";
 import { NetworkChrome } from "./NetworkChrome";
 
-const siteLabels = { pet: "Pet care", homeoffice: "Home office", baby: "Baby gear", network: "Home networking", smarthome: "Smart home" };
+import { StudioHeader } from "../../shared/StudioHeader";
+import { RoomCover } from "./RoomCover";
 
 export function SiteChrome({ site, children }: { site: SiteConfig; children: React.ReactNode }) {
   if (site.key === "network") return <NetworkChrome site={site}>{children}</NetworkChrome>;
   return (
-    <body
-      style={
-        {
-          "--brand": site.theme.brand,
-          "--brand-strong": site.theme.brandStrong,
-          "--brand-soft": site.theme.brandSoft,
-          "--accent": site.theme.accent,
-          "--accent-soft": site.theme.accentSoft,
-        } as React.CSSProperties
-      }
-    >
-      <header className="sticky top-0 z-50 border-b border-[var(--border)] bg-white/95 backdrop-blur">
-        <div className="shell flex min-h-16 items-center justify-between gap-4 py-3">
-          <Link className="shrink-0 text-lg font-black leading-tight text-[var(--brand-strong)] sm:text-xl" href="/" aria-label={`Madabase ${siteLabels[site.key]} home`}>
-            Madabase
-            <span className="mt-1 block text-xs font-semibold text-[var(--muted)]">{siteLabels[site.key]}</span>
-          </Link>
-          <nav className="hidden min-w-0 flex-nowrap items-center justify-end gap-x-3 whitespace-nowrap text-sm font-semibold xl:flex xl:gap-x-4" aria-label="Primary navigation">
-            <Link className="font-black hover:underline" href="/#choose-products">Compare models</Link>
-            <Link className="hover:underline" href="/search">Search</Link>
-            {site.key === "homeoffice" ? <Link className="hover:underline" href="/compatibility">Compatibility</Link> : null}
-            <Link className="hidden hover:text-[var(--brand-strong)] sm:inline" href="/">
-              Home
-            </Link>
-            {site.categories.map((category) => (
-              <Link className={"hover:text-[var(--brand-strong)]"} href={`/categories/${category.slug}`} key={category.slug}>
-                {category.name}
-              </Link>
-            ))}
-            <Link className="hidden hover:text-[var(--brand-strong)] sm:inline" href="/#guides">
-              Guides
-            </Link>
-            {(
-              <Link className="hidden hover:text-[var(--brand-strong)] sm:inline" href="/#tools">Tools</Link>
-            )}
-            <Link className="hidden hover:text-[var(--brand-strong)] sm:inline" href="/methodology">
-              Methodology
-            </Link>
-          </nav>
-          <NavigationDisclosure className="relative xl:hidden">
-            <summary className="button-secondary list-none cursor-pointer px-3 py-2" aria-label="Open navigation menu">
-              <Menu aria-hidden="true" size={17} />
-              <span>Browse</span>
-            </summary>
-            <div className="panel absolute right-0 top-full z-50 mt-2 max-h-[calc(100dvh-6rem)] w-56 overflow-y-auto p-2 shadow-[var(--shadow)]">
-              <nav className="grid gap-1 text-sm font-semibold" aria-label="Mobile navigation">
-                <Link className="rounded-md px-3 py-2 font-black" href="/#choose-products">Find &amp; compare models</Link>
-                <Link className="rounded-md px-3 py-2 font-black" href="/search">Search the library</Link>
-                {site.key === "homeoffice" ? <Link className="rounded-md px-3 py-2" href="/compatibility">Compatibility & upgrades</Link> : null}
-                <Link className="rounded-md px-3 py-2 hover:bg-[var(--surface-muted)]" href="/">Home</Link>
-                {site.categories.map((category) => (
-                  <Link className="rounded-md px-3 py-2 hover:bg-[var(--surface-muted)]" href={`/categories/${category.slug}`} key={category.slug}>
-                    {category.name}
-                  </Link>
-                ))}
-                <Link className="rounded-md px-3 py-2 hover:bg-[var(--surface-muted)]" href="/#guides">Guides</Link>
-                {(
-                  <Link className="rounded-md px-3 py-2 hover:bg-[var(--surface-muted)]" href="/#tools">Tools</Link>
-                )}
-                <Link className="rounded-md px-3 py-2 hover:bg-[var(--surface-muted)]" href="/methodology">Methodology</Link>
-              </nav>
-            </div>
-          </NavigationDisclosure>
-        </div>
-      </header>
-      <div className="discovery-strip"><div className="shell">
-        <SearchForm compact />
-        <NavigationDisclosure className="mt-2">
-          <summary className="w-fit cursor-pointer text-sm font-semibold text-[var(--brand-strong)]">Browse guide topics</summary>
-          <TaskNavigation site={site.key} />
-        </NavigationDisclosure>
-      </div></div>
+    <body data-site={site.key}>
+      <StudioHeader site={site.key} nav={[
+        ["Guides","/#guides"],["Compare","/#choose-products"],["Tools","/#tools"],
+        ...(site.key==="homeoffice"?[["Compatibility","/compatibility"]]:[]),
+        ...site.categories.map(c=>[c.name,"/categories/"+c.slug]),["Methodology","/methodology"]
+      ]}>
+        <details><summary>Browse guide topics</summary><TaskNavigation site={site.key}/></details>
+      </StudioHeader>
       {children}
       <footer className="border-t border-[var(--border)] bg-white">
         <div className="shell py-8 text-sm leading-6 text-[var(--muted)]">
@@ -141,29 +76,7 @@ export function Hero({ site }: { site: SiteConfig }) {
     network: { title: "Find the right equipment for your network.", detail: "Compare Wi-Fi, wired connections and backup power by your layout and devices." },
     smarthome: { title: "Choose smart-home gear that fits your home.", detail: "Compare locks, cameras, climate controls and automation gear by installation, compatibility and ongoing cost." },
   }[site.key];
-  return (
-    <section className="border-b border-[var(--border)] bg-[var(--brand-soft)]">
-      <div className="shell py-8 sm:py-10">
-        <div className="max-w-3xl">
-          <p className="eyebrow">Madabase · {siteLabels[site.key]}</p>
-          <h1 className="mt-3 text-3xl font-black leading-tight sm:text-4xl">{copy.title}</h1>
-          <p className="mt-3 max-w-2xl leading-7 text-[var(--muted)]">{copy.detail}</p>
-          <nav className="mt-5 flex flex-wrap gap-2" aria-label={`Browse ${siteLabels[site.key]} categories`}>
-            {site.categories.map(category => <Link className="rounded-md border border-[var(--border)] bg-white px-4 py-2 text-sm font-bold hover:border-[var(--brand)]" href={`/categories/${category.slug}`} key={category.slug}>{category.name} →</Link>)}
-          </nav>
-          <div className="mt-5 flex flex-wrap items-center gap-4">
-            <Link className="inline-flex items-center gap-2 font-bold text-[var(--brand-strong)] underline underline-offset-4" href="#choose-products">
-              Find &amp; compare models
-              <ArrowRight aria-hidden="true" size={16} />
-            </Link>
-            <Link className="text-sm font-semibold underline underline-offset-4" href="#guides">
-              Guides &amp; setup help
-            </Link>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
+  return <RoomCover site={site} {...copy}/>;
 }
 
 export function TrustBar() {
@@ -248,7 +161,7 @@ export function ProductCard({ product }: { product: Product }) {
       <div className="p-5">
         <div>
           <p className="text-xs font-bold uppercase text-[var(--muted)]">{product.brand}</p>
-          <h3 className="mt-1 text-xl font-bold">{displayName}</h3>
+          <h3 className="mt-1 text-xl font-bold"><Link href={`/reviews/${product.slug}`}>{displayName}</Link></h3>
         </div>
         <p className="mt-3 leading-7 text-[var(--muted)]">{buyerFacingSummary(product.summary)}</p>
         <p className="mt-3 text-sm font-semibold text-[var(--brand-strong)]">Best for: {product.bestFor}</p>

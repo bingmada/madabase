@@ -5,7 +5,8 @@ import { siteDescription, siteName, siteUrl } from "@/lib/seo";
 import "./globals.css";
 import "../../shared/discovery.css";
 import "../../shared/shopping.css";
-import { SearchForm } from "../../shared/SearchControls";
+import "../../shared/studio.css";
+import { StudioPreferences } from "../../shared/StudioPreferences";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -17,8 +18,9 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html suppressHydrationWarning lang="en">
       <head>
+        <StudioPreferences />
         {/* @ts-expect-error Impact verification requires its non-standard value attribute. */}
         <meta name="impact-site-verification" value="ba96bb1e-788f-4f05-80ec-38b7ceb8d31a" />
         <meta name="msvalidate.01" content="1925B816DE0B8EE2EF64514E52A1D382" />
@@ -27,7 +29,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body>
         <Analytics projectId={process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID ?? "xlte5zsd33"} />
         <Header />
-        <div className="discovery-strip"><div className="shell"><SearchForm compact /></div></div>
         {children}
         <Footer />
       </body>

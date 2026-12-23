@@ -1,3 +1,4 @@
+import {ModelScene} from "./ModelScene";
 import Link from "next/link";
 import Image from "next/image";
 import type { CSSProperties } from "react";
@@ -57,7 +58,7 @@ export function NetworkReview({site,product,market,variant}:{site:SiteConfig;pro
   const actualImage=!isEditorialCategoryImage(image)&&!product.imageAlt?.startsWith("Editorial ");
   return <main className="shell network-article" lang="en" data-network-model="true">
     {!market?<><JsonLd data={breadcrumbSchema(site,[{name:"Home",path:"/"},{name:product.name,path}])}/><JsonLd data={productNotesSchema(site,product)}/></>:null}
-    <NetworkPageLead path={path} market={market}/><header lang={variant?market?.languageTag:"en"}><p className="eyebrow">{product.brand} · model reference</p><h1>{variant?.title??productPageTitle(product)}</h1><p className="network-dek">{variant?.dek??product.summary}</p><p className="network-article-meta">{site.name} editorial desk{product.updatedAt?` · Updated ${product.updatedAt}`:""}</p></header>
+    <NetworkPageLead path={path} market={market}/><header lang={variant?market?.languageTag:"en"}>{!market&&!actualImage?<ModelScene product={product}/>:null}<p className="eyebrow">{product.brand} · model reference</p><h1>{variant?.title??productPageTitle(product)}</h1><p className="network-dek">{variant?.dek??product.summary}</p><p className="network-article-meta">{site.name} editorial desk{product.updatedAt?` · Updated ${product.updatedAt}`:""}</p></header>
     {market?<NetworkRegionalScope market={market}/>:null}
     <section className="network-decision" aria-labelledby="model-decision"><h2 id="model-decision">The decision</h2><p>{product.verdict??product.purchaseCheck}</p></section>
     {variant?<section className="network-article-section prose-lite" lang={market?.languageTag}><h2>{market?.labels.quickAnswer}</h2><p>{variant.quickAnswer}</p>{variant.sections.map(section=><section key={section.heading}><h2>{section.heading}</h2><p>{section.body}</p></section>)}</section>:null}

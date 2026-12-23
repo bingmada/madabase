@@ -54,7 +54,6 @@ export default async function HomePage() {
       <JsonLd data={websiteSchema(site)} />
       <JsonLd data={itemListSchema(site, `${site.name} models, buying guides and tools`, discoveryItems)} />
       <Hero site={site} />
-      {site.key === "smarthome" && <div className="shell pt-5"><Link className="font-bold text-[var(--brand-strong)] underline" href="/guides/tapo-p125m-vs-p110m">Choosing a Matter plug? Compare Tapo P110M and P125M →</Link></div>}
       <section className="shell py-8 sm:py-10" id="reviews" aria-label="Find and compare products">
         <ShoppingBrowser choices={choices} initialSite={site.key} />
       </section>

@@ -397,7 +397,7 @@ export function TapoTool() {
     <>
       <section className={styles.models} aria-label="US Matter plug options">
         {(["P110M", "P125M"] as const).map((id, i) => (
-          <article key={id}>
+          <article key={id} data-picked={shown && result.id===id}>
             <svg
               width="34"
               height="34"
