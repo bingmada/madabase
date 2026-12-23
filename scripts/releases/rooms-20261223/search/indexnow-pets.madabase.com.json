@@ -1,0 +1,26 @@
+{
+  "revision": "a007dea4a3537ea2544007578520fe0db65c80de",
+  "host": "pets.madabase.com",
+  "urls": [
+    "https://pets.madabase.com/",
+    "https://pets.madabase.com/best/best-automatic-cat-feeders",
+    "https://pets.madabase.com/best/best-dog-beds-and-comfort-upgrades",
+    "https://pets.madabase.com/best/best-pet-cameras-for-apartments",
+    "https://pets.madabase.com/best/best-pet-odor-and-litter-upgrades",
+    "https://pets.madabase.com/best/coway-mighty2-vs-shark-neverchange-max",
+    "https://pets.madabase.com/best/coway-mighty2-vs-winix-5510-vs-levoit-vital-200s",
+    "https://pets.madabase.com/best/furbo-360-vs-wyze-cam-pan-v3-for-pets",
+    "https://pets.madabase.com/best/levoit-vital-200s-p-vs-shark-neverchange-max",
+    "https://pets.madabase.com/best/neakasa-m1-plus-vs-petkit-puramax-2",
+    "https://pets.madabase.com/best/petlibro-one-rfid-vs-granary-smart-feeder",
+    "https://pets.madabase.com/categories/comfort",
+    "https://pets.madabase.com/categories/feeding",
+    "https://pets.madabase.com/categories/home-care"
+  ],
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "status": "accepted",
+  "startedAt": "2026-12-23T11:59:21+00:00",
+  "ownershipVerified": true,
+  "http": 200,
+  "finishedAt": "2026-12-23T11:59:24+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "revision": "a007dea4a3537ea2544007578520fe0db65c80de",
+  "host": "smarthome.madabase.com",
+  "urls": [
+    "https://smarthome.madabase.com/",
+    "https://smarthome.madabase.com/best/aqara-fp300-vs-fp2",
+    "https://smarthome.madabase.com/best/aqara-t1-vs-yolink-bulldog-vs-moen-flo",
+    "https://smarthome.madabase.com/best/aqara-u400-vs-u100",
+    "https://smarthome.madabase.com/best/aqara-vs-govee-vs-xsense-vs-yolink-leak-sensors",
+    "https://smarthome.madabase.com/best/best-smart-water-shutoff-valves-retrofit-inline",
+    "https://smarthome.madabase.com/best/best-tapo-matter-smart-plug-for-energy-or-compact-control",
+    "https://smarthome.madabase.com/best/best-water-leak-sensors-for-sinks-water-heaters",
+    "https://smarthome.madabase.com/best/ecobee-premium-vs-nest-learning-thermostat-4th-gen",
+    "https://smarthome.madabase.com/best/eufy-e340-vs-ring-battery-doorbell-plus",
+    "https://smarthome.madabase.com/best/eufy-e340-vs-tapo-d210",
+    "https://smarthome.madabase.com/best/matter-starter-kit-hub-sensor-smart-plug",
+    "https://smarthome.madabase.com/best/ring-battery-doorbell-plus-2nd-gen-vs-tapo-d210",
+    "https://smarthome.madabase.com/best/schlage-encode-plus-vs-aqara-u100",
+    "https://smarthome.madabase.com/best/schlage-encode-plus-vs-yale-assure-lock-2-touch",
+    "https://smarthome.madabase.com/best/ultraloq-bolt-se-vs-aqara-u400",
+    "https://smarthome.madabase.com/categories/access",
+    "https://smarthome.madabase.com/categories/automation",
+    "https://smarthome.madabase.com/categories/cameras",
+    "https://smarthome.madabase.com/categories/climate"
+  ],
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "status": "accepted",
+  "startedAt": "2026-12-23T11:58:14+00:00",
+  "ownershipVerified": true,
+  "http": 200,
+  "finishedAt": "2026-12-23T11:58:17+00:00"
+}

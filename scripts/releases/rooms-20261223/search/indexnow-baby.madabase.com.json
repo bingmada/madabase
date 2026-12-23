@@ -1,0 +1,25 @@
+{
+  "revision": "a007dea4a3537ea2544007578520fe0db65c80de",
+  "host": "baby.madabase.com",
+  "urls": [
+    "https://baby.madabase.com/",
+    "https://baby.madabase.com/best/best-baby-carriers-and-sleep-routine-upgrades",
+    "https://baby.madabase.com/best/best-baby-carriers-by-age-and-position",
+    "https://baby.madabase.com/best/best-baby-monitors-for-apartments",
+    "https://baby.madabase.com/best/best-bottle-sterilizers-and-dryers",
+    "https://baby.madabase.com/best/best-travel-strollers",
+    "https://baby.madabase.com/best/dr-browns-vs-baby-brezza-sterilizer-dryer",
+    "https://baby.madabase.com/best/momcozy-deepclean-d8-vs-kleanpal-pro",
+    "https://baby.madabase.com/best/philips-avent-scf358-vs-baby-brezza-smart-bottle-warmer",
+    "https://baby.madabase.com/categories/feeding",
+    "https://baby.madabase.com/categories/gear",
+    "https://baby.madabase.com/categories/sleep",
+    "https://baby.madabase.com/categories/travel"
+  ],
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "status": "accepted",
+  "startedAt": "2026-12-23T11:59:02+00:00",
+  "ownershipVerified": true,
+  "http": 200,
+  "finishedAt": "2026-12-23T11:59:05+00:00"
+}

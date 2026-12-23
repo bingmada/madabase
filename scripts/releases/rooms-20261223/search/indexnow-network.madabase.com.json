@@ -1,0 +1,19 @@
+{
+  "revision": "a007dea4a3537ea2544007578520fe0db65c80de",
+  "host": "network.madabase.com",
+  "urls": [
+    "https://network.madabase.com/",
+    "https://network.madabase.com/categories/backup",
+    "https://network.madabase.com/categories/wifi",
+    "https://network.madabase.com/categories/wired",
+    "https://network.madabase.com/reviews/apc-be600m1-router-ups",
+    "https://network.madabase.com/reviews/tp-link-deco-be63-wifi-7-mesh",
+    "https://network.madabase.com/reviews/tp-link-tl-sg105-m2-2-5g-switch"
+  ],
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "status": "accepted",
+  "startedAt": "2026-12-23T11:57:43+00:00",
+  "ownershipVerified": true,
+  "http": 200,
+  "finishedAt": "2026-12-23T11:57:47+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "revision": "a007dea4a3537ea2544007578520fe0db65c80de",
+  "host": "homeoffice.madabase.com",
+  "urls": [
+    "https://homeoffice.madabase.com/",
+    "https://homeoffice.madabase.com/best/best-dual-monitor-docks-mac-windows",
+    "https://homeoffice.madabase.com/best/best-ergonomic-chairs-under-500",
+    "https://homeoffice.madabase.com/best/best-home-office-cable-management",
+    "https://homeoffice.madabase.com/best/best-home-office-lighting-for-video-calls-in-small-rooms",
+    "https://homeoffice.madabase.com/best/best-monitor-arms-for-home-office",
+    "https://homeoffice.madabase.com/best/best-monitor-arms-for-walking-desks",
+    "https://homeoffice.madabase.com/best/best-walking-pad-and-monitor-arm-setup",
+    "https://homeoffice.madabase.com/best/displaylink-vs-thunderbolt-dock-dual-monitors",
+    "https://homeoffice.madabase.com/best/ergotron-hx-vs-huanuo-titanlift",
+    "https://homeoffice.madabase.com/best/logitech-litra-glow-vs-elgato-key-light-neo",
+    "https://homeoffice.madabase.com/best/logitech-mx-brio-vs-insta360-link-2",
+    "https://homeoffice.madabase.com/categories/desks",
+    "https://homeoffice.madabase.com/categories/ergonomics",
+    "https://homeoffice.madabase.com/categories/meetings"
+  ],
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "status": "accepted",
+  "startedAt": "2026-12-23T11:58:39+00:00",
+  "ownershipVerified": true,
+  "http": 200,
+  "finishedAt": "2026-12-23T11:58:43+00:00"
+}

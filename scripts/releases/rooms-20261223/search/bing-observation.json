@@ -1,0 +1,17 @@
+{
+  "revision": "a007dea4a3537ea2544007578520fe0db65c80de",
+  "source": "Bing Webmaster Tools / IndexNow",
+  "observedDate": "2026-12-23",
+  "windowHours": 12,
+  "initialReportedCounts": "Zero for all six properties in the previous 9-hour check",
+  "observedCounts": {
+    "madabase.com": 1,
+    "network.madabase.com": 7,
+    "smarthome.madabase.com": 20,
+    "homeoffice.madabase.com": 15,
+    "baby.madabase.com": 13,
+    "pets.madabase.com": 14
+  },
+  "total": 70,
+  "scope": "Aggregate numbers matched the six API batches. Individual report rows lagged. No assertion of indexing or ranking."
+}
