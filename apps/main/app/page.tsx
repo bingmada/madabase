@@ -7,12 +7,25 @@ import { TrackedLink } from "@/components/TrackedLink";
 import { guides, publications, researchItems } from "@/lib/content";
 import { ShoppingBrowser } from "../../shared/ShoppingBrowser";
 import type { ShoppingChoice } from "../../shared/shopping";
+import { scenes } from "../../shared/room-data";
+import { rooms } from "../../shared/studio-rooms";
 import shoppingCatalog from "@/lib/shopping-catalog.json";
 import { pageMetadata, siteDescription, siteName, siteUrl } from "@/lib/seo";
 
 export const metadata = pageMetadata(`${siteName} | Independent buying research`, siteDescription);
 
 
+
+// The house pins open individual products. The category rail still opens rooms.
+const featuredModels = rooms.map(room => {
+  for (const [slug, , , , name] of scenes[room.id].spots) {
+    const model = shoppingCatalog.find(item => item.id === room.id + ":" + slug);
+    if (model?.retailerLinkProvided && model.href === room.url + "reviews/" + slug) {
+      return { name, href: model.href };
+    }
+  }
+  return null;
+});
 
 const decisionPaths = [
   {
@@ -51,7 +64,7 @@ export default function HomePage() {
       <JsonLd data={organization} />
       <JsonLd data={website} />
 
-      <StudioHome />
+      <StudioHome featured={featuredModels} />
       <InFocus />
       <div className="shell"><ShoppingBrowser choices={shoppingCatalog as ShoppingChoice[]} title="Find a model for the job" /></div>
 

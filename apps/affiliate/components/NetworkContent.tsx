@@ -1,3 +1,4 @@
+import { scenes } from "../../shared/room-data";
 import {ModelScene} from "./ModelScene";
 import Link from "next/link";
 import Image from "next/image";
@@ -53,12 +54,22 @@ export function NetworkComparison({site,roundup,market}:{site:SiteConfig;roundup
 
 export function NetworkReview({site,product,market,variant}:{site:SiteConfig;product:Product;market?:MarketProfile;variant?:LocalizedMarketVariant}) {
   const path=`/reviews/${product.slug}`;const commerce=reviewCommerceProduct("network",product);const alternative=commerce&&commerce.slug!==product.slug;
+  const featured = !market && !alternative && !product.referenceOnly
+    ? scenes.network.spots.find(([slug]) => slug === product.slug) : undefined;
   const block=findAmazonOfferBlock(product);const presentation=productEvidencePresentation(product);
   const image=editorialImageForDisplay(product.amazonImage??product.image);
   const actualImage=!isEditorialCategoryImage(image)&&!product.imageAlt?.startsWith("Editorial ");
   return <main className="shell network-article" lang="en" data-network-model="true">
     {!market?<><JsonLd data={breadcrumbSchema(site,[{name:"Home",path:"/"},{name:product.name,path}])}/><JsonLd data={productNotesSchema(site,product)}/></>:null}
-    <NetworkPageLead path={path} market={market}/><header lang={variant?market?.languageTag:"en"}>{!market&&!actualImage?<ModelScene product={product}/>:null}<p className="eyebrow">{product.brand} · model reference</p><h1>{variant?.title??productPageTitle(product)}</h1><p className="network-dek">{variant?.dek??product.summary}</p><p className="network-article-meta">{site.name} editorial desk{product.updatedAt?` · Updated ${product.updatedAt}`:""}</p></header>
+    <NetworkPageLead path={path} market={market}/><header lang={variant?market?.languageTag:"en"}>{!market&&!actualImage?<ModelScene product={product}/>:null}<p className="eyebrow">{product.brand} · model reference</p><h1>{variant?.title??productPageTitle(product)}</h1>
+      {featured && !block && commerce?.offers[0] && product.offers.some(offer => offer.url === commerce.offers[0].url) ? (
+        <div className="room-product-option" data-first-viewport-commerce="true">
+          <strong>{commerce.amazonTitle ?? commerce.name}</strong>
+          <p>{featured[5]} <a href="#model-buying-option">All buying checks ↓</a></p>
+          <AffiliateButton site="network" product={commerce} offer={commerce.offers[0]} position="network-model-first-viewport" appearance="room" firstViewport sticky={false} resolveCreatorsListing={false} />
+        </div>
+      ) : null}
+      <p className="network-dek">{variant?.dek??product.summary}</p><p className="network-article-meta">{site.name} editorial desk{product.updatedAt?` · Updated ${product.updatedAt}`:""}</p></header>
     {market?<NetworkRegionalScope market={market}/>:null}
     <section className="network-decision" aria-labelledby="model-decision"><h2 id="model-decision">The decision</h2><p>{product.verdict??product.purchaseCheck}</p></section>
     {variant?<section className="network-article-section prose-lite" lang={market?.languageTag}><h2>{market?.labels.quickAnswer}</h2><p>{variant.quickAnswer}</p>{variant.sections.map(section=><section key={section.heading}><h2>{section.heading}</h2><p>{section.body}</p></section>)}</section>:null}

@@ -9,7 +9,7 @@ const next=JSON.parse(readFileSync(process.argv[3]));
 const lib=name=>load('../../lib/'+name+'.ts');
 const all=lib("shopping-catalog").allShoppingChoices();
 const report={};
-for(const [site,scene] of Object.entries(lib("room-data").scenes)){
+for(const [site,scene] of Object.entries(load("../../../shared/room-data.ts").scenes)){
   const host=(site==="pet"?"pets":site)+".madabase.com", origin="https://"+host;
   const choices=all.filter(choice=>choice.site===site);
   const purchases=lib('catalog-purchase').catalogPurchases(site,choices);
