@@ -1,0 +1,62 @@
+{
+  "revision": "232a274eb7cc47b6405155a0d6037859d9e05cca",
+  "branch": "codex/studio-deploy-20261223",
+  "localSource": "c56f8f00d8597a4aac1818a0780ed45395987a6d",
+  "priorRuntime": "482a3813f752ccca165b2bb96b4834caab6903cd",
+  "activatedAt": "2026-12-23T16:34:19+08:00",
+  "delivery": "Built and packaged with local Node 20. Server fetched Git revision in an independent checkout, checked both SHA256 digests and extracted the archives. No server build.",
+  "remoteHeadVerified": true,
+  "serverHeadVerified": true,
+  "packageDigestsVerified": true,
+  "builds": {
+    "main": {
+      "buildId": "5U5ZMLCE_mX-PyG7EeV0F",
+      "sha256": "a597c98d7ecd72e74ff33eb929b13b4c31eccded896bec2ecd007ed56854dbf5",
+      "bytes": 32684284,
+      "distDir": ".next-release",
+      "archivePath": "apps/main/.release/main-runtime.tgz",
+      "archiveFiles": 5058,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    },
+    "affiliate": {
+      "buildId": "ewlXoqy_d_2Tx2D21QXAW",
+      "sha256": "6e4b515e829afd0c7e453d32c2b6a861162d3702029a4321035635432169627b",
+      "bytes": 65240279,
+      "distDir": ".next-release",
+      "archivePath": "apps/affiliate/.release/affiliate-runtime.tgz",
+      "archiveFiles": 6346,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    }
+  },
+  "origin": {
+    "status": "origin-verified",
+    "currentPointersVerified": true,
+    "criticalPages": 33,
+    "hostSitemaps": 6,
+    "services": {
+      "main": "active",
+      "affiliate": "active"
+    },
+    "restartsAfterSwitch": [
+      0,
+      0
+    ],
+    "recoveryTimer": "inactive"
+  },
+  "public": {
+    "criticalPages": 33,
+    "sitemaps": 6,
+    "redirects": 6,
+    "failed": 0,
+    "studioAssets": 27,
+    "matchingScriptsAndStyles": 118,
+    "qaApiPassed": 16,
+    "browserPath": "Home > Smart home > Aqara Smart Lock U400 > product page with retailer link. The first load showed the prior Smart home header. A fresh visit showed the new header and model links.",
+    "retailerLinksFollowed": false,
+    "notes": "One initial API check encountered a proxy 503. The complete rerun passed. One static file needed a retry and then matched the package."
+  },
+  "localPagesCompared": 1146,
+  "excluded": "The separate shop-the-room concept with direct merchant buttons was not deployed."
+}
