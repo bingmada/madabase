@@ -10,6 +10,12 @@
     "packages/*"
   ],
   "scripts": {
+    "release:accept": "python3 scripts/search_release.py accept",
+    "search:stage": "python3 scripts/search_release.py stage",
+    "search:publish": "python3 scripts/search_release.py publish",
+    "search:check": "python3 scripts/search_release.py check",
+    "search:watch": "python3 scripts/search_release.py watch",
+    "search:test": "python3 -m unittest discover -s scripts -p test_search_release.py",
     "dev:main": "npm run dev --workspace apps/main",
     "dev": "npm run dev:main",
     "dev:affiliate": "npm run dev --workspace apps/affiliate",
