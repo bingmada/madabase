@@ -133,8 +133,9 @@ def check_page(item):
     return url
 
 
-def verified_release(folder):
-    prod = read(folder / "production-receipt.json")
+def verified_release(folder, prod=None):
+    if prod is None:
+        prod = read(folder / "production-receipt.json")
     qa = read(folder / "public-acceptance.json")
     require(re.fullmatch("[0-9a-f]{40}", prod["revision"]), "Bad revision")
     require(prod.get("serverHeadVerified") is True and prod.get("packageDigestsVerified") is True
@@ -145,6 +146,46 @@ def verified_release(folder):
     require({k: v["buildId"] for k,v in prod["builds"].items()} == qa["buildIds"],
             "Build ID mismatch")
     return prod, qa
+
+
+def activated_at(prod):
+    timestamp = dt.datetime.fromisoformat(prod["activatedAt"].replace("Z", "+00:00"))
+    require(timestamp.tzinfo is not None, "Include a time zone in activatedAt")
+    return timestamp
+
+
+def accept_release(folder, prod):
+    """Persist the deployment before the first network call so watch can recover."""
+    verified_release(folder, prod)
+    activated_at(prod)
+    actual = read(folder / "artifact.json")["artifacts"]
+    require(set(prod["builds"]) == set(actual) == {"main", "affiliate"} and all(
+        actual[k]["buildId"] == b["buildId"] and actual[k]["sha256"] == b["sha256"]
+        for k, b in prod["builds"].items()), "Release artifacts differ from production")
+    path = folder / "production-receipt.json"
+    if path.exists():
+        require(read(path) == prod, "Cannot replace an existing production receipt")
+    else:
+        save(path, prod)
+    return process(folder, "publish")
+
+
+def earlier_gaps(paths, current):
+    # A fast follow-up deployment must not silently bury unfinished notifications.
+    # Never send against an older build. Report it for reconciliation only.
+    gaps = []
+    for path in paths:
+        out = path.parent / "search"
+        if path.parent == current or not out.is_dir():
+            continue
+        try:
+            plan = read(out / "plan.json")
+            if plan["revision"] == read(path)["revision"] and summary(path.parent, plan)["complete"]:
+                continue
+        except (OSError, ValueError, KeyError):
+            pass
+        gaps.append(path.parent.name)
+    return sorted(gaps)
 
 
 def submit(folder, send=False):
@@ -344,8 +385,9 @@ def process(folder, mode):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action",choices=["stage","watch","publish","check","claim","confirm","block"])
+    parser.add_argument("action",choices=["accept","stage","watch","publish","check","claim","confirm","block"])
     parser.add_argument("release",nargs="?")
+    parser.add_argument("--receipt",type=Path,help="Verified production receipt for accept (default: stdin)")
     parser.add_argument("--before",type=Path)
     parser.add_argument("--after",type=Path)
     parser.add_argument("--also",action="append",default=[])
@@ -353,10 +395,16 @@ def main():
     parser.add_argument("--host",choices=HOSTS)
     parser.add_argument("--evidence",default="")
     args = parser.parse_args()
+    gaps = []
     if args.action == "watch":
         require(not args.release,"Watch automatically selects the latest verified deployment")
         folders = list(RELEASES.glob("*/production-receipt.json"))
-        folder = max(folders,key=lambda p:dt.datetime.fromisoformat(read(p)["activatedAt"])).parent
+        require(folders, "No production receipt in this workspace")
+        folder = max(folders,key=lambda p:activated_at(read(p))).parent
+        gaps = earlier_gaps(folders, folder)
+        if gaps:
+            print("Earlier releases need receipt reconciliation (no resubmission):",
+                  ", ".join(gaps), file=sys.stderr)
     else:
         require(args.release and re.fullmatch("[a-zA-Z0-9_-]+",args.release), "Expected a release directory name")
         folder = RELEASES / args.release
@@ -364,7 +412,12 @@ def main():
     # One local worker at a time, including the time spent sending to IndexNow.
     with (folder/"artifact.json").open() as lock:
         fcntl.flock(lock,fcntl.LOCK_EX | fcntl.LOCK_NB)
-        if args.action == "stage":
+        if args.action == "accept":
+            require(args.receipt or not sys.stdin.isatty(), "Provide --receipt or pipe the verified receipt")
+            prod = read(args.receipt) if args.receipt else json.load(sys.stdin)
+            if not accept_release(folder, prod):
+                return 2
+        elif args.action == "stage":
             require(args.before and args.after, "Need both local HTML snapshots")
             result=stage(folder,read(args.before),read(args.after),args.also)
             print("Staged",len(result["urls"]),"URLs. No network writes.")
@@ -376,7 +429,7 @@ def main():
                 live_guard(qa,[args.host])
             print(json.dumps(google_record(folder,plan,args.kind,args.host,args.action,args.evidence)))
             save(folder / "search/summary.json",summary(folder,plan))
-        elif not process(folder,args.action):
+        elif not process(folder,args.action) or gaps:
             return 2
     return 0
 

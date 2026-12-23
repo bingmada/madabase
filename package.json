@@ -10,6 +10,7 @@
     "packages/*"
   ],
   "scripts": {
+    "release:accept": "python3 scripts/search_release.py accept",
     "search:stage": "python3 scripts/search_release.py stage",
     "search:publish": "python3 scripts/search_release.py publish",
     "search:check": "python3 scripts/search_release.py check",

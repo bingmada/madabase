@@ -5,8 +5,8 @@
 ## 每次发布
 
 1. 每个版本使用独立的 `scripts/releases/<版本>/`。从上个版本复制脚本时不要复制生产回执或 search 目录。使用同一版 compare-pages.py 分别采集旧、新运行包的完整 HTML 快照。新版比较脚本在本地验收通过时自动产生 `search/candidates.json`。若发布采用其他验收器，用相同格式的两个快照运行 `npm run search:stage -- <版本> --before <旧快照> --after <新快照>`。仅图像或交互逻辑变动且正文未变时，可以通过重复的 `--also <完整网址>` 显式加入已核实改动的页面。核对增删数量，排除未修改的路径。此阶段不对外提交。
-2. 本地打包、Git 上传、服务器拉取后验证运行目录、回滚状态、构建标识、公网页面和 sitemap。使用 rooms-20261223 同格式的 artifact.json、public-acceptance.json 和 production-receipt.json，后者须包含当前 Git 提交、激活时间和两个包的线上验收记录。只有发布成功才继续。在常用本地工作区保存验收证据，令补漏任务可见。
-3. 立即运行 `npm run search:publish -- <版本>`。这一步检查六站公网构建标识，按主机校验 sitemap 成员、canonical、索引指令和公开所有权文件，再按域名向 IndexNow 发送实际变更。记录存于该版本 search 目录。0 表示回执齐全，2 表示仍有待办，1 表示存在阻断或不确定结果。出错后仍可用 `npm run search:check -- <版本>` 查看缺口。索引通知失败应保留网站、报出未完成项。
+2. 本地打包、Git 上传、服务器拉取后验证运行目录、回滚状态、构建标识、公网页面和 sitemap。使用 rooms-20261223 同格式的 artifact.json、public-acceptance.json 和 production-receipt.json，后者须包含当前 Git 提交、激活时间和两个包的线上验收记录。只有发布成功才继续。在常用本地工作区保存验收证据，令补漏任务可见。准备好已经核实的生产回执 JSON，激活时间须含时区，版本号、构建标识和包摘要均取自本次实际验收。
+3. 通过 `npm run release:accept -- <版本> --receipt <本次生产回执文件>` 完成验收。也可省略 --receipt，从标准输入提供 JSON。命令核对验收结果、两个构建标识和包摘要，在版本目录保存 production-receipt.json 后自动触发通知。现有回执不可覆盖。中断后可运行 `npm run search:publish -- <版本>` 恢复。脚本检查六站公网构建标识，按主机校验 sitemap 成员、canonical、索引指令和公开所有权文件，再按域名向 IndexNow 发送实际变更。记录存于该版本 search 目录。0 表示回执齐全，2 表示仍有待办，1 表示存在阻断或不确定结果。出错后仍可用 `npm run search:check -- <版本>` 查看缺口。索引通知失败应保留网站、报出未完成项。
 4. 对 summary.json 的 pending 数组逐个完成 Google 步骤，再运行 `npm run search:check -- <版本>`。回读结果 complete 为 true 且 pending 为空后才报告通知完成。保存本地证据。不要把会话、密码、账号、Cookie 或未公开网址写入仓库。
 
 ## Google Search Console
@@ -26,4 +26,4 @@ python3 scripts/search_release.py block <版本> --kind <种类> --host <域名>
 
 ## 补漏
 
-本地 Codex 定时运行 `npm run search:watch`，依据 activatedAt 选取最新生产回执，比较公网与本地构建标识。正常发布立即走上面的流程。补漏时完成遗漏的 IndexNow 和 GSC 工作，不重复提交已确认项目。发现线上版本与本地回执不同、缺少清单、校验失败或仍有异常时报告。未通过验收的版本不得发起通知。没有新发布或未完成项时静默结束。
+本地 Codex 定时运行 `npm run search:watch`，依据 activatedAt 选取最新生产回执，比较公网与本地构建标识。正常发布立即走上面的流程。补漏时完成遗漏的 IndexNow 和 GSC 工作，不重复提交已确认项目。发现线上版本与本地回执不同、缺少清单、校验失败或仍有异常时报告。未通过验收的版本不得发起通知。连续发布时还会检查此前带搜索记录的版本，报告遗留缺口，只对当前线上版本发起通知。没有新发布或未完成项时静默结束。

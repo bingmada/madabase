@@ -20,7 +20,8 @@ class ReleaseTests(unittest.TestCase):
         self.rev = "a" * 40
         self.builds = {"main":"main-id","affiliate":"aff-id"}
         self.prod = dict(revision=self.rev, serverHeadVerified=True, packageDigestsVerified=True,
-                         builds={k:{"buildId":v} for k,v in self.builds.items()},
+                         activatedAt="2026-12-23T18:00:00+08:00",
+                         builds={k:{"buildId":v,"sha256":"f"*64} for k,v in self.builds.items()},
                          origin={"status":"origin-verified","currentPointersVerified":True},
                          public={"failed":0})
         self.qa = dict(mode="public",failed=0,failures=[],checked=10,buildIds=self.builds)
@@ -164,6 +165,49 @@ class ReleaseTests(unittest.TestCase):
         sr.save(self.out/"candidates.json",dict(buildIds=self.builds,urls=[]))
         self.assertTrue(self.run_job())
         self.assertFalse(self.calls)
+
+    def test_acceptance_triggers_notification_once_and_leaves_google_pending(self):
+        path = self.folder / "production-receipt.json"
+        path.unlink()
+        with redirect_stdout(StringIO()):
+            self.assertFalse(sr.accept_release(self.folder, self.prod))
+            self.assertFalse(sr.accept_release(self.folder, self.prod))
+        self.assertEqual(sr.read(path), self.prod)
+        self.assertEqual(len(self.calls), 1)
+        self.assertEqual(sr.read(self.out / "summary.json")["pending"],
+                         [["sitemap", self.host, "missing"], ["homepage", self.host, "missing"]])
+
+    def test_acceptance_rejects_bad_artifacts_and_immutable_receipt(self):
+        with self.assertRaisesRegex(ValueError, "Cannot replace"):
+            sr.accept_release(self.folder, dict(self.prod,revision="b"*40))
+        path = self.folder / "production-receipt.json"
+        path.unlink()
+        self.prod["builds"]["main"]["sha256"] = "e"*64
+        with self.assertRaisesRegex(ValueError, "artifacts differ"):
+            sr.accept_release(self.folder, self.prod)
+        self.assertFalse(path.exists())
+        self.assertFalse(self.calls)
+
+    def test_interrupted_acceptance_can_be_recovered_by_watch(self):
+        path = self.folder / "production-receipt.json"
+        path.unlink()
+        self.live = False
+        with self.assertRaisesRegex(ValueError, "Unexpected live build"):
+            sr.accept_release(self.folder, self.prod)
+        self.assertEqual(sr.read(path), self.prod)
+        self.assertFalse(self.calls)
+        self.live = True
+        self.assertFalse(self.run_job())
+        self.assertEqual(len(self.calls), 1)
+
+    def test_older_gaps_are_reported_only(self):
+        path = self.folder / "production-receipt.json"
+        self.assertEqual(sr.earlier_gaps([path], self.folder), [])
+        self.assertEqual(sr.earlier_gaps([path], self.folder / "later"), [self.folder.name])
+        self.assertFalse(self.calls)
+        self.assertFalse(self.run_job())
+        self.assertEqual(sr.earlier_gaps([path], self.folder / "later"), [self.folder.name])
+        self.assertEqual(len(self.calls), 1)
 
 
 if __name__=="__main__":
