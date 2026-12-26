@@ -1,0 +1,75 @@
+{
+  "revision": "f3f838dc4e4efd03349c96dfcb278da17eb5ecb2",
+  "branch": "codex/field-20261226",
+  "localSource": "97c5f64d241e0ef7e9f3127084668f64adf6dc31",
+  "priorRuntime": "a007dea4a3537ea2544007578520fe0db65c80de",
+  "activatedAt": "2026-12-26T10:24:02.627470+08:00",
+  "delivery": "Locally packaged. Git pull of pinned revision, digest verification and runtime activation only on server.",
+  "remoteHeadVerified": true,
+  "serverHeadVerified": true,
+  "packageDigestsVerified": true,
+  "builds": {
+    "main": {
+      "buildId": "Bj6mG2JZNnTtmVI_bDsi9",
+      "sha256": "76e18a2db1d8a3989a57910f84edecf0bfd597531c8cce7240ecc65b06a24a61",
+      "bytes": 25153610,
+      "distDir": ".next-release",
+      "archivePath": "apps/main/.release/main-runtime.tgz",
+      "archiveFiles": 5036,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    },
+    "affiliate": {
+      "buildId": "VTuZDa0M4p3tPC7kP63p3",
+      "sha256": "fb3e6398dfe7cb204b4557aa95a481e12b20f9e9ac8e4b48d0a97fcbfdf1e75f",
+      "bytes": 65274147,
+      "distDir": ".next-release",
+      "archivePath": "apps/affiliate/.release/affiliate-runtime.tgz",
+      "archiveFiles": 6344,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    }
+  },
+  "origin": {
+    "status": "origin-verified",
+    "currentPointersVerified": true,
+    "active": [
+      "main",
+      "affiliate"
+    ],
+    "restartCounts": [
+      0,
+      0
+    ],
+    "recoveryTimer": "inactive",
+    "criticalPages": 33,
+    "hostSitemaps": 6,
+    "initialForecastBlocked": true,
+    "successfulForecastMiB": 1068.36,
+    "pressureAvg10": 0.03
+  },
+  "public": {
+    "criticalPages": 33,
+    "sitemaps": 6,
+    "redirects": 6,
+    "failed": 0,
+    "studioAssets": 27,
+    "matchingScriptsAndStyles": 122,
+    "qaShoppingApiChecks": 16,
+    "qaCommerceApiChecks": 40,
+    "housePins": 5,
+    "roomPins": 16,
+    "retailerLinksFollowed": false,
+    "contentChecks": 100
+  },
+  "local": {
+    "pagesCompared": 1146,
+    "unexpectedSeoChanges": 0,
+    "wiringCases": 5184,
+    "deploymentTests": 40,
+    "calculatorTests": true,
+    "changedCanonicalPages": 734,
+    "casePages": 82,
+    "modelNotes": 461
+  }
+}

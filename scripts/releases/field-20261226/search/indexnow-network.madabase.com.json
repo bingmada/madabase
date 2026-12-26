@@ -1,0 +1,23 @@
+{
+  "revision": "f3f838dc4e4efd03349c96dfcb278da17eb5ecb2",
+  "host": "network.madabase.com",
+  "urls": [
+    "https://network.madabase.com/",
+    "https://network.madabase.com/categories/backup",
+    "https://network.madabase.com/categories/wifi",
+    "https://network.madabase.com/categories/wired",
+    "https://network.madabase.com/guides/2-5g-vs-10g-switch-for-home-nas-guide",
+    "https://network.madabase.com/guides/2-5gbe-switch-port-budget-for-nas-mesh",
+    "https://network.madabase.com/guides/ethernet-stuck-at-100-mbps-guide",
+    "https://network.madabase.com/guides/home-ethernet-switch-guide",
+    "https://network.madabase.com/guides/netgear-gs908e-review",
+    "https://network.madabase.com/guides/router-ups-runtime-guide",
+    "https://network.madabase.com/guides/wifi-7-mesh-budget-midrange-premium-guide"
+  ],
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "status": "accepted",
+  "startedAt": "2026-12-26T02:37:48+00:00",
+  "ownershipVerified": true,
+  "http": 200,
+  "finishedAt": "2026-12-26T02:37:51+00:00"
+}

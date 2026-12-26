@@ -1,0 +1,78 @@
+{
+  "observations": [
+    {
+      "attempt": "first-http.json",
+      "target": "https://baby.madabase.com/_next/static/chunks/app/page-40c3763f6bbb5163.js",
+      "transportErrors": [
+        "Remote end closed connection without response"
+      ],
+      "verifiedBy": "public-asset-integrity.json"
+    },
+    {
+      "attempt": "first-http.json",
+      "target": "https://pets.madabase.com/_next/static/chunks/app/layout-a63bab8067588153.js",
+      "transportErrors": [
+        "<urlopen error _ssl.c:1114: The handshake operation timed out>"
+      ],
+      "verifiedBy": "public-asset-integrity.json"
+    },
+    {
+      "attempt": "second-http.json",
+      "target": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
+      "transportErrors": [
+        "Remote end closed connection without response"
+      ],
+      "verifiedBy": "public-acceptance.json"
+    },
+    {
+      "attempt": "second-http.json",
+      "target": "https://homeoffice.madabase.com/_next/static/chunks/app/guides/%5Bslug%5D/page-1bd70ae1c4664934.js",
+      "transportErrors": [
+        "The read operation timed out"
+      ],
+      "verifiedBy": "public-asset-integrity.json"
+    },
+    {
+      "attempt": "second-http.json",
+      "target": "https://network.madabase.com/_next/static/css/02a437d20ff9e183.css",
+      "transportErrors": [
+        "<urlopen error _ssl.c:1114: The handshake operation timed out>"
+      ],
+      "verifiedBy": "public-asset-integrity.json"
+    },
+    {
+      "attempt": "second-http.json",
+      "target": "https://pets.madabase.com/_next/static/chunks/850-c0c506d46516b6be.js",
+      "transportErrors": [
+        "[Errno 54] Connection reset by peer"
+      ],
+      "verifiedBy": "public-asset-integrity.json"
+    },
+    {
+      "attempt": "public-pages-1.json",
+      "target": "https://pets.madabase.com/editorial-policy",
+      "transportErrors": [
+        "<urlopen error _ssl.c:1114: The handshake operation timed out>"
+      ],
+      "verifiedBy": "public-acceptance.json"
+    },
+    {
+      "attempt": "public-pages-2.json",
+      "target": "network.madabase.com",
+      "transportErrors": [
+        "<urlopen error _ssl.c:1114: The handshake operation timed out>"
+      ],
+      "verifiedBy": "public-acceptance.json"
+    },
+    {
+      "attempt": "public-pages-2.json",
+      "target": "https://network.madabase.com/editorial-policy",
+      "transportErrors": [
+        "<urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:1131)>"
+      ],
+      "verifiedBy": "public-acceptance.json"
+    }
+  ],
+  "transportOnly": true,
+  "unresolved": 0
+}

@@ -1,0 +1,17 @@
+{
+  "revision": "f3f838dc4e4efd03349c96dfcb278da17eb5ecb2",
+  "host": "madabase.com",
+  "urls": [
+    "https://madabase.com/",
+    "https://madabase.com/guides/connected-home-buying-order",
+    "https://madabase.com/guides/home-office-network-and-ergonomics",
+    "https://madabase.com/guides/household-tech-subscription-checklist",
+    "https://madabase.com/research"
+  ],
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "status": "accepted",
+  "startedAt": "2026-12-26T02:37:36+00:00",
+  "ownershipVerified": true,
+  "http": 200,
+  "finishedAt": "2026-12-26T02:37:39+00:00"
+}

@@ -1,0 +1,169 @@
+{
+  "checked": 27,
+  "failed": 0,
+  "failures": [],
+  "assets": [
+    {
+      "url": "https://madabase.com/studio/day-1536.webp",
+      "size": 339626,
+      "ok": true,
+      "sha256": "d836fa9ccf50821f6b1babe39f19f97f5d1dcf95f24052e680de623769ea9c92"
+    },
+    {
+      "url": "https://madabase.com/studio/day-800.webp",
+      "size": 102204,
+      "ok": true,
+      "sha256": "80227f0d4c25216d2b583deaafc5fe7f7ca8dfc8ea16ab380f7c291dfe6bc0a3"
+    },
+    {
+      "url": "https://madabase.com/studio/grotesk.woff2",
+      "size": 22288,
+      "ok": true,
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+    },
+    {
+      "url": "https://madabase.com/studio/house-1536.webp",
+      "size": 303952,
+      "ok": true,
+      "sha256": "b1461484ea9d065b3c3eeddc409b3c93c82e8ef040f81f2c004f578dde9399df"
+    },
+    {
+      "url": "https://madabase.com/studio/house-800.webp",
+      "size": 91716,
+      "ok": true,
+      "sha256": "e0c713541f3d03b0dc8ad65bb1e46a259116f40cde5d8b1606e0c8fb06184f36"
+    },
+    {
+      "url": "https://madabase.com/studio/manrope.woff2",
+      "size": 24532,
+      "ok": true,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+    },
+    {
+      "url": "https://madabase.com/studio/plex.woff2",
+      "size": 14904,
+      "ok": true,
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    {
+      "url": "https://network.madabase.com/studio/grotesk.woff2",
+      "size": 22288,
+      "ok": true,
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+    },
+    {
+      "url": "https://network.madabase.com/studio/manrope.woff2",
+      "size": 24532,
+      "ok": true,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+    },
+    {
+      "url": "https://network.madabase.com/studio/network.webp",
+      "size": 120530,
+      "ok": true,
+      "sha256": "634b13e4ae941cfeb300e958e59ed4e37b111a8e9e0a3ca05a2b744e21b3045e"
+    },
+    {
+      "url": "https://network.madabase.com/studio/plex.woff2",
+      "size": 14904,
+      "ok": true,
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/grotesk.woff2",
+      "size": 22288,
+      "ok": true,
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/manrope.woff2",
+      "size": 24532,
+      "ok": true,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/plex.woff2",
+      "size": 14904,
+      "ok": true,
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    {
+      "url": "https://smarthome.madabase.com/studio/smarthome.webp",
+      "size": 98016,
+      "ok": true,
+      "sha256": "9c79959d728fc405a4b9d723db39143883142326a4eca778106fa66e45f5cf56"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/grotesk.woff2",
+      "size": 22288,
+      "ok": true,
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/homeoffice.webp",
+      "size": 82440,
+      "ok": true,
+      "sha256": "989eaa7c08e18a8c88667eacc41e4d6406a8d9641dac3607baa0ad3047be1e6f"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/manrope.woff2",
+      "size": 24532,
+      "ok": true,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+    },
+    {
+      "url": "https://homeoffice.madabase.com/studio/plex.woff2",
+      "size": 14904,
+      "ok": true,
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/baby.webp",
+      "size": 111388,
+      "ok": true,
+      "sha256": "daf40886d034374d1c2df62099267091f840dd73c45312cd349e277a16b9484a"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/grotesk.woff2",
+      "size": 22288,
+      "ok": true,
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/manrope.woff2",
+      "size": 24532,
+      "ok": true,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+    },
+    {
+      "url": "https://baby.madabase.com/studio/plex.woff2",
+      "size": 14904,
+      "ok": true,
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/grotesk.woff2",
+      "size": 22288,
+      "ok": true,
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/manrope.woff2",
+      "size": 24532,
+      "ok": true,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/pet.webp",
+      "size": 81950,
+      "ok": true,
+      "sha256": "9bc983192ce46a7af5b0d5173272d76908bb37d5aef74b650a4caf640ba3831d"
+    },
+    {
+      "url": "https://pets.madabase.com/studio/plex.woff2",
+      "size": 14904,
+      "ok": true,
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    }
+  ]
+}
