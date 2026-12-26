@@ -1,0 +1,87 @@
+{
+  "revision": "ef2733a5258670b93eaab10688b07c6880457e4a",
+  "branch": "codex/index-20261226",
+  "localSource": "b4d34e70ac95a0b3bc1239f61a0b7443a6fe6b91",
+  "priorRuntime": "f3f838dc4e4efd03349c96dfcb278da17eb5ecb2",
+  "activatedAt": "2026-12-26T12:58:16.670763+00:00",
+  "delivery": "Locally packaged. Git pull of pinned revision, digest verification and runtime activation only on server.",
+  "remoteHeadVerified": true,
+  "serverHeadVerified": true,
+  "packageDigestsVerified": true,
+  "builds": {
+    "main": {
+      "buildId": "2XrAekS11uOix9BjErViN",
+      "sha256": "c4380c367d21aef6b2cf33d85eb1adc6afb8916ac1b299a3f4e47efedf3a3c39",
+      "bytes": 25036492,
+      "distDir": ".next-release",
+      "archivePath": "apps/main/.release/main-runtime.tgz",
+      "archiveFiles": 5036,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    },
+    "affiliate": {
+      "buildId": "r-W13aAa03eCp1zKXl2WS",
+      "sha256": "5d6ba126f4e1227bbd45eee509d0a6a73e5b2620eac46470b896d88aa901eca5",
+      "bytes": 65315772,
+      "distDir": ".next-release",
+      "archivePath": "apps/affiliate/.release/affiliate-runtime.tgz",
+      "archiveFiles": 6350,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    }
+  },
+  "origin": {
+    "status": "origin-verified",
+    "currentPointersVerified": true,
+    "active": [
+      "main",
+      "affiliate"
+    ],
+    "restarts": {
+      "main": 0,
+      "affiliate": 0
+    },
+    "activation": "inactive",
+    "recoveryTimer": "inactive",
+    "verification": {
+      "main": {
+        "criticalPages": 3,
+        "hostSitemaps": 1,
+        "buildId": "2XrAekS11uOix9BjErViN"
+      },
+      "affiliate": {
+        "criticalPages": 30,
+        "hostSitemaps": 5,
+        "buildId": "r-W13aAa03eCp1zKXl2WS"
+      }
+    }
+  },
+  "public": {
+    "criticalPages": 33,
+    "sitemaps": 6,
+    "redirects": 89,
+    "failed": 0,
+    "studioAssets": 27,
+    "matchingScriptsAndStyles": 122,
+    "qaShoppingApiChecks": 16,
+    "qaCommerceApiChecks": 40,
+    "housePins": 5,
+    "roomPins": 16,
+    "retailerLinksFollowed": false,
+    "contentChecks": 100,
+    "mergedSections": 83,
+    "examples": 63,
+    "newIntroductions": 149,
+    "auditedPathsAndTargets": 422
+  },
+  "local": {
+    "pagesCompared": 1063,
+    "unexpectedSeoChanges": 0,
+    "wiringCases": 5184,
+    "deploymentTests": 40,
+    "calculatorTests": true,
+    "changedCanonicalPages": 370,
+    "casePages": 82,
+    "modelNotes": 406
+  }
+}
