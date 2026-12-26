@@ -1,0 +1,113 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import { spawnSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+import { loadAffiliateTypescript as load } from "../../apps/affiliate/scripts/lib/load-affiliate-typescript.mjs";
+
+assert.notEqual(process.env.AFFILIATE_INCLUDE_DRAFTS, "1", "Use the published guide inventory");
+const { siteGuides } = load("../../lib/content.ts");
+const { amazonFamilyProductInventory } = load("../../lib/amazon-family-products.ts");
+const root = new URL(".", import.meta.url);
+const target = new URL("../../apps/shared/setups/active.json", root);
+const waves = 10;
+const sites = ["network", "smarthome", "homeoffice", "pet", "baby"];
+const makers = new Map(Object.entries({
+  "www.truecable.com": "trueCABLE", "www.keychron.com": "Keychron", "www.westpaw.com": "West Paw",
+  "www.petkit.com": "PETKIT", "www.wyze.com": "Wyze", "www.bumkins.com": "Bumkins",
+  "shop.meross.com": "Meross", "catdancer.com": "Cat Dancer",
+  "store.ui.com": "Ubiquiti", "plugable.com": "Plugable", "www.twelvesouth.com": "Twelve South",
+  "us.aqara.com": "Aqara", "us.switch-bot.com": "SwitchBot", "ruffwear.com": "Ruffwear",
+  "petlibro.com": "PETLIBRO", "mushie.com": "Mushie", "babybrezza.com": "Baby Brezza",
+  "frida.com": "Frida", "hellomockingbird.com": "Mockingbird", "ezpzfun.com": "ezpz"
+}));
+const families = amazonFamilyProductInventory();
+const categoryOf = g => g.category === "feeding-hydration-routines" ? "feeding" : g.category;
+const directory = [], drafts = [], urls = new Set(), ids = new Set();
+for (const site of sites) {
+  const guides = siteGuides(site).filter(g => !g.sitemapExcluded && !g.discoveryExcluded);
+  const rows = JSON.parse(fs.readFileSync(new URL(site + ".json", root)));
+  const link = g => "/guides/" + g.slug;
+  for (const family of families.filter(f => f.site === site)) {
+    const group = guides.filter(g => g.familySlug === family.familySlug);
+    const guide = group.find(g => g.familyRole === "buying") || group[0];
+    assert(guide, site + "/" + family.familySlug);
+    // A published guide can use a replacement offer. Never import the historical ASIN or buy link.
+    directory.push({ site, title: family.familyName, guide: link(guide), category: categoryOf(guide) });
+  }
+  for (let batch = 1; batch <= waves; batch++) {
+    assert.equal(rows.filter(x => x.batch === batch).length, 2, site + " wave " + batch);
+  }
+  assert.equal(rows.length, waves * 2);
+  for (const row of rows) {
+    const { id, batch, title, check, skip, options, related, source } = row;
+    const guide = guides.find(g => g.slug === row.guide);
+    assert(guide && /^[a-z][a-z0-9-]+$/.test(id) && !ids.has(id), site + "/" + id);
+    ids.add(id);
+    assert(title.trim() && check.length > 60 && skip.length > 45 && options.length === 2, id);
+    assert.notEqual(options[0].condition, options[1].condition);
+    if (source) assert(/^https:\/\/www\.(cdc|cpsc)\.gov\/[\w./-]+$/.test(source), id);
+    if (site === "baby" && batch < 6) assert(source, id);
+    for (const o of options) {
+      const u = new URL(o.url);
+      const prefix = u.host === "store.ui.com" ? "/us/en/products/" : "/products/";
+      const productPath = u.host === "catdancer.com" ? /^\/product\/[a-z0-9-]+\/$/.test(u.pathname) :
+        u.pathname.startsWith(prefix) && /^[a-z0-9-]+$/i.test(u.pathname.slice(prefix.length));
+      assert(makers.has(u.host) && o.url === "https://" + u.host + u.pathname && productPath, o.url);
+      assert(!urls.has(o.url), "Duplicated shopping destination " + o.url);
+      urls.add(o.url);
+      assert(!o.evidence || o.evidence === "manufacturer-title");
+      assert(o.identity.trim() && o.name.trim() && o.detail.length > 50 && o.condition.trim(), id);
+      assert.equal(new Date(o.verified).toISOString().slice(0, 10), o.verified);
+    }
+    drafts.push({ site, id, batch, title, check, skip, options, related, source,
+      guide: link(guide), guideTitle: guide.title, category: categoryOf(guide) });
+  }
+}
+for (const d of drafts) if (d.related) assert(d.related !== d.id && ids.has(d.related), d.related);
+assert.equal(urls.size, sites.length * waves * 4);
+assert.equal(new Set(directory.map(x => x.site + x.guide)).size, directory.length);
+function compile(through) {
+  const visible = drafts.filter(d => d.batch <= through);
+  const cases = visible.map(({ batch, related, options, ...d }) => {
+    const other = visible.find(row => row.id === related);
+    return { ...d, options: options.map(({ name, condition, detail, url, verified }) =>
+      ({ name, condition, detail, url, verified, maker: makers.get(new URL(url).host) })),
+      ...(other ? { next: { id: other.id, site: other.site, title: other.title } } : {}) };
+  });
+  return { through, cases, directory: through ? directory : [] };
+}
+const serialize = x => JSON.stringify(x) + "\n";
+const args = process.argv.slice(2);
+if (!args.length || args.join(" ") === "--audit") {
+  for (let n = 0; n <= waves; n++) {
+    const out = compile(n);
+    const data = serialize(out);
+    assert.equal(out.cases.length, n * 10);
+    const { matchSetup, matchModel } = load("../../../shared/setups/model.ts");
+    for (const d of out.cases) for (const o of d.options) {
+      assert(matchSetup(d, o.name) && matchModel({ ...d, ...o }, o.name), o.name);
+    }
+    assert.equal(out.directory.length, n ? families.length : 0);
+    for (const d of drafts) for (const o of d.options) assert.equal(data.includes('"' + o.url + '"'), d.batch <= n);
+    for (const d of out.cases) if (d.next) assert(out.cases.some(r => r.id === d.next.id));
+  }
+  const current = fs.readFileSync(target, "utf8");
+  const { through, preview } = JSON.parse(current);
+  assert(Number.isInteger(through) && through >= 0 && through <= waves);
+  assert.equal(serialize({ ...compile(through), ...(preview ? { preview: true } : {}) }) === current, true, "Regenerate active.json for the selected wave");
+  console.log("PASS 0..10 • %d topics • %d setups • %d destinations • active %d", directory.length, ids.size, urls.size, through);
+} else {
+  assert(args[0] === "--through" && /^(?:[0-9]|10)$/.test(args[1]) &&
+    (args.length === 2 || (args.length === 3 && args[2] === "--preview")), "Use --through 0..10 [--preview]");
+  const n = Number(args[1]);
+  if (n && !args.includes("--preview")) {
+    const options = drafts.filter(d => d.batch <= n).flatMap(d => d.options);
+    const result = spawnSync("python3", [fileURLToPath(new URL("verify.py", root))],
+      { input: JSON.stringify(options), stdio: ["pipe", "inherit", "inherit"] });
+    assert.equal(result.status, 0, "Live manufacturer checks failed. Selection unchanged.");
+  }
+  const temporary = new URL("active.json." + process.pid + ".tmp", target);
+  fs.writeFileSync(temporary, serialize({ ...compile(n), ...(n && args[2] ? { preview: true } : {}) }));
+  fs.renameSync(temporary, target);
+  console.log("Local selection only • through %d • %d setups%s", n, n * 10, args[2] ? " • PREVIEW without live checks" : "");
+}

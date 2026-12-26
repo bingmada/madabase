@@ -1,0 +1,532 @@
+[
+  {
+    "id": "two-screens",
+    "batch": 1,
+    "guide": "macbook-dual-monitor-dock-chip-compatibility-guide",
+    "title": "Extend a laptop to two HDMI screens",
+    "check": "Write the exact laptop model, lid position and target resolution for each display. Check whether the system extends two screens over MST or permits an installed display driver. Mirroring does not meet an extended-desktop requirement.",
+    "skip": "If two built-in outputs already drive both screens independently, a cable may be the only missing piece.",
+    "options": [
+      {
+        "name": "Plugable USBC-MSTH2",
+        "condition": "Native MST support",
+        "detail": "Splits a supported USB-C display signal to two HDMI outputs. Verify extended MST support on the host. Do not assume two independent desktops on macOS.",
+        "url": "https://plugable.com/products/usbc-msth2",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB-C Dual 4K HDMI MST Display Adapter"
+      },
+      {
+        "name": "Plugable USBC-6950-HDMI",
+        "condition": "DisplayLink software allowed",
+        "detail": "A USB graphics route with dual HDMI and Ethernet. Get permission for the required software and check protected-video and workload limitations before relying on it.",
+        "url": "https://plugable.com/products/usbc-6950-hdmi",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB Type-C Dual 4K HDMI and Gigabit Ethernet Adapter"
+      }
+    ],
+    "related": "dock-display-count"
+  },
+  {
+    "id": "narrow-desk",
+    "batch": 1,
+    "guide": "adjustable-laptop-stands-buying-guide",
+    "title": "Reclaim a narrow desk",
+    "check": "Use two sheets of paper to mark the keyboard and the open notebook. Check where the webcam sits and whether the lid must stay open for a second screen. Measure the full movement of the stand.",
+    "skip": "If the notebook is your only keyboard, a raised screen can put the keys out of reach. Try an external keyboard and pointing device first.",
+    "options": [
+      {
+        "name": "Twelve South BookArc Flex",
+        "condition": "Close the notebook",
+        "detail": "Stores a supported laptop vertically when an external screen and controls handle the work. Check closed-lid operation, cable clearance and ventilation.",
+        "url": "https://www.twelvesouth.com/products/bookarc-flex",
+        "verified": "2026-12-26",
+        "identity": "BookArc Flex"
+      },
+      {
+        "name": "Plugable PT-STANDX",
+        "condition": "Keep the screen open",
+        "detail": "An adjustable folding stand for using the built-in display beside another screen. Include space for external controls and check base depth when raised.",
+        "url": "https://plugable.com/products/pt-standx",
+        "verified": "2026-12-26",
+        "identity": "Plugable Portable Foldable iPad Tablet and Laptop Stand - TAA Compliant"
+      }
+    ]
+  },
+  {
+    "id": "share-usb",
+    "batch": 2,
+    "guide": "dual-monitor-kvm-switches-vs-alternatives",
+    "title": "Share a webcam and keyboard",
+    "check": "Count computers separately from peripherals. A switch moves a device between hosts. A hub adds ports to one host. Decide whether the video displays also need to change when you press a button.",
+    "skip": "If the monitor already provides a working KVM, test it with the actual camera and keyboard before buying another switch.",
+    "options": [
+      {
+        "name": "Plugable USB3-SWITCH2",
+        "condition": "Two computers",
+        "detail": "A button selects which host owns the USB connection. A supported hub may group peripherals. This switch alone will not move a monitor input.",
+        "url": "https://plugable.com/products/usb3-switch2",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB 3.0 Sharing Switch"
+      },
+      {
+        "name": "Plugable USB3-HUB7BC",
+        "condition": "One computer, many accessories",
+        "detail": "A powered seven-port hub adds peripheral connections. Check power requirements and shared bandwidth before attaching several high-traffic devices.",
+        "url": "https://plugable.com/products/usb3-hub7bc",
+        "verified": "2026-12-26",
+        "identity": "USB 3.0 7-Port Charging Hub with 60W Power Adapter"
+      }
+    ]
+  },
+  {
+    "id": "tablet-notes",
+    "batch": 2,
+    "guide": "usb-document-cameras-buying-guide",
+    "title": "Point a camera at notes or samples",
+    "check": "Place a sheet where you normally write and check the entire page in the meeting app. Mark the space the stand can occupy without blocking your hands. Check the device’s weight with its case.",
+    "skip": "Try the meeting app’s document sharing or an existing phone support first. A fixed scan may be clearer than live video.",
+    "options": [
+      {
+        "name": "Twelve South HoverBar Duo",
+        "condition": "Reach over the work",
+        "detail": "A weighted base or shelf clamp supports a compatible tablet. Check reach, stability and camera position with the exact case before choosing the mount.",
+        "url": "https://www.twelvesouth.com/products/hoverbar-duo",
+        "verified": "2026-12-26",
+        "identity": "Hoverbar Duo - Black"
+      },
+      {
+        "name": "Twelve South Curve Mini (Dune)",
+        "condition": "A second screen beside you",
+        "detail": "A portable tablet stand for viewing reference notes or a separate call window. Choose this when the tablet sits upright and does not need an overhead arm.",
+        "url": "https://www.twelvesouth.com/products/curve-mini-dune",
+        "verified": "2026-12-26",
+        "identity": "Curve Mini"
+      }
+    ],
+    "related": "projector-direction"
+  },
+  {
+    "id": "desk-or-bag",
+    "batch": 3,
+    "guide": "usb-c-dock-vs-monitor-hub-guide",
+    "title": "Swap between a meeting room and a desk",
+    "check": "List the cables you unplug at the end of each day. Mark which functions must still work away from your desk. Check host video output and charging separately, even when they use the same USB-C jack.",
+    "skip": "If the monitor supplies power, video and the USB ports you need, leave the large dock off your list.",
+    "options": [
+      {
+        "name": "Plugable USBC-7IN1E",
+        "condition": "Travel with HDMI and Ethernet",
+        "detail": "A compact hub for a single display and common connectors. Check the meeting room’s cable and whether a separate USB-C charger is needed.",
+        "url": "https://plugable.com/products/usbc-7in1e",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB-C 7-in-1 Hub with Ethernet"
+      },
+      {
+        "name": "Plugable TBT4-UDZ",
+        "condition": "A wired workstation",
+        "detail": "A Thunderbolt dock for a larger fixed layout. Match the exact host’s allowable screen count and supported port combinations to your monitors.",
+        "url": "https://plugable.com/products/tbt4-udz",
+        "verified": "2026-12-26",
+        "identity": "Plugable Thunderbolt™ 4 16-in-1 Docking Station for MacBook Air/Pro"
+      }
+    ],
+    "related": "extra-ports"
+  },
+  {
+    "id": "spare-drive",
+    "batch": 3,
+    "guide": "thinkcentre-m920q-upgrade-compatibility-guide",
+    "title": "Read a drive outside an old PC",
+    "check": "Read the actual drive label after following the computer’s removal instructions. M.2 describes a shape. Check whether it uses NVMe or SATA. Identify any encryption and make sure you have authorized access to the data.",
+    "skip": "If the computer still works, back up through its existing connection first. Never agree to format a drive containing files you need.",
+    "options": [
+      {
+        "name": "Plugable USBC-NVME",
+        "condition": "An M.2 NVMe module",
+        "detail": "A tool-free USB enclosure for compatible NVMe SSDs. Check supported lengths and keying. A similar-looking M.2 SATA drive needs a different enclosure.",
+        "url": "https://plugable.com/products/usbc-nvme",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB 3.1 Gen 2 Tool-free NVMe Enclosure"
+      },
+      {
+        "name": "Plugable USBC-SATA-V",
+        "condition": "A full-size SATA drive",
+        "detail": "A vertical dock for compatible 2.5-inch and 3.5-inch SATA drives. Allow room above the base and for the separate power supply.",
+        "url": "https://plugable.com/products/usbc-sata-v",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB 3.1 Gen 2 SATA Vertical Hard Drive Dock"
+      }
+    ]
+  },
+  {
+    "id": "cable-diagnosis",
+    "batch": 4,
+    "guide": "usb-c-dock-ports-explained-guide",
+    "title": "Find a charging bottleneck",
+    "check": "Compare the same charger directly on the laptop and through the dock. Repeat with the same workload and battery level. Read the published input and host-output limits for the dock.",
+    "skip": "If the dock reserves part of its input power for accessories, a higher-rated cable cannot remove the dock’s own output ceiling.",
+    "options": [
+      {
+        "name": "Plugable USBC-VAMETER3",
+        "condition": "Check delivered power",
+        "detail": "An inline meter displays voltage and current on supported USB-C connections. Check its operating range first. A power reading cannot establish a cable’s video capability.",
+        "url": "https://plugable.com/products/usbc-vameter3",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB-C Voltage & Amperage Meter for High Power Devices (240W EPR)"
+      },
+      {
+        "name": "Plugable TBT4-240W-1M",
+        "condition": "Replace an unidentified lead",
+        "detail": "A one-meter Thunderbolt 4 cable rated for EPR power. The source and receiving device still set the negotiated power and data rate.",
+        "url": "https://plugable.com/products/tbt4-240w-1m",
+        "verified": "2026-12-26",
+        "identity": "Plugable Thunderbolt 4 240W EPR Cable (3.3ft/1m)"
+      }
+    ]
+  },
+  {
+    "id": "hybrid-audio",
+    "batch": 4,
+    "guide": "office-call-headsets-buying-guide",
+    "title": "Keep a familiar headset on a new PC",
+    "check": "Look at the audio plug and the microphone path. A single headset plug, two separate analog plugs and Bluetooth need different connections. Test speaker output and microphone input separately.",
+    "skip": "If the call app selected the monitor microphone, correct the input and make a short test recording before ordering an adapter.",
+    "options": [
+      {
+        "name": "Plugable USB-AUDIO",
+        "condition": "Analog headphones and mic",
+        "detail": "An external USB audio adapter for a supported analog connection. Check the jack arrangement and any splitter needed for a combined headset plug.",
+        "url": "https://plugable.com/products/usb-audio",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB Audio Adapter"
+      },
+      {
+        "name": "Plugable USB-BT5",
+        "condition": "Bluetooth headphones",
+        "detail": "A USB Bluetooth adapter for a supported computer. Check OS drivers, the audio profile used during calls and conflicts with built-in Bluetooth.",
+        "url": "https://plugable.com/products/usb-bt5",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB Bluetooth 5.0 Adapter for PC Compatible with Windows"
+      }
+    ],
+    "related": "share-usb"
+  },
+  {
+    "id": "projector-direction",
+    "batch": 5,
+    "guide": "video-call-setup-guide",
+    "title": "Send a presentation or capture a camera",
+    "check": "Draw the direction of the signal. Laptop to projector is video output. An HDMI camera into a meeting app is video input. Products with similar-shaped sockets can perform opposite jobs.",
+    "skip": "Use the webcam’s own USB mode if it already works in the meeting app. A capture device adds another conversion step.",
+    "options": [
+      {
+        "name": "Plugable USBC-HDMI8K",
+        "condition": "Laptop to display",
+        "detail": "Converts a supported USB-C video output to HDMI. Check host display mode, cable and projector limits at the intended refresh rate.",
+        "url": "https://plugable.com/products/usbc-hdmi8k",
+        "verified": "2026-12-26",
+        "identity": "Plugable HDMI 2.1 USB-C to HDMI Adapter, Supports 4K 144Hz or 8K 60Hz"
+      },
+      {
+        "name": "Plugable USBC-CAP60",
+        "condition": "Camera to computer",
+        "detail": "A capture device for a compatible unprotected HDMI source. Verify clean video output, accepted input format and USB bandwidth before buying.",
+        "url": "https://plugable.com/products/usbc-cap60",
+        "verified": "2026-12-26",
+        "identity": "Plugable Performance NIX USB 3.0/USB-C HDMI Streaming and Capture Card"
+      }
+    ]
+  },
+  {
+    "id": "travel-charger",
+    "batch": 5,
+    "guide": "home-office-cable-management-guide",
+    "title": "Power a mobile work kit",
+    "check": "Write the laptop’s required charging power next to the other devices you plug in at once. Compare the multiport allocation table. An advertised total does not tell you the output at one port.",
+    "skip": "Keep a working laptop charger if a second cable and a labeled bag solve the packing problem.",
+    "options": [
+      {
+        "name": "Twelve South PlugBug 120W",
+        "condition": "Several devices at a wall outlet",
+        "detail": "A multiport USB-C charger with Find My support. Select the 120W version explicitly and check simultaneous output and regional plug requirements.",
+        "url": "https://www.twelvesouth.com/products/plugbug-find-my-120w",
+        "verified": "2026-12-26",
+        "identity": "Plugbug Find My 120W"
+      },
+      {
+        "name": "Twelve South CableStay",
+        "condition": "A cable that stays by the desk",
+        "detail": "A weighted cable setup for a charging lead that slides behind the desk. Verify its charging specification. It does not replace a wall charger.",
+        "url": "https://www.twelvesouth.com/products/cablestay",
+        "verified": "2026-12-26",
+        "identity": "CableStay"
+      }
+    ],
+    "related": "cable-diagnosis"
+  },
+  {
+    "id": "dock-display-count",
+    "batch": 6,
+    "guide": "business-usb-c-monitors-vs-alternatives",
+    "title": "Plan three external screens",
+    "check": "Sketch every display and the laptop screen separately. Write which outputs are native, which use software and what happens after sleep. Include IT policy and required resolution on each line.",
+    "skip": "If the third screen holds a single chat window, try the laptop panel for that job before buying more hardware.",
+    "options": [
+      {
+        "name": "Plugable UD-ULTC4K",
+        "condition": "Three external displays",
+        "detail": "A triple-display dock with a mix of video paths. Confirm software setup, native video support and the supported display combinations on your exact host.",
+        "url": "https://plugable.com/products/ud-ultc4k",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB-C Triple 4K Monitor Docking Station with 100W Laptop Charging"
+      },
+      {
+        "name": "Plugable USBC-11IN1E",
+        "condition": "Two externals and the laptop",
+        "detail": "A portable dual-display hub when the built-in panel can be the third workspace. Confirm extended mode on the operating system and account for pass-through power.",
+        "url": "https://plugable.com/products/usbc-11in1e",
+        "verified": "2026-12-26",
+        "identity": "Plugable 11-in-1 USB-C Hub 100W Pass-through, Dual Monitor 4K 60Hz HDMI"
+      }
+    ]
+  },
+  {
+    "id": "extra-ports",
+    "batch": 6,
+    "guide": "thunderbolt-kvm-docks-buying-guide",
+    "title": "Expand a single high-speed port",
+    "check": "Separate peripherals that only need USB data from displays or storage that require Thunderbolt. Write the port type next to each cable and leave one route for charging.",
+    "skip": "Use a spare downstream port on the monitor for a low-bandwidth receiver before giving up a high-speed port.",
+    "options": [
+      {
+        "name": "Plugable TBT4-HUB3C",
+        "condition": "Thunderbolt devices",
+        "detail": "A powered expansion hub for compatible Thunderbolt and USB4 hosts. Check upstream compatibility and the host’s display limits before planning a chain.",
+        "url": "https://plugable.com/products/tbt4-hub3c",
+        "verified": "2026-12-26",
+        "identity": "Plugable Thunderbolt 4 and USB4 Hub"
+      },
+      {
+        "name": "Plugable USBC-2PORT",
+        "condition": "Two small peripherals",
+        "detail": "A compact two-port USB option for a short accessory list. Verify the downstream connector types and power draw. Do not assign it a Thunderbolt display.",
+        "url": "https://plugable.com/products/usbc-2port",
+        "verified": "2026-12-26",
+        "identity": "Plugable 2-Port USB Hub, USB-C to Dual USB-A 2.0"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-footprint",
+    "batch": 7,
+    "guide": "low-profile-keyboards-vs-alternatives",
+    "title": "Keep the mouse close on a shallow desk",
+    "check": "Place the mouse beside your usual typing position. Mark the rightmost key you use and the space left in front for your wrists. Compare the actual navigation keys before downsizing.",
+    "skip": "If the main problem is reaching the mouse, try shifting the keyboard left or moving a separate number pad first.",
+    "options": [
+      {
+        "name": "Keychron B1 Pro",
+        "condition": "Thin everyday board",
+        "detail": "Check the compact key map against the shortcuts you use every hour. Compare the low profile with your current typing height.",
+        "url": "https://www.keychron.com/products/keychron-b1-pro-ultra-slim-wireless-keyboard",
+        "verified": "2026-12-26",
+        "identity": "Keychron B1 Pro Ultra-Slim Wireless Keyboard"
+      },
+      {
+        "name": "Keychron K3 Max",
+        "condition": "Low-profile mechanical keys",
+        "detail": "Check the 75 percent layout, switch choice and available receiver connection. Leave room for plugging in the charging cable.",
+        "url": "https://www.keychron.com/products/keychron-k3-max-qmk-via-wireless-custom-mechanical-keyboard",
+        "verified": "2026-12-26",
+        "identity": "Keychron K3 Max QMK/VIA Wireless Custom Mechanical Keyboard"
+      }
+    ],
+    "related": "mouse-shape"
+  },
+  {
+    "id": "mouse-shape",
+    "batch": 7,
+    "guide": "vertical-mice-buying-guide",
+    "title": "Change grip or add side controls",
+    "check": "Trace where your thumb rests and try a full spreadsheet scroll. Decide whether the main issue is the angle of the hand or switching between horizontal and vertical movement.",
+    "skip": "Test pointer speed, desk clearance and keyboard shortcuts first. A different mouse cannot compensate for reaching across the desk all day.",
+    "options": [
+      {
+        "name": "Keychron M5",
+        "condition": "More upright grip",
+        "detail": "Compare body dimensions, handedness and button reach with your hand. Allow a short trial with a return option before committing.",
+        "url": "https://www.keychron.com/products/keychron-m5-wireless-ergonomic-mouse",
+        "verified": "2026-12-26",
+        "identity": "Keychron M5 Wireless Ergonomic Mouse"
+      },
+      {
+        "name": "Keychron M6",
+        "condition": "Scroll across wide sheets",
+        "detail": "Check thumb controls and application mapping on the work computer. Confirm whether your employer allows the configuration software.",
+        "url": "https://www.keychron.com/products/keychron-m6-wireless-mouse",
+        "verified": "2026-12-26",
+        "identity": "Keychron M6 Wireless Mouse"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-numbers",
+    "batch": 8,
+    "guide": "mechanical-office-keyboards-buying-guide",
+    "title": "Keep numbers within reach",
+    "check": "Count how many times you use the number pad in a normal hour. Trace the keyboard width beside the mouse and reserve a separate place for a phone or notebook.",
+    "skip": "If data entry happens only at month end, a borrowed USB pad can solve the occasional task without widening the keyboard all year.",
+    "options": [
+      {
+        "name": "Keychron V1 Max",
+        "condition": "Compact daily layout",
+        "detail": "Check the smaller navigation cluster and any shortcuts that move behind a layer. Leave a USB or wireless route for an optional pad.",
+        "url": "https://www.keychron.com/products/keychron-v1-max-qmk-via-wireless-custom-mechanical-keyboard",
+        "verified": "2026-12-26",
+        "identity": "Keychron V1 Max QMK/VIA Wireless Custom Mechanical Keyboard"
+      },
+      {
+        "name": "Keychron V6 Max",
+        "condition": "Full-width data entry",
+        "detail": "Keep the integrated number pad for recurring work. Check how far the extra width moves the mouse from your shoulder line.",
+        "url": "https://www.keychron.com/products/keychron-v6-max-qmk-via-wireless-custom-mechanical-keyboard",
+        "verified": "2026-12-26",
+        "identity": "Keychron V6 Max QMK/VIA Wireless Custom Mechanical Keyboard"
+      }
+    ],
+    "related": "number-pad"
+  },
+  {
+    "id": "number-pad",
+    "batch": 8,
+    "guide": "wireless-number-pads-buying-guide",
+    "title": "A left-side pad for frequent shortcuts",
+    "check": "Place a paper pad on the free side of the keyboard. Try entering figures while keeping the mouse hand still. Check whether a cable would cross the keys or block a drawer.",
+    "skip": "If your workflow is mostly shortcuts, test the keyboard’s remapping options before adding hardware.",
+    "options": [
+      {
+        "name": "Keychron Q0",
+        "condition": "Stay at one workstation",
+        "detail": "Compare the fixed desk cable path and key map with the applications you use. Check whether the selected listing includes caps and switches.",
+        "url": "https://www.keychron.com/products/keychron-q0-qmk-custom-number-pad",
+        "verified": "2026-12-26",
+        "identity": "Keychron Q0 QMK Custom Number Pad"
+      },
+      {
+        "name": "Keychron Q0 Max",
+        "condition": "Move the pad between desks",
+        "detail": "Check wireless support, receiver storage and the area needed by extra controls. Confirm macros work on a locked-down machine.",
+        "url": "https://www.keychron.com/products/keychron-q0-max-qmk-custom-number-pad",
+        "verified": "2026-12-26",
+        "identity": "Keychron Q0 Max QMK Wireless Custom Number Pad"
+      }
+    ]
+  },
+  {
+    "id": "mouse-bag",
+    "batch": 9,
+    "guide": "productivity-mice-buying-guide",
+    "title": "One mouse for a train tray and a full desk",
+    "check": "Mark the usable space after opening the laptop. Compare hand length with the mouse shell and check where the receiver will travel. Try a long drag on that small surface.",
+    "skip": "Keep a familiar mouse if it fits the bag. A shorter shell can save little room while changing where the palm rests.",
+    "options": [
+      {
+        "name": "Keychron M3",
+        "condition": "A full grip",
+        "detail": "Check the body length against the palm support you use on a long workday. Verify the selected receiver and charging connection.",
+        "url": "https://www.keychron.com/products/keychron-m3-wireless-mouse",
+        "verified": "2026-12-26",
+        "identity": "Keychron M3 Wireless Mouse"
+      },
+      {
+        "name": "Keychron M3 Mini",
+        "condition": "A smaller travel shell",
+        "detail": "Compare the shorter body with your normal finger position. Make sure side buttons still fall within reach when working in tight spaces.",
+        "url": "https://www.keychron.com/products/keychron-m3-mini-wireless-mouse",
+        "verified": "2026-12-26",
+        "identity": "Keychron M3 Mini Wireless Mouse"
+      }
+    ],
+    "related": "travel-charger"
+  },
+  {
+    "id": "desk-storage",
+    "batch": 9,
+    "guide": "desktop-shelf-systems-buying-guide",
+    "title": "Move a drive off the writing surface",
+    "check": "Check the display stand shape and measure the drive with its cables connected. Note how often you unplug it and whether you need it visible during transfers.",
+    "skip": "An existing shelf within cable reach may solve the problem. Do not let the connector carry the weight of a hanging drive.",
+    "options": [
+      {
+        "name": "Twelve South BackPack",
+        "condition": "Behind a matching display",
+        "detail": "Confirm the exact iMac or tilt-adjustable Studio Display stand. Check the shelf load and port access before hiding anything behind it.",
+        "url": "https://www.twelvesouth.com/products/backpack-for-imac-studio-display",
+        "verified": "2026-12-26",
+        "identity": "BackPack for iMac & Studio Display"
+      },
+      {
+        "name": "Keychron Desk Mat",
+        "condition": "Keep gear in reach",
+        "detail": "Use a defined working area when a rear shelf cannot fit. Measure the mat against the writing zone and leave ventilation openings clear.",
+        "url": "https://www.keychron.com/products/keychron-desk-mat",
+        "verified": "2026-12-26",
+        "identity": "Keychron Desk Mat"
+      }
+    ],
+    "related": "narrow-desk"
+  },
+  {
+    "id": "host-change",
+    "batch": 10,
+    "guide": "usb-switch-vs-kvm-vs-dock-guide",
+    "title": "Move files or move control to another PC",
+    "check": "Write down whether the other computer needs a file copy or temporary control of the same keyboard and mouse. Check both operating systems and workplace policies.",
+    "skip": "Use the approved shared drive when it already handles transfers. A peripheral switch cannot migrate your files.",
+    "options": [
+      {
+        "name": "Plugable USB3-TRAN",
+        "condition": "Move files between PCs",
+        "detail": "Check the supported Windows versions and software permissions at both ends. Keep the source files until you have verified the copies.",
+        "url": "https://plugable.com/products/usb3-tran",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB 3.0 Windows SuperSpeed Transfer Cable"
+      },
+      {
+        "name": "Plugable USB2-SWITCH2",
+        "condition": "Share a USB device",
+        "detail": "Use a switch for a compatible low-bandwidth peripheral. It gives one computer access at a time and leaves display switching separate.",
+        "url": "https://plugable.com/products/usb2-switch2",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB 2.0 Sharing Switch"
+      }
+    ],
+    "related": "share-usb"
+  },
+  {
+    "id": "desk-hub",
+    "batch": 10,
+    "guide": "desktop-power-centers-buying-guide",
+    "title": "Keep several USB devices connected",
+    "check": "List each upstream and downstream port, including charging-only equipment. Count which devices transfer files at the same time. Check room for a power supply under the desk.",
+    "skip": "If the laptop or display already has enough ports, connect the fastest drive directly. A powered hub still shares its uplink.",
+    "options": [
+      {
+        "name": "Plugable USB3-HUB10C2",
+        "condition": "A large peripheral bank",
+        "detail": "Map the ten-port layout to your actual data and charging needs. Check total power and spacing around wide connectors.",
+        "url": "https://plugable.com/products/usb3-hub10c2",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB 3.0 10-Port Hub with 50W Power Adapter"
+      },
+      {
+        "name": "Plugable USB3-HUB7C",
+        "condition": "A smaller accessory bank",
+        "detail": "Check the seven-port layout and charging capabilities. Compare the power brick and cable run with the space behind the monitor.",
+        "url": "https://plugable.com/products/usb3-hub7c",
+        "verified": "2026-12-26",
+        "identity": "USB 3.0 7-Port Hub with 2 BC 1.2 Charging Ports and 36W Power Adapter"
+      }
+    ]
+  }
+]

@@ -1,3 +1,4 @@
+import { setupNav } from "../../shared/setups/catalog";
 import { ArrowRight, CheckCircle2, Scale, Search, ShieldCheck } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -22,7 +23,7 @@ export function SiteChrome({ site, children }: { site: SiteConfig; children: Rea
   return (
     <body data-site={site.key}>
       <StudioHeader site={site.key} nav={[
-        ["Guides","/#guides"],["Compare","/#choose-products"],["Tools","/#tools"],
+        ["Guides","/#guides"],["Compare","/#choose-products"],["Tools","/#tools"],...setupNav,
         ...(site.key==="homeoffice"?[["Compatibility","/compatibility"]]:[]),
         ...site.categories.map(c=>[c.name,"/categories/"+c.slug]),["Methodology","/methodology"]
       ]}>

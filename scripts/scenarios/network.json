@@ -1,0 +1,538 @@
+[
+  {
+    "id": "garden-signal",
+    "batch": 1,
+    "guide": "outdoor-wifi-access-points-vs-alternatives",
+    "title": "Wi-Fi across a garden",
+    "check": "Stand where you actually use the phone. Compare the patio doorway with the far corner. A long narrow yard and a seating area around a post call for different antenna layouts.",
+    "skip": "If opening a metal blind restores the call, first try moving your current access point clear of it.",
+    "options": [
+      {
+        "name": "UniFi U7 Outdoor",
+        "condition": "Long sightline",
+        "detail": "The integrated directional antenna suits a target down the length of the yard. Confirm the mounting angle, data run and required PoE at that location.",
+        "url": "https://store.ui.com/us/en/products/u7-outdoor",
+        "verified": "2026-12-26",
+        "identity": "Access Point U7 Outdoor"
+      },
+      {
+        "name": "UniFi U6 Mesh",
+        "condition": "Around the patio",
+        "detail": "An indoor/outdoor Wi-Fi 6 access point for a nearby gathering area. Check the wireless uplink at the mount before assuming mesh will reach it.",
+        "url": "https://store.ui.com/us/en/products/u6-mesh",
+        "verified": "2026-12-26",
+        "identity": "Access Point U6 Mesh"
+      }
+    ],
+    "related": "camera-location"
+  },
+  {
+    "id": "power-cameras",
+    "batch": 1,
+    "guide": "multigig-poe-switches-buying-guide",
+    "title": "Run cameras and an access point",
+    "check": "Draw one line for every powered device and one for the router. With four cameras and a ceiling radio you need five powered ports plus the uplink. Check budget at the actual power source.",
+    "skip": "A single camera near a suitable injector may need no new switch. Keep the injector if its standard and link speed match.",
+    "options": [
+      {
+        "name": "UniFi Switch Lite 8 PoE",
+        "condition": "A small powered group",
+        "detail": "A fanless eight-port switch for a quiet room. Match devices to the four marked PoE+ ports. The five-device example exceeds that count.",
+        "url": "https://store.ui.com/us/en/products/usw-lite-8-poe",
+        "verified": "2026-12-26",
+        "identity": "Switch Lite 8 PoE"
+      },
+      {
+        "name": "UniFi Switch Flex 2.5G PoE",
+        "condition": "More powered ports",
+        "detail": "Eight 2.5 GbE PoE++ ports and a combination uplink leave room to expand. Check the power supply option before budgeting for all eight loads.",
+        "url": "https://store.ui.com/us/en/products/usw-flex-2-5g-8-poe",
+        "verified": "2026-12-26",
+        "identity": "Switch Flex 2.5G PoE"
+      }
+    ],
+    "related": "two-camera-layout"
+  },
+  {
+    "id": "laptop-nas",
+    "batch": 2,
+    "guide": "usb-c-ethernet-adapters-vs-alternatives",
+    "title": "Move a large project to a NAS",
+    "check": "Check the link on the NAS, switch and laptop separately. Copy one project folder locally. A fast broadband plan tells you little about this transfer.",
+    "skip": "If the NAS disk is busy or its port is limited to gigabit, solve that constraint before buying a faster laptop adapter.",
+    "options": [
+      {
+        "name": "Plugable USBC-E2500PD",
+        "condition": "One free USB-C socket",
+        "detail": "Adds a 2.5 GbE connection with power pass-through. Check the charger and the laptop’s charging requirement before giving up its only free port.",
+        "url": "https://plugable.com/products/usbc-e2500pd",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB-C to 2.5 Gbps Ethernet Adapter with 100W USB-C Charging"
+      },
+      {
+        "name": "Plugable USBC-E5000",
+        "condition": "A 5 GbE path",
+        "detail": "Consider the 5 GbE adapter when the switch and NAS can go beyond 2.5 GbE. Check USB bandwidth and operating system support at the laptop.",
+        "url": "https://plugable.com/products/usbc-e5000",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB-C to 5GbE Ethernet Adapter"
+      }
+    ],
+    "related": "spare-drive"
+  },
+  {
+    "id": "wired-room",
+    "batch": 2,
+    "guide": "managed-2-5gbe-switches-buying-guide",
+    "title": "Split a single wall jack",
+    "check": "A wall uplink, TV, dock and game console take four sockets. A fifth socket can serve a new access point, but that device may also need power.",
+    "skip": "If only one device needs a wire and the rest work over Wi-Fi, keep the wall jack for that one device.",
+    "options": [
+      {
+        "name": "UniFi Flex Mini 2.5G",
+        "condition": "Desk or TV shelf",
+        "detail": "Five 2.5 GbE ports suit a small cluster. USB-C or PoE can power the switch. Do not count that input as power for attached devices.",
+        "url": "https://store.ui.com/us/en/products/usw-flex-2-5g-5",
+        "verified": "2026-12-26",
+        "identity": "Switch Flex Mini 2.5G"
+      },
+      {
+        "name": "UniFi Switch Flex 2.5G",
+        "condition": "Several wired rooms",
+        "detail": "Eight 2.5 GbE ports and a 10G combination uplink suit a busier cabinet. The two connectors on a combination port share one uplink.",
+        "url": "https://store.ui.com/us/en/products/usw-flex-2-5g-8",
+        "verified": "2026-12-26",
+        "identity": "Switch Flex 2.5G"
+      }
+    ]
+  },
+  {
+    "id": "wall-or-ceiling",
+    "batch": 3,
+    "guide": "indoor-wifi-access-points-vs-alternatives",
+    "title": "Cover a long hallway",
+    "check": "Mark the existing wall plate and the nearest possible ceiling run. Test the bedroom behind the thickest wall with its door closed. Check PoE along each candidate route.",
+    "skip": "If the room is strong with the door shut, a radio at the opposite end may add little. Compare a wired connection for the one fixed device.",
+    "options": [
+      {
+        "name": "UniFi U7 Pro Wall",
+        "condition": "Use an existing wall drop",
+        "detail": "A wall-mounted Wi-Fi 7 unit with 6 GHz support. Check clearance from furniture and whether the intended devices can use that band.",
+        "url": "https://store.ui.com/us/en/products/u7-pro-wall",
+        "verified": "2026-12-26",
+        "identity": "Access Point U7 Pro Wall"
+      },
+      {
+        "name": "UniFi U7 Lite",
+        "condition": "Reach from the ceiling",
+        "detail": "A compact ceiling radio with a 2.5 GbE uplink. Choose the mount for room coverage and confirm band requirements before buying for a Wi-Fi 7 label.",
+        "url": "https://store.ui.com/us/en/products/u7-lite",
+        "verified": "2026-12-26",
+        "identity": "Access Point U7 Lite"
+      }
+    ],
+    "related": "power-cameras"
+  },
+  {
+    "id": "shed-bridge",
+    "batch": 3,
+    "guide": "point-to-point-wireless-bridges-vs-alternatives",
+    "title": "Connect a detached workshop",
+    "check": "Separate two jobs. A bridge carries the connection between buildings. A local access point gives phones Wi-Fi inside. Estimate both jobs and power at both ends.",
+    "skip": "If a working Ethernet or fiber path already reaches the workshop, reuse it and address only local coverage.",
+    "options": [
+      {
+        "name": "UniFi Building-to-Building Bridge",
+        "condition": "Two fixed endpoints",
+        "detail": "A 60 GHz point-to-point bridge with a 5 GHz backup radio. Check clear sightlines, mounting and power. Budget separately for the workshop radio.",
+        "url": "https://store.ui.com/us/en/products/ubb",
+        "verified": "2026-12-26",
+        "identity": "Building-to-Building Bridge"
+      },
+      {
+        "name": "UniFi Device Bridge",
+        "condition": "One Ethernet device",
+        "detail": "Uses a compatible UniFi Wi-Fi link to bring a wired device online. Check that an existing radio reaches the installation point before choosing this path.",
+        "url": "https://store.ui.com/us/en/products/udb",
+        "verified": "2026-12-26",
+        "identity": "UniFi Device Bridge"
+      }
+    ],
+    "related": "garden-signal"
+  },
+  {
+    "id": "gateway-layout",
+    "batch": 4,
+    "guide": "dual-wan-routers-compatibility-and-fit-guide",
+    "title": "Replace the router in a small home",
+    "check": "Trace where the internet service ends and where you want the radio. A cabinet in the garage can be a good router location and a poor place for the only Wi-Fi signal.",
+    "skip": "Keep a stable provider router if a separate access point solves the weak room. Check provider requirements before replacing any gateway.",
+    "options": [
+      {
+        "name": "UniFi Express 7",
+        "condition": "Router in the room",
+        "detail": "An integrated Wi-Fi 7 gateway for a position close to users. Verify the available LAN connections for the devices you plan to wire.",
+        "url": "https://store.ui.com/us/en/products/ux7",
+        "verified": "2026-12-26",
+        "identity": "UniFi Express 7"
+      },
+      {
+        "name": "UniFi Cloud Gateway Ultra",
+        "condition": "Router in a cabinet",
+        "detail": "Multi-WAN routing in a compact gateway. Plan separate wireless coverage and check service handoff and failover requirements.",
+        "url": "https://store.ui.com/us/en/products/ucg-ultra",
+        "verified": "2026-12-26",
+        "identity": "Cloud Gateway Ultra"
+      }
+    ],
+    "related": "gateway-growth"
+  },
+  {
+    "id": "desktop-wifi",
+    "batch": 4,
+    "guide": "usb-wifi-adapters-buying-guide",
+    "title": "Reconnect an older desktop",
+    "check": "Run the same task near the router and at the desk. If several devices fail at the desk, the room itself needs attention. If only the PC fails, check its adapter and drivers.",
+    "skip": "A computer with a working Ethernet socket beside a live network jack can use a cable directly.",
+    "options": [
+      {
+        "name": "Plugable USB-WIFIAX",
+        "condition": "No cable route",
+        "detail": "Adds Wi-Fi 6 through USB. Match the current driver support to the operating system and allow space at the port for the adapter.",
+        "url": "https://plugable.com/products/usb-wifiax",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB 3.0 Wi-Fi 6 AX1800 Wireless Adapter"
+      },
+      {
+        "name": "Plugable USB3-E1000",
+        "condition": "A spare USB-A port",
+        "detail": "Adds wired gigabit networking to a compatible USB 3.0 machine. Useful for a fixed desk with a wall jack, with no radio upgrade required.",
+        "url": "https://plugable.com/products/usb3-e1000",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB 3.0 Gigabit Ethernet Adapter"
+      }
+    ],
+    "related": "wired-room"
+  },
+  {
+    "id": "nas-drive-bays",
+    "batch": 5,
+    "guide": "network-attached-storage-vs-alternatives",
+    "title": "Share a household photo archive",
+    "check": "Add the current library to three years of expected growth. With 2 TB now and 500 GB each year, plan for at least 3.5 TB of usable space before overhead and independent backups.",
+    "skip": "If one person uses the archive on one computer, try a separate local drive and backup routine before managing a network service.",
+    "options": [
+      {
+        "name": "UniFi UNAS 2",
+        "condition": "A compact archive",
+        "detail": "Two 3.5-inch drive bays and 2.5 GbE fit a modest shelf installation. Check drive compatibility, airflow and usable capacity with your chosen protection settings.",
+        "url": "https://store.ui.com/us/en/products/unas-2",
+        "verified": "2026-12-26",
+        "identity": "UNAS 2"
+      },
+      {
+        "name": "UniFi UNAS Pro",
+        "condition": "Room to add drives",
+        "detail": "A seven-bay 2U rack option with a 10G path. Include rack depth, compatible drives and the switch connection in the budget.",
+        "url": "https://store.ui.com/us/en/products/unas-pro",
+        "verified": "2026-12-26",
+        "identity": "UNAS Pro"
+      }
+    ],
+    "related": "ten-gig-media"
+  },
+  {
+    "id": "recorder-sizing",
+    "batch": 5,
+    "guide": "poe-network-video-recorders-buying-guide",
+    "title": "Keep recordings off the camera",
+    "check": "Write down each camera’s platform, recording mode, bitrate and retention target. Four continuous 4 Mbps streams amount to roughly 173 GB per day before overhead. Confirm camera support first.",
+    "skip": "If event clips already cover the period you need, verify a real playback and export before adding another recorder.",
+    "options": [
+      {
+        "name": "UniFi Network Video Recorder Instant",
+        "condition": "Put the recorder near the cameras",
+        "detail": "A compact Protect recorder with an integrated six-port PoE switch and HDMI viewing. Check its drive and camera limits for your actual resolution.",
+        "url": "https://store.ui.com/us/en/products/unvr-instant",
+        "verified": "2026-12-26",
+        "identity": "Network Video Recorder Instant"
+      },
+      {
+        "name": "UniFi Network Video Recorder",
+        "condition": "More drive bays",
+        "detail": "Four bays allow a larger Protect archive. Include a separate powered switch where needed and a usable-capacity calculation before buying drives.",
+        "url": "https://store.ui.com/us/en/products/unvr",
+        "verified": "2026-12-26",
+        "identity": "Network Video Recorder"
+      }
+    ],
+    "related": "two-camera-layout"
+  },
+  {
+    "id": "ten-gig-media",
+    "batch": 6,
+    "guide": "ten-gigabit-ethernet-switches-buying-guide",
+    "title": "Connect a 10G workstation",
+    "check": "Read the connector on the workstation and the NAS. A copper RJ45 socket and an SFP+ cage can both carry 10G, but their cables and heat budgets differ.",
+    "skip": "If the desktop is the only fast device and the NAS has a suitable spare port, investigate a supported direct link before buying a switch.",
+    "options": [
+      {
+        "name": "UniFi Switch Aggregation",
+        "condition": "SFP+ endpoints",
+        "detail": "Eight SFP+ ports suit compatible DAC or optical links. Verify transceiver support at both ends and any limits on copper modules.",
+        "url": "https://store.ui.com/us/en/products/usw-aggregation",
+        "verified": "2026-12-26",
+        "identity": "Switch Aggregation"
+      },
+      {
+        "name": "UniFi Switch Pro XG 8 PoE",
+        "condition": "Copper endpoints",
+        "detail": "Eight 10 GbE ports plus two SFP+ ports suit mixed copper and uplink needs. Check cable capability, ventilation and whether you actually need PoE.",
+        "url": "https://store.ui.com/us/en/products/usw-pro-xg-8-poe",
+        "verified": "2026-12-26",
+        "identity": "Switch Pro XG 8 PoE"
+      }
+    ]
+  },
+  {
+    "id": "gateway-growth",
+    "batch": 6,
+    "guide": "hardware-firewall-appliances-buying-guide",
+    "title": "Plan a gateway for future cameras",
+    "check": "Decide where footage will live before comparing gateway speeds. Draw one route from modem to switch and another from cameras to storage. Confirm support for the devices and applications you need.",
+    "skip": "If your existing recorder and gateway handle separate jobs reliably, replacing both may add management without solving a current problem.",
+    "options": [
+      {
+        "name": "UniFi Cloud Gateway Max",
+        "condition": "2.5G and optional recording",
+        "detail": "A compact gateway with selectable NVR storage. Choose the storage configuration deliberately and check the available camera capacity.",
+        "url": "https://store.ui.com/us/en/products/ucg-max",
+        "verified": "2026-12-26",
+        "identity": "Cloud Gateway Max"
+      },
+      {
+        "name": "UniFi Cloud Gateway Fiber",
+        "condition": "A 10G edge",
+        "detail": "A 10G gateway with an integrated four-port 2.5 GbE switch. Confirm the physical service handoff. The product name alone does not guarantee direct fiber-provider compatibility.",
+        "url": "https://store.ui.com/us/en/products/ucg-fiber",
+        "verified": "2026-12-26",
+        "identity": "Cloud Gateway Fiber"
+      }
+    ]
+  },
+  {
+    "id": "add-poe",
+    "batch": 7,
+    "guide": "poe-injectors-vs-alternatives",
+    "title": "Power one more ceiling device",
+    "check": "Read the powered device’s required PoE standard and its data rate. Count spare powered ports and remaining watts at the switch before budgeting for an injector.",
+    "skip": "If a spare port already covers both the standard and total draw, move the patch lead there. An injector may cap a faster data link.",
+    "options": [
+      {
+        "name": "UniFi PoE+ Adapter",
+        "condition": "One PoE+ endpoint",
+        "detail": "Confirm the input and output ports, link speed and stated device support. Budget an outlet at the switch end.",
+        "url": "https://store.ui.com/us/en/products/u-poe-plus",
+        "verified": "2026-12-26",
+        "identity": "UniFi PoE+ Adapter (30W)"
+      },
+      {
+        "name": "UniFi PoE++ Adapter",
+        "condition": "Higher power request",
+        "detail": "Check the endpoint calls for the higher standard and confirm the listed power class. Review the Gigabit data path before using a multi-gig radio.",
+        "url": "https://store.ui.com/us/en/products/u-poe-plus-plus",
+        "verified": "2026-12-26",
+        "identity": "UniFi PoE++ Adapter (60W)"
+      }
+    ],
+    "related": "power-cameras"
+  },
+  {
+    "id": "finish-wall",
+    "batch": 7,
+    "guide": "ethernet-keystone-jacks-buying-guide",
+    "title": "Finish a wall plate in a rented office",
+    "check": "Identify the cable category, conductor type and gauge, then check how much room the back box leaves for bends. Get approval before modifying fixed wiring.",
+    "skip": "Leave a working jack in place if swapping the short patch cable fixes the fault. A new jack will not improve the far-end switch.",
+    "options": [
+      {
+        "name": "trueCABLE Cat6 Punch Down Jack",
+        "condition": "Several matching drops",
+        "detail": "A punch-down jack makes sense with the proper tool already on the bench. Match the unshielded cable and the termination layout.",
+        "url": "https://www.truecable.com/products/cat6-punch-down-keystone-jack-unshielded",
+        "verified": "2026-12-26",
+        "identity": "Cat6 Punch Down Keystone Jack｜Unshielded"
+      },
+      {
+        "name": "trueCABLE Cat6 Toolless Jack",
+        "condition": "A single outlet",
+        "detail": "Compare body depth and closure space with the box. Confirm the conductor range even when no punch tool is needed.",
+        "url": "https://www.truecable.com/products/cat6-toolless-keystone-jack-unshielded",
+        "verified": "2026-12-26",
+        "identity": "Cat6 Toolless Keystone Jack｜Unshielded"
+      }
+    ],
+    "related": "termination-bench"
+  },
+  {
+    "id": "extend-patch",
+    "batch": 8,
+    "guide": "ethernet-inline-couplers-buying-guide",
+    "title": "Join finished Ethernet leads",
+    "check": "Measure the gap and inspect the ends. Two finished plugs need a socket on either side of the join. Decide whether the join belongs in a faceplate or loose along a desk.",
+    "skip": "A single longer factory patch cord removes a connection. Prefer it where you can replace the run without disturbing a finished wall.",
+    "options": [
+      {
+        "name": "trueCABLE Cat6A Keystone Coupler",
+        "condition": "Mount in a plate",
+        "detail": "Check the plate cutout, side clearance and room for a plug behind the plate. Match the unshielded run at both ends.",
+        "url": "https://www.truecable.com/products/cat6a-keystone-jack-coupler-unshielded",
+        "verified": "2026-12-26",
+        "identity": "Cat6A Keystone Jack Coupler｜Unshielded"
+      },
+      {
+        "name": "trueCABLE Cat6A Inline Coupler",
+        "condition": "Loose indoor join",
+        "detail": "Allow strain relief on both plugs and keep the join accessible. Confirm the full channel still meets the speed and power requirements.",
+        "url": "https://www.truecable.com/products/cat6a-inline-jack-coupler-unshielded",
+        "verified": "2026-12-26",
+        "identity": "Cat6A Inline Coupler｜Unshielded"
+      }
+    ],
+    "related": "gigabit-at-desk"
+  },
+  {
+    "id": "terminate-plug",
+    "batch": 8,
+    "guide": "rj45-modular-plugs-buying-guide",
+    "title": "Match an RJ45 plug to the crimper",
+    "check": "Read the connector drawing beside your cable data sheet. Check individual insulation diameter, conductor construction and overall jacket size before buying in bulk.",
+    "skip": "A finished patch lead avoids buying a crimper and a box of ends. Use one for a short removable run if it fits.",
+    "options": [
+      {
+        "name": "trueCABLE Cat6/6A Pass Through Plugs",
+        "condition": "Inspect the wire order",
+        "detail": "The conductors pass through this plug. Verify that the die trims the protruding ends cleanly and matches the exact plug style.",
+        "url": "https://www.truecable.com/products/cat6-6a-rj45-pass-through-connectors-unshielded",
+        "verified": "2026-12-26",
+        "identity": "Cat6/6A Pass Through RJ45 Connectors｜Unshielded"
+      },
+      {
+        "name": "trueCABLE Cat6/6A Standard Plugs",
+        "condition": "Closed end tooling",
+        "detail": "Check the load bar and insertion procedure for the standard unshielded connector. Confirm your tool supports this style before starting a batch.",
+        "url": "https://www.truecable.com/products/cat6-6a-standard-rj45-connectors-unshielded",
+        "verified": "2026-12-26",
+        "identity": "Cat6/6A Standard RJ45 Connectors｜Unshielded"
+      }
+    ],
+    "related": "finish-wall"
+  },
+  {
+    "id": "termination-bench",
+    "batch": 9,
+    "guide": "network-punch-down-tools-buying-guide",
+    "title": "Set up a repeatable punch-down station",
+    "check": "Photograph a finished jack and its termination instructions. Decide whether the missing part is the tool that seats each conductor or a stable support for the jack.",
+    "skip": "If you have toolless jacks, read their closure instructions first. Both tools here can be unnecessary for that design.",
+    "options": [
+      {
+        "name": "trueCABLE 110 Impact Tool",
+        "condition": "Seat a conductor",
+        "detail": "Verify the jack uses a 110-style termination. Check blade direction on a spare jack and test the finished cable.",
+        "url": "https://www.truecable.com/products/110-impact-tool",
+        "verified": "2026-12-26",
+        "identity": "110 Impact Tool"
+      },
+      {
+        "name": "trueCABLE Keystone Punch Down Stand",
+        "condition": "Support a loose jack",
+        "detail": "A holder supports a compatible jack during termination. You still need the appropriate punch tool to seat wires.",
+        "url": "https://www.truecable.com/products/handheld-termination-aid",
+        "verified": "2026-12-26",
+        "identity": "Keystone Jack Punch Down Stand"
+      }
+    ]
+  },
+  {
+    "id": "coax-end",
+    "batch": 9,
+    "guide": "coax-compression-tools-buying-guide",
+    "title": "Restore the coax end before trying MoCA",
+    "check": "Identify the coax marking, shielding construction and connector on a loose sample. Compare a damaged plug with an incomplete compression. Check the signal path separately.",
+    "skip": "Keep the installed end if a known-good patch lead solves the fault. Ask the provider about any change to its feed.",
+    "options": [
+      {
+        "name": "trueCABLE RG6 Compression F Connectors",
+        "condition": "Replace the fitting",
+        "detail": "Match the actual cable jacket and shield layers to the specified fitting. Verify a compatible stripping and compression tool is available.",
+        "url": "https://www.truecable.com/products/rg6-compression-f-connectors",
+        "verified": "2026-12-26",
+        "identity": "RG6 Compression F Connectors"
+      },
+      {
+        "name": "trueCABLE RG6 Compression Tool",
+        "condition": "Finish matching fittings",
+        "detail": "Confirm the tool supports your existing connector length and compression system. It does not supply a new cable run or diagnose signal loss.",
+        "url": "https://www.truecable.com/products/rg6-coaxial-compression-tool",
+        "verified": "2026-12-26",
+        "identity": "RG6 F Connector Compression Tool"
+      }
+    ],
+    "related": "wired-room"
+  },
+  {
+    "id": "gigabit-at-desk",
+    "batch": 10,
+    "guide": "usb-c-ethernet-adapter-guide",
+    "title": "Keep a wired desk after changing laptops",
+    "check": "List the ports still open after charging and connecting the display. Note the shape of the host connector and count any wired USB receivers left on the desk.",
+    "skip": "Try the network jack in the monitor or dock before buying another adapter. A Gigabit router port limits both routes below.",
+    "options": [
+      {
+        "name": "Plugable USBC-E1000",
+        "condition": "One USB-C port",
+        "detail": "A simple Gigabit path if you have a spare USB-C connection. Confirm driver support and leave the charging port free.",
+        "url": "https://plugable.com/products/usbc-e1000",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB-C Gigabit Ethernet Adapter"
+      },
+      {
+        "name": "Plugable USB3-HUB3ME",
+        "condition": "USB-A and peripherals",
+        "detail": "Consolidate a wired connection and small USB devices through a compatible host. Check total USB power before attaching a drive.",
+        "url": "https://plugable.com/products/usb3-hub3me",
+        "verified": "2026-12-26",
+        "identity": "Plugable USB 3.0 3-Port Bus Powered Hub with Gigabit Ethernet"
+      }
+    ],
+    "related": "desk-hub"
+  },
+  {
+    "id": "rack-gateway",
+    "batch": 10,
+    "guide": "vpn-gateways-buying-guide",
+    "title": "Consolidate a rack router and cameras",
+    "check": "Draw the WAN handoff, switch uplink and recorder path. Count cameras that really need power from the gateway, then inspect rack depth, drive provisions and cooling.",
+    "skip": "If your gateway already handles the expected traffic, a separate PoE switch can leave routing and video maintenance independent.",
+    "options": [
+      {
+        "name": "UniFi Dream Machine Pro",
+        "condition": "Keep an existing PoE switch",
+        "detail": "Plan camera power separately. Check the handoff port, storage needs and throughput with the intended network features on.",
+        "url": "https://store.ui.com/us/en/products/udm-pro",
+        "verified": "2026-12-26",
+        "identity": "Dream Machine Pro"
+      },
+      {
+        "name": "UniFi Dream Machine Special Edition",
+        "condition": "Power devices at the rack",
+        "detail": "Map powered ports and their individual standards before relying on an integrated switch. Compare usable budget with the entire camera list.",
+        "url": "https://store.ui.com/us/en/products/udm-se",
+        "verified": "2026-12-26",
+        "identity": "Dream Machine Special Edition"
+      }
+    ],
+    "related": "recorder-sizing"
+  }
+]

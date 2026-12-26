@@ -1,3 +1,5 @@
+import { extraModels } from "../../shared/setups/catalog";
+import { SetupEntry } from "../../shared/setups/Entry";
 import { FieldLab } from "../../shared/FieldLab";
 import { StudioHome, InFocus } from "@/components/StudioHome";
 import Link from "next/link";
@@ -66,9 +68,10 @@ export default function HomePage() {
       <JsonLd data={website} />
 
       <StudioHome featured={featuredModels} />
+      <div className="shell"><SetupEntry /></div>
       <InFocus />
       <div className="shell"><FieldLab /></div>
-      <div className="shell"><ShoppingBrowser choices={shoppingCatalog as ShoppingChoice[]} title="Find a model for the job" /></div>
+      <div className="shell"><ShoppingBrowser extras={extraModels()} choices={shoppingCatalog as ShoppingChoice[]} title="Find a model for the job" /></div>
 
       <section className="signal-strip" aria-label="Editorial principles">
         <div className="shell signal-grid">

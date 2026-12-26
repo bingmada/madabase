@@ -14,6 +14,7 @@ const pageCacheHeaders = [
 
 const cacheablePageSources = [
   "/",
+  "/setups",
   "/compatibility",
   "/compatibility/:path*",
   "/about",

@@ -1,3 +1,4 @@
+import { setupNav } from "../../shared/setups/catalog";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { publications } from "@/lib/content";
@@ -9,7 +10,7 @@ export function Logo() {
 }
 
 export function Header() {
-  return <StudioHeader nav={[["Guides","/guides"],["Compare","/#choose-products"],["Research","/research"],["Categories","/#categories"],["Methodology","/methodology"]]} />;
+  return <StudioHeader nav={[["Guides","/guides"],["Compare","/#choose-products"],["Research","/research"],...setupNav,["Categories","/#categories"],["Methodology","/methodology"]]} />;
 }
 
 export function Footer() {

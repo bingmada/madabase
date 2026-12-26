@@ -1,3 +1,4 @@
+import { SetupEntry } from "../../shared/setups/Entry";
 import { FieldLab } from "../../shared/FieldLab";
 import { FieldNotes } from "@/components/FieldNotes";
 import {RoomCover, RoomJournal} from "./RoomCover";
@@ -29,6 +30,7 @@ export function NetworkHome({site,market}:{site:SiteConfig;market?:MarketProfile
       <div><p className="eyebrow">Signalwise Picks · a Madabase publication</p><h1>Find the weak link in your home network.</h1><p className="network-dek">Find the failed room or connection. Check the equipment you own and choose the smallest useful change.</p></div>
     </section>:<RoomCover site={site} title="Find the weak link in your home network." detail="Find the failed room or connection. Check the equipment you own and choose the smallest useful change."/>}
     {market?<div className="shell"><NetworkRegionalScope market={market}/>{copy?<section className="network-method" lang={market.languageTag}><div><h2>{copy.title}</h2><p>{copy.intro}</p><ul className="mt-4 list-disc space-y-2 pl-5 text-sm">{copy.focus.map(item=><li key={item}>{item}</li>)}</ul></div></section>:null}</div>:null}
+    {!market && <div className="shell"><SetupEntry site={site.key} /></div>}
     {!market && <div className="shell"><FieldLab site="network" /></div>}
     <section className="shell network-home-section" id="network-tasks" aria-labelledby="network-tasks-title"><div className="network-section-title"><p className="eyebrow">Start with what is happening</p><h2 id="network-tasks-title">What needs to work?</h2></div><div className="network-task-grid">{starts.map(item=><Link className="network-task-card" data-network-task={item.tag.toLowerCase()} href={networkEditionPath(item.path,market)} key={item.path}><span className="network-task-number">{item.number} / {item.tag}</span><h3>{item.title}</h3><p>{item.body}</p><span className="network-card-action">Start here →</span></Link>)}</div></section>
     {!market ? <div className="shell"><ShoppingBrowser choices={shoppingChoicesForSite("network")} initialSite="network" title="Compare home-network equipment" compact /></div> : null}
@@ -48,7 +50,8 @@ export function NetworkCategory({site,slug,market}:{site:SiteConfig;slug:string;
   const topics=networkTopics.filter(topic=>topic.category===slug);
   const entries=networkCatalog().filter(item=>!item.hidden&&topics.some(topic=>topic.id===item.topic));
   return <main className="network-directory shell" lang="en"><JsonLd data={itemListSchema(site,names[slug],entries.map(item=>({name:item.title,path:item.path})))} /><nav className="network-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span>Topic library</span></nav><p className="eyebrow">Browse by the job</p><h1>{names[slug]}</h1><p className="network-dek">{intros[slug]}</p>{market?<NetworkRegionalScope market={market}/>:null}<nav className="network-topic-jump" aria-label="Topics in this library">{topics.map(topic=><a key={topic.id} href={`#${topic.id}`}>{topic.name} ↓</a>)}</nav>
-    {!market ? <ShoppingBrowser choices={shoppingChoicesForSite("network", slug)} initialSite="network" title={`Compare ${names[slug].toLowerCase()}`} /> : null}
+    {!market ? <ShoppingBrowser category={slug} choices={shoppingChoicesForSite("network", slug)} initialSite="network" title={`Compare ${names[slug].toLowerCase()}`} /> : null}
+    {!market && <SetupEntry site={site.key} category={slug} />}
     {!market && <FieldNotes site={site.key} path={"/categories/"+slug} />}
     {topics.map(topic=><section id={topic.id} className="network-directory-topic" key={topic.id}><div className="network-section-title"><p className="eyebrow">{topic.question}</p><h2>{topic.name}</h2><p>{topic.intro}</p><Link className="network-text-link" href={networkEditionPath(topic.start,market)}>Start with the decision →</Link></div><div className="network-directory-list">{networkTopicEntries(topic.id).map(item=><article key={item.path}><p className="eyebrow">{item.kind}</p><h3><Link href={networkEditionPath(item.path,market)}>{item.title} →</Link></h3><p>{item.description}</p></article>)}</div></section>)}
     <section className="network-method"><p>Find an exact model or another task in the <Link href="/search">complete searchable library</Link>. A model missing from this library remains unverified.</p></section>

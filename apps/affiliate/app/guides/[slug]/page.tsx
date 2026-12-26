@@ -1,3 +1,4 @@
+import { GuideEntry } from "../../../../shared/setups/Entry";
 import { PracticalCheck } from "@/components/PracticalCheck";
 import { editTopic, includedGuides } from "@/lib/topic-guides";
 import { TopicChecks, TopicJump } from "@/components/TopicChecks";
@@ -264,6 +265,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <h1>{guide.title}</h1>
           <p id="guide-quick-answer">{guide.quickAnswer}</p>
           {deco ? <DecoTool /> : <TapoTool />}
+          <GuideEntry site={site.key} slug={slug} />
           <section className={decision.section}>
             <h2>{deco ? "Set up and test each link" : "Before ordering a US plug"}</h2>
             {guide.sections.map((s, i) => <div id={`guide-section-${i+1}`} key={s.heading}><h3>{s.heading}</h3><p>{s.body}</p></div>)}
@@ -423,6 +425,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         <details className="guide-toc mt-6"><summary>On this page</summary><nav aria-label="Guide contents"><ul><li><a href="#guide-quick-answer">Quick answer</a></li>{guide.comparisonTable ? <li><a href="#guide-comparison">Decision table</a></li> : null}{setupModule ? <li><a href={setupModule === "xfinity" ? "#xfinity-setup-planner" : "#aqara-feature-check"}>{setupModule === "xfinity" ? "Build my setup checklist" : "Check my exact Aqara device"}</a></li> : null}{worksheetKind ? <li><a href="#fit-worksheet">Measurement worksheet</a></li> : null}{plannerTopic ? <li><a href="#compatibility-checker">Check my setup</a></li> : null}{plannerTopic === "mini-pcs" ? <li><a href="#parts-reference">Parts, quantities and exact-FRU steps</a></li> : null}{guide.sections.map((section, index) => <li key={`${index}-${section.heading}`}><a href={`#guide-section-${index + 1}`}>{buyerFacingHeading(section.heading)}</a></li>)}</ul></nav></details>
         <FieldNotes site={site.key} path={"/guides/"+slug} />
         <PracticalCheck site={site.key} path={"/guides/"+slug} />
+        <GuideEntry site={site.key} slug={slug} />
         <FocusedGuideRoutes site={site.key} slug={guide.slug} />
         <GuideSetupDecision site={site.key} slug={guide.slug} />
         {plannerTopic ? <>

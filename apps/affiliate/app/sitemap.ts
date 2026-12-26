@@ -1,3 +1,4 @@
+import { setups } from "../../shared/setups/catalog";
 import { articleRevision } from "@/lib/topic-guides";
 import type { MetadataRoute } from "next";
 import { siteGuides, siteProducts, siteRoundups, siteTools } from "@/lib/content";
@@ -28,6 +29,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     lastModified?: Date;
   }> = [
     { path: "", changeFrequency: "weekly", priority: 1 },
+    ...(setups.some(s => s.site === site.key) ? [{ path: "/setups", priority: 0.86, changeFrequency: "weekly" as const }] : []),
     ...(["homeoffice", "network"].includes(site.key) ? [{ path: "/compatibility", changeFrequency: "monthly" as const, priority: 0.8, lastModified: new Date("2026-10-19T00:00:00Z") }] : []),
     ...compatibilityTopics.filter((item) => item.site === site.key).map((item) => ({ path: `/compatibility/${item.id}`, changeFrequency: "monthly" as const, priority: 0.8, lastModified: new Date("2026-10-19T00:00:00Z") })),
     ...([]),

@@ -1,0 +1,563 @@
+[
+  {
+    "id": "washer-load",
+    "batch": 1,
+    "guide": "bottle-washer-vs-sterilizer-vs-dryer-guide",
+    "title": "Fit a full load of pump parts",
+    "check": "Lay out one real wash, including valves, collars and caps. Check each part’s cleaning instructions and the clearance above the rack. A bottle count can hide the real bottleneck.",
+    "skip": "If a small part cannot go through the cycle, keep its separate cleaning routine. Draw the new footprint on the counter before replacing a working washer.",
+    "options": [
+      {
+        "name": "Baby Brezza ProWash360",
+        "condition": "Start with a washer",
+        "detail": "Check the rack diagram against your disassembled load, then allow room for opening, refilling and draining. Include detergent in the running cost.",
+        "url": "https://babybrezza.com/products/prowash-360",
+        "verified": "2026-12-26",
+        "identity": "ProWash360™ Bottle Washer, Sterilizer and Dryer"
+      },
+      {
+        "name": "Baby Brezza Breast Pump Rack for Bottle Washer Pro",
+        "condition": "Already own the Pro",
+        "detail": "An accessory for the named Bottle Washer Pro. Match the exact model before ordering. Do not assume it fits ProWash360 or operates by itself.",
+        "url": "https://babybrezza.com/products/breast-pump-rack-for-bottle-washer-pro",
+        "verified": "2026-12-26",
+        "identity": "Breast Pump Rack For Bottle Washer Pro"
+      }
+    ],
+    "source": "https://www.cdc.gov/hygiene/about/clean-sanitize-store-infant-feeding-items.html"
+  },
+  {
+    "id": "wash-or-dry",
+    "batch": 1,
+    "guide": "bottle-parts-cleaning-routine-guide",
+    "title": "Bottles piling up by the sink",
+    "check": "Identify the queue after a feed. Are parts still dirty, or are clean pieces waiting for room to dry? Wash items before sanitizing and follow the feeding equipment instructions.",
+    "skip": "If washed parts can air-dry fully in a clean area before reuse, check whether another appliance would save any work.",
+    "options": [
+      {
+        "name": "Mushie Silicone Baby Bottle Brush",
+        "condition": "Residue after washing",
+        "detail": "Check the neck opening and brush reach against the tallest bottle. Reserve cleaning tools for feeding items and check small valves separately.",
+        "url": "https://mushie.com/products/silicone-baby-bottle-brush",
+        "verified": "2026-12-26",
+        "identity": "Silicone Baby Bottle Brush"
+      },
+      {
+        "name": "Baby Brezza SuperQuick Sterilizer Dryer",
+        "condition": "Clean parts waiting",
+        "detail": "This stage follows cleaning. Check which pieces tolerate the cycle, how small parts sit on the rack and where steam will exit.",
+        "url": "https://babybrezza.com/products/superquick-sterilizer-dryer",
+        "verified": "2026-12-26",
+        "identity": "SuperQuick™ Baby Bottle Sterilizer and Dryer - Sterilizes &amp; Dries in just 10 Minutes"
+      }
+    ],
+    "related": "washer-load",
+    "source": "https://www.cdc.gov/hygiene/about/clean-sanitize-store-infant-feeding-items.html"
+  },
+  {
+    "id": "warm-away",
+    "batch": 2,
+    "guide": "travel-bottle-warmer-heating-cleaning-battery-guide",
+    "title": "A bottle warmer for a day out",
+    "check": "Pack the actual bottle and lid. Locate the next outlet and washing point. Compare the power source, bottle fit and parts that need cleaning between uses.",
+    "skip": "If your routine works without warming, leave the extra device at home. Follow the feeding instructions separately from the warmer manual.",
+    "options": [
+      {
+        "name": "Baby Brezza Superfast Portable Bottle Warmer",
+        "condition": "Between outlets",
+        "detail": "Verify the adapter against your bottle and test a full trip on one charge at home. Include time to clean any milk-contact parts.",
+        "url": "https://babybrezza.com/products/portable-travel-bottle-warmer",
+        "verified": "2026-12-26",
+        "identity": "Superfast® Portable Bottle Warmer - Rechargeable Travel Warmer for Formula and Breastmilk"
+      },
+      {
+        "name": "Baby Brezza AirSwirl Bottle Warmer",
+        "condition": "Fixed counter",
+        "detail": "Compare bottle dimensions and counter access with this waterless design. Check the power supply at the destination before packing it.",
+        "url": "https://babybrezza.com/products/airswirl-bottle-warmer",
+        "verified": "2026-12-26",
+        "identity": "AirSwirl® Bottle Warmer - Waterless Warmer for Formula and Breastmilk"
+      }
+    ],
+    "related": "wash-or-dry",
+    "source": "https://www.cdc.gov/hygiene/about/clean-sanitize-store-infant-feeding-items.html"
+  },
+  {
+    "id": "tray-footprint",
+    "batch": 2,
+    "guide": "silicone-feeding-placemats-buying-guide",
+    "title": "Fit a plate on a small high-chair tray",
+    "check": "Trace the usable flat area inside the tray rim, excluding cup wells. Try a paper outline at the child’s usual seat position. Stay close and supervise every meal.",
+    "skip": "If the tray has texture or a raised center, suction can fail. A small ordinary dish you already have may fit better.",
+    "options": [
+      {
+        "name": "ezpz Mini Mat",
+        "condition": "One flat surface",
+        "detail": "Compare the entire mat outline with the flat area, including the corners. A plate that fits can still leave the mat hanging over the edge.",
+        "url": "https://ezpzfun.com/products/mini-mat",
+        "verified": "2026-12-26",
+        "identity": "Mini Mat"
+      },
+      {
+        "name": "Mushie Silicone Suction Plate",
+        "condition": "Separate dish",
+        "detail": "Check the diameter of the base and where the rim lands. Confirm that suction works on the actual tray before relying on it.",
+        "url": "https://mushie.com/products/silicone-suction-plate",
+        "verified": "2026-12-26",
+        "identity": "Silicone Suction Plate"
+      }
+    ],
+    "related": "bib-coverage",
+    "source": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+  },
+  {
+    "id": "cup-cleanup",
+    "batch": 3,
+    "guide": "toddler-straw-cups-buying-guide",
+    "title": "Open cup or straw at the table",
+    "check": "List what has to come apart after a drink. Try a small amount at a seated, supervised meal and note whether grip, tipping or cleaning is the difficulty.",
+    "skip": "If an existing small cup works at the table, a lid adds pieces to wash. Keep the setup you can consistently clean.",
+    "options": [
+      {
+        "name": "ezpz Tiny Cup",
+        "condition": "Practice with an open rim",
+        "detail": "Compare cup width with the child’s grip and use the maker’s age guidance. Plan for a small open spill on the tray.",
+        "url": "https://ezpzfun.com/products/tiny-cup",
+        "verified": "2026-12-26",
+        "identity": "Baby-Led™ Tiny Cup"
+      },
+      {
+        "name": "Mushie Silicone Training Cup + Straw",
+        "condition": "Practice with a straw",
+        "detail": "Check how the lid and straw separate, whether a brush reaches through and how replacements are sold. Check the assembled height under the cupboard.",
+        "url": "https://mushie.com/products/silicone-training-cup-straw",
+        "verified": "2026-12-26",
+        "identity": "Silicone Training Cup + Straw"
+      }
+    ],
+    "related": "snack-stop",
+    "source": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+  },
+  {
+    "id": "bib-coverage",
+    "batch": 3,
+    "guide": "roll-up-feeding-bibs-buying-guide",
+    "title": "Catch crumbs or cover sleeves",
+    "check": "Look at the mess after one seated meal. Check the space between the chair and tray, then note whether food lands in the lap or spreads up both sleeves.",
+    "skip": "A washable shirt may already solve sleeve stains. Avoid adding a layer if it interferes with the chair restraint or the child’s movement.",
+    "options": [
+      {
+        "name": "Mushie Silicone Baby Bib",
+        "condition": "Crumbs in the lap",
+        "detail": "Check whether the pocket stays open against the tray and whether the neck adjustment fits. Plan a place to rinse and dry it.",
+        "url": "https://mushie.com/products/silicone-baby-bib",
+        "verified": "2026-12-26",
+        "identity": "Silicone Baby Bib"
+      },
+      {
+        "name": "Mushie Long Sleeve Bib",
+        "condition": "Sauce on sleeves",
+        "detail": "Compare sleeve length and wrist fit. Check how long the fabric takes to dry between meals and how much room it takes in a bag.",
+        "url": "https://mushie.com/products/long-sleeve-bib",
+        "verified": "2026-12-26",
+        "identity": "Long Sleeve Bib"
+      }
+    ],
+    "source": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+  },
+  {
+    "id": "snack-stop",
+    "batch": 4,
+    "guide": "toddler-snack-containers-buying-guide",
+    "title": "Pack for a seated snack stop",
+    "check": "Measure the narrowest pocket in the day bag. Separate carrying food from serving it. Stop walking or driving and supervise the child sitting upright while eating.",
+    "skip": "If a container you own fits and opens easily at the table, use it. Choose appropriate food shapes and textures independently of the container.",
+    "options": [
+      {
+        "name": "Mushie Snack Cup",
+        "condition": "One snack at a time",
+        "detail": "Check handle clearance and how easily the top can be washed. Test it inside a separate pouch before putting it beside clothing.",
+        "url": "https://mushie.com/products/snack-cup",
+        "verified": "2026-12-26",
+        "identity": "Snack Cup"
+      },
+      {
+        "name": "Mushie Lunchbox",
+        "condition": "Pack a full meal",
+        "detail": "Compare the footprint and closure with your bag. Verify separation and temperature needs for each food before packing.",
+        "url": "https://mushie.com/products/lunchbox",
+        "verified": "2026-12-26",
+        "identity": "Lunchbox"
+      }
+    ],
+    "source": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+  },
+  {
+    "id": "first-table-kit",
+    "batch": 4,
+    "guide": "toddler-training-utensils-buying-guide",
+    "title": "Replace spoons or start a table set",
+    "check": "Inventory the pieces you actually used yesterday. Compare the bowl of a spoon and the grip with what already works. Follow the appropriate age guidance and supervise seated meals.",
+    "skip": "If one piece keeps disappearing, replace only that piece. A complete second set takes more tray and drawer space.",
+    "options": [
+      {
+        "name": "Mushie Silicone Feeding Spoons",
+        "condition": "Only spoons missing",
+        "detail": "Check the spoon dimensions, handle reach and washing instructions. Two pieces let one dry while another is ready.",
+        "url": "https://mushie.com/products/silicone-feeding-spoons-2-pack",
+        "verified": "2026-12-26",
+        "identity": "Silicone Feeding Spoons"
+      },
+      {
+        "name": "Mockingbird Early Eaters Dishware Set",
+        "condition": "Several pieces missing",
+        "detail": "Match the included pieces against your list and the flat tray footprint. Check each item’s care instructions before sharing a wash cycle.",
+        "url": "https://hellomockingbird.com/products/early-eaters-dishware-set",
+        "verified": "2026-12-26",
+        "identity": "Early Eaters Dishware Set"
+      }
+    ],
+    "related": "tray-footprint",
+    "source": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+  },
+  {
+    "id": "bath-footprint",
+    "batch": 5,
+    "guide": "infant-bath-tubs-safety-and-skip-guide",
+    "title": "A small bathroom with little storage",
+    "check": "Measure the basin, faucet clearance and drying space while everything is empty. Keep a hand on the baby throughout the bath. If you need to step away, take the baby with you.",
+    "skip": "Stop if the setup shifts, cannot drain as directed or forces you to reach away. No bath support replaces close supervision.",
+    "options": [
+      {
+        "name": "Frida Baby 4-in-1 Grow-With-Me Bath Tub",
+        "condition": "Separate tub",
+        "detail": "Check the base size and where the empty tub will dry. Follow the exact stage and sling limits in the current manual.",
+        "url": "https://frida.com/products/grow-with-me-bathtub",
+        "verified": "2026-12-26",
+        "identity": "4-in-1 Grow-With-Me Bath Tub"
+      },
+      {
+        "name": "Frida Baby Soft Sink Baby Bath",
+        "condition": "Compatible sink",
+        "detail": "Check basin shape, depth and faucet position against the maker’s limits. Confirm fit before use and plan where the insert can dry fully.",
+        "url": "https://frida.com/products/soft-sink-baby-bath",
+        "verified": "2026-12-26",
+        "identity": "Soft Sink Baby Bath"
+      }
+    ],
+    "source": "https://www.cpsc.gov/s3fs-public/210.pdf"
+  },
+  {
+    "id": "rinse-reach",
+    "batch": 5,
+    "guide": "baby-bath-kneelers-buying-guide",
+    "title": "Rinse without reaching across the tub",
+    "check": "With the tub empty, check that all supplies are within reach from one position. Keep one hand on the baby throughout. Take the baby along if you must leave.",
+    "skip": "If an ordinary smooth cup works within easy reach, keep it. A rinsing accessory cannot make it safe to step away.",
+    "options": [
+      {
+        "name": "Mushie Bath Rinse Cup",
+        "condition": "Simple pour",
+        "detail": "Check the grip one-handed while empty and find a nearby place to set the cup down. Make sure it can drain after use.",
+        "url": "https://mushie.com/products/bath-rinse-cup",
+        "verified": "2026-12-26",
+        "identity": "Bath Rinse Cup"
+      },
+      {
+        "name": "Frida Baby Control the Flow Bath Sprayer",
+        "condition": "Directed rinse",
+        "detail": "Check the manufacturer’s setup, cleaning and storage instructions. Try the controls away from the child first so you know the flow and reach.",
+        "url": "https://frida.com/products/bath-sprayer",
+        "verified": "2026-12-26",
+        "identity": "Control the Flow™ Bath Sprayer"
+      }
+    ],
+    "related": "bath-footprint",
+    "source": "https://www.cpsc.gov/s3fs-public/210.pdf"
+  },
+  {
+    "id": "stroller-luggage",
+    "batch": 6,
+    "guide": "travel-stroller-folded-size-checklist",
+    "title": "A stroller for a small trunk or a flight",
+    "check": "Measure the folded frame with wheels in place and the actual opening of the trunk. For a flight, check the carrier’s stroller and gate-check rules for that itinerary.",
+    "skip": "A bag protects a frame but adds bulk. If the current stroller already fits and you do not need a cover, keep the existing setup.",
+    "options": [
+      {
+        "name": "Mockingbird Travel Stroller",
+        "condition": "Reduce folded size",
+        "detail": "Compare the folded dimensions and age and weight limits with your needs. A travel label cannot guarantee overhead storage on your aircraft.",
+        "url": "https://hellomockingbird.com/products/mockingbird-travel-stroller",
+        "verified": "2026-12-26",
+        "identity": "Mockingbird Travel Stroller"
+      },
+      {
+        "name": "Mockingbird Travel Bag",
+        "condition": "Protect an existing stroller",
+        "detail": "Check the bag’s list of compatible Mockingbird frames and seat configurations. Do not assume it fits the Travel Stroller beside it.",
+        "url": "https://hellomockingbird.com/products/travel-bag",
+        "verified": "2026-12-26",
+        "identity": "Travel Bag"
+      }
+    ],
+    "related": "stroller-pockets"
+  },
+  {
+    "id": "stroller-pockets",
+    "batch": 6,
+    "guide": "stroller-organizers-buying-guide",
+    "title": "Keep essentials accessible on a walk",
+    "check": "Name the one thing you reach for at every stop. Match the exact stroller generation, clip location and allowed load to its instructions before adding storage.",
+    "skip": "Use a personal bag if the accessory would block the fold, interfere with controls or exceed the maker’s limits.",
+    "options": [
+      {
+        "name": "Mockingbird Cup Holder",
+        "condition": "One cold drink",
+        "detail": "Check the frame attachment and cup width. Test clearance through the narrowest doorway and check whether the holder must come off for folding.",
+        "url": "https://hellomockingbird.com/products/stroller-cup-holder",
+        "verified": "2026-12-26",
+        "identity": "Cup Holder"
+      },
+      {
+        "name": "Mockingbird Parent Organizer",
+        "condition": "Keys and small items",
+        "detail": "Match the strap locations to your handle and check the weight limit. Confirm access to the brake and fold controls with the pockets filled.",
+        "url": "https://hellomockingbird.com/products/new-stroller-parent-organizer",
+        "verified": "2026-12-26",
+        "identity": "Parent Organizer"
+      }
+    ]
+  },
+  {
+    "id": "diaper-station",
+    "batch": 7,
+    "guide": "diaper-caddies-buying-guide",
+    "title": "One changing kit for two rooms",
+    "check": "Lay out a single change including the fresh outfit and a place for used items. Measure the shelf in each room and decide whether supplies travel together or stay in separate sets.",
+    "skip": "Reuse a washable basket if it already fits. Prepare supplies before changing and keep them within your reach and out of the child’s reach.",
+    "options": [
+      {
+        "name": "Mushie Diaper Caddy",
+        "condition": "Carry supplies together",
+        "detail": "Check the loaded footprint and handle clearance on both shelves. Test whether the divider leaves room for the wipes pack you use.",
+        "url": "https://mushie.com/products/diaper-caddy",
+        "verified": "2026-12-27",
+        "identity": "Diaper Caddy – Mushie",
+        "evidence": "manufacturer-title"
+      },
+      {
+        "name": "Bumkins Outfit Organizer Essential Set",
+        "condition": "Prepare separate outfits",
+        "detail": "Check the size of the packing pieces and whether one holds a complete change. Use a separate container for used clothing.",
+        "url": "https://www.bumkins.com/products/the-outfit-organizer-essential-5-piece-set-charcoal-check",
+        "verified": "2026-12-27",
+        "identity": "Grey Checkered Waterproof Packing Cubes + Travel Bag Set | Bumkins",
+        "evidence": "manufacturer-title"
+      }
+    ],
+    "related": "changing-layers"
+  },
+  {
+    "id": "changing-layers",
+    "batch": 7,
+    "guide": "changing-pads-buying-guide",
+    "title": "Reduce laundry after a change",
+    "check": "Check the exact changing surface instructions before adding a layer. Measure the pad, note restraint openings and sort yesterday’s laundry into full covers and small spot changes.",
+    "skip": "Use the bare wipeable surface if the instructions call for it. Skip a layer that bunches, slips or obstructs any restraint.",
+    "options": [
+      {
+        "name": "Mushie Muslin Changing Pad Cover",
+        "condition": "Replace a fitted cover",
+        "detail": "Compare pad dimensions and corner shape. Check for a compatible restraint opening and allow time for a complete wash and dry.",
+        "url": "https://mushie.com/products/extra-soft-muslin-changing-pad-cover",
+        "verified": "2026-12-27",
+        "identity": "Mushie Extra Soft Muslin Changing Pad Cover",
+        "evidence": "manufacturer-title"
+      },
+      {
+        "name": "Mushie Changing Pad Liners",
+        "condition": "Rotate small washable layers",
+        "detail": "Verify liners are allowed on the pad and stay flat. Count how many changes happen between laundry loads before buying a multipack.",
+        "url": "https://mushie.com/products/changing-pad-liner-3-pack",
+        "verified": "2026-12-27",
+        "identity": "Changing Pad Liners – Mushie",
+        "evidence": "manufacturer-title"
+      }
+    ]
+  },
+  {
+    "id": "day-bag",
+    "batch": 8,
+    "guide": "structured-diaper-bags-buying-guide",
+    "title": "Find a clean outfit in a packed bag",
+    "check": "Open the bag with one hand and count how many objects must move before you reach a change. Identify whether you lose time searching or separating damp items.",
+    "skip": "If the existing bag has a washable pocket and everything is easy to locate, keep it. A pouch uses some of the space it organizes.",
+    "options": [
+      {
+        "name": "Bumkins Clear Travel Bags",
+        "condition": "See each kit at a glance",
+        "detail": "Match the largest pouch to the bag opening. Try sorting by use so the whole feeding or changing kit comes out at once.",
+        "url": "https://www.bumkins.com/products/clear-travel-bag-3-pack-shells",
+        "verified": "2026-12-27",
+        "identity": "Clear Travel Bag 3 Pack: Shells – Bumkins",
+        "evidence": "manufacturer-title"
+      },
+      {
+        "name": "Bumkins Wet Bag + Wet/Dry Bag Set",
+        "condition": "Separate damp clothing",
+        "detail": "Check how the pockets are divided and how they dry. Follow the care instructions and keep liquid containers sealed independently.",
+        "url": "https://www.bumkins.com/products/wet-bag-wet-dry-bag-set-palm-daze",
+        "verified": "2026-12-26",
+        "identity": "Wet Bag + Wet/Dry Bag Set: Palm Daze"
+      }
+    ],
+    "related": "pack-snacks"
+  },
+  {
+    "id": "mess-zone",
+    "batch": 8,
+    "guide": "high-chair-floor-mats-buying-guide",
+    "title": "Catch spills above or below the chair",
+    "check": "After one meal, check where cleanup starts. Trace the edge of the table and mark how far dropped food lands beyond the chair legs. Keep the chair stable throughout.",
+    "skip": "Try wiping the bare table or floor for a few meals. Skip any mat that makes the chair unstable, interferes with restraints or creates a trip edge.",
+    "options": [
+      {
+        "name": "Mushie Silicone Placemat",
+        "condition": "On the tabletop",
+        "detail": "Check usable width and whether the surface lies flat. A large mat that drapes over the edge can be pulled with the dish.",
+        "url": "https://mushie.com/products/silicone-place-mat",
+        "verified": "2026-12-27",
+        "identity": "Mushie Baby Silicone Placemat",
+        "evidence": "manufacturer-title"
+      },
+      {
+        "name": "Mushie Splat Mat",
+        "condition": "Under the seating area",
+        "detail": "Compare coverage with the entire chair base and cleanup area. Check floor compatibility and leave the walkway clear.",
+        "url": "https://mushie.com/products/splat-mat",
+        "verified": "2026-12-27",
+        "identity": "Splat Mat – Mushie",
+        "evidence": "manufacturer-title"
+      }
+    ],
+    "related": "tray-footprint",
+    "source": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+  },
+  {
+    "id": "food-batches",
+    "batch": 9,
+    "guide": "baby-food-storage-containers-buying-guide",
+    "title": "Split a batch between freezer and day bag",
+    "check": "Count portions from a typical preparation session. Measure the freezer shelf and lunch bag separately. Keep preparation dates visible and check food storage guidance for the actual contents.",
+    "skip": "If your current containers stack cleanly and hold a single portion, add labels before buying another set.",
+    "options": [
+      {
+        "name": "Mushie Baby Food Freezer Tray",
+        "condition": "Portion before storage",
+        "detail": "Check cavity volume, lid clearance and space for a level tray. Plan how to label portions once removed from the tray.",
+        "url": "https://mushie.com/products/baby-food-freezer-tray",
+        "verified": "2026-12-27",
+        "identity": "Baby Food Freezer Tray – Mushie",
+        "evidence": "manufacturer-title"
+      },
+      {
+        "name": "Mushie Silicone Baby Food Containers",
+        "condition": "Separate lidded servings",
+        "detail": "Check individual volume and the lid fit before packing. Confirm permitted freezing, reheating and washing methods for each piece.",
+        "url": "https://mushie.com/products/silicone-baby-food-containers-3-pack",
+        "verified": "2026-12-27",
+        "identity": "Silicone Baby Food Containers – Mushie",
+        "evidence": "manufacturer-title"
+      }
+    ],
+    "related": "pack-snacks"
+  },
+  {
+    "id": "pack-snacks",
+    "batch": 9,
+    "guide": "reusable-baby-food-pouches-buying-guide",
+    "title": "Pack purée and dry snacks separately",
+    "check": "Put the usual serving container, spoon and empty bag on the counter. Plan what will need washing before the next outing. Serve age-appropriate food seated upright with an adult watching.",
+    "skip": "Keep a small lidded pot and spoon if you cannot inspect or thoroughly wash the inside of a pouch. A snack bag cannot control food temperature.",
+    "options": [
+      {
+        "name": "Mushie Silicone Puree Pouch",
+        "condition": "A reusable purée container",
+        "detail": "Check the opening, cap and internal corners for cleaning access. Follow age guidance and keep loose pieces away from the child.",
+        "url": "https://mushie.com/products/silicone-puree-pouch-2-pack-blush",
+        "verified": "2026-12-27",
+        "identity": "Silicone Puree Pouch – Mushie",
+        "evidence": "manufacturer-title"
+      },
+      {
+        "name": "Bumkins Reusable Snack Bags",
+        "condition": "Dry snacks to portion later",
+        "detail": "Compare the pouch sizes with your serving dish and check care instructions. Set out food at a supervised stop and store the empty bag away.",
+        "url": "https://www.bumkins.com/products/reusable-snack-bag-4-pack-coastal",
+        "verified": "2026-12-27",
+        "identity": "Reusable Snack Bag 4 Pack: Coastal – Bumkins",
+        "evidence": "manufacturer-title"
+      }
+    ],
+    "source": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+  },
+  {
+    "id": "towel-reach",
+    "batch": 10,
+    "guide": "infant-bath-tubs-safety-and-skip-guide",
+    "title": "Prepare the towel before bath time",
+    "check": "Rehearse the entire sequence with the tub empty. Put the towel within reach before beginning and maintain hands-on supervision. Take the child along if you must leave.",
+    "skip": "An ordinary clean towel works if it is ready and easy to use. Extra fabric should never require stepping away from the child.",
+    "options": [
+      {
+        "name": "Mushie Hooded Towel",
+        "condition": "Wrap after lifting out",
+        "detail": "Check unfolded size and space to lay it ready. Plan a hook or drying rail outside the bathing area.",
+        "url": "https://mushie.com/products/hooded-towel",
+        "verified": "2026-12-27",
+        "identity": "Mushie Baby Hooded Towel",
+        "evidence": "manufacturer-title"
+      },
+      {
+        "name": "Mushie Bear Poncho Towel",
+        "condition": "Pull on after drying",
+        "detail": "Check the maker’s size guidance, neck opening and hem length. This is a different dressing step after leaving the bath.",
+        "url": "https://mushie.com/products/bear-poncho-towel",
+        "verified": "2026-12-27",
+        "identity": "Bear Poncho Towel – Mushie",
+        "evidence": "manufacturer-title"
+      }
+    ],
+    "related": "bath-storage",
+    "source": "https://www.cpsc.gov/s3fs-public/210.pdf"
+  },
+  {
+    "id": "bath-storage",
+    "batch": 10,
+    "guide": "bath-toy-organizers-buying-guide",
+    "title": "Keep bath toys easy to drain",
+    "check": "Take the current toys out of storage and inspect trapped water and seams. Check age labels. Keep a hand on the child throughout and leave toy cleanup until the bath is over.",
+    "skip": "Keep the pieces that open, wash and dry fully. If storage cannot drain, fix the storage position before adding toys.",
+    "options": [
+      {
+        "name": "Mushie Bath Boats",
+        "condition": "Stack after drying",
+        "detail": "Check the underside and edges for trapped water. Leave pieces apart until dry before testing the nested footprint in a basket.",
+        "url": "https://mushie.com/products/bath-boats-original",
+        "verified": "2026-12-27",
+        "identity": "Bath Boats – Mushie",
+        "evidence": "manufacturer-title"
+      },
+      {
+        "name": "Mushie Bath Play Set",
+        "condition": "Wash individual pieces",
+        "detail": "Review how each piece opens for cleaning and check the recommended age. Inspect inside and dry each part even when the product name mentions mold.",
+        "url": "https://mushie.com/products/mold-free-bath-play-set-4-pack",
+        "verified": "2026-12-27",
+        "identity": "Mold Free Bath Play Set – Mushie",
+        "evidence": "manufacturer-title"
+      }
+    ],
+    "source": "https://www.cpsc.gov/s3fs-public/210.pdf"
+  }
+]

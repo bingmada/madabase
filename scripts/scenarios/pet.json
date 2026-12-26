@@ -1,0 +1,546 @@
+[
+  {
+    "id": "meal-schedule",
+    "batch": 1,
+    "guide": "automatic-feeder-portion-size-guide",
+    "title": "Two cats, one feeding schedule",
+    "check": "Run one meal while you watch. Weigh each serving and note who switches bowls. Separating meals by food type is a different problem from controlling which cat eats.",
+    "skip": "If one cat takes both portions, neither option enforces individual access. Keep separate feeding spaces and arrange a human backup.",
+    "options": [
+      {
+        "name": "PETLIBRO Polar Smart Wet Food Feeder",
+        "condition": "Portioned wet meals",
+        "detail": "Check tray size, cooling instructions and how often you can wash the compartments. Confirm the food storage limits before setting a schedule.",
+        "url": "https://petlibro.com/products/polar-wet-food-pet-feeder",
+        "verified": "2026-12-26",
+        "identity": "Polar Smart Wet Food Feeder"
+      },
+      {
+        "name": "PETLIBRO Granary Smart Feeder Dual Bowl",
+        "condition": "Two dry servings",
+        "detail": "Check kibble size and weigh what drops on each side. Two bowls can serve at once but cannot tell the cats apart.",
+        "url": "https://petlibro.com/products/granary-wifi-dual-food-tray",
+        "verified": "2026-12-26",
+        "identity": "Granary Smart Feeder Dual Bowl"
+      }
+    ],
+    "related": "watch-meals"
+  },
+  {
+    "id": "fountain-location",
+    "batch": 1,
+    "guide": "wireless-pump-pet-fountains-buying-guide",
+    "title": "A drinking spot away from an outlet",
+    "check": "Mark the place the cat already uses. Check whether you need a completely cordless location or individual drinking logs. A wireless pump alone says nothing about wall power.",
+    "skip": "Keep a plain water bowl available. If it works well and daily washing is easy, automation may add more cleaning than it saves.",
+    "options": [
+      {
+        "name": "PETLIBRO Dockstream Cordless Fountain",
+        "condition": "No outlet nearby",
+        "detail": "Plan how to charge it and where the second bowl will go during charging. Compare flow modes before relying on runtime estimates.",
+        "url": "https://petlibro.com/products/dockstream-battery-operated-water-fountain",
+        "verified": "2026-12-26",
+        "identity": "Dockstream Cordless Fountain"
+      },
+      {
+        "name": "PETLIBRO Dockstream RFID Smart Fountain",
+        "condition": "Multiple cat profiles",
+        "detail": "Check tag requirements, collar fit and power at the chosen spot. Test identification with each cat. Activity logs alone cannot diagnose illness.",
+        "url": "https://petlibro.com/products/dockstream-rfid-smart-fountain",
+        "verified": "2026-12-26",
+        "identity": "Dockstream RFID Smart Fountain"
+      }
+    ],
+    "related": "water-trail"
+  },
+  {
+    "id": "watch-meals",
+    "batch": 2,
+    "guide": "pet-monitoring-cameras-buying-guide",
+    "title": "Check on a pet during lunch",
+    "check": "Record a trial view from a phone at shelf height. Is the whole room in frame or do you only need to see the food tray? Check household privacy and recording fees.",
+    "skip": "Keep an existing camera if it shows the relevant area in normal lighting. Covering more of the room can capture other people unnecessarily.",
+    "options": [
+      {
+        "name": "PETLIBRO Scout Smart Camera",
+        "condition": "Room activity",
+        "detail": "Mount separately from food and water so you can change the viewing angle. Compare live access with paid history and alert features.",
+        "url": "https://petlibro.com/products/scout-smart-camera",
+        "verified": "2026-12-26",
+        "identity": "Scout Smart Camera"
+      },
+      {
+        "name": "PETLIBRO Granary 2 Vision Smart Feeder",
+        "condition": "Food tray view",
+        "detail": "Choose a feeder camera only if meal scheduling also matters. Check the camera angle after filling the bowl and confirm kibble compatibility.",
+        "url": "https://petlibro.com/products/granary-2-vision-smart-feeder",
+        "verified": "2026-12-26",
+        "identity": "Granary 2 Vision Smart Feeder"
+      }
+    ]
+  },
+  {
+    "id": "wash-fountain",
+    "batch": 2,
+    "guide": "stainless-steel-pet-fountains-buying-guide",
+    "title": "Choose a fountain you can keep clean",
+    "check": "Time one wash including the pump cavity and narrow corners. Count the pieces you can reach with your brush and price a year of filters at the replacement interval.",
+    "skip": "If the pump will sit dirty between refills, a pair of simple bowls rotated through washing may be easier to maintain.",
+    "options": [
+      {
+        "name": "PETLIBRO Stainless Steel Fountain",
+        "condition": "Simple refill routine",
+        "detail": "Check which parts are actually steel and which must be hand washed. Allow space to lift the reservoir under a shelf.",
+        "url": "https://petlibro.com/products/petlibro-automatic-pet-water-fountain-3l-stainless-steel",
+        "verified": "2026-12-26",
+        "identity": "Stainless Steel Fountain"
+      },
+      {
+        "name": "PETLIBRO Dockstream 2 Smart Fountain",
+        "condition": "Connected routine",
+        "detail": "Check the app, network requirements and the cost of matching filters. Reminders still leave the pump and reservoir to clean.",
+        "url": "https://petlibro.com/products/dockstream-2-smart-fountain",
+        "verified": "2026-12-26",
+        "identity": "Dockstream 2 Smart Fountain"
+      }
+    ],
+    "related": "fountain-location"
+  },
+  {
+    "id": "water-trail",
+    "batch": 3,
+    "guide": "cat-water-fountain-buying-guide",
+    "title": "Stop puddles beside a fountain",
+    "check": "Dry the floor, then watch a drinking session. Trace water back to the reservoir, splashes at the lip or drips from a wet chin. Measure the whole wet area.",
+    "skip": "If water appears before the pet arrives, stop using the leaking unit and check its assembly with the manufacturer. A mat can hide a leak.",
+    "options": [
+      {
+        "name": "PETLIBRO Cove Placemat",
+        "condition": "Drips around the bowl",
+        "detail": "Measure beyond the front edge where the pet turns away. Leave room to lift the mat and dry the floor underneath.",
+        "url": "https://petlibro.com/products/cove-pet-placemat",
+        "verified": "2026-12-26",
+        "identity": "Cove Placemat"
+      },
+      {
+        "name": "PETLIBRO Dockstream 2 Splash Shield",
+        "condition": "Spray at the lip",
+        "detail": "Only consider this accessory for the specified Dockstream 2. Confirm access from the side your pet uses before adding a raised edge.",
+        "url": "https://petlibro.com/products/dockstream-2-splash-shield",
+        "verified": "2026-12-26",
+        "identity": "Dockstream 2 Splash Shield"
+      }
+    ]
+  },
+  {
+    "id": "walk-harness",
+    "batch": 3,
+    "guide": "reflective-dog-harnesses-buying-guide",
+    "title": "Pick a harness for a daily route",
+    "check": "Measure girth and note where the current straps rub after an ordinary walk. Compare a low-bulk harness with one that has a grab handle. Check visibility separately after dark.",
+    "skip": "If the current harness stays secure through turns and leaves the shoulders free, keep it. A light can address a visibility issue separately.",
+    "options": [
+      {
+        "name": "Ruffwear Flagline Harness",
+        "condition": "An extra handhold",
+        "detail": "Check handle reach, chest coverage and strap position while the dog turns. Confirm the fit chart before choosing a size.",
+        "url": "https://ruffwear.com/products/dog-harness-flagline",
+        "verified": "2026-12-26",
+        "identity": "Flagline™ Dog Harness with Handle"
+      },
+      {
+        "name": "Ruffwear Hi & Light Harness",
+        "condition": "Less bulk",
+        "detail": "Compare the adjustment range to the measured girth. Check that the straps stay clear of the front legs on a short fit trial.",
+        "url": "https://ruffwear.com/products/hi-and-light-dog-harness",
+        "verified": "2026-12-26",
+        "identity": "Hi & Light™ Lightweight Dog Harness"
+      }
+    ],
+    "related": "leash-length"
+  },
+  {
+    "id": "leash-length",
+    "batch": 4,
+    "guide": "hands-free-dog-leashes-buying-guide",
+    "title": "Switch between sidewalk and open trail",
+    "check": "Mark how little slack you want beside traffic and how much room is available on the trail. Include any stretch when checking the longest reach.",
+    "skip": "If you need a fixed short reach throughout, keep a simple handheld leash and skip extra hardware.",
+    "options": [
+      {
+        "name": "Ruffwear Roamer Bungee Leash",
+        "condition": "Room for stretch",
+        "detail": "Compare the stretched length against your actual route. Elastic travel needs room before a curb or another walker.",
+        "url": "https://ruffwear.com/products/roamer-bungee-dog-leash",
+        "verified": "2026-12-26",
+        "identity": "Roamer™ Bungee Dog Leash"
+      },
+      {
+        "name": "Ruffwear Switchbak Leash",
+        "condition": "Frequent length changes",
+        "detail": "Look at the double-ended clip arrangement and try each length with your attachment points. Check where spare webbing hangs.",
+        "url": "https://ruffwear.com/products/switchbak-dog-leash",
+        "verified": "2026-12-26",
+        "identity": "Switchbak™ Multi-Function Dog Leash"
+      }
+    ]
+  },
+  {
+    "id": "pack-bowl",
+    "batch": 4,
+    "guide": "collapsible-travel-pet-bowls-buying-guide",
+    "title": "A water stop on a short hike",
+    "check": "Fill your usual bowl with one stop’s worth of water. Test the footprint on uneven ground and see how much space a damp bowl takes in a pocket.",
+    "skip": "A collapsible bowl still needs a water supply. Keep the container you already carry if the dog can drink from it comfortably.",
+    "options": [
+      {
+        "name": "Ruffwear Quencher Bowl",
+        "condition": "Food and water stops",
+        "detail": "Compare sizes with your usual serving and the width of the muzzle. Allow drying time before packing it with dry food.",
+        "url": "https://ruffwear.com/products/quencher-packable-dog-bowl",
+        "verified": "2026-12-26",
+        "identity": "Quencher™ Packable Dog Bowl"
+      },
+      {
+        "name": "Ruffwear Trail Runner Bowl",
+        "condition": "Minimal running kit",
+        "detail": "Check folded size against the running belt and try the fabric rim with water. The smallest fold may be less important than a stable base.",
+        "url": "https://ruffwear.com/products/trail-runner-bowl",
+        "verified": "2026-12-26",
+        "identity": "Trail Runner™ Ultralight Dog Bowl"
+      }
+    ]
+  },
+  {
+    "id": "winter-walk",
+    "batch": 5,
+    "guide": "dog-raincoats-buying-guide",
+    "title": "Cold walks with a changing forecast",
+    "check": "Separate insulation from rain protection. Measure the back and chest over any layer you actually use, then check access to the leash attachment.",
+    "skip": "Keep a well-fitting rain shell when the problem is only drizzle. Extra insulation adds bulk and changes harness fit.",
+    "options": [
+      {
+        "name": "Ruffwear Quinzee Insulated Vest",
+        "condition": "Dry and cold",
+        "detail": "Check the packed size for breaks and the clearance around the shoulders when moving. Verify water protection separately.",
+        "url": "https://ruffwear.com/products/quinzee-winter-dog-jacket",
+        "verified": "2026-12-26",
+        "identity": "Quinzee™ Insulated Vest"
+      },
+      {
+        "name": "Ruffwear Vert Waterproof Insulated Vest",
+        "condition": "Cold rain",
+        "detail": "Compare waterproof coverage with the areas that get wet and check drying instructions. Measure room for the harness and test the leash opening.",
+        "url": "https://ruffwear.com/products/vert-waterproof-insulated-dog-jacket",
+        "verified": "2026-12-26",
+        "identity": "Vert™ Waterproof Insulated Vest"
+      }
+    ],
+    "related": "winter-boots"
+  },
+  {
+    "id": "travel-bed",
+    "batch": 5,
+    "guide": "dog-bed-for-small-apartment-guide",
+    "title": "One resting spot for home and travel",
+    "check": "Measure a relaxed sleeping outline, including extended paws. Compare that with the free floor in the room and the packed volume in the car.",
+    "skip": "If a familiar washable blanket already fits and stays put on the destination floor, take that along first.",
+    "options": [
+      {
+        "name": "Ruffwear Highlands Dog Pad",
+        "condition": "Carry it to camp",
+        "detail": "Check the packed dimensions against your bag and compare the unfolded pad with the sleeping outline. Inspect the ground under the pad before use.",
+        "url": "https://ruffwear.com/products/highlands-camping-dog-pad",
+        "verified": "2026-12-26",
+        "identity": "Highlands™ Dog Pad"
+      },
+      {
+        "name": "Ruffwear Basecamp Foldable Dog Bed",
+        "condition": "Move between rooms",
+        "detail": "Check doorway storage when folded and room for a stretched-out dog when open. Look at the washing instructions for the whole bed.",
+        "url": "https://ruffwear.com/products/basecamp-bed",
+        "verified": "2026-12-26",
+        "identity": "Basecamp™ Foldable Dog Bed"
+      }
+    ],
+    "related": "carry-gear"
+  },
+  {
+    "id": "carry-gear",
+    "batch": 6,
+    "guide": "dog-backpacks-buying-guide",
+    "title": "Who carries the walking kit?",
+    "check": "Lay out the bags, keys, treats and water needed for a real walk. Separate things you reach for often from anything that can stay packed until a break.",
+    "skip": "Keep your usual day bag if it holds the kit. If a dog pack changes the dog’s gait or rubs, carry the gear yourself.",
+    "options": [
+      {
+        "name": "Ruffwear Front Range Day Pack",
+        "condition": "Dog-worn saddlebags",
+        "detail": "Try the harness fit empty first and check side clearance through narrow spaces. Ask a vet about individual load limits before adding weight.",
+        "url": "https://ruffwear.com/products/front-range-day-pack",
+        "verified": "2026-12-26",
+        "identity": "Front Range® Day Pack"
+      },
+      {
+        "name": "Ruffwear Home Trail Hip Pack",
+        "condition": "Human-worn pockets",
+        "detail": "Check belt range, access to treats and where the leash hand rests. This moves the kit off the dog entirely.",
+        "url": "https://ruffwear.com/products/home-trail-hip-pack",
+        "verified": "2026-12-26",
+        "identity": "Home Trail™ Hip Pack"
+      }
+    ],
+    "related": "pack-bowl"
+  },
+  {
+    "id": "winter-boots",
+    "batch": 6,
+    "guide": "dog-boots-buying-guide",
+    "title": "Winter walks when boots slip",
+    "check": "Measure front and rear paws separately using the brand chart. Identify whether you need winter protection or whether existing boots are awkward to put on.",
+    "skip": "If the boot twists or causes rubbing, check the boot size and fastening first. A sock cannot correct a badly fitting shell.",
+    "options": [
+      {
+        "name": "Ruffwear Polar Trex Boots",
+        "condition": "Winter outer layer",
+        "detail": "Check each paw against the size chart, the number supplied and the closure above the paw. Try a short indoor walk before going outside.",
+        "url": "https://ruffwear.com/products/polar-trex-winter-dog-boots-p15302",
+        "verified": "2026-12-26",
+        "identity": "Polar Trex™ Winter Dog Boots"
+      },
+      {
+        "name": "Ruffwear Bark’n Boot Dog Socks",
+        "condition": "Line an existing boot",
+        "detail": "These are liners for compatible boots. Recheck fit with the sock in place and make sure there is no bunching at the toes.",
+        "url": "https://ruffwear.com/products/dog-socks-barkn-boot-liners",
+        "verified": "2026-12-26",
+        "identity": "Bark’n Boot™ Dog Socks"
+      }
+    ]
+  },
+  {
+    "id": "feeding-pace",
+    "batch": 7,
+    "guide": "slow-feeder-dog-bowls-buying-guide",
+    "title": "Slow down a small food reward",
+    "check": "Measure the portion and look at how the dog uses its muzzle. Compare a recessed toy with a flat feeding surface. Choose an appropriate size and supervise every trial.",
+    "skip": "Stop if the dog bites at the material or becomes frustrated. A few smaller servings in a familiar bowl may be all you need.",
+    "options": [
+      {
+        "name": "West Paw Toppl",
+        "condition": "Work inside a cavity",
+        "detail": "Check the opening and depth against the muzzle. Choose a size the dog can use safely and check that you can wash the inside thoroughly.",
+        "url": "https://www.westpaw.com/products/toppl-treat-toy",
+        "verified": "2026-12-27",
+        "identity": "Toppl® Treat Toy | Viral Puzzle Enrichment Treat Dispenser | West Paw Toppl",
+        "evidence": "manufacturer-title"
+      },
+      {
+        "name": "West Paw Bubbles Feast Mat",
+        "condition": "Spread food across a surface",
+        "detail": "A textured surface changes how the food is presented. Reserve space for washing and inspect the edges before each use.",
+        "url": "https://www.westpaw.com/products/feast-mat",
+        "verified": "2026-12-26",
+        "identity": "Bubbles Feast Mat"
+      }
+    ],
+    "related": "puzzle-motion"
+  },
+  {
+    "id": "puzzle-motion",
+    "batch": 7,
+    "guide": "interactive-puzzle-feeders-buying-guide",
+    "title": "Choose a puzzle for apartment floors",
+    "check": "Listen to a toy rolling across the floor below your desk. Decide whether the dog enjoys chasing food or prefers working at a fixed spot. Use the size guide and supervise play.",
+    "skip": "If noise or frustration is already a problem, hide small portions of the regular meal in a simple supervised search first.",
+    "options": [
+      {
+        "name": "West Paw Rumbl",
+        "condition": "Move around the room",
+        "detail": "Check the food opening and try a few pieces before filling it. Leave space away from furniture where a rolling toy could get stuck.",
+        "url": "https://www.westpaw.com/products/rumbl-treat-toy",
+        "verified": "2026-12-26",
+        "identity": "Rumbl"
+      },
+      {
+        "name": "West Paw Tux",
+        "condition": "Work on a filled cavity",
+        "detail": "Check the opening against the intended filling. Choose a size the dog can use safely and wash the cavity after the session.",
+        "url": "https://www.westpaw.com/products/tux-treat-toy",
+        "verified": "2026-12-26",
+        "identity": "Tux"
+      }
+    ]
+  },
+  {
+    "id": "litter-entry",
+    "batch": 8,
+    "guide": "cat-litter-mats-compatibility-and-fit-guide",
+    "title": "Find where litter leaves the box",
+    "check": "After cleaning, look at the first few paw prints. Litter kicked over the threshold calls for a different part from litter carried away on exit. Identify the exact box revision.",
+    "skip": "If a plain washable mat already catches most of it, keep it. Skip any accessory that narrows entry too far or interferes with the cleaning cycle.",
+    "options": [
+      {
+        "name": "PETKIT Cat Litter Ramp",
+        "condition": "Litter tracks after exit",
+        "detail": "Verify the supported litter box and measure the extra floor depth. Watch the cat approach and leave before treating the ramp as a permanent change.",
+        "url": "https://www.petkit.com/products/cat-litter-ramp",
+        "verified": "2026-12-27",
+        "identity": "Cat Litter Ramp for PETKIT Automatic Litter Boxes | Trap Litter & Solid Step Support",
+        "evidence": "manufacturer-title"
+      },
+      {
+        "name": "PETKIT PuraMax Fence",
+        "condition": "Litter kicked through the opening",
+        "detail": "Confirm the generation and attachment points. Check how much the lip rises and make sure the cat can still enter freely.",
+        "url": "https://www.petkit.com/products/petkit-pura-max-fence",
+        "verified": "2026-12-27",
+        "identity": "PETKIT PuraMax Fence, PuraMax 2 replacement parts",
+        "evidence": "manufacturer-title"
+      }
+    ],
+    "related": "wash-fountain"
+  },
+  {
+    "id": "dry-feeder",
+    "batch": 8,
+    "guide": "automatic-feeder-buying-guide",
+    "title": "Decide whether meals need a camera",
+    "check": "Record how a week of dry meals went. Separate schedule changes from questions about whether a pet actually reached the tray. Compare the cost of storing video over a year.",
+    "skip": "If you already see the bowl on a camera, a second lens may duplicate the same view. Keep a backup person for missed meals and jams.",
+    "options": [
+      {
+        "name": "PETLIBRO Granary 2 Smart Feeder",
+        "condition": "Schedule and dispense",
+        "detail": "Verify the dry food size, power backup and the amount delivered over several measured drops. Check access for washing the chute.",
+        "url": "https://petlibro.com/products/granary-2-smart-feeder",
+        "verified": "2026-12-26",
+        "identity": "Granary 2 Smart Feeder"
+      },
+      {
+        "name": "PETLIBRO Granary Smart Camera Feeder",
+        "condition": "See the serving area",
+        "detail": "Check the exact generation, what the camera sees and whether the recording period you need requires a subscription.",
+        "url": "https://petlibro.com/products/petlibro-granary-automatic-pet-feeder-with-camera",
+        "verified": "2026-12-26",
+        "identity": "Granary Smart Camera Feeder"
+      }
+    ],
+    "related": "meal-schedule"
+  },
+  {
+    "id": "cat-play",
+    "batch": 9,
+    "guide": "cat-play-tunnels-buying-guide",
+    "title": "Make room for indoor cat play",
+    "check": "Mark the space between the sofa and the wall. Watch whether the cat chases small quick movements or follows a longer sweep along the floor. Plan where the toy goes after play.",
+    "skip": "Keep a familiar toy if it still gets attention. Use these with an adult holding the toy and put wire and fabric out of reach after each session.",
+    "options": [
+      {
+        "name": "Cat Dancer Original",
+        "condition": "Short, erratic movements",
+        "detail": "A hand-held spring wire moves small cardboard pieces. Leave space away from faces, check for damage and stop if a piece works loose.",
+        "url": "https://catdancer.com/product/cat-dancer/",
+        "verified": "2026-12-27",
+        "identity": "Cat Dancer - Cat Dancer Products",
+        "evidence": "manufacturer-title"
+      },
+      {
+        "name": "Cat Dancer Cat Charmer",
+        "condition": "Long sweeps across the floor",
+        "detail": "A fabric wand needs more clear floor. Keep the line away from furniture legs and never leave it with an unattended cat.",
+        "url": "https://catdancer.com/product/cat-charmer/",
+        "verified": "2026-12-27",
+        "identity": "Cat Charmer - Cat Dancer Products",
+        "evidence": "manufacturer-title"
+      }
+    ],
+    "related": "watch-meals"
+  },
+  {
+    "id": "play-space",
+    "batch": 9,
+    "guide": "automatic-ball-launchers-buying-guide",
+    "title": "Play together in a small yard",
+    "check": "Pace the clear distance to the fence. Is there room for a rolling ball to stop, or does the dog prefer staying beside you? Check size and condition before every session.",
+    "skip": "Skip an automatic launcher where the run ends at a road, stairs or a hard obstacle. A short supervised game may need no powered equipment.",
+    "options": [
+      {
+        "name": "West Paw Bumi",
+        "condition": "Stay close for tug",
+        "detail": "Check that the size leaves space for your grip and the dog’s mouth. Inspect the material after play and put it away if damaged.",
+        "url": "https://www.westpaw.com/products/bumi-tug-toy",
+        "verified": "2026-12-27",
+        "identity": "Bumi® Tug Toy | Tug of War Dog Toy | West Paw",
+        "evidence": "manufacturer-title"
+      },
+      {
+        "name": "West Paw Jive Ball",
+        "condition": "Roll a ball across open ground",
+        "detail": "Choose a ball too large for the dog to swallow. Try a short roll on a clear surface. Check launcher compatibility separately if you own one.",
+        "url": "https://www.westpaw.com/products/jive-dog-ball",
+        "verified": "2026-12-27",
+        "identity": "Jive® Dog Ball | Durable Dog Ball | West Paw",
+        "evidence": "manufacturer-title"
+      }
+    ],
+    "related": "walk-harness"
+  },
+  {
+    "id": "camp-bowls",
+    "batch": 10,
+    "guide": "portable-dog-water-bottles-buying-guide",
+    "title": "Feed and water a dog at a campsite",
+    "check": "Put the usual food and water portions side by side on a flat surface. Decide whether the bowl needs to fold into a pocket or stay put on a feeding mat.",
+    "skip": "Keep two familiar bowls for a car trip if packed volume is unimportant. Neither option carries a supply of drinking water.",
+    "options": [
+      {
+        "name": "Ruffwear Great Basin Bowl",
+        "condition": "One flexible bowl",
+        "detail": "A collapsible lined bowl works when you can wash between uses. Check that the rim stands up on the ground you expect.",
+        "url": "https://ruffwear.com/products/great-basin-bowl",
+        "verified": "2026-12-26",
+        "identity": "Great Basin™ Dog Bowl"
+      },
+      {
+        "name": "West Paw Seaflex Dog Bowl",
+        "condition": "A fixed campsite",
+        "detail": "Compare the rigid footprint with your feeding mat. Check bowl capacity and stack height in the camp kitchen box before packing.",
+        "url": "https://www.westpaw.com/products/seaflex-dog-bowl",
+        "verified": "2026-12-27",
+        "identity": "Seaflex Dog Bowl for Food or Water | Plastic Dog Bowl | West Paw",
+        "evidence": "manufacturer-title"
+      }
+    ],
+    "related": "carry-gear"
+  },
+  {
+    "id": "litter-service",
+    "batch": 10,
+    "guide": "covered-self-cleaning-litter-boxes-buying-guide",
+    "title": "Plan access around an automatic litter box",
+    "check": "Measure the cat’s approach, entry and the space to pull out the waste compartment. Check the current age and weight limits in the manual for every cat before deciding.",
+    "skip": "Keep a familiar tray if any cat falls outside the limits or avoids the new entrance. Retain a manual backup and inspect the litter in person.",
+    "options": [
+      {
+        "name": "PETKIT Purobot Max Pro 2",
+        "condition": "Entry and daily checks",
+        "detail": "Compare the entry shape and camera view with your room layout. Confirm privacy controls, cleaning access and the price of matching consumables.",
+        "url": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
+        "verified": "2026-12-27",
+        "identity": "PUROBOT MAX PRO 2 Self Cleaning Litter Box | AI Health Monitoring, OdorVoid™ Defense System & 17-Day Hands-Free – PETKIT",
+        "evidence": "manufacturer-title"
+      },
+      {
+        "name": "PETKIT Purobot Ultra",
+        "condition": "Bag replacement routine",
+        "detail": "Check how much space the waste compartment needs and how to load the refill ring. Price replacement rings separately from litter.",
+        "url": "https://www.petkit.com/products/purobot-ultra",
+        "verified": "2026-12-27",
+        "identity": "Purobot Ultra Automatic Litter Box with AI Camera & Auto Waste Packing – PETKIT",
+        "evidence": "manufacturer-title"
+      }
+    ],
+    "related": "litter-entry"
+  }
+]

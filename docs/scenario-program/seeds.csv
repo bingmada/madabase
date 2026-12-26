@@ -1,0 +1,131 @@
+﻿站点,原始提议,品类,取舍,依据和边界,相关入口或计划地址
+network,wifi-6e-mesh-systems,Wi-Fi 6E mesh systems,沿用或扩写,先补6GHz客户端数量和回程判断，暂不增加同价位套装,https://network.madabase.com/guides/wifi-7-vs-wifi-6-guide
+network,wifi-7-pcie-network-adapters,Wi-Fi 7 PCIe network adapters,沿用或扩写,桌面天线位置和主板接口优先，USB方案另看desktop-wifi,https://network.madabase.com/guides/pcie-wifi-adapters-vs-alternatives
+network,outdoor-wireless-bridges,Outdoor point-to-point wireless bridges,关联新场景,跨楼和单机桥接分开,https://network.madabase.com/setups#shed-bridge
+network,powerline-ethernet-adapters,Powerline Ethernet adapters,沿用或扩写,先核实两端线路条件，不重复建页,https://network.madabase.com/guides/powerline-network-adapters-vs-alternatives
+network,moca-2-5-network-adapters,MoCA 2.5 network adapters,沿用或扩写,先画同轴分配路径，已有套装,https://network.madabase.com/guides/moca-network-adapters-vs-alternatives
+network,ten-gigabit-unmanaged-switches,Unmanaged 10GbE switches,关联新场景,铜线和光口需求先分流，不把管理型写成非管理型,https://network.madabase.com/setups#ten-gig-media
+network,ten-gigabit-managed-switches,Managed 10GbE switches,关联新场景,先核实原设备插口和上联,https://network.madabase.com/setups#ten-gig-media
+network,multi-gig-poe-injectors,Multi-gig PoE injectors,沿用或扩写,供电标准和链路速率分开核实,https://network.madabase.com/guides/poe-injectors-vs-alternatives
+network,usb-c-poe-splitters,USB-C PoE splitters,沿用或扩写,先校验受电端协商及输出要求,https://network.madabase.com/guides/poe-splitters-vs-alternatives
+network,outdoor-poe-extenders,Outdoor PoE extenders,沿用或扩写,需远端环境和功率预算,https://network.madabase.com/guides/poe-extenders-vs-alternatives
+network,usb-c-five-gigabit-ethernet-adapters,USB-C 5GbE adapters,关联新场景,确认USB速率和NAS端,https://network.madabase.com/setups#laptop-nas
+network,thunderbolt-ten-gigabit-ethernet-adapters,Thunderbolt 10GbE adapters,暂缓,雷电主机和10G适配器需要单独验证，5G不能替代,
+network,pcie-ten-gigabit-network-cards,PCIe 10GbE network cards,沿用或扩写,用槽位与驱动分支，不再拆速度页,https://network.madabase.com/guides/ethernet-network-interface-cards-vs-alternatives
+network,sfp-plus-pcie-network-cards,PCIe SFP+ network cards,沿用或扩写,先校验网卡和模块兼容,https://network.madabase.com/guides/ethernet-network-interface-cards-vs-alternatives
+network,rj45-sfp-plus-modules,10GBASE-T SFP+ modules,沿用或扩写,复用收发器，补热量限制,https://network.madabase.com/guides/sfp-plus-transceivers-compatibility-and-fit-guide
+network,sfp-plus-dac-cables,SFP+ direct-attach copper cables,沿用或扩写,与既有DAC同义,https://network.madabase.com/guides/direct-attach-copper-cables-vs-alternatives
+network,ten-gigabit-fiber-media-converters,10GbE fiber media converters,沿用或扩写,按速率核验，不能假定全速通用,https://network.madabase.com/guides/fiber-media-converters-vs-alternatives
+network,fiber-keystone-couplers,Fiber keystone couplers,暂缓,单多模与端面需配对，缺具体连接器,
+network,ethernet-keystone-patch-panels,Ethernet keystone patch panels,沿用或扩写,复用配线架,https://network.madabase.com/guides/ethernet-patch-panels-buying-guide
+network,wall-mount-network-racks,Wall-mount network racks,沿用或扩写,按墙深和检修空间判断,https://network.madabase.com/guides/home-network-racks-vs-alternatives
+network,rack-power-distribution-units,Rack power distribution units,沿用或扩写,已有同类配电单元,https://network.madabase.com/guides/rackmount-power-distribution-units-buying-guide
+network,network-rack-cable-managers,Network rack cable managers,沿用或扩写,复用走线面板,https://network.madabase.com/guides/rack-cable-management-panels-buying-guide
+network,ethernet-cable-certifiers,Ethernet cable certifiers,暂缓,家用通断仪不能当认证仪，需要专业校准和租赁证据,
+network,ethernet-tone-probe-kits,Ethernet tone and probe kits,沿用或扩写,已有寻线场景,https://network.madabase.com/guides/network-cable-toner-probes-buying-guide
+network,rj45-pass-through-crimp-tools,RJ45 pass-through crimp tools,沿用或扩写,同类工具已有,https://network.madabase.com/guides/pass-through-ethernet-crimping-tools-buying-guide
+network,network-cable-label-printers,Network cable label printers,沿用或扩写,跨站参考，线缆标签还要确认耗材,https://homeoffice.madabase.com/guides/desktop-label-printers-buying-guide
+smarthome,matter-smart-light-bulbs,Matter smart light bulbs,关联新场景,核实灯座与协议,https://smarthome.madabase.com/setups#two-light-fittings
+smarthome,matter-smart-light-strips,Matter smart light strips,沿用或扩写,复用灯带，不能默认支持Matter,https://smarthome.madabase.com/guides/smart-light-strips-buying-guide
+smarthome,matter-smart-dimmer-switches,Matter smart dimmer switches,沿用或扩写,先核对负载和布线,https://smarthome.madabase.com/guides/smart-dimmer-switches-buying-guide
+smarthome,smart-ceiling-fan-switches,Smart ceiling-fan switches,沿用或扩写,复用控制器，需识别电机,https://smarthome.madabase.com/guides/smart-ceiling-fan-controllers-buying-guide
+smarthome,matter-over-thread-blind-motors,Matter-over-Thread blind motors,沿用或扩写,区分卷帘和百叶,https://smarthome.madabase.com/guides/smart-blind-motors-buying-guide
+smarthome,matter-curtain-motors,Matter curtain motors,沿用或扩写,轨道比协议更先决定适配,https://smarthome.madabase.com/guides/smart-curtain-motors-buying-guide
+smarthome,smart-smoke-carbon-monoxide-alarms,Smart smoke and carbon-monoxide alarms,沿用或扩写,复用现有警报器，新增需认证和当地规则,https://smarthome.madabase.com/guides/smart-smoke-co-alarms-buying-guide
+smarthome,smart-indoor-air-quality-monitors,Smart indoor air-quality monitors,关联新场景,区分温湿度和二氧化碳,https://smarthome.madabase.com/setups#air-reading
+smarthome,smart-indoor-security-cameras,Smart indoor security cameras,关联新场景,增加室内位置和覆盖比较,https://smarthome.madabase.com/setups#camera-location
+smarthome,smart-outdoor-security-cameras,Smart outdoor security cameras,关联新场景,区分门铃与固定机位,https://smarthome.madabase.com/setups#two-camera-layout
+smarthome,smart-floodlight-cameras,Smart floodlight cameras,沿用或扩写,保留原照明监控，不混为普通摄像头,https://smarthome.madabase.com/guides/floodlight-security-cameras-buying-guide
+smarthome,smart-sprinkler-controllers,Smart sprinkler controllers,沿用或扩写,复用多区浇灌,https://smarthome.madabase.com/guides/smart-irrigation-controllers-buying-guide
+smarthome,smart-hose-timers,Smart hose timers,沿用或扩写,复用水龙头定时,https://smarthome.madabase.com/guides/smart-hose-faucet-timers-buying-guide
+smarthome,circuit-level-home-energy-monitors,Circuit-level home energy monitors,沿用或扩写,电路级项目需专业安装，已有主文,https://smarthome.madabase.com/guides/whole-home-energy-monitors-buying-guide
+smarthome,smart-in-wall-relays,Smart in-wall relays,沿用或扩写,复用继电器，需核对接线,https://smarthome.madabase.com/guides/in-wall-smart-relays-buying-guide
+smarthome,smart-button-controllers,Smart button controllers,关联新场景,单次操作和多场景控制分开,https://smarthome.madabase.com/setups#scene-controls
+smarthome,smart-scene-keypads,Smart scene keypads,沿用或扩写,固定面板与无线遥控分别判断,https://smarthome.madabase.com/guides/smart-wall-control-panels-buying-guide
+smarthome,matter-smart-ceiling-lights,Matter smart ceiling lights,沿用或扩写,复用吸顶灯，新增需型号和接线证据,https://smarthome.madabase.com/guides/smart-ceiling-lights-buying-guide
+smarthome,matter-outdoor-smart-plugs,Matter outdoor smart plugs,沿用或扩写,防护与接入平台分开,https://smarthome.madabase.com/guides/outdoor-smart-plugs-buying-guide
+smarthome,matter-smart-power-strips,Matter smart power strips,沿用或扩写,核实每口独立控制,https://smarthome.madabase.com/guides/smart-power-strips-buying-guide
+smarthome,smart-temperature-humidity-sensors,Smart temperature and humidity sensors,关联新场景,房间显示和远程记录,https://smarthome.madabase.com/setups#room-readings
+smarthome,smart-freezer-temperature-sensors,Smart freezer temperature sensors,暂缓,冷冻温度范围与失联报警未经确认,
+smarthome,smart-pet-doors,Smart pet doors,沿用或扩写,宠物站已有入口,https://pets.madabase.com/guides/motorized-smart-pet-doors-buying-guide
+smarthome,smart-robot-vacuums,Smart robot vacuums,沿用或扩写,现有扫地拖地购物目标重复，暂缓加近似款,https://smarthome.madabase.com/guides/robot-vacuums-buying-guide
+smarthome,window-air-conditioner-smart-controllers,Smart controllers for window air conditioners,关联新场景,先核对红外与实体按键，不承诺适配全部空调,https://smarthome.madabase.com/setups#retrofit-control
+smarthome,smart-ceiling-fans,Smart ceiling fans,暂缓,风扇整机和现有控制器范围不同，缺配套验证,
+homeoffice,portable-office-monitors,Portable office monitors,沿用或扩写,已有便携屏与主机判断,https://homeoffice.madabase.com/guides/portable-monitor-usb-c-dp-alt-mode-displaylink-guide
+homeoffice,usb-c-ultrawide-office-monitors,USB-C ultrawide office monitors,沿用或扩写,复用超宽屏,https://homeoffice.madabase.com/guides/ultrawide-office-monitors-buying-guide
+homeoffice,four-k-office-monitors,4K office monitors,沿用或扩写,4K需要额外核实接口带宽,https://homeoffice.madabase.com/guides/business-usb-c-monitors-vs-alternatives
+homeoffice,freestanding-monitor-stands,Freestanding monitor stands,沿用或扩写,无夹具方案先复用现有支撑指南,https://homeoffice.madabase.com/guides/monitor-riser-stands-buying-guide
+homeoffice,dual-laptop-vertical-stands,Dual-laptop vertical stands,关联新场景,先分开合盖和开盖，不宣称可放双机,https://homeoffice.madabase.com/setups#narrow-desk
+homeoffice,under-desk-laptop-mounts,Under-desk laptop mounts,暂缓,桌下安装要核对散热和固定点,
+homeoffice,clamp-on-under-desk-cable-trays,Clamp-on under-desk cable trays,沿用或扩写,现有走线槽需核实夹口,https://homeoffice.madabase.com/guides/under-desk-cable-trays-buying-guide
+homeoffice,powered-usb-hubs,Powered USB hubs,关联新场景,一台扩口和两机切换,https://homeoffice.madabase.com/setups#share-usb
+homeoffice,usb-c-kvm-switches,USB-C KVM switches,沿用或扩写,带屏切换需单独核对视频路径,https://homeoffice.madabase.com/guides/dual-monitor-kvm-switches-vs-alternatives
+homeoffice,usb-peripheral-switches,USB peripheral switches,关联新场景,只切换USB,https://homeoffice.madabase.com/setups#share-usb
+homeoffice,multiport-gan-laptop-chargers,Multiport GaN laptop chargers,关联新场景,检查同时输出及线材,https://homeoffice.madabase.com/setups#travel-charger
+homeoffice,desktop-computer-ups-units,Desktop computer UPS units,暂缓,桌面UPS负载与路由器备电不同,
+homeoffice,office-surge-protectors,Office surge protectors,沿用或扩写,保留供电中心，防浪涌资格另核,https://homeoffice.madabase.com/guides/desktop-power-centers-buying-guide
+homeoffice,noise-canceling-meeting-headsets,Noise-canceling meeting headsets,沿用或扩写,现有头戴式选择,https://homeoffice.madabase.com/guides/office-call-headsets-buying-guide
+homeoffice,usb-podcast-microphones,USB microphones for calls and recording,沿用或扩写,麦克风使用方式重叠,https://homeoffice.madabase.com/guides/usb-condenser-microphones-buying-guide
+homeoffice,overhead-document-cameras-for-video-calls,Overhead document cameras for video calls,关联新场景,平板俯拍与普通支撑差异,https://homeoffice.madabase.com/setups#tablet-notes
+homeoffice,home-office-paper-shredders,Home-office paper shredders,沿用或扩写,已覆盖同类产品,https://homeoffice.madabase.com/guides/office-paper-shredders-vs-alternatives
+homeoffice,home-office-laminators,Home-office laminators,沿用或扩写,已覆盖同类产品,https://homeoffice.madabase.com/guides/desktop-laminators-buying-guide
+homeoffice,low-profile-split-keyboards,Low-profile split keyboards,沿用或扩写,交集先在原分体键盘判断,https://homeoffice.madabase.com/guides/ergonomic-split-keyboards-buying-guide
+homeoffice,vertical-ergonomic-mice,Vertical ergonomic mice,沿用或扩写,同类已有,https://homeoffice.madabase.com/guides/vertical-mice-buying-guide
+homeoffice,wireless-trackball-mice,Wireless trackball mice,沿用或扩写,同类已有,https://homeoffice.madabase.com/guides/office-trackballs-buying-guide
+homeoffice,adjustable-desk-footrests,Adjustable desk footrests,沿用或扩写,已有脚踏，按高度筛选,https://homeoffice.madabase.com/guides/office-footrests-buying-guide
+homeoffice,wooden-standing-desk-balance-boards,Wooden standing-desk balance boards,沿用或扩写,木质并非单独需求,https://homeoffice.madabase.com/guides/standing-desk-balance-boards-buying-guide
+homeoffice,beveled-standing-desk-anti-fatigue-mats,Beveled standing-desk anti-fatigue mats,沿用或扩写,倒角无需另开页面,https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-buying-guide
+homeoffice,desktop-monitor-riser-shelves,Desktop monitor-riser shelves,沿用或扩写,复用显示器增高架,https://homeoffice.madabase.com/guides/monitor-riser-stands-buying-guide
+homeoffice,office-chairs-for-short-users,Office chairs for shorter users,暂缓,需实测最低座高和座深，防止仅凭身高推荐,
+baby,wifi-video-baby-monitors,Wi-Fi video baby monitors,沿用或扩写,已有联网和本地对比,https://baby.madabase.com/guides/wifi-vs-non-wifi-baby-monitor-guide
+baby,non-wifi-video-baby-monitors,Non-Wi-Fi video baby monitors,沿用或扩写,与联网方案合看,https://baby.madabase.com/guides/wifi-vs-non-wifi-baby-monitor-guide
+baby,audio-only-baby-monitors,Audio-only baby monitors,暂缓,纯音频需单独核实失联提示,
+baby,portable-travel-cribs,Portable travel cribs,沿用或扩写,需遵照制造商用途,https://baby.madabase.com/guides/travel-cribs-playards-buying-guide
+baby,portable-baby-playards,Portable baby playards,沿用或扩写,合并同类但区分睡眠许可,https://baby.madabase.com/guides/travel-cribs-playards-buying-guide
+baby,height-adjustable-bedside-bassinets,Height-adjustable bedside bassinets,沿用或扩写,已有品类，不推广未经核验的新睡眠设备,https://baby.madabase.com/guides/bedside-bassinets-buying-guide
+baby,portable-baby-bassinets,Portable baby bassinets,暂缓,便携睡眠产品需独立安全和召回核实,
+baby,convertible-baby-high-chairs,Convertible baby high chairs,沿用或扩写,复用可调餐椅,https://baby.madabase.com/guides/adjustable-high-chairs-buying-guide
+baby,hook-on-high-chairs,Hook-on high chairs,暂缓,挂桌餐椅需桌面承重和适配资料,
+baby,booster-feeding-seats,Booster feeding seats,沿用或扩写,已覆盖同类,https://baby.madabase.com/guides/table-booster-seats-buying-guide
+baby,automatic-baby-bottle-washers,Automatic baby-bottle washers,关联新场景,已有主机与新购分流,https://baby.madabase.com/setups#washer-load
+baby,vertical-baby-bottle-drying-racks,Vertical baby-bottle drying racks,沿用或扩写,复用干燥架,https://baby.madabase.com/guides/baby-bottle-drying-racks-buying-guide
+baby,electric-breast-pumps,Electric breast pumps,暂缓,吸乳器需贴合和卫生资料,
+baby,wearable-breast-pumps,Wearable breast pumps,暂缓,穿戴式需实证配件及卫生条件,
+baby,manual-breast-pumps,Manual breast pumps,暂缓,手动款需配件清洗和适配复核,
+baby,breast-milk-coolers,Breast-milk coolers,暂缓,母乳冷藏不能仅凭标称保温时长,
+baby,diaper-backpack-bags,Diaper backpack bags,沿用或扩写,已有背包,https://baby.madabase.com/guides/structured-diaper-bags-buying-guide
+baby,portable-diaper-changing-stations,Portable diaper changing stations,沿用或扩写,复用外出更换场景,https://baby.madabase.com/guides/portable-changing-mats-buying-guide
+baby,baby-carrier-hip-seats,Baby-carrier hip seats,沿用或扩写,复用腰凳，遵照制造商要求,https://baby.madabase.com/guides/hip-seat-carriers-buying-guide
+baby,soft-structured-baby-carriers,Soft structured baby carriers,沿用或扩写,已有背带文,https://baby.madabase.com/guides/newborn-carrier-vs-all-stage-carrier-guide
+baby,universal-stroller-organizer-bags,Universal stroller organizer bags,关联新场景,只核实特定车架，拒绝泛用承诺,https://baby.madabase.com/setups#stroller-pockets
+baby,stroller-travel-bags,Stroller travel bags,关联新场景,换车和加包决策,https://baby.madabase.com/setups#stroller-luggage
+baby,extra-wide-hardware-mounted-baby-gates,Extra-wide hardware-mounted baby gates,沿用或扩写,复用硬件固定门，宽度逐款核对,https://baby.madabase.com/guides/hardware-mounted-baby-gates-buying-guide
+baby,retractable-baby-gates,Retractable baby gates,暂缓,伸缩门不能推定适合楼梯口,
+baby,baby-playpen-floor-mats,Baby playpen floor mats,暂缓,游戏围栏不得默认加垫，需厂家明确许可,
+baby,nursery-toy-storage-organizers,Nursery toy-storage organizers,暂缓,需防倾倒及适龄证据,
+pet,selective-access-microchip-feeders,Selective-access microchip feeders,沿用或扩写,现有识别型方案,https://pets.madabase.com/guides/microchip-pet-feeders-buying-guide
+pet,stainless-steel-slow-feeder-dog-bowls,Stainless-steel slow-feeder dog bowls,沿用或扩写,材料差异留在旧页,https://pets.madabase.com/guides/slow-feeder-dog-bowls-buying-guide
+pet,dog-lick-mats,Dog lick mats,暂缓,舔食垫需验证撕咬和清洗边界,
+pet,dog-snuffle-mats,Dog snuffle mats,沿用或扩写,邻近觅食场景，嗅闻垫仍需材质核对,https://pets.madabase.com/guides/interactive-puzzle-feeders-buying-guide
+pet,orthopedic-dog-beds,Orthopedic dog beds,沿用或扩写,已覆盖休息场景,https://pets.madabase.com/guides/washable-orthopedic-pet-beds-buying-guide
+pet,heated-pet-beds,Heated pet beds,暂缓,加热床涉及温控及咬线风险,
+pet,pet-ramps-for-cars,Pet ramps for cars,沿用或扩写,复用坡道，按后备厢高度判断,https://pets.madabase.com/guides/dog-ramps-vs-alternatives
+pet,small-space-cat-trees,Cat trees for small spaces,沿用或扩写,复用占地和固定条件,https://pets.madabase.com/guides/cat-trees-and-towers-buying-guide
+pet,tall-sisal-cat-scratching-posts,Tall sisal cat scratching posts,沿用或扩写,同类柱体,https://pets.madabase.com/guides/cat-scratching-posts-buying-guide
+pet,cat-litter-trapping-mats,Cat litter-trapping mats,沿用或扩写,复用落砂控制,https://pets.madabase.com/guides/cat-litter-mats-compatibility-and-fit-guide
+pet,pet-grooming-vacuums,Pet grooming vacuums,沿用或扩写,已有噪声和清洁指南,https://pets.madabase.com/guides/pet-grooming-vacuum-noise-coat-cleaning-guide
+pet,dog-grooming-clippers,Dog grooming clippers,沿用或扩写,同类修剪器,https://pets.madabase.com/guides/pet-hair-clippers-buying-guide
+pet,dog-grooming-dryers,Dog grooming dryers,沿用或扩写,已有吹水机,https://pets.madabase.com/guides/pet-dryers-buying-guide
+pet,low-noise-pet-nail-grinders,Low-noise pet nail grinders,沿用或扩写,低噪需可比测量,https://pets.madabase.com/guides/pet-nail-grinders-buying-guide
+pet,dog-gps-trackers,Dog GPS trackers,沿用或扩写,已有覆盖和月费场景,https://pets.madabase.com/guides/pet-gps-tracker-subscription-cost-coverage-guide
+pet,smart-pet-collars,Smart pet collars,沿用或扩写,复用活动项圈，和定位分开,https://pets.madabase.com/guides/dog-activity-collars-buying-guide
+pet,automatic-dog-ball-launchers,Automatic dog ball launchers,沿用或扩写,同类发球器,https://pets.madabase.com/guides/automatic-ball-launchers-buying-guide
+pet,high-buoyancy-dog-life-jackets,High-buoyancy dog life jackets,沿用或扩写,复用尺寸和浮力判断,https://pets.madabase.com/guides/dog-life-jackets-buying-guide
+pet,hard-bottom-dog-car-seat-covers,Hard-bottom dog car-seat covers,沿用或扩写,硬底承载需另核实,https://pets.madabase.com/guides/dog-car-seat-covers-buying-guide
+pet,dog-booster-seats,Dog booster seats,暂缓,加高座不能替代碰撞约束,
+pet,dog-car-barriers,Dog car barriers,暂缓,隔板和约束带目标不同,
+pet,all-terrain-pet-strollers,All-terrain pet strollers,沿用或扩写,在原推车页面核实路面,https://pets.madabase.com/guides/pet-strollers-buying-guide
+pet,soft-sided-airline-pet-carriers,Soft-sided airline pet carriers,沿用或扩写,航司限制逐一确认,https://pets.madabase.com/guides/soft-sided-pet-carriers-buying-guide
+pet,dog-seat-belt-harnesses,Dog seat-belt harnesses,沿用或扩写,复用车载约束类别，需核实碰撞证据,https://pets.madabase.com/guides/vehicle-pet-restraints-buying-guide
+pet,pet-hair-stick-vacuums,Stick vacuums for pet hair,沿用或扩写,先区分主机和吸头,https://pets.madabase.com/guides/pet-hair-vacuum-tools-buying-guide
+pet,cat-litter-scooping-systems,Cat litter scooping systems,沿用或扩写,复用清理到封存流程,https://pets.madabase.com/guides/cat-litter-disposal-systems-buying-guide

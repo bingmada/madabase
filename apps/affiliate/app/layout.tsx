@@ -6,6 +6,7 @@ import "../../shared/discovery.css";
 import "../../shared/shopping.css";
 import "../../shared/studio.css";
 import "../../shared/field.css";
+import "../../shared/setups/styles.css";
 import "./rooms.css";
 import { StudioPreferences } from "../../shared/StudioPreferences";
 import { SiteChrome } from "@/components/LayoutParts";

@@ -1,3 +1,4 @@
+import { SetupEntry } from "../../shared/setups/Entry";
 import { FieldLab } from "../../shared/FieldLab";
 import { RoomJournal } from "@/components/RoomCover";
 import Link from "next/link";
@@ -56,6 +57,7 @@ export default async function HomePage() {
       <JsonLd data={websiteSchema(site)} />
       <JsonLd data={itemListSchema(site, `${site.name} models, buying guides and tools`, discoveryItems)} />
       <Hero site={site} />
+      <div className="shell"><SetupEntry site={site.key} /></div>
       <section className="shell py-8 sm:py-10" id="reviews" aria-label="Find and compare products">
         <ShoppingBrowser choices={choices} initialSite={site.key} />
       </section>

@@ -1,0 +1,115 @@
+.su {
+  color: var(--fg);
+  font: 500 1rem/1.6 Manrope,sans-serif;
+  text-align: left;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  --su-wash: color-mix(in srgb,var(--accent) 9%,var(--panel));
+}
+.su :is(h1,h2,h3,p) { margin: 0; color: inherit; text-wrap: pretty }
+.su :is(h1,h2,h3) { font-family: Space,Manrope,sans-serif; font-weight: 700; line-height: 1.12; letter-spacing: -.035em }
+.su h2 { font-size: clamp(1.45rem,2.7vw,2.35rem) }
+.su h3 { font-size: clamp(1.15rem,2vw,1.55rem) }
+.su a { color: inherit; text-decoration: none }
+.su :is(button,summary) { cursor: pointer; color: inherit; background: none; font: inherit; border: 0; padding: 0 }
+.su :is(button,a,summary,input):focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
+.su :is(small,p) { color: var(--muted) }
+.su small { display: block; margin-top: .8rem; font-size: .83rem }
+.su :is(a:hover,button:hover,summary:hover), .su .su-buy { color: var(--accent) }
+.su .su-buy { display: inline-flex; gap: .4rem; align-items: center; font-size: .95rem; font-weight: 800; line-height: 1.45; min-height: 42px }
+.su .su-buy:hover { text-decoration: underline; text-underline-offset: .24em }
+.su svg { flex-shrink: 0 }
+.su-entry { margin-block: clamp(1.6rem,4vw,3.2rem) }
+.su-line,.su-links,.su-tag,.su-share,.su-filter,.su summary { display: flex; align-items: center; gap: .65rem; flex-wrap: wrap }
+.su-line,.su summary { justify-content: space-between }
+.su-line { font-size: .94rem; margin-bottom: 1rem }
+.su-line :is(a,button) { font-weight: 750 }
+.su-tag { color: var(--accent); font: 500 .78rem/1.45 Plex,monospace; text-transform: uppercase; letter-spacing: .075em }
+.su-grid,.su-rooms,.su-projects,.su-shortcuts,.su-jump,.su-topics details>div {
+  display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .85rem;
+}
+.su-rooms { grid-template-columns: repeat(5,minmax(0,1fr)) }
+.su-tile,.su-projects>a,.su-extra article,.su-case,.su-controls,.su-results article {
+  padding: clamp(1.1rem,2vw,1.65rem); background: var(--panel);
+  border: 1px solid var(--hair); border-radius: 1.25rem; min-width: 0;
+}
+.su [data-room=network]{ --glow:#609aff }
+.su [data-room=homeoffice]{ --glow:#86ddc1 }
+.su [data-room=baby]{ --glow:#ff9fcb }
+.su [data-room=pet]{ --glow:#ffb04a }
+.su [data-room=smarthome]{ --glow:#af94ff }
+.su-tile,.su-projects>a {
+  background: radial-gradient(155px 145px at 99% -24%,color-mix(in srgb,var(--glow) 28%,transparent),transparent),var(--panel);
+  transition: transform .25s,border-color .25s;
+}
+.su-tile:hover,.su-projects>a:hover { border-color: var(--glow) }
+.su-target { display: block }
+.su-target strong { font: 700 clamp(1.08rem,1.6vw,1.45rem)/1.24 Space,sans-serif; display: block; margin-top: 1.2rem; letter-spacing: -.02em }
+.su-target .su-tag span { margin-left:auto; font-size: 1rem }
+.su-shortcuts { border-top: 1px solid var(--hair); margin-top: 1rem; padding-top: .8rem }
+.su-shortcuts span { display: block; color: var(--muted); font-size: .85rem }
+.su-context { margin-block: 1.5rem }
+.su-context p { margin-top: .7rem; font-size: .95rem }
+.su-finder { max-width: 1200px; padding-block: clamp(2rem,6vw,5rem) }
+.su-finder>header { padding-bottom: 1.75rem }
+.su-finder h1 { font-size: clamp(2.7rem,6vw,5.6rem); max-width: 17ch; margin: .7rem 0 1rem; line-height: 1.02 }
+.su-finder header p,.su-case>p { max-width: 78ch; line-height: 1.7 }
+.su-controls label { display: flex; align-items: center; gap: .75rem }
+.su :is(input,input[type=search]) { font: inherit; width: 100%; min-width: 0; height: 48px; padding-inline: .9rem; color: var(--fg); background: var(--bg); border: 1px solid var(--hair); border-radius: .75rem }
+.su input::placeholder { color: var(--muted) }
+.su .su-filter { margin: 1rem 0; gap: .4rem }
+.su .su-filter button { padding: .55rem 1rem; font-size: .9rem; min-height: 44px; border-radius: 2rem; border: 1px solid var(--hair); font-weight: 750 }
+.su-filter button[aria-pressed=true],.su .su-option .su-buy { background: var(--accent); color: var(--rev); border-color: var(--accent) }
+.su-controls .su-line { margin-bottom: 0 }
+.su-jump,.su-topics details>div,.su-projects { grid-template-columns: repeat(3,minmax(0,1fr)); margin: 1.45rem 0; gap: .75rem }
+.su-jump a,.su-topics details a { display: flex; align-items: center; padding: .45rem; min-height: 44px; border-bottom: 1px solid var(--hair); font-size: .93rem; line-height: 1.45 }
+.su-jump span { color: var(--accent); margin-right: .7rem; font: .85rem Plex,monospace }
+.su-case,.su-topics { margin-block: 1.5rem; scroll-margin-top: calc(var(--bar) + 18px) }
+.su-case:target,.su-case:focus { border-color: var(--accent); outline: 1px solid var(--accent) }
+.su-case h2,.su-option h3 { margin: .5rem 0 .85rem }
+.su-case .su-share { display: inline-flex; font-size: .9rem; min-height: 42px }
+.su-option { padding: clamp(1rem,2vw,1.5rem); border: 1px solid var(--hair); border-radius: 1rem; display: flex; flex-direction: column; align-items: flex-start }
+.su-option[data-selected=true] { background: var(--su-wash); border-color: var(--accent) }
+.su-option p { flex: 1; font-size: .96rem; margin-bottom: 1.4rem }
+.su .su-option .su-buy { padding: .7rem 1rem; border-radius: .7rem; font-size: .9rem; min-height: 48px }
+.su .su-skip { border-inline-start: 3px solid var(--accent); padding: .2rem 0 .2rem 1rem; margin-block: 1.25rem; color: var(--fg) }
+.su-skip strong { display: block; margin-bottom: .2rem }
+.su-notes { display: flex; flex-wrap: wrap; column-gap: 1.5rem; font-size: .93rem; border-top: 1px solid var(--hair); padding-top: .5rem }
+.su-notes a { padding: .55rem 0; font-weight: 750 }
+.su summary { padding-block: .9rem; font-weight: 750; border-bottom: 1px solid var(--hair) }
+.su-topics details[open] svg { transform: rotate(180deg) }
+.su-projects h2 { font-size: 1.35rem; margin: .8rem 0 }
+.su-projects p,.su-extra article { font-size: .92rem }
+.su-extra { margin-bottom: 1.1rem }
+.su-extra article { display: grid; gap: .5rem; align-content: start }
+.su-results { margin: 1rem 0; display: grid; gap: .7rem }
+.su-links { column-gap: 1.5rem }
+@media (prefers-reduced-motion:no-preference) and (hover:hover) {
+  html:not([data-motion=off]) .su :is(.su-tile,.su-projects>a):hover { transform: translateY(-4px) }
+}
+@media(max-width:1120px) {
+  .su-rooms { grid-template-columns: repeat(3,minmax(0,1fr)) }
+  .su-shortcuts { grid-template-columns: minmax(0,1fr) }
+}
+@media(max-width:850px) {
+  .su-jump,.su-projects,.su-topics details>div,.su-rooms { grid-template-columns: repeat(2,minmax(0,1fr)) }
+}
+@media(max-width:640px) {
+  .su-grid,.su-projects,.su-jump,.su-topics details>div { grid-template-columns: minmax(0,1fr) }
+  .su-rooms,.su-grid { gap: .6rem }
+  .su-rooms .su-tile { padding: .85rem }
+  .su-rooms .su-tile:last-child { grid-column: 1 / -1 }
+  .su-target strong { font-size: 1.08rem; margin-top: .55rem }
+  .su-shortcuts { gap: .35rem }
+  .su-shortcuts>div { display: grid; grid-template-columns: 35% minmax(0,1fr); gap: .65rem; align-items: center }
+  .su-controls label svg,.su-rooms .su-tag svg { display: none }
+  .su-finder { width: 92% }
+  .su .su-filter button { padding: .48rem .75rem }
+  .su-tag { font-size: .73rem; letter-spacing: .025em }
+  .su .su-buy { min-height: 44px; font-size: .88rem }
+}
+.su .su-more { min-height: 44px; color: var(--accent); font-weight: 800 }
+#project-filters { scroll-margin-top: calc(var(--bar) + 18px) }
+@media(max-width:640px) {
+  .su-case .su-option[data-selected=true] { order: -1 }
+}

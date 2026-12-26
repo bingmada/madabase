@@ -1,8 +1,10 @@
+import { setups } from "../../shared/setups/catalog";
 import type { MetadataRoute } from "next";
 import { guides, researchItems } from "@/lib/content";
 import { siteUrl } from "@/lib/seo";
 
 const staticPages = [
+  ...(setups.length ? [{ path: "/setups", priority: 0.86, frequency: "weekly" as const }] : []),
   { path: "", priority: 1, frequency: "weekly" as const },
   { path: "/research", priority: 0.9, frequency: "weekly" as const },
   { path: "/guides", priority: 0.9, frequency: "weekly" as const },
