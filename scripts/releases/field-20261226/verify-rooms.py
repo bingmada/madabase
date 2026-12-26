@@ -3,6 +3,22 @@ from pathlib import Path
 from html.parser import HTMLParser
 import sys,json,hashlib,uuid,urllib.request,urllib.error
 from concurrent.futures import ThreadPoolExecutor
+import time, http.client
+
+def qa_response(opener, query):
+    # Only read-only pages and synthetic nonpersisting QA events in this test.
+    if query.data is not None:
+        assert "madabase-qa=release" in query.get_header("Referer", "")
+    for attempt in range(4):
+        try:
+            with opener.open(query,timeout=22) as response:
+                return response.status,response.read().decode()
+        except urllib.error.HTTPError as error:
+            return error.code,error.read().decode()
+        except (OSError, http.client.IncompleteRead) as exc:
+            print("Transport error", query.full_url, type(exc).__name__, flush=True)
+            if attempt==3: raise
+            time.sleep(attempt+1)
 
 here=Path(__file__).resolve().parent
 inventory=json.loads((here/"room-catalog.json").read_text())
@@ -28,9 +44,7 @@ def check(host):
     opener=urllib.request.build_opener(urllib.request.ProxyHandler({})) if port else urllib.request.build_opener()
     def request(path,body=None):
         query=urllib.request.Request(address+path,headers=headers,data=None if body is None else json.dumps(body).encode())
-        try:
-            with opener.open(query,timeout=20) as response:return response.status,response.read().decode()
-        except urllib.error.HTTPError as error:return error.code,error.read().decode()
+        return qa_response(opener,query)
     status,html=request("/?madabase-qa=release")
     assert status==200,(host,status)
     page=Page()
@@ -73,7 +87,9 @@ main="http://127.0.0.1:"+str(port-1) if port else "https://madabase.com"
 req=urllib.request.Request(main+"/?madabase-qa=release",headers={"Host":"madabase.com","User-Agent":"Madabase QA bot/1.0"})
 opener=urllib.request.build_opener(urllib.request.ProxyHandler({})) if port else urllib.request.build_opener()
 house=Page()
-with opener.open(req,timeout=25) as response:house.feed(response.read().decode())
+house_status,html=qa_response(opener,req)
+assert house_status==200
+house.feed(html)
 featured=[a["href"] for a in house.links if "st-pin" in a.get("class","").split()]
 assert sorted(featured)==sorted("https://"+h+"/reviews/"+s["spots"][0] for h,s in inventory.items()),featured
 for host in inventory:assert any(a["href"]=="https://"+host+"/" for a in house.links),host
