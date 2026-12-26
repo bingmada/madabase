@@ -29,6 +29,11 @@ export default function ResearchPage() {
           <h2 id="research-resources">Worksheets, compatibility references and cost comparisons.</h2>
           <div className="research-resources-grid">
             {[
+              { title: "Ethernet switch size", href: "https://network.madabase.com/#workbench", summary: "Count the uplink, satellites, wired clients and ports to keep free." },
+              { title: "Doorbell recording costs", href: "https://smarthome.madabase.com/#workbench", summary: "Compare a monthly plan with upfront storage at your own prices." },
+              { title: "Two-monitor desk width", href: "https://homeoffice.madabase.com/#workbench", summary: "Enter bezel widths and see how much room remains on two desk sizes." },
+              { title: "Stroller trunk clearance", href: "https://baby.madabase.com/#workbench", summary: "Compare the folded dimensions against three limits on the loading path." },
+              { title: "Feeder consistency", href: "https://pets.madabase.com/#workbench", summary: "Measure three drops and see how far the lightest and heaviest differ." },
               { title: "Printer stand measurement worksheet", href: "https://homeoffice.madabase.com/guides/office-printer-stands-buying-guide#fit-worksheet", summary: "Compare operating width, depth, lid clearance and documented shelf capacity using your own measurements.", publication: "homeoffice" },
               { title: "Lumbar cushion seat-depth worksheet", href: "https://homeoffice.madabase.com/guides/office-lumbar-cushions-buying-guide#fit-worksheet", summary: "See how a fitted cushion changes usable seat depth, then print a record for your real chair.", publication: "homeoffice" },
               { title: "Tiny PC compatibility references", href: "https://homeoffice.madabase.com/compatibility/mini-pcs", summary: "Compare eight generations and retain the model-specific memory, storage and unresolved-parts limits.", publication: "homeoffice" },

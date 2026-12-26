@@ -1,3 +1,4 @@
+import { FieldNotes } from "@/components/FieldNotes";
 import { ModelScene } from "@/components/ModelScene";
 import { BottleLoadWorksheet } from "@/components/PurchaseWorksheet";
 import { conciseOfferNote } from "@/lib/reader-copy";
@@ -155,6 +156,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                   ) : null}
                 </div>
                 <h1 className={`mt-3 font-black leading-tight ${mobileDecision ? "text-3xl sm:text-4xl" : "text-4xl"}`}>{pageTitle}</h1>
+                {site.key==="baby" && slug==="hatch-rest-sound-machine" && <a className="mt-3 inline-block font-bold underline" href="#example-title">Already own a Hatch? Find the controls for your model ↓</a>}
                 {site.key==="smarthome" && ["tapo-p110m-energy-monitoring-smart-plug","tapo-p125m-matter-smart-plug"].includes(product.slug) && <Link className="mt-3 block font-bold underline" href="/guides/tapo-p125m-vs-p110m">Compare both Tapo Matter plugs →</Link>}
                 {commerceProduct && commerceOffer ? (
                   <div className="mt-4 rounded-md border border-[var(--border)] bg-white p-4" aria-label="First-screen retailer option" data-first-viewport-commerce="true">
@@ -291,7 +293,8 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                   </div>
                 </div>
               </div>
-              {!searchOpportunity || searchOpportunity.answer.trim() !== product.verdict?.trim() ? <>
+              <FieldNotes site={site.key} path={"/reviews/"+slug} />
+        {!searchOpportunity || searchOpportunity.answer.trim() !== product.verdict?.trim() ? <>
               <h2>The decision</h2>
               <p>
                 {product.verdict ??

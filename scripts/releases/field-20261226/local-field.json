@@ -1,0 +1,3346 @@
+{
+  "checked": 1145,
+  "cases": 30,
+  "casePages": 82,
+  "toolPages": 14,
+  "notePages": 461,
+  "failed": [],
+  "results": [
+    {
+      "url": "https://baby.madabase.com/",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/best/best-travel-strollers",
+      "case": "The stroller fits, but the groceries do not",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/categories/feeding",
+      "case": "Four bottles can take sixteen drying spaces",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/categories/gear",
+      "case": "What would a cheaper refill actually save?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/categories/sleep",
+      "case": "How to use a Hatch sound machine without your phone",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/categories/travel",
+      "case": "One Air or Omni Breeze for a warm commute?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/adjustable-high-chairs-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/adjustable-high-chairs-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/adjustable-high-chairs-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/adjustable-high-chairs-safety-and-skip-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/adjustable-high-chairs-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/adjustable-high-chairs-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-bath-kneelers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-bath-thermometers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-bottle-drying-rack-storage-workflow-guide",
+      "case": "Four bottles can take sixteen drying spaces",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-bottle-drying-racks-buying-guide",
+      "case": "Four bottles can take sixteen drying spaces",
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-bouncers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-carrier-hot-weather-and-caregiver-fit-guide",
+      "case": "One Air or Omni Breeze for a warm commute?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-food-storage-containers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-play-gyms-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wipe-dispensers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wipe-warmers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wraps-slings-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wraps-slings-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wraps-slings-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wraps-slings-safety-and-skip-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wraps-slings-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wraps-slings-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/babybjorn-harmony-newborn-fit-checklist",
+      "case": "The handoff between two caregivers",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/bath-toy-organizers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/bathtub-spout-covers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/belt-positioning-booster-seats-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/belt-positioning-booster-seats-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/belt-positioning-booster-seats-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/belt-positioning-booster-seats-safety-and-skip-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/belt-positioning-booster-seats-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/belt-positioning-booster-seats-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/bottle-washer-vs-sterilizer-vs-dryer-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/breast-milk-storage-bags-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/childproof-cabinet-locks-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/childproof-corner-guards-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/childproof-door-knob-covers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/childproof-outlet-covers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/childproof-refrigerator-locks-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/childproof-toilet-locks-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-baby-cribs-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-baby-cribs-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-baby-cribs-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-baby-cribs-safety-and-skip-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-baby-cribs-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-baby-cribs-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-car-seats-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-car-seats-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-car-seats-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-car-seats-safety-and-skip-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-car-seats-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-car-seats-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/diaper-caddies-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/diaper-pail-replacement-bag-annual-cost-guide",
+      "case": "What would a cheaper refill actually save?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/double-strollers-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/formula-mixing-pitchers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/full-size-strollers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/full-size-strollers-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/full-size-strollers-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/full-size-strollers-safety-and-skip-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/full-size-strollers-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/full-size-strollers-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/furniture-anchor-kits-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hardware-mounted-baby-gates-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hardware-mounted-baby-gates-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hardware-mounted-baby-gates-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hardware-mounted-baby-gates-safety-and-skip-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hardware-mounted-baby-gates-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hardware-mounted-baby-gates-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/high-chair-floor-mats-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/infant-car-seats-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/infant-car-seats-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/infant-car-seats-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/infant-car-seats-safety-and-skip-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/infant-car-seats-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/infant-car-seats-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-blackout-curtains-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-humidifiers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-humidifiers-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-humidifiers-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-humidifiers-safety-and-skip-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-humidifiers-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-humidifiers-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-sound-machine-night-light-guide",
+      "case": "How to use a Hatch sound machine without your phone",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursing-covers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursing-pillows-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/portable-changing-mats-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/potty-training-seats-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/powder-formula-dispensers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/reusable-baby-food-pouches-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/roll-up-feeding-bibs-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/silicone-feeding-placemats-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-cup-holders-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-fans-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-footmuffs-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-organizers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-rain-covers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/structured-diaper-bags-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/structured-diaper-bags-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/structured-diaper-bags-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/structured-diaper-bags-safety-and-skip-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/structured-diaper-bags-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/structured-diaper-bags-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/suction-toddler-bowls-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-safety-and-skip-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/toddler-learning-towers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/toddler-snack-containers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/toddler-step-stools-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/toddler-straw-cups-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/toddler-training-utensils-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/travel-stroller-folded-size-checklist",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/travel-stroller-for-small-car-guide",
+      "case": "The stroller fits, but the groceries do not",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+      "case": "The stroller fits, but the groceries do not",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/baby-tula-lite-carrier",
+      "case": "The handoff between two caregivers",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/babybjorn-carrier-harmony",
+      "case": "The handoff between two caregivers",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/boon-lawn-bottle-drying-rack",
+      "case": "Four bottles can take sixteen drying spaces",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/ergobaby-omni-breeze-carrier",
+      "case": "One Air or Omni Breeze for a warm commute?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/hatch-rest-sound-machine",
+      "case": "How to use a Hatch sound machine without your phone",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/ubbi-steel-diaper-pail",
+      "case": "What would a cheaper refill actually save?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/best/best-dual-monitor-docks-mac-windows",
+      "case": "Two HDMI sockets, one external desktop",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/best/best-ergonomic-chairs-under-500",
+      "case": "The chair fits until you slide under the desk",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/best/logitech-litra-glow-vs-elgato-key-light-neo",
+      "case": "A five-minute glasses glare test",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/categories/desks",
+      "case": "Two HDMI sockets, one external desktop",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/categories/ergonomics",
+      "case": "The clamp fits the thickness but misses the desk",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/categories/meetings",
+      "case": "A five-minute glasses glare test",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/compatibility/docks",
+      "case": "Two HDMI sockets, one external desktop",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/compatibility/mini-pcs",
+      "case": "Two Gen 3 Tiny PCs, two different memory carts",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/compatibility/monitor-arms",
+      "case": "The clamp fits the thickness but misses the desk",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/48-vs-55-inch-desk-guide",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/acoustic-desk-dividers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/active-sitting-stools-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/adjustable-laptop-stands-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/adjustable-laptop-stands-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/adjustable-laptop-stands-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/adjustable-laptop-stands-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/adjustable-laptop-stands-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/compact-color-inkjet-printers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/conference-speakerphones-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desk-cable-grommets-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desk-cable-sleeves-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desk-pegboard-organizers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-computer-speakers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-file-organizers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-laminators-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-ring-lights-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-shelf-systems-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-teleprompters-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/dual-monitor-kvm-switches-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/dual-screen-portable-monitors-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ergonomic-kneeling-chairs-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ergonomic-split-keyboards-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ergonomic-split-keyboards-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ergonomic-split-keyboards-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ergonomic-split-keyboards-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ergonomic-split-keyboards-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/fido-hardware-security-keys-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/flatbed-document-scanners-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/flatbed-document-scanners-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/flatbed-document-scanners-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/flatbed-document-scanners-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/flatbed-document-scanners-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/floor-cable-covers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/four-k-webcams-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/home-office-acoustic-panels-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/home-office-acoustic-panels-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/home-office-acoustic-panels-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/home-office-acoustic-panels-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/home-office-acoustic-panels-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ink-tank-printers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/key-light-for-glasses-glare-placement",
+      "case": "A five-minute glasses glare test",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/keyboard-wrist-rests-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/laptop-cooling-pads-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/laptop-privacy-screens-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/low-profile-keyboards-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/mechanical-office-keyboards-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-arm-clamp-reinforcement-guide",
+      "case": "The clamp fits the thickness but misses the desk",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-arm-for-small-desk-guide",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-light-bars-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-privacy-screens-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-riser-stands-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monochrome-laser-printers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monochrome-laser-printers-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monochrome-laser-printers-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monochrome-laser-printers-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monochrome-laser-printers-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/mouse-wrist-rests-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-call-headsets-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-call-headsets-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-call-headsets-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-call-headsets-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-call-headsets-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-chair-mats-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-footrests-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-footrests-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-footrests-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-footrests-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-footrests-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-lumbar-cushions-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-printer-stands-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-saddle-stools-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-seat-cushions-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-trackballs-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/overhead-book-scanners-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/portable-photo-printers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/productivity-mice-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/productivity-mice-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/productivity-mice-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/productivity-mice-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/productivity-mice-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ptz-conference-cameras-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/receipt-scanners-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/rolling-file-cabinets-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/sheetfed-document-scanners-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/sheetfed-document-scanners-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/sheetfed-document-scanners-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/sheetfed-document-scanners-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/sheetfed-document-scanners-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/standing-desk-balance-boards-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/standing-desk-converters-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/standing-desk-height-chart-guide",
+      "case": "The chair fits until you slide under the desk",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/thunderbolt-kvm-docks-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/thunderbolt-kvm-docks-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/thunderbolt-kvm-docks-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/thunderbolt-kvm-docks-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/thunderbolt-kvm-docks-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ultrawide-office-monitors-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ultrawide-office-monitors-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ultrawide-office-monitors-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ultrawide-office-monitors-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ultrawide-office-monitors-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-cable-trays-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-cable-trays-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-cable-trays-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-cable-trays-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-cable-trays-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-cpu-holders-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-drawers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-foot-hammocks-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-keyboard-trays-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-keyboard-trays-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-keyboard-trays-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-keyboard-trays-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-keyboard-trays-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-pedal-exercisers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/usb-condenser-microphones-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/usb-condenser-microphones-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/usb-condenser-microphones-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/usb-condenser-microphones-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/usb-condenser-microphones-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/usb-document-cameras-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/vertical-laptop-stands-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/vertical-mice-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/vertical-mice-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/vertical-mice-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/vertical-mice-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/vertical-mice-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/vertical-office-monitors-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/vertical-office-monitors-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/vertical-office-monitors-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/vertical-office-monitors-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/vertical-office-monitors-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/vesa-monitor-adapters-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/webcam-key-lights-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/wireless-conference-headsets-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/wireless-number-pads-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/wireless-presentation-clickers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/xlr-office-microphones-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/xlr-office-microphones-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/xlr-office-microphones-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/xlr-office-microphones-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/xlr-office-microphones-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/elgato-key-light-neo",
+      "case": "A five-minute glasses glare test",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/hon-ignition-2-0-chair",
+      "case": "The chair fits until you slide under the desk",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+      "case": "The clamp fits the thickness but misses the desk",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/logitech-litra-glow",
+      "case": "A five-minute glasses glare test",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/plugable-tbt4-ud5-thunderbolt-dock",
+      "case": "Two HDMI sockets, one external desktop",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://madabase.com",
+      "case": null,
+      "tools": 5,
+      "note": false
+    },
+    {
+      "url": "https://madabase.com/guides/connected-home-buying-order",
+      "case": "A doorbell works on the bench and fails at the door",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://madabase.com/guides/home-office-network-and-ergonomics",
+      "case": "Two screens and a laptop on a 48-inch top",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://madabase.com/guides/household-tech-subscription-checklist",
+      "case": "When a cheaper camera becomes the costlier pair",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/categories/backup",
+      "case": "The router stays on. Why does the call still drop?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/categories/wifi",
+      "case": "The bedroom has full bars and slow calls",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/categories/wired",
+      "case": "A laptop gets 94 Mbps on a gigabit plan",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/2-5g-vs-10g-switch-for-home-nas-guide",
+      "case": "Keep a gigabit router for a faster NAS copy?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/2-5gbe-switch-port-budget-for-nas-mesh",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/ethernet-stuck-at-100-mbps-guide",
+      "case": "A laptop gets 94 Mbps on a gigabit plan",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/home-ethernet-switch-guide",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/netgear-gs908e-review",
+      "case": "How to check a suspect GS908E cable",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/router-ups-runtime-guide",
+      "case": "The router stays on. Why does the call still drop?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/wifi-7-mesh-budget-midrange-premium-guide",
+      "case": "The bedroom has full bars and slow calls",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/best/best-automatic-cat-feeders",
+      "case": "The schedule ran. Did the right cat eat?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/best/best-dog-beds-and-comfort-upgrades",
+      "case": "A 36-inch bed can have 28 inches inside",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/categories/comfort",
+      "case": "A 36-inch bed can have 28 inches inside",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/categories/feeding",
+      "case": "The schedule ran. Did the right cat eat?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/categories/home-care",
+      "case": "What a purifier can do in a litter room",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/air-purifier-pet-hair-dander-odor-guide",
+      "case": "What a purifier can do in a litter room",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/air-purifier-placement-near-litter-box",
+      "case": "What a purifier can do in a litter room",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/airline-dog-crates-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/airtag-pet-collar-holders-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/apartment-litter-odor-control-guide",
+      "case": "What a purifier can do in a litter room",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/aquarium-air-pumps-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/aquarium-canister-filters-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/aquarium-heaters-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/aquarium-led-lights-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/automatic-aquarium-feeders-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/automatic-feeder-buying-guide",
+      "case": "The schedule ran. Did the right cat eat?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/automatic-feeder-portion-size-guide",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-exercise-wheels-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-fountain-filter-replacement-guide",
+      "case": "The stream weakened after a filter change",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-gps-trackers-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-grooming-gloves-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-litter-disposal-systems-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-litter-enclosures-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-litter-mats-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-play-tunnels-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-scratching-posts-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-trees-and-towers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-wall-shelves-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-water-fountain-buying-guide",
+      "case": "The stream weakened after a filter change",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-window-perches-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/ceramic-pet-fountains-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/collapsible-travel-pet-bowls-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/collapsible-wire-dog-crates-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/covered-self-cleaning-litter-boxes-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/deshedding-brushes-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-activity-collars-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-backpacks-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-bath-sprayers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-bed-for-small-apartment-guide",
+      "case": "A 36-inch bed can have 28 inches inside",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-bicycle-baskets-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-bike-trailers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-boots-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-car-seat-covers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-cooling-bandanas-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-cooling-vests-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-exercise-pens-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-life-jackets-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-paw-washers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-raincoats-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/elevated-dog-bowls-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/gravity-pet-waterers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/hands-free-dog-leashes-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/hard-sided-pet-carriers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/interactive-puzzle-feeders-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/large-dog-water-fountains-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/microchip-pet-doors-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/microchip-pet-feeders-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/microchip-pet-feeders-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/microchip-pet-feeders-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/microchip-pet-feeders-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/microchip-pet-feeders-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/no-pull-dog-harnesses-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-carrier-backpacks-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-food-storage-containers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-grooming-tables-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-clippers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-clippers-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-clippers-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-clippers-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-clippers-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-vacuum-tools-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-vacuum-tools-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-vacuum-tools-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-vacuum-tools-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-vacuum-tools-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-monitoring-cameras-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-stain-carpet-cleaners-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-stairs-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-strollers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/portable-dog-water-bottles-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pressure-mounted-pet-gates-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/quick-dry-dog-towels-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/reflective-dog-harnesses-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/reptile-thermostat-controllers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/robot-vacuums-for-pet-hair-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/slow-feeder-dog-bowls-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/stainless-steel-pet-fountains-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/top-entry-litter-boxes-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/top-entry-litter-boxes-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/top-entry-litter-boxes-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/top-entry-litter-boxes-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/top-entry-litter-boxes-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/washable-orthopedic-pet-beds-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wireless-dog-doorbells-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/reviews/catit-flower-cat-water-fountain",
+      "case": "The stream weakened after a filter change",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/reviews/petfusion-ultimate-dog-bed",
+      "case": "A 36-inch bed can have 28 inches inside",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder",
+      "case": "The schedule ran. Did the right cat eat?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/aqara-fp300-vs-fp2",
+      "case": "Will the light stay on while you read?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/aqara-u400-vs-u100",
+      "case": "Two people, one lock, different phones",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/ecobee-premium-vs-nest-learning-thermostat-4th-gen",
+      "case": "A cold office and a warm hallway",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/eufy-e340-vs-ring-battery-doorbell-plus",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/ring-battery-doorbell-plus-2nd-gen-vs-tapo-d210",
+      "case": "A delivery came at noon. You check at six.",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/categories/access",
+      "case": "Two people, one lock, different phones",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/categories/automation",
+      "case": "Will the light stay on while you read?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/categories/cameras",
+      "case": "A delivery came at noon. You check at six.",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/categories/climate",
+      "case": "A cold office and a warm hallway",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide",
+      "case": "Does the second app see the event you need?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/aqara-hub-m3-matter-thread-setup",
+      "case": "Does the second app see the event you need?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/floodlight-security-cameras-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/floodlight-security-cameras-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/floodlight-security-cameras-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/floodlight-security-cameras-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/floodlight-security-cameras-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-hubs-bridges-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-hubs-bridges-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-hubs-bridges-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-hubs-bridges-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-hubs-bridges-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-smart-bulbs-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-smart-bulbs-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-smart-bulbs-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-smart-bulbs-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-smart-bulbs-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/mmwave-presence-sensors-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/mmwave-presence-sensors-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/mmwave-presence-sensors-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/mmwave-presence-sensors-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/mmwave-presence-sensors-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/outdoor-smart-plugs-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/outdoor-smart-plugs-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/outdoor-smart-plugs-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/outdoor-smart-plugs-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/outdoor-smart-plugs-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/robot-lawn-mowers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/robot-mops-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/robot-mops-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/robot-mops-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/robot-mops-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/robot-mops-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-air-purifiers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-aroma-diffusers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-bathroom-exhaust-fans-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-ceiling-fan-controllers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-ceiling-lights-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-coffee-makers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-contact-sensors-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-contact-sensors-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-contact-sensors-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-contact-sensors-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-contact-sensors-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-countertop-composters-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-curtain-motors-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-curtain-motors-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-curtain-motors-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-curtain-motors-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-curtain-motors-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-dehumidifiers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-displays-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-electric-kettles-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-ev-chargers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-ev-chargers-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-ev-chargers-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-ev-chargers-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-ev-chargers-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-floor-lamps-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-floor-vents-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-garage-door-controllers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-glass-break-sensors-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-home-sirens-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-home-sirens-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-home-sirens-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-home-sirens-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-home-sirens-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-hose-faucet-timers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-humidifiers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-indoor-gardens-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-ir-rf-remotes-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-landscape-spotlights-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-lever-locks-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-motion-sensors-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-motion-sensors-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-motion-sensors-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-motion-sensors-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-motion-sensors-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-pathway-lights-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-peephole-cameras-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-pool-thermometers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-power-strips-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-power-strips-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-power-strips-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-power-strips-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-power-strips-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-propane-tank-monitors-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-radiator-valves-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-recessed-lights-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-scene-buttons-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-scene-buttons-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-scene-buttons-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-scene-buttons-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-scene-buttons-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-slow-cookers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-smoke-co-alarms-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-smoke-co-listeners-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-sous-vide-cookers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-space-heaters-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-speakers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-speakers-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-speakers-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-speakers-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-speakers-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-sump-pump-monitors-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-table-lamps-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-tower-fans-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-under-cabinet-lights-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-vibration-sensors-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-wall-control-panels-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-window-air-conditioners-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/tapo-p110m-home-assistant-energy-monitoring",
+      "case": "A lamp schedule or an electricity bill?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/temperature-humidity-sensors-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/temperature-humidity-sensors-compatibility-and-fit-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/temperature-humidity-sensors-ownership-cost-and-maintenance",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/temperature-humidity-sensors-setup-and-daily-workflow",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/temperature-humidity-sensors-vs-alternatives",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/video-doorbell-battery-storage-subscription-guide",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/aqara-hub-m3",
+      "case": "Does the second app see the event you need?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/aqara-presence-multi-sensor-fp300",
+      "case": "Will the light stay on while you read?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+      "case": "Two people, one lock, different phones",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/ecobee-smart-thermostat-premium",
+      "case": "A cold office and a warm hallway",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/google-nest-learning-thermostat-4th-gen",
+      "case": "A cold office and a warm hallway",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/ring-battery-doorbell-plus-2nd-gen",
+      "case": "A delivery came at noon. You check at six.",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/switchbot-blind-tilt",
+      "case": "Blind Tilt moves in SwitchBot but is missing from Apple Home",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/tapo-p110m-energy-monitoring-smart-plug",
+      "case": "A lamp schedule or an electricity bill?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/tapo-p125m-matter-smart-plug",
+      "case": "A lamp schedule or an electricity bill?",
+      "tools": 0,
+      "note": false
+    }
+  ]
+}

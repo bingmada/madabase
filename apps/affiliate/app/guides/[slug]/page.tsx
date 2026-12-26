@@ -1,3 +1,5 @@
+import { FieldNotes } from "@/components/FieldNotes";
+import { BuyingNote } from "@/components/BuyingNote";
 import { DecoTool, TapoTool } from "@/components/DecisionTools";
 import decision from "@/components/DecisionTools.module.css";
 import { decoPath, tapoPath, ports } from "@/lib/decision-tools";
@@ -415,6 +417,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <p className="mt-3 leading-7 text-[var(--text)]">{directAnswer}</p>
         </section>
         <details className="guide-toc mt-6"><summary>On this page</summary><nav aria-label="Guide contents"><ul><li><a href="#guide-quick-answer">Quick answer</a></li>{guide.comparisonTable ? <li><a href="#guide-comparison">Decision table</a></li> : null}{setupModule ? <li><a href={setupModule === "xfinity" ? "#xfinity-setup-planner" : "#aqara-feature-check"}>{setupModule === "xfinity" ? "Build my setup checklist" : "Check my exact Aqara device"}</a></li> : null}{worksheetKind ? <li><a href="#fit-worksheet">Measurement worksheet</a></li> : null}{plannerTopic ? <li><a href="#compatibility-checker">Check my setup</a></li> : null}{plannerTopic === "mini-pcs" ? <li><a href="#parts-reference">Parts, quantities and exact-FRU steps</a></li> : null}{guide.sections.map((section, index) => <li key={`${index}-${section.heading}`}><a href={`#guide-section-${index + 1}`}>{buyerFacingHeading(section.heading)}</a></li>)}</ul></nav></details>
+        <FieldNotes site={site.key} path={"/guides/"+slug} />
         <FocusedGuideRoutes site={site.key} slug={guide.slug} />
         <GuideSetupDecision site={site.key} slug={guide.slug} />
         {plannerTopic ? <>
@@ -511,17 +514,15 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
                 {topRoundup ? <Link className="button-secondary" href={`/best/${topRoundup.slug}`}>Compare picks</Link> : null}
               </div>
             </div>
-            <p className="mt-3 text-xs leading-5 text-[var(--muted)]">
-              {amazonFamilyBlock
-                ? "The exact purchase link is paused. Review this guide’s fit checks and alternatives before considering another product."
-                : amazonFamilyProduct
+            {!amazonFamilyBlock && <p className="mt-3 text-xs leading-5 text-[var(--muted)]">
+              {amazonFamilyProduct
                   ? "Open the exact family listing to compare the live price, availability, delivery, seller, and returns."
                   : commerceProduct
                     ? `Open the named ${commerceProduct.name} listing to compare the live price, availability, delivery, seller, and returns.`
                     : commercePathPaused
                       ? "Use the product review and comparison while the exact retailer paths are being verified."
                       : "Use the comparison page to narrow the choices before buying."}
-            </p>
+            </p>}
           </section>
         ) : null}
         {site.key === "homeoffice" && !["desktop-teleprompters-buying-guide", "fido-hardware-security-keys-buying-guide"].includes(guide.slug) ? <aside className="discovery-card mt-8"><h2>Continue with this decision</h2><p><Link href={discoveryTopic === "other" ? "/search" : `/search?topic=${discoveryTopic}`}>Browse the model references and comparisons</Link></p>{plannerTopic ? <p><Link href={`/compatibility/${plannerTopic}`}>Check compatibility, missing parts and sources</Link></p> : null}</aside> : null}
@@ -546,9 +547,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             </dl>
             <ListingIdentityNote checkedAt={amazonFamilyProduct.verifiedAt} />
             {guide.sources?.length ? <a className="mt-2 inline-block text-sm font-semibold underline" href="#guide-sources">Read the separately dated source and offer observations</a> : null}
-            <p className="mt-4 max-w-3xl text-sm leading-6 text-[var(--muted)]">
-              Compare the current title, ASIN, variant, seller, stock, shipping, price, and return path before ordering.
-            </p>
+            <BuyingNote model={amazonFamilyProduct.title} asin={amazonFamilyProduct.asin}
+              advice={buyerFacingBody(directAnswer)} page={site.domain + path} />
             <div className="mt-5">
               <AffiliateButton site={site.key} product={amazonFamilyIdentity} offer={amazonFamilyOffer} modelLabel={familyDecisionMatches ? guide.decisionPurchase?.model : undefined} position="family-guide-amazon-anchor" resolveCreatorsListing={false} sticky stickyStartId="guide-commerce-start" />
             </div>

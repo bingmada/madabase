@@ -6,6 +6,7 @@ import "./globals.css";
 import "../../shared/discovery.css";
 import "../../shared/shopping.css";
 import "../../shared/studio.css";
+import "../../shared/field.css";
 import { StudioPreferences } from "../../shared/StudioPreferences";
 
 export const metadata: Metadata = {

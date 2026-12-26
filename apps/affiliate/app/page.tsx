@@ -1,3 +1,4 @@
+import { FieldLab } from "../../shared/FieldLab";
 import { RoomJournal } from "@/components/RoomCover";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
@@ -58,6 +59,7 @@ export default async function HomePage() {
       <section className="shell py-8 sm:py-10" id="reviews" aria-label="Find and compare products">
         <ShoppingBrowser choices={choices} initialSite={site.key} />
       </section>
+      <div className="shell"><FieldLab site={site.key} /></div>
       <TrustBar />
       <section className="section bg-white" id="guides">
         <div className="shell">
