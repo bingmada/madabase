@@ -10,6 +10,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
@@ -63,13 +64,24 @@ def request(url, payload=None, *, inspect_headers=False):
            "--show-error", "--compressed", "--user-agent", "Madabase-release-verification/1.0",
            "--write-out", "\n%{http_code}"]
     if payload is None:
-        cmd += ["--retry", "2", "--retry-max-time", "70", "--retry-all-errors"]
+        cmd += ["--connect-timeout", "12"]
         if inspect_headers:
             cmd += ["--include"]
     else:
         cmd += ["-H", "Content-Type: application/json; charset=utf-8", "--data-binary", "@-"]
-    p = subprocess.run(cmd + [url], capture_output=True,
-                       input=json.dumps(payload).encode() if payload is not None else None)
+    # A stream to stdout cannot be rewound. Never combine a partial response
+    # with the HTML and canonical from a successful retry.
+    attempts = 4 if payload is None else 1
+    for attempt in range(attempts):
+        p = subprocess.run(cmd + [url], capture_output=True,
+                           input=json.dumps(payload).encode() if payload is not None else None)
+        transient = p.returncode in (6, 7, 16, 18, 28, 35, 52, 55, 56, 92)
+        if p.returncode == 0:
+            transient = p.stdout.rsplit(b"\n", 1)[-1] in (b"408", b"500", b"502", b"503", b"504")
+        if not transient or attempt + 1 == attempts:
+            break
+        print(urlsplit(url).netloc, "retrying interrupted GET", attempt + 1, flush=True)
+        time.sleep(2 ** attempt)
     require(p.returncode == 0, f"curl error {p.returncode} for {urlsplit(url).netloc}")
     body, status = p.stdout.rsplit(b"\n", 1)
     if inspect_headers:
@@ -224,6 +236,7 @@ def submit(folder, send=False):
             save(receipt, row)
             print(host, status, row["status"], flush=True)
         except (ValueError, OSError, ElementTree.ParseError) as exc:
+            print(host, "notification incomplete:", str(exc), flush=True)
             failures.append(f"{host}: {exc}")
     if failures:
         raise ValueError("; ".join(failures))

@@ -3,6 +3,7 @@ import argparse
 import concurrent.futures
 import html
 import json
+import time, http.client
 import urllib.request
 import urllib.error
 import xml.etree.ElementTree as ET
@@ -50,6 +51,22 @@ def main():
     known = {row['url'] for row in items}
     if args.full:
         items.extend(row for row in baseline if row['url'] not in known)
+    def read_only(opener, request, redirect=False):
+        assert request.get_method() == "GET"
+        for attempt in range(4):
+            try:
+                with opener.open(request,timeout=25) as response:
+                    if redirect:
+                        return response.status, response.headers.get("Location")
+                    return response.status, response.read(), dict(response.headers)
+            except urllib.error.HTTPError as response:
+                if redirect:
+                    return response.code, response.headers.get("Location")
+                raise
+            except (OSError, http.client.IncompleteRead) as exc:
+                print("Transport error", request.full_url, type(exc).__name__, flush=True)
+                if attempt == 3: raise
+                time.sleep(attempt+1)
     def get(url):
         parsed = urlsplit(url)
         headers = {'User-Agent':'Madabase release QA/1.0 (read-only; no analytics JavaScript)'}
@@ -59,8 +76,7 @@ def main():
             target = base.rstrip('/') + parsed.path + (('?' + parsed.query) if parsed.query else '')
             headers.update({'Host':parsed.netloc,'X-Forwarded-Host':parsed.netloc,'X-Forwarded-Proto':'https'})
         opener = urllib.request.build_opener(urllib.request.ProxyHandler({})) if origin else urllib.request.build_opener()
-        with opener.open(urllib.request.Request(target,headers=headers),timeout=25) as response:
-            return response.status, response.read(), dict(response.headers)
+        return read_only(opener, urllib.request.Request(target,headers=headers))
     def check(item):
         errors=[]
         url=item['url']; host=urlsplit(url).hostname
@@ -122,9 +138,7 @@ def main():
             headers.update({'Host':parsed.netloc,'X-Forwarded-Host':parsed.netloc,'X-Forwarded-Proto':'https'})
         try:
             opener=urllib.request.build_opener(urllib.request.ProxyHandler({}),NoRedirect()) if origin else urllib.request.build_opener(NoRedirect())
-            try:
-                with opener.open(urllib.request.Request(target,headers=headers),timeout=25) as response: status=response.status; location=response.headers.get('Location')
-            except urllib.error.HTTPError as response: status=response.code; location=response.headers.get('Location')
+            status,location=read_only(opener, urllib.request.Request(target,headers=headers), redirect=True)
             if location and location.startswith('/'): location='https://'+parsed.netloc+location
             if status!=row['status'] or location!=row['location']:errors.append('redirect-mismatch')
             redirect_results.append({'url':url,'status':status,'location':location,'errors':errors})

@@ -9,6 +9,40 @@ from io import StringIO
 import search_release as sr
 
 
+@patch.object(sr.time, "sleep", lambda _: None)
+class TransportTests(unittest.TestCase):
+    @patch.object(sr.subprocess, "run")
+    def test_retry_timed_out_public_get_only(self, run):
+        run.side_effect = [
+            sr.subprocess.CompletedProcess([], 28, b"partial"),
+            sr.subprocess.CompletedProcess([], 0, b"HTTP/2 200\r\n\r\nhtml\n200"),
+        ]
+        self.assertEqual(sr.request("https://madabase.com/", inspect_headers=True), (200, b"html"))
+        self.assertEqual(run.call_count, 2)
+
+    @patch.object(sr.subprocess, "run")
+    def test_post_timeout_is_never_retried(self, run):
+        run.return_value = sr.subprocess.CompletedProcess([], 28, b"")
+        with self.assertRaisesRegex(ValueError, "curl error 28"):
+            sr.request(sr.ENDPOINT, {"host": "madabase.com"})
+        self.assertEqual(run.call_count, 1)
+        self.assertNotIn("--retry", run.call_args[0][0])
+
+    @patch.object(sr.subprocess, "run")
+    def test_persistent_get_timeout_is_reported(self, run):
+        run.return_value = sr.subprocess.CompletedProcess([], 28, b"")
+        with self.assertRaisesRegex(ValueError, "curl error 28"):
+            sr.request("https://madabase.com/")
+        self.assertEqual(run.call_count, 4)
+
+    @patch.object(sr.subprocess, "run")
+    def test_robots_block_remains_final(self, run):
+        run.return_value = sr.subprocess.CompletedProcess([], 0, b"HTTP/2 200\r\nx-robots-tag: noindex\r\n\r\nhtml\n200")
+        with self.assertRaisesRegex(ValueError, "indexing disabled"):
+            sr.request("https://madabase.com/", inspect_headers=True)
+        self.assertEqual(run.call_count, 1)
+
+
 class ReleaseTests(unittest.TestCase):
     def setUp(self):
         tmp = TemporaryDirectory()
