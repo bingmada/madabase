@@ -1,0 +1,45 @@
+import type { Guide } from "./types";
+import moves from "../config/guide-moves.json";
+import checks from "../config/practical-checks.json";
+import intros from "../config/topic-intros.json";
+
+const targets = new Map<string, string>(Object.entries(moves));
+const openings = new Map<string, string>(Object.entries(intros));
+const destinations = new Set(Array.from(targets, ([key, slug]) => key.split(":")[0] + ":" + slug));
+const keyOf = (guide: Guide) => guide.site + ":" + guide.slug;
+
+export function topicDestination(guide: Guide) {
+  return targets.get(keyOf(guide));
+}
+
+export function includedGuides(guide: Guide, siblings: readonly Guide[]) {
+  if (!destinations.has(keyOf(guide))) return [];
+  return siblings.filter(s => s.site === guide.site && s.familySlug === guide.familySlug &&
+    s.publicationStatus !== "draft" && topicDestination(s) === guide.slug);
+}
+
+// A new worked example revises the article, not the catalog or offer verification.
+export function articleRevision<T extends { site: string; slug: string; updatedAt?: string }>(kind: "reviews" | "best" | "guides", item: T): T {
+  if ((kind === "guides" && openings.has(item.site + ":" + item.slug)) ||
+      Object.prototype.hasOwnProperty.call(checks, item.site + ":/" + kind + "/" + item.slug)) {
+    if (Date.parse(item.updatedAt ?? "") > Date.UTC(2026, 11, 26, 23, 59, 59)) return item;
+    return { ...item, updatedAt: "December 26, 2026" };
+  }
+  return item;
+}
+
+// Match sources by both URL and observation. Keep the original verification dates.
+export function editTopic(guide: Guide, siblings: readonly Guide[]): Guide {
+  const dek = openings.get(keyOf(guide));
+  if (!dek) return articleRevision("guides", guide);
+  const combined = includedGuides(guide, siblings);
+  const next = { ...articleRevision("guides", guide), dek };
+  if (!combined.length) return next;
+  const all = [guide, ...combined];
+  return {
+    ...next,
+    sources: Array.from(new Map(all.flatMap(s => s.sources ?? []).map(s => [s.url + "\n" + (s.note ?? ""), s])).values()),
+    editorialMethod: [...new Set(all.flatMap(s => s.editorialMethod ?? []))],
+    communityEvidence: Array.from(new Map(all.flatMap(s => s.communityEvidence ?? []).map(s => [s.url, s])).values()),
+  };
+}

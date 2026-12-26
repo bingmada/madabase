@@ -1,3 +1,4 @@
+import { PracticalCheck } from "@/components/PracticalCheck";
 import { scenes } from "../../shared/room-data";
 import {ModelScene} from "./ModelScene";
 import Link from "next/link";
@@ -40,6 +41,7 @@ export function NetworkComparison({site,roundup,market}:{site:SiteConfig;roundup
     <NetworkPageLead path={path} market={market}/><header><p className="eyebrow">Comparison · exact models and packages</p><h1>{roundup.title}</h1><p className="network-dek">{roundup.dek}</p><p className="network-article-meta">{site.name} editorial desk · Updated {roundup.updatedAt} · Source research and documented specifications</p></header>
     {market?<NetworkRegionalScope market={market}/>:null}
     <section className="network-decision" aria-labelledby="comparison-verdict" data-decision-first-comparison="true"><h2 id="comparison-verdict">The decision</h2><p>{roundup.quickAnswer??roundup.intro}</p></section>
+    {!market && <PracticalCheck site="network" path={path} />}
     <nav className="network-article-toc" aria-label="On this page"><a href="#roundup-comparison">Compare the differences</a><a href="#comparison-models">Check each model</a><a href="#comparison-sources">Sources</a><a href="#network-next-step">Next step</a></nav>
     <section className="network-article-section" id="roundup-comparison"><h2>What changes the choice?</h2><p className="evidence-note">Read the exact pack and revision beside each option. Scroll across the table when needed.</p><NetworkDecisionTable table={roundup.comparisonTable}/></section>
     {roundup.decisionGuide?.length?<section className="network-article-section network-check-grid">{roundup.decisionGuide.map(item=><div key={item.label}><h3>{item.label}</h3><p>{item.detail}</p></div>)}</section>:null}
@@ -73,6 +75,7 @@ export function NetworkReview({site,product,market,variant}:{site:SiteConfig;pro
     {market?<NetworkRegionalScope market={market}/>:null}
     <section className="network-decision" aria-labelledby="model-decision"><h2 id="model-decision">The decision</h2><p>{product.verdict??product.purchaseCheck}</p></section>
     {variant?<section className="network-article-section prose-lite" lang={market?.languageTag}><h2>{market?.labels.quickAnswer}</h2><p>{variant.quickAnswer}</p>{variant.sections.map(section=><section key={section.heading}><h2>{section.heading}</h2><p>{section.body}</p></section>)}</section>:null}
+    {!market && <PracticalCheck site="network" path={path} />}
     <nav className="network-article-toc" aria-label="On this page"><a href="#model-fit">Fit and limits</a><a href="#model-specifications">Specifications</a><a href="#model-buying-option">Buying option</a><a href="#model-sources">Sources</a><a href="#network-next-step">Next step</a></nav>
     <section className="network-article-section" id="model-fit"><h2>Check the whole setup.</h2><div className="network-check-grid"><div><h3>Useful fit</h3><p>{product.bestFor}</p><ul>{product.pros.map(item=><li key={item}>{item}</li>)}</ul></div><div><h3>Limits to keep visible</h3><ul>{product.cons.map(item=><li key={item}>{item}</li>)}</ul></div></div></section>
     {product.whyItMatters&&product.whyItMatters!==product.verdict?<p className="mt-6 leading-8">{product.whyItMatters}</p>:null}

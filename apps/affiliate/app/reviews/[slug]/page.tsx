@@ -1,3 +1,5 @@
+import { articleRevision } from "@/lib/topic-guides";
+import { PracticalCheck } from "@/components/PracticalCheck";
 import { FieldNotes } from "@/components/FieldNotes";
 import { ModelScene } from "@/components/ModelScene";
 import { BottleLoadWorksheet } from "@/components/PurchaseWorksheet";
@@ -80,8 +82,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ReviewPage({ params }: { params: Promise<{ slug: string }> }) {
   const site = await getCurrentSite();
   const { slug } = await params;
-  const product = findProduct(site.key, slug);
-  if (!product) notFound();
+  const original = findProduct(site.key, slug);
+  if (!original) notFound();
+  const product = articleRevision("reviews", original);
   if (site.key === "network") return <NetworkReview site={site} product={product} />;
   const offerBlock = findAmazonOfferBlock(product);
   const searchOpportunity = findSearchOpportunity(site.key, "product", slug);
@@ -294,6 +297,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                 </div>
               </div>
               <FieldNotes site={site.key} path={"/reviews/"+slug} />
+              <PracticalCheck site={site.key} path={"/reviews/"+slug} />
         {!searchOpportunity || searchOpportunity.answer.trim() !== product.verdict?.trim() ? <>
               <h2>The decision</h2>
               <p>

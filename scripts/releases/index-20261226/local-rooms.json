@@ -1,0 +1,314 @@
+{
+  "housePins": [
+    "https://network.madabase.com/reviews/tp-link-deco-be63-wifi-7-mesh",
+    "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+    "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+    "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+    "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder"
+  ],
+  "passed": true,
+  "mode": "local",
+  "sites": [
+    {
+      "host": "smarthome.madabase.com",
+      "pins": 4,
+      "productPages": [
+        "/reviews/aqara-smart-lock-u400",
+        "/reviews/ring-battery-doorbell-plus-2nd-gen",
+        "/reviews/ecobee-smart-thermostat-premium",
+        "/reviews/aqara-hub-m3"
+      ],
+      "verifiedLinks": 10,
+      "checks": [
+        [
+          "affiliate-clicks",
+          "room-feature",
+          "qa",
+          200
+        ],
+        [
+          "affiliate-clicks",
+          "catalog-card",
+          "qa",
+          200
+        ],
+        [
+          "affiliate-clicks",
+          "catalog-comparison",
+          "qa",
+          200
+        ],
+        [
+          "affiliate-clicks",
+          "room-feature",
+          "invalid",
+          400
+        ],
+        [
+          "commerce-events",
+          "room-feature",
+          "qa",
+          200
+        ],
+        [
+          "commerce-events",
+          "catalog-card",
+          "qa",
+          200
+        ],
+        [
+          "commerce-events",
+          "catalog-comparison",
+          "qa",
+          200
+        ],
+        [
+          "commerce-events",
+          "room-feature",
+          "invalid",
+          400
+        ]
+      ]
+    },
+    {
+      "host": "network.madabase.com",
+      "pins": 3,
+      "productPages": [
+        "/reviews/tp-link-deco-be63-wifi-7-mesh",
+        "/reviews/tp-link-tl-sg105-m2-2-5g-switch",
+        "/reviews/apc-be600m1-router-ups"
+      ],
+      "verifiedLinks": 7,
+      "checks": [
+        [
+          "affiliate-clicks",
+          "room-feature",
+          "qa",
+          200
+        ],
+        [
+          "affiliate-clicks",
+          "catalog-card",
+          "qa",
+          200
+        ],
+        [
+          "affiliate-clicks",
+          "catalog-comparison",
+          "qa",
+          200
+        ],
+        [
+          "affiliate-clicks",
+          "room-feature",
+          "invalid",
+          400
+        ],
+        [
+          "commerce-events",
+          "room-feature",
+          "qa",
+          200
+        ],
+        [
+          "commerce-events",
+          "catalog-card",
+          "qa",
+          200
+        ],
+        [
+          "commerce-events",
+          "catalog-comparison",
+          "qa",
+          200
+        ],
+        [
+          "commerce-events",
+          "room-feature",
+          "invalid",
+          400
+        ]
+      ]
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "pins": 3,
+      "productPages": [
+        "/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+        "/reviews/hon-ignition-2-0-chair",
+        "/reviews/plugable-tbt4-ud5-thunderbolt-dock"
+      ],
+      "verifiedLinks": 10,
+      "checks": [
+        [
+          "affiliate-clicks",
+          "room-feature",
+          "qa",
+          200
+        ],
+        [
+          "affiliate-clicks",
+          "catalog-card",
+          "qa",
+          200
+        ],
+        [
+          "affiliate-clicks",
+          "catalog-comparison",
+          "qa",
+          200
+        ],
+        [
+          "affiliate-clicks",
+          "room-feature",
+          "invalid",
+          400
+        ],
+        [
+          "commerce-events",
+          "room-feature",
+          "qa",
+          200
+        ],
+        [
+          "commerce-events",
+          "catalog-card",
+          "qa",
+          200
+        ],
+        [
+          "commerce-events",
+          "catalog-comparison",
+          "qa",
+          200
+        ],
+        [
+          "commerce-events",
+          "room-feature",
+          "invalid",
+          400
+        ]
+      ]
+    },
+    {
+      "host": "baby.madabase.com",
+      "pins": 3,
+      "productPages": [
+        "/reviews/baby-jogger-city-tour-2-stroller",
+        "/reviews/baby-tula-lite-carrier",
+        "/reviews/boon-lawn-bottle-drying-rack"
+      ],
+      "verifiedLinks": 10,
+      "checks": [
+        [
+          "affiliate-clicks",
+          "room-feature",
+          "qa",
+          200
+        ],
+        [
+          "affiliate-clicks",
+          "catalog-card",
+          "qa",
+          200
+        ],
+        [
+          "affiliate-clicks",
+          "catalog-comparison",
+          "qa",
+          200
+        ],
+        [
+          "affiliate-clicks",
+          "room-feature",
+          "invalid",
+          400
+        ],
+        [
+          "commerce-events",
+          "room-feature",
+          "qa",
+          200
+        ],
+        [
+          "commerce-events",
+          "catalog-card",
+          "qa",
+          200
+        ],
+        [
+          "commerce-events",
+          "catalog-comparison",
+          "qa",
+          200
+        ],
+        [
+          "commerce-events",
+          "room-feature",
+          "invalid",
+          400
+        ]
+      ]
+    },
+    {
+      "host": "pets.madabase.com",
+      "pins": 3,
+      "productPages": [
+        "/reviews/petlibro-granary-automatic-cat-feeder",
+        "/reviews/catit-flower-cat-water-fountain",
+        "/reviews/petfusion-ultimate-dog-bed"
+      ],
+      "verifiedLinks": 10,
+      "checks": [
+        [
+          "affiliate-clicks",
+          "room-feature",
+          "qa",
+          200
+        ],
+        [
+          "affiliate-clicks",
+          "catalog-card",
+          "qa",
+          200
+        ],
+        [
+          "affiliate-clicks",
+          "catalog-comparison",
+          "qa",
+          200
+        ],
+        [
+          "affiliate-clicks",
+          "room-feature",
+          "invalid",
+          400
+        ],
+        [
+          "commerce-events",
+          "room-feature",
+          "qa",
+          200
+        ],
+        [
+          "commerce-events",
+          "catalog-card",
+          "qa",
+          200
+        ],
+        [
+          "commerce-events",
+          "catalog-comparison",
+          "qa",
+          200
+        ],
+        [
+          "commerce-events",
+          "room-feature",
+          "invalid",
+          400
+        ]
+      ]
+    }
+  ]
+}
