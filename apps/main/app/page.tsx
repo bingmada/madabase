@@ -1,3 +1,4 @@
+import { FieldLab } from "../../shared/FieldLab";
 import { StudioHome, InFocus } from "@/components/StudioHome";
 import Link from "next/link";
 import { ArrowRight, Check, Compass, FileCheck2, RefreshCw } from "lucide-react";
@@ -66,6 +67,7 @@ export default function HomePage() {
 
       <StudioHome featured={featuredModels} />
       <InFocus />
+      <div className="shell"><FieldLab /></div>
       <div className="shell"><ShoppingBrowser choices={shoppingCatalog as ShoppingChoice[]} title="Find a model for the job" /></div>
 
       <section className="signal-strip" aria-label="Editorial principles">

@@ -1,0 +1,198 @@
+{
+  "smarthome.madabase.com": {
+    "site": "smarthome",
+    "models": 26,
+    "purchasable": 24,
+    "spots": [
+      "aqara-smart-lock-u400",
+      "ring-battery-doorbell-plus-2nd-gen",
+      "ecobee-smart-thermostat-premium",
+      "aqara-hub-m3"
+    ],
+    "paths": [
+      "/guides/tapo-p125m-vs-p110m",
+      "/best/aqara-u400-vs-u100",
+      "/tools/matter-thread-compatibility-checker"
+    ],
+    "destinations": {
+      "aqara-smart-lock-u400": "891100c068f8d8ce37d204dbe344cd2a0e09a4845e0b5e89b6d5a53d5e684692",
+      "aqara-smart-lock-u100": "091d52cec3fdfac8444679e7e84a600ffd311bb9216e15283c4976c7cbc37c6f",
+      "ring-battery-doorbell-plus-2nd-gen": "bfeeb87e0b81a799e277e4716eaf5080b0fa1adc4e61b98f1208a180948bd233",
+      "tapo-d210-video-doorbell": "c9e9c36f51ab5d4398ad10331b8dd842a4abdd493a06faf082234e0835879c14",
+      "ecobee-smart-thermostat-premium": "b067518d44a6a5b81836a7175785e2266695c3cf6b780493c1077511fb65be7d",
+      "google-nest-learning-thermostat-4th-gen": "cb35e08f8865c42ba998b6bab4428cf6e406f4a4bed5ce2d0535b12c64d8f401",
+      "aqara-water-leak-sensor-3-pack-hub-kit": "70eb7ff18ef30a33d6a642fb9daa3d992f534cc6236986f28ed79dfcc0fa1ee4",
+      "x-sense-sws0a41-water-leak-detector-kit": "25fc04fd91c3c74401253a2407ca0921f88592508be43e52d0ee15db3a36cb24",
+      "yolink-lora-water-alarm-bundle": "cda6575327ad5db6b99701e555dc212fda54ed18d0092ae3ff9198c9c50bceb4",
+      "aqara-valve-controller-t1": "01912617ac6230dd2f4e0e76a6eacb02711b2bfa75cea34c9530954e05ba7cdd",
+      "moen-flo-900-001-smart-water-shutoff": "24a6f578bfae1ede440ce758bcde46daa222481636a697338de871e40730d48b",
+      "aqara-hub-m3": "312af5bae71d1862e9666f0115fe12c6713cc16457d8e25ac6acf3095ff53047",
+      "aqara-door-and-window-sensor-p2": "6223e58188bd5da69ce9ddfa39dada8cccda2e10b511ed8aaccdd43d11528763",
+      "tapo-p110m-energy-monitoring-smart-plug": "81f7b14499523d4b677d148e9f76a0c244036f6fd44eddb679a3abe165e8e4c1",
+      "tapo-p125m-matter-smart-plug": "257a63b707fa0ede87c582e27730d2f123c57ff24c0eecc3ec8327c8b3a02517",
+      "schlage-encode-plus-smart-lock": "998905efb8bac6b9e4ed79d390d369c859130dd790345e384c86d9bfcdb5b7c5",
+      "yale-assure-lock-2-touch-fingerprint": "ba6c2aa16e6a2a5356b2fcf5d8aa181ac80f2bf7da0a449255f6bfde3cf779ca",
+      "eufy-video-doorbell-e340": "c2356f6a8d417acc0f2ed75a4817bd5f2f00715d97fb68399bbfefccbaa785b1",
+      "ultraloq-bolt-se-smart-lock": "c630b69281263ede3743afcf01e1d049689ee8a9e36e3cc661629b1bdbdfe879",
+      "aqara-presence-multi-sensor-fp300": "612248504bbf75ee7418c53f9fdbf0c82c2a248606ca2799d03936c9afa2906d",
+      "aqara-presence-sensor-fp2": "12c0aa145a8f0e95e8b9d2f18a71be95053337ad1480cdfd91fd6df3627f9494",
+      "meross-msg100-homekit-garage-door-opener": "8147a9397fed20360d8846a58a3c7e4e7b43c33751660c2fec670f2d7861a7f3",
+      "switchbot-blind-tilt": "e7d39196862bec7dbcc5a991ee561bc91d59c1fcb6cd5258d755488c08d0e8e6",
+      "emporia-vue-3-home-energy-monitor": "7e14bd8b942d816ed288c96170f51fba0f400030ae926f1bec6d555ddd81523b"
+    }
+  },
+  "network.madabase.com": {
+    "site": "network",
+    "models": 34,
+    "purchasable": 31,
+    "spots": [
+      "tp-link-deco-be63-wifi-7-mesh",
+      "tp-link-tl-sg105-m2-2-5g-switch",
+      "apc-be600m1-router-ups"
+    ],
+    "paths": [
+      "/guides/deco-be63-ethernet-backhaul-setup",
+      "/tools/mesh-node-and-backhaul-planner",
+      "/compatibility/ethernet"
+    ],
+    "destinations": {
+      "tp-link-deco-be63-wifi-7-mesh": "804de370933cafcbf1b87a1cbde1c56c74b2711eaf9ac14f0323ab19ad2878bc",
+      "amazon-eero-6-mesh-wifi-system": "caccc8cb543194115ac624531f01ce750a9e9fd9c20b85c36c427d7a800c1155",
+      "netgear-orbi-970-wifi-7-mesh": "a35929fd80247365e01dbd67d04de2964e8079349f98b4dac913791ce6ea68e1",
+      "tp-link-be400-wifi-7-router": "1cb81e2e3f37c1dbae51bbd125ba60519757d1014dc5fb6bf6a055715da0dd6a",
+      "asus-rt-be86u-wifi-7-gaming-router": "ec52ce520e78696b0da0ace551bdfe5f2bf5be31c3fb5354ce01296154adfb52",
+      "glinet-beryl-ax-travel-router": "374185b6573a06bd010fe6035f3095a20382a57b93cabef572d82e8c5aec806e",
+      "tp-link-tl-sg108-gigabit-switch": "d615b82e6f0ac3e8074e7e6a9d8eac0972728c1870820d291e6480fd27ddb935",
+      "netgear-gs308e-gigabit-switch": "a8a1936abd08cfd1237ac42c7fb303374524fec5861ff2cf2fe0e7e381a2525d",
+      "jadaol-cat6-flat-ethernet-cable": "d1a96476390958699ffab6af05eb968e71b8a9c5d907482db41646e432d6aa8d",
+      "monoprice-slimrun-cat6a-ethernet-patch-cable": "7a56f4eee96241e65d3a757435f22ce004052775376bc5d0458d6930132a0f76",
+      "ugreen-revodok-usb-c-gigabit-ethernet-hub": "1e5ea9f7511e7287734572452e674426d02ca19846b31a7e7d9b77f5d95eafc2",
+      "arris-surfboard-s33-cable-modem": "cd4302099122f5ddbf8544d9fbaa80f86ed5af5e7b8fc136ae3bcb206d6936c1",
+      "motorola-mb8611-cable-modem": "48ccc2136bd3426cdd4bee6ddfc32d79b7972ff260df0ad4d50c597a9fa519d1",
+      "hitron-coda56-cable-modem": "8e02b3fb5945a5f9a923db2c35ebeca9217ef223f20d87b8e2f4bbf60323deaa",
+      "trendnet-teg-s350-2-5g-switch": "4ed156b0939515b013790f3dbfc7de8e89fc328078622261fe3e82798f37ca83",
+      "tp-link-ue302c-2-5g-usb-c-ethernet-adapter": "ee75dc14590e66d6369fbc63cb854c71553765bc144d04101179ea88fdbf778f",
+      "sabrent-nt-25ga-2-5g-usb-c-ethernet-adapter": "5fd275d8cbfc6544431f06f609541b6c80dd240a5d28978c341f7884fc6f45b7",
+      "screenbeam-ecb7250k02-moca-2-5-adapter-kit": "cdd34d0ced98b27bd17aeb4b114e7bb67a254c6fe0b99671fdf8da47f467b8a0",
+      "tp-link-tl-sg105-m2-2-5g-switch": "0ff59b266049cac7149132940b6443e9cc0c1238d82ae1c00491718c0a884a0e",
+      "netgear-ms305-2-5g-switch": "a29f18e3c64a322ab11234791792ed0386438ead28b658dfb875a4f32a25ade7",
+      "apc-back-ups-router-modem-bundle": "81dc548c21d7e0df72dc3969a7f17e46b1babaf696d0b1ca7fbba86cf1895f9e",
+      "apc-be600m1-router-ups": "258dbd070b83f659bcab7a233587e1c0426dd4632cf631891b3f3453d9978279",
+      "cyberpower-sl700u-router-ups": "eacae304e69a143ae5fa1077795282b06207cfafeb6933b6f271d5cee3d9aa00",
+      "tp-link-tl-sg1005p-poe-switch": "f98dd75c038141bfdd22b9680506dd5f196309584a6a164559ef321124d7270e",
+      "tp-link-tl-sg108pe-poe-switch": "b4acddf37613255fe01f0a69d3dc7b79d9c0f199b0dad18255459b3e6cb2bf24",
+      "netgear-gs308epp-poe-switch": "d57b2e6ec3111b211bbd1d946e91b3dc34467fc8a1a035b664d79ec82eda7c10",
+      "reolink-rla-ps1-poe-switch": "24b6edcdc7bc6f2426041095da57f335ff28a876265d7e68feb7ae9c9e4c5b6e",
+      "tp-link-deco-be67-wifi-7-mesh": "f1ebb7a3078408aa7fb45796855f99937a75e3e2fc75439f119a907c6ce0ba4f",
+      "tp-link-deco-be25-wifi-7-mesh": "0a9dde24afeddaad3df603339a77e04efec50c9bf7018f3ff8e28d20ec498029",
+      "tp-link-deco-be85-wifi-7-mesh": "2c762fdcc0bbf4628fc29d706438352bec45668d45dadec3bd282e9ea79d9883",
+      "trendnet-teg-s380-2-5g-switch": "98950271f8fc8d73b736eb4ab99a345e0d9965d6e8cc7f4e9f1071718780c1cf"
+    }
+  },
+  "homeoffice.madabase.com": {
+    "site": "homeoffice",
+    "models": 23,
+    "purchasable": 19,
+    "spots": [
+      "huanuo-titanlift-heavy-duty-monitor-arm",
+      "hon-ignition-2-0-chair",
+      "plugable-tbt4-ud5-thunderbolt-dock"
+    ],
+    "paths": [
+      "/compatibility/monitor-arms",
+      "/tools/desk-height-calculator",
+      "/compatibility"
+    ],
+    "destinations": {
+      "hon-ignition-2-0-chair": "8793a7fa153676dbae8840ba46f145c6a7207d76d72d992c208132c936f13919",
+      "huanuo-titanlift-heavy-duty-monitor-arm": "4d398c327cde60bd8b82cd4d96c40e629b1088f480b55e36af463ba6347bfe53",
+      "amazon-basics-monitor-arm": "2690daccfe656f3eb5e1a8438179b6e2331dafc07ae38052cc1d29efdab22eeb",
+      "logitech-litra-glow": "47668ad181e95f5272eb89cc2b87f223b926fde31d7f1f5ea1b327c3f61e43b1",
+      "benq-screenbar-halo": "e5f55a788674fd6cfe4f814b0fc45c294ba7f848af59d948f241473260bfd325",
+      "anker-675-usb-c-docking-station": "02be1a4faaf326aeeacc3526f339754819e258f146efc630aedbbd21d20424bb",
+      "plugable-usbc-6950pdz-displaylink-dock": "919987837a530546964c3eff4a2ccee57d67d5015cd68f4db0e0cb5149597ffd",
+      "plugable-tbt4-ud5-thunderbolt-dock": "cec0e295bb2b022453a4867da5fbc2507949e31960be4a95488f30e41fa0371d",
+      "caldigit-ts4-thunderbolt-dock": "e446bcc92c648a3ba9252eebaea3a0c3760b6b7a75cd8874ce888b51ac025669",
+      "urevo-smart-walking-pad": "b5df852294a6fe054a2807378d93c6b5784f30e22fc530067ae3b0dc98c67b6d",
+      "ergotron-hx-monitor-arm": "b522573eff0668092027bcc8f46430e4f59ece86e13e45099c0ec0f97434151f",
+      "elgato-key-light-neo": "77c85903a8ab16624cba5fa705e280139c4627ef419dc1d0781c20de36353c0c",
+      "lume-cube-edge-2-desk-light": "9d6444b1d469444b295b47eb301b95a9750c8ffaf66b22343a5153a38577c2d8",
+      "logitech-mx-brio-4k-webcam": "616760343284b4d0c78bc063ec5ee7a99ca3a50d2752e42a80d644205bbd8b41",
+      "insta360-link-2-webcam": "6a4a80a0a85c95c395521a417b78087cfca37860df20d656253736900b0a3bda",
+      "ugreen-30768-usb-3-switch": "bf4332e656f162026cc281b25ff9d0d7dea6644db9e9be529e745032d2bb566b",
+      "jabra-speak2-40-usb-speakerphone": "9978011ae91e26c4b51370418ba2561623e3c69bc5b5ff828dce502a5ccdd47e",
+      "asus-zenscreen-mb16acv-portable-monitor": "7a1e39934b0700117b1a5aaa833341e3c377e80aa19efc85d78de2215bcfe71d",
+      "family-monitor-color-calibrators-b0c836nb5x": "2e58534df7efcf2581f28483772a53307ed50e6f2e643f1fe806ad59bf7fc4da"
+    }
+  },
+  "baby.madabase.com": {
+    "site": "baby",
+    "models": 28,
+    "purchasable": 19,
+    "spots": [
+      "baby-jogger-city-tour-2-stroller",
+      "baby-tula-lite-carrier",
+      "boon-lawn-bottle-drying-rack"
+    ],
+    "paths": [
+      "/best/best-travel-strollers",
+      "/guides/bottle-washer-vs-sterilizer-vs-dryer-guide",
+      "/tools/diaper-usage-calculator"
+    ],
+    "destinations": {
+      "infant-optics-dxr-8-pro": "852c20c9cdeaf874a3e3a472941569adfe8306f5aeff23c1f23b8e2e68d376a2",
+      "baby-jogger-city-tour-2-stroller": "31467a10b682dee2a5f6a16a9ba4e3f8f4c2c0da782d0ab56561d7e47dec5db9",
+      "momcozy-kleanpal-pro-baby-bottle-washer": "9d0a503cfeae3ed879faa4fa2b31f5494878bb83dba14e7bedcae94b014a1613",
+      "baby-brezza-sterilizer-dryer-advanced": "1c32db51e36ff7dbada0ee691fc1aa2852f230fc269f7af0f471502ff79d46d9",
+      "hatch-rest-sound-machine": "69440696d1c5d930e4af484795ee8dc36a8e51f0110cf460ad500dc2a97689c5",
+      "baby-tula-lite-carrier": "5c0a273ef287d9a326dde0a403624e2b43412246a940495d6a31b38f58bdfcd5",
+      "bc-babycare-clarvion-bottle-washer": "c6f1e067c5036f1cc1272853aec5d83dfa7bb585417d70cc011ff63e901133c4",
+      "bc-babycare-baby-food-maker": "c146e9c1aaa7ea59bfad5460835652824004008ada4e474fa81a1fea59e27bf4",
+      "dr-browns-all-in-one-sterilizer-dryer": "4ee8920e77aa4bd067669ca449a2db5ba3055aec8b169f18ce0ac596cec8957f",
+      "grownsy-bottle-sterilizer-dryer": "16c929afa00453de9e2c93ef61cb3d544ba41b5fae07e8eda1224c33b85c1f31",
+      "chicco-advanced-sterilizer-dryer": "d0cb928d8bd3e411006019b0ed5512100f90b6385505814c126f8af3814e156a",
+      "philips-avent-premium-fast-bottle-warmer-scf358": "bfa5baa984ec24b15f5cd8fde3c5c5957570df54b63ba633b091a0d6239581b5",
+      "baby-brezza-smart-bottle-warmer": "aed6f7025a61bdd195c1f56f954637c0d57f9ad3c74d4bf6882461c7894fce16",
+      "ubbi-steel-diaper-pail": "11715b8e5b85d732161147042c2a3b770961576a497d00092654be88d7e58ab3",
+      "momcozy-mw05-portable-milk-warmer": "8d44c0a6d4f5cb205291f20629c33299b22e8a785101bab061582cd4edd6aa32",
+      "boon-lawn-bottle-drying-rack": "fd39b9b8201a0eb81b50654797cd5fe7e901b22af6e171e2fab9424041a3ed7e",
+      "momcozy-deepclean-d8-bottle-washer": "65f038dd51f5ef0cca8323f561b5e382cf870d415c687775f3ec099192e88b38",
+      "family-automatic-bottle-washers-b0ddlgjg5j": "9d9faa7d614c0093dc50d16b0a838282f9feffd4a66d8d34751a75760ee1e8a7",
+      "family-table-booster-seats-b0dqvh7fbm": "efd552ddb81fb2f19687d23526431e33ac229abd33889182c5f64c9f3a36e88c"
+    }
+  },
+  "pets.madabase.com": {
+    "site": "pet",
+    "models": 17,
+    "purchasable": 17,
+    "spots": [
+      "petlibro-granary-automatic-cat-feeder",
+      "catit-flower-cat-water-fountain",
+      "petfusion-ultimate-dog-bed"
+    ],
+    "paths": [
+      "/best/petlibro-one-rfid-vs-granary-smart-feeder",
+      "/guides/wireless-pump-pet-fountains-buying-guide",
+      "/tools/pet-room-air-change-calculator"
+    ],
+    "destinations": {
+      "petlibro-granary-automatic-cat-feeder": "efbbd4cba949504cd4b04077930dbc445d5f5df618d3ba7896d2400dbd50b319",
+      "catit-flower-cat-water-fountain": "558c856d3b798040f53d65798c4a197319063eb3f667235815e9e9ebee142f27",
+      "furbo-360-dog-camera": "3008ef3410637a2718237061f24704cc6f9174a481d1d10539a41f2b9234b1ab",
+      "wyze-cam-pan-v3-pet-camera": "ae23c88c72bb4e29e1cdee94b108923504100cebf24b181c110308ec11c7bf1a",
+      "litter-genie-plus-pail": "be0387b178505ea3f4b70ddbcc807c2a0917cd6e4f3492b94926742df698b373",
+      "petfusion-ultimate-dog-bed": "ffc415b34975fd55f629d4e04d1c4437882ff0b23056a72d913f321d5268df35",
+      "chomchom-roller-pet-hair-remover": "586b52f363066230ce8918d614662de182a22ab112aa002abf23f9d26f944b3a",
+      "shark-neverchange-max-air-purifier": "30f8a68f7d2225726fc67d5da1beb3409f11996317ed29dba740a00b590509cf",
+      "levoit-vital-200s-p-air-purifier": "482e48bd2aafe6c001bd4c3581e3d1e4edf4f22ec03660a957c3f7d5c7934bf7",
+      "coway-airmega-mighty2-air-purifier": "16ff4c1dad99700eaea4d07a0ddf15e0f673775d626e37706383d15e16c286f9",
+      "winix-5510-air-purifier": "4e35f5fabab67175ffa20c1453335c68f916e222a5f4c97faa3e6660dd0ce262",
+      "petlibro-one-rfid-smart-feeder": "0003ac8d89efee8f1670e2f6322fffbdafc6ee08ac5f1304d3a45b040cfcdf36",
+      "neakasa-m1-plus-self-cleaning-litter-box": "aafb51e5d1e7da5311969bb57ab18c2adc52426c1cc2045dac4e5710071f7e2f",
+      "petkit-puramax-2-self-cleaning-litter-box": "d8b273ba23ba75ba6e7decee1c23db45d53fd4273d336f903e378c6306fab011",
+      "neakasa-p1-pro-pet-grooming-vacuum": "0a876741f99ee85dc1b93641b93446c659c637969ff50ade1df0362afb0f3d17",
+      "tractive-dog-6-gps-tracker": "b30b2d47b6351567fca7f0b8779ef5d50120f20accaeda567b888cacb173dcca",
+      "family-wireless-pump-pet-fountains-b09qrh6l3m": "1471dcad243b282e0c258ad5e98de7ac0f03b5ae98caaa377910823e8037a201"
+    }
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "mainChecks": [
+    {
+      "host": "madabase.com",
+      "path": "/",
+      "markers": [
+        "Your shortlist",
+        "Copy selection link",
+        "Show more models",
+        "/guides/deco-be63-ethernet-backhaul-setup",
+        "/guides/tapo-p125m-vs-p110m",
+        "st-mast",
+        "st-save",
+        "st-scenery",
+        "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+        "https://network.madabase.com/reviews/tp-link-deco-be63-wifi-7-mesh",
+        "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+        "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+        "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder"
+      ],
+      "canonical": "https://madabase.com",
+      "negativeMarkers": []
+    },
+    {
+      "host": "madabase.com",
+      "path": "/privacy",
+      "markers": [
+        "madabase_journey",
+        "30 minutes",
+        "Do Not Track"
+      ],
+      "canonical": "https://madabase.com/privacy"
+    },
+    {
+      "host": "madabase.com",
+      "path": "/editorial-policy",
+      "markers": [
+        "Research and assistance",
+        "topic sites"
+      ],
+      "canonical": "https://madabase.com/editorial-policy"
+    }
+  ],
+  "affiliateChecks": [
+    {
+      "host": "network.madabase.com",
+      "path": "/",
+      "markers": [
+        "Your shortlist",
+        "Copy selection link",
+        "/guides/deco-be63-ethernet-backhaul-setup",
+        "/compatibility",
+        "st-mast",
+        "st-save",
+        "/studio/network.webp",
+        "room-feature",
+        "catalog-card",
+        "Shop the room",
+        "Recently updated",
+        "roomNext",
+        "pickDot",
+        "/guides/deco-be63-ethernet-backhaul-setup",
+        "/tools/mesh-node-and-backhaul-planner",
+        "/compatibility/ethernet",
+        "href=\"/reviews/tp-link-deco-be63-wifi-7-mesh\"",
+        "href=\"/reviews/tp-link-tl-sg105-m2-2-5g-switch\"",
+        "href=\"/reviews/apc-be600m1-router-ups\""
+      ],
+      "canonical": "https://network.madabase.com",
+      "negativeMarkers": []
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/",
+      "markers": [
+        "Your shortlist",
+        "Copy selection link",
+        "Show more models",
+        "/guides/tapo-p125m-vs-p110m",
+        "st-mast",
+        "st-save",
+        "/studio/smarthome.webp",
+        "room-feature",
+        "catalog-card",
+        "Shop the room",
+        "Recently updated",
+        "roomNext",
+        "pickDot",
+        "/guides/tapo-p125m-vs-p110m",
+        "/best/aqara-u400-vs-u100",
+        "/tools/matter-thread-compatibility-checker",
+        "href=\"/reviews/aqara-smart-lock-u400\"",
+        "href=\"/reviews/ring-battery-doorbell-plus-2nd-gen\"",
+        "href=\"/reviews/ecobee-smart-thermostat-premium\"",
+        "href=\"/reviews/aqara-hub-m3\""
+      ],
+      "canonical": "https://smarthome.madabase.com",
+      "negativeMarkers": []
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/",
+      "markers": [
+        "Your shortlist",
+        "Copy selection link",
+        "Show more models",
+        "st-mast",
+        "st-save",
+        "/studio/homeoffice.webp",
+        "room-feature",
+        "catalog-card",
+        "Shop the room",
+        "Recently updated",
+        "roomNext",
+        "pickDot",
+        "/compatibility/monitor-arms",
+        "/tools/desk-height-calculator",
+        "/compatibility",
+        "href=\"/reviews/huanuo-titanlift-heavy-duty-monitor-arm\"",
+        "href=\"/reviews/hon-ignition-2-0-chair\"",
+        "href=\"/reviews/plugable-tbt4-ud5-thunderbolt-dock\""
+      ],
+      "canonical": "https://homeoffice.madabase.com",
+      "negativeMarkers": []
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/",
+      "markers": [
+        "Your shortlist",
+        "Copy selection link",
+        "Show more models",
+        "st-mast",
+        "st-save",
+        "/studio/baby.webp",
+        "room-feature",
+        "catalog-card",
+        "Shop the room",
+        "Recently updated",
+        "roomNext",
+        "pickDot",
+        "/best/best-travel-strollers",
+        "/guides/bottle-washer-vs-sterilizer-vs-dryer-guide",
+        "/tools/diaper-usage-calculator",
+        "href=\"/reviews/baby-jogger-city-tour-2-stroller\"",
+        "href=\"/reviews/baby-tula-lite-carrier\"",
+        "href=\"/reviews/boon-lawn-bottle-drying-rack\""
+      ],
+      "canonical": "https://baby.madabase.com",
+      "negativeMarkers": []
+    },
+    {
+      "host": "pets.madabase.com",
+      "path": "/",
+      "markers": [
+        "Your shortlist",
+        "Copy selection link",
+        "Show more models",
+        "st-mast",
+        "st-save",
+        "/studio/pet.webp",
+        "room-feature",
+        "catalog-card",
+        "Shop the room",
+        "Recently updated",
+        "roomNext",
+        "pickDot",
+        "/best/petlibro-one-rfid-vs-granary-smart-feeder",
+        "/guides/wireless-pump-pet-fountains-buying-guide",
+        "/tools/pet-room-air-change-calculator",
+        "href=\"/reviews/petlibro-granary-automatic-cat-feeder\"",
+        "href=\"/reviews/catit-flower-cat-water-fountain\"",
+        "href=\"/reviews/petfusion-ultimate-dog-bed\""
+      ],
+      "canonical": "https://pets.madabase.com",
+      "negativeMarkers": []
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "markers": [
+        "Which equipment is doing the routing?",
+        "Bridged gateway",
+        "Build my setup checklist",
+        "Does buying equipment pay back?"
+      ],
+      "canonical": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide"
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/guides/deco-be63-vs-be67-vs-be85-buying-guide",
+      "markers": [
+        "Which Ports Do You Need?",
+        "Choose the port path, then the pack",
+        "1× 10Gbps"
+      ],
+      "canonical": "https://network.madabase.com/guides/deco-be63-vs-be67-vs-be85-buying-guide"
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/guides/aqara-hub-m3-home-assistant-matter-guide",
+      "markers": [
+        "Bridge Setup and Missing Devices",
+        "Start with the device's own protocol",
+        "M3 appears, but a child device or feature is missing"
+      ],
+      "canonical": "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide"
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/privacy",
+      "markers": [
+        "madabase_journey",
+        "Do Not Track"
+      ],
+      "canonical": "https://network.madabase.com/privacy"
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/privacy",
+      "markers": [
+        "madabase_journey",
+        "Do Not Track"
+      ],
+      "canonical": "https://smarthome.madabase.com/privacy"
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/privacy",
+      "markers": [
+        "madabase_journey",
+        "Do Not Track"
+      ],
+      "canonical": "https://homeoffice.madabase.com/privacy"
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/privacy",
+      "markers": [
+        "madabase_journey",
+        "Do Not Track"
+      ],
+      "canonical": "https://baby.madabase.com/privacy"
+    },
+    {
+      "host": "pets.madabase.com",
+      "path": "/privacy",
+      "markers": [
+        "madabase_journey",
+        "Do Not Track"
+      ],
+      "canonical": "https://pets.madabase.com/privacy"
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/reviews/papablic-safeguardplus-p8-plus-bottle-washer",
+      "markers": [
+        "Documentation reference",
+        "No verified US purchase link",
+        "Buying status"
+      ],
+      "canonical": "https://baby.madabase.com/reviews/papablic-safeguardplus-p8-plus-bottle-washer",
+      "noMerchantCta": true,
+      "negativeMarkers": [
+        "Exact retailer link paused"
+      ]
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/reviews/momcozy-deepclean-d8-bottle-washer",
+      "markers": [
+        "Would a larger D8 load change your routine?"
+      ],
+      "canonical": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer"
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/best/momcozy-deepclean-d8-vs-kleanpal-pro",
+      "markers": [
+        "Would a larger D8 load change your routine?"
+      ],
+      "canonical": "https://baby.madabase.com/best/momcozy-deepclean-d8-vs-kleanpal-pro"
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/guides/bottle-washer-vs-sterilizer-vs-dryer-guide",
+      "markers": [
+        "Where Papablic P8 Plus differs",
+        "Would a larger D8 load change your routine?"
+      ],
+      "canonical": "https://baby.madabase.com/guides/bottle-washer-vs-sterilizer-vs-dryer-guide"
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "path": "/guides/monitor-color-calibrators-buying-guide",
+      "markers": [
+        "Keep a small ownership record",
+        "Protect the optics"
+      ],
+      "canonical": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide"
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/guides/robot-vacuums-buying-guide",
+      "markers": [
+        "Choose the Cleaning Routine First",
+        "Walk the route before shopping"
+      ],
+      "canonical": "https://smarthome.madabase.com/guides/robot-vacuums-buying-guide"
+    },
+    {
+      "host": "pets.madabase.com",
+      "path": "/guides/wireless-pump-pet-fountains-buying-guide",
+      "markers": [
+        "P4108"
+      ],
+      "canonical": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-buying-guide"
+    },
+    {
+      "host": "baby.madabase.com",
+      "path": "/guides/table-booster-seats-buying-guide",
+      "markers": [
+        "16983-047"
+      ],
+      "canonical": "https://baby.madabase.com/guides/table-booster-seats-buying-guide"
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/reviews/amazon-eero-7-mesh-wifi-router",
+      "canonical": "https://network.madabase.com/reviews/amazon-eero-7-mesh-wifi-router",
+      "markers": [
+        "Documentation reference",
+        "no 6 GHz",
+        "2× auto-sensing 2.5GbE"
+      ],
+      "noMerchantCta": true
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/reviews/amazon-eero-pro-7-mesh-wifi-router",
+      "canonical": "https://network.madabase.com/reviews/amazon-eero-pro-7-mesh-wifi-router",
+      "markers": [
+        "Documentation reference",
+        "2× auto-sensing 5GbE"
+      ],
+      "noMerchantCta": true
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/best/eero-7-vs-eero-pro-7",
+      "canonical": "https://network.madabase.com/best/eero-7-vs-eero-pro-7",
+      "markers": [
+        "The differences that change the setup",
+        "1×5GbE LAN remains"
+      ],
+      "noMerchantCta": true
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/guides/deco-be63-ethernet-backhaul-setup",
+      "markers": [
+        "Check my wiring",
+        "Check wiring & ports",
+        "Access point mode",
+        "Router mode",
+        "BGW320",
+        "/guides/deco-be63-multigig-ports-guide",
+        "/guides/deco-be63-vs-be67-vs-be85-buying-guide",
+        "/compatibility/ethernet"
+      ],
+      "canonical": "https://network.madabase.com/guides/deco-be63-ethernet-backhaul-setup",
+      "noMerchantCta": true
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/guides/tapo-p125m-vs-p110m",
+      "markers": [
+        "Both US plugs support Matter",
+        "P110M details",
+        "P125M details",
+        "Check my choice",
+        "/reviews/tapo-p110m-energy-monitoring-smart-plug",
+        "/reviews/tapo-p125m-matter-smart-plug"
+      ],
+      "canonical": "https://smarthome.madabase.com/guides/tapo-p125m-vs-p110m",
+      "noMerchantCta": true,
+      "negativeMarkers": [
+        "Energy Monitoring or Matter?",
+        "leak-sensor"
+      ]
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/reviews/tapo-p110m-energy-monitoring-smart-plug",
+      "markers": [
+        "B0DKG52WQ4",
+        "/guides/tapo-p125m-vs-p110m"
+      ],
+      "canonical": "https://smarthome.madabase.com/reviews/tapo-p110m-energy-monitoring-smart-plug"
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "path": "/reviews/tapo-p125m-matter-smart-plug",
+      "markers": [
+        "B0BXMNJDW3",
+        "/guides/tapo-p125m-vs-p110m"
+      ],
+      "canonical": "https://smarthome.madabase.com/reviews/tapo-p125m-matter-smart-plug"
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/compatibility/ethernet",
+      "markers": [
+        "/guides/deco-be63-ethernet-backhaul-setup"
+      ],
+      "canonical": "https://network.madabase.com/compatibility/ethernet"
+    },
+    {
+      "host": "network.madabase.com",
+      "path": "/tools/mesh-node-and-backhaul-planner",
+      "markers": [
+        "/guides/deco-be63-ethernet-backhaul-setup"
+      ],
+      "canonical": "https://network.madabase.com/tools/mesh-node-and-backhaul-planner"
+    }
+  ],
+  "redirectChecks": [
+    {
+      "url": "https://network.madabase.com/editorial-policy",
+      "location": "https://madabase.com/editorial-policy",
+      "status": 308
+    },
+    {
+      "url": "https://smarthome.madabase.com/editorial-policy",
+      "location": "https://madabase.com/editorial-policy",
+      "status": 308
+    },
+    {
+      "url": "https://homeoffice.madabase.com/editorial-policy",
+      "location": "https://madabase.com/editorial-policy",
+      "status": 308
+    },
+    {
+      "url": "https://baby.madabase.com/editorial-policy",
+      "location": "https://madabase.com/editorial-policy",
+      "status": 308
+    },
+    {
+      "url": "https://pets.madabase.com/editorial-policy",
+      "location": "https://madabase.com/editorial-policy",
+      "status": 308
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-ownership-cost-and-maintenance",
+      "location": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide",
+      "status": 308
+    }
+  ]
+}

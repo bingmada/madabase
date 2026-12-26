@@ -1,3 +1,4 @@
+import { FieldNotes } from "@/components/FieldNotes";
 import { BottleLoadWorksheet } from "@/components/PurchaseWorksheet";
 import { conciseOfferNote } from "@/lib/reader-copy";
 import Link from "next/link";
@@ -232,7 +233,8 @@ export default async function RoundupPage({ params }: { params: Promise<{ slug: 
         </div>
         <div className="mt-8 grid min-w-0 gap-5 lg:grid-cols-[minmax(0,1fr)_320px]">
           <div className="min-w-0 space-y-5">
-            {!decisionFirst && picks.length ? (
+            <FieldNotes site={site.key} path={"/best/"+slug} />
+        {!decisionFirst && picks.length ? (
               <section className="panel scroll-mt-6 overflow-hidden" id="quick-comparison">
                 <div className="border-b border-[var(--border)] p-5">
                   <h2 className="text-xl font-bold">Quick comparison</h2>

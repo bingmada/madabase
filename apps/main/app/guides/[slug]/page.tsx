@@ -1,3 +1,4 @@
+import { HouseholdExample } from "@/components/HouseholdExamples";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -71,6 +72,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
               <p className="eyebrow">The short answer</p>
               <p>{guide.verdict}</p>
             </section>
+            <HouseholdExample slug={guide.slug} />
             <section className="sequence-block">
               <p className="eyebrow">Decision sequence</p>
               <ol>

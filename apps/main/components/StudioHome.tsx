@@ -221,6 +221,7 @@ export function InFocus() {
             In focus<span className="st-dot">.</span>
           </h2>
           <div className="st-calls">
+            <a className="st-textLink" href="#workbench">Try the calculators <ArrowDown size={18} /></a>
             <a className="st-textLink" href="#choose-products">
               Compare models <ArrowDown size={18} />
             </a>

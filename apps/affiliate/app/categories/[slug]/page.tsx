@@ -1,3 +1,4 @@
+import { FieldNotes } from "@/components/FieldNotes";
 import Link from "next/link";
 import { NetworkCategory } from "@/components/NetworkHome";
 import { CategoryBrowser } from "@/components/CategoryBrowser";
@@ -196,6 +197,7 @@ export default async function CategoryPage({
           </ul>
         </section>
         <div className="mt-7"><ShoppingBrowser choices={choices} initialSite={site.key} title={`Find & compare ${category.name.toLowerCase()} models`} /></div>
+        <FieldNotes site={site.key} path={"/categories/"+slug} />
         <BaseMarketEditionLinks site={site} basePath={`/categories/${slug}`} />
         <div className="mt-10" id="reference-library"><CategoryBrowser key={`${site.key}:${slug}`} site={site.key} category={slug} initial={librarySearch(site.key,{category:slug})} /></div>
         <section className="mt-10" aria-labelledby="category-guides-heading">
