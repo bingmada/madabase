@@ -1,3 +1,4 @@
+import { topicDestination } from "./topic-guides";
 import initialConsolidationData from "../config/search-recovery-consolidations-2026-08-23.json";
 import day30ConsolidationData from "../config/search-recovery-consolidations-2026-09-08.json";
 import deferredConsolidationData from "../config/deferred-family-consolidations-2026-09-11.json";
@@ -126,6 +127,7 @@ export function isConsolidatedFamilyHub(guide: Guide) {
 }
 
 export function isConsolidatedSupportGuide(guide: Guide) {
+  if (topicDestination(guide)) return true;
   if (standaloneGuideRedirects.has(`${guide.site}:${guide.slug}`)) return true;
   const family = consolidatedFamilyFor(guide);
   return Boolean(family && guide.familyRole && (family.externalTarget || guide.slug !== family.targetSlug));
@@ -138,7 +140,7 @@ export function isFamilyDiscoveryHub(guide: Guide) {
 }
 
 export function consolidationTargetSlug(guide: Guide) {
-  const standaloneTarget = standaloneGuideRedirects.get(`${guide.site}:${guide.slug}`);
+  const standaloneTarget = topicDestination(guide) ?? standaloneGuideRedirects.get(`${guide.site}:${guide.slug}`);
   if (standaloneTarget) return standaloneTarget;
   const family = consolidatedFamilyFor(guide);
   if (!family || !isConsolidatedSupportGuide(guide)) return undefined;

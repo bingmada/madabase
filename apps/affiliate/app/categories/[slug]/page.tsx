@@ -1,3 +1,4 @@
+import { taskNames } from "@/components/TopicChecks";
 import { FieldNotes } from "@/components/FieldNotes";
 import Link from "next/link";
 import { NetworkCategory } from "@/components/NetworkHome";
@@ -113,18 +114,25 @@ function GovernedDecisionGuideLinks({ guides }: { guides: Guide[] }) {
   return (
     <section className="mt-10 rounded-md border border-[var(--border)] bg-[var(--surface-muted)] p-5 sm:p-6" data-governed-discovery-links="family-hubs" aria-labelledby="specialized-decision-guides-heading">
       <div className="max-w-3xl">
-        <p className="eyebrow">Topic hubs</p>
-        <h2 className="mt-3 text-2xl font-black" id="specialized-decision-guides-heading">Start with one complete buying decision</h2>
+        <p className="eyebrow">Guide directory</p>
+        <h2 className="mt-3 text-2xl font-black" id="specialized-decision-guides-heading">Jump to the question you need</h2>
         <p className="mt-3 leading-7 text-[var(--muted)]">
-          Find the comparison, fit checks, setup and maintenance advice for the product family you are considering.
+          Choose a product type or go straight to a specific task.
         </p>
       </div>
       <ul className="mt-7 grid gap-x-7 gap-y-3 lg:grid-cols-2">
         {familyHubs.map((guide) => (
-          <li key={guide.slug}>
-            <Link className="text-sm font-semibold leading-6 text-[var(--accent)] underline-offset-4 hover:underline" href={`/guides/${guide.slug}`}>
+          <li className="border-t border-[var(--border)] pt-3" key={guide.slug}>
+            <Link className="text-sm font-bold leading-6 text-[var(--accent)] hover:underline" href={`/guides/${guide.slug}`}>
               {guide.title}
             </Link>
+            <div className="mt-1 flex flex-wrap gap-x-4">
+              {guides.filter(g => g.familySlug === guide.familySlug && g.slug !== guide.slug && g.familyRole).map(g =>
+                <Link key={g.slug} className="py-2 text-sm font-medium underline underline-offset-4" title={g.title}
+                  aria-label={taskNames[g.familyRole!] + " · " + g.title} href={`/guides/${g.slug}`}>
+                  {taskNames[g.familyRole!]}
+                </Link>)}
+            </div>
           </li>
         ))}
       </ul>

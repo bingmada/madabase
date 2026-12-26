@@ -1,3 +1,4 @@
+import { articleRevision } from "@/lib/topic-guides";
 import type { MetadataRoute } from "next";
 import { siteGuides, siteProducts, siteRoundups, siteTools } from "@/lib/content";
 import { contentDate } from "@/lib/seo";
@@ -10,9 +11,9 @@ import { compatibilityTopics } from "@/lib/compatibility-topics";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const site = await getCurrentSite();
   if (site.previewNoIndex) return [];
-  const products = siteProducts(site.key).filter((item) => !item.sitemapExcluded);
-  const roundups = siteRoundups(site.key).filter((item) => !item.sitemapExcluded);
-  const guides = siteGuides(site.key).filter((item) => !item.sitemapExcluded);
+  const products = siteProducts(site.key).filter((item) => !item.sitemapExcluded).map(item => articleRevision("reviews", item));
+  const roundups = siteRoundups(site.key).filter((item) => !item.sitemapExcluded).map(item => articleRevision("best", item));
+  const guides = siteGuides(site.key).filter((item) => !item.sitemapExcluded).map(item => articleRevision("guides", item));
   const tools = siteTools(site.key).filter((item) => !item.sitemapExcluded);
   const categoryLastModified = new Map<string, Date>();
   for (const item of [...guides, ...products, ...roundups, ...tools]) {

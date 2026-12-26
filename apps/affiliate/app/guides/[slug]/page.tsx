@@ -1,3 +1,6 @@
+import { PracticalCheck } from "@/components/PracticalCheck";
+import { editTopic, includedGuides } from "@/lib/topic-guides";
+import { TopicChecks, TopicJump } from "@/components/TopicChecks";
 import { FieldNotes } from "@/components/FieldNotes";
 import { BuyingNote } from "@/components/BuyingNote";
 import { DecoTool, TapoTool } from "@/components/DecisionTools";
@@ -229,12 +232,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!rawGuide) return {};
   const redirectTarget = consolidationTargetSlug(rawGuide);
   const metadataSlug = redirectTarget ?? slug;
-  const metadataGuide = redirectTarget
+  const metadataSource = redirectTarget
     ? findGuide(site.key, redirectTarget) ?? rawGuide
     : mergeConsolidatedFamilyGuide(
         rawGuide,
         rawGuide.familySlug ? siteGuideFamily(site.key, rawGuide.familySlug) : [rawGuide],
       );
+  const metadataGuide = editTopic(metadataSource, []);
   const searchOpportunity = findSearchOpportunity(site.key, "guide", metadataSlug);
   return pageMetadata(site, `/guides/${metadataSlug}`, metadataGuide.title, reviewedSearchDescription(site.key, "guide", metadataSlug) ?? searchOpportunityMetaDescription(searchOpportunity, metadataGuide.dek), metadataGuide.image);
 }
@@ -246,10 +250,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   if (!rawGuide) notFound();
   const redirectTarget = consolidationTargetSlug(rawGuide);
   if (redirectTarget) permanentRedirect(`/guides/${redirectTarget}`);
-  const guide = mergeConsolidatedFamilyGuide(
-    rawGuide,
-    rawGuide.familySlug ? siteGuideFamily(site.key, rawGuide.familySlug) : [rawGuide],
-  );
+  const siblings = rawGuide.familySlug ? siteGuideFamily(site.key, rawGuide.familySlug) : [rawGuide];
+  const guide = editTopic(mergeConsolidatedFamilyGuide(rawGuide, siblings), siblings);
   const path = `/guides/${guide.slug}`;
   const deco = site.key === "network" && path === decoPath;
   if (deco || (site.key === "smarthome" && path === tapoPath)) {
@@ -288,6 +290,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       </main>
     );
   }
+  const integrated = includedGuides(guide, siblings);
   const tailoredGuide = Boolean(guide.decisionLayout || focusedSearchAnswer(site.key, "guide", slug));
   const setupModule = setupModuleForGuide(site.key, guide.slug);
   const authoredTaskPaths = taskGuidePaths(site.key, guide.slug);
@@ -416,8 +419,10 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <h2 className="mt-2 scroll-mt-24 text-xl font-bold" id="guide-quick-answer">{answerHeading}</h2>
           <p className="mt-3 leading-7 text-[var(--text)]">{directAnswer}</p>
         </section>
+        <TopicJump items={integrated} />
         <details className="guide-toc mt-6"><summary>On this page</summary><nav aria-label="Guide contents"><ul><li><a href="#guide-quick-answer">Quick answer</a></li>{guide.comparisonTable ? <li><a href="#guide-comparison">Decision table</a></li> : null}{setupModule ? <li><a href={setupModule === "xfinity" ? "#xfinity-setup-planner" : "#aqara-feature-check"}>{setupModule === "xfinity" ? "Build my setup checklist" : "Check my exact Aqara device"}</a></li> : null}{worksheetKind ? <li><a href="#fit-worksheet">Measurement worksheet</a></li> : null}{plannerTopic ? <li><a href="#compatibility-checker">Check my setup</a></li> : null}{plannerTopic === "mini-pcs" ? <li><a href="#parts-reference">Parts, quantities and exact-FRU steps</a></li> : null}{guide.sections.map((section, index) => <li key={`${index}-${section.heading}`}><a href={`#guide-section-${index + 1}`}>{buyerFacingHeading(section.heading)}</a></li>)}</ul></nav></details>
         <FieldNotes site={site.key} path={"/guides/"+slug} />
+        <PracticalCheck site={site.key} path={"/guides/"+slug} />
         <FocusedGuideRoutes site={site.key} slug={guide.slug} />
         <GuideSetupDecision site={site.key} slug={guide.slug} />
         {plannerTopic ? <>
@@ -474,6 +479,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             </section>
           ))}
         </article>
+        <TopicChecks guide={guide} items={integrated} />
         {site.key === "smarthome" && slug === "robot-vacuums-buying-guide" ? <GuideTaskAlternative site={site.key} slug={guide.slug} /> : null}
         {site.key !== "network" && !plannerTopic && !requiresTopologyChoice && !taskOnly && (amazonFamilyBlock || (!amazonFamilyProduct && !cjFamilyAffiliateOffer && (topProduct || topRoundup || commerceProduct))) ? (
           <section
@@ -588,7 +594,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             <h2 className="mt-3 text-2xl font-bold">References used for this guide</h2>
             <ul className="mt-4 space-y-4">
               {guide.sources.map((source) => (
-                <li key={source.url}>
+                <li key={source.url + (source.note ?? "")}>
                   {isBlockedAmazonSource(site.key, source.url) ? (
                     <span data-source-link-paused="true" className="font-bold text-[var(--text)]">
                       {source.name}
@@ -637,35 +643,14 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         {site.key !== "network" && familyGuides.length > 1 ? (
           <nav className="mt-8 rounded-md border border-[var(--border)] bg-white p-5" data-family-topic-cluster="true" aria-labelledby="family-topic-cluster-heading">
             <p className="eyebrow">Decision guide series</p>
-            <h2 className="mt-3 text-2xl font-bold" id="family-topic-cluster-heading">
-              {guide.familyRole === "buying" ? "Use the complete topic path" : "Start from the primary buying guide"}
-            </h2>
-            {primaryFamilyGuide && primaryFamilyGuide.slug !== guide.slug ? (
-              <p className="mt-3 leading-7 text-[var(--muted)]">
-                This is a focused supporting page. Begin with{" "}
-                <Link className="font-bold text-[var(--accent)] underline-offset-4 hover:underline" href={`/guides/${primaryFamilyGuide.slug}`}>
-                  {primaryFamilyGuide.title}
-                </Link>{" "}
-                for the complete decision, then return here for this specific check.
-              </p>
-            ) : (
-              <p className="mt-3 leading-7 text-[var(--muted)]">
-                Use the supporting pages only for the part of the decision you still need to verify. The primary guide remains the hub for the overall choice.
-              </p>
-            )}
+            <h2 className="mt-3 text-2xl font-bold" id="family-topic-cluster-heading">More questions about this choice</h2>
             <ul className="mt-5 grid gap-3 sm:grid-cols-2">
-              {familyGuides.map((item) => (
-                <li className={item.slug === guide.slug ? "rounded-md bg-[var(--surface-muted)] p-3" : "rounded-md border border-[var(--border)] p-3"} key={item.slug}>
-                  <p className="text-xs font-bold uppercase tracking-[0.12em] text-[var(--muted)]">
-                    {familyRoleLabels[item.familyRole!]}
-                  </p>
-                  {item.slug === guide.slug ? (
-                    <p className="mt-2 text-sm font-bold leading-6" aria-current="page">{item.title}</p>
-                  ) : (
-                    <Link className="mt-2 block text-sm font-bold leading-6 text-[var(--accent)] underline-offset-4 hover:underline" href={`/guides/${item.slug}`}>
-                      {item.title}
-                    </Link>
-                  )}
+              {familyGuides.filter(item => item.slug !== guide.slug).map((item) => (
+                <li className="rounded-md border border-[var(--border)] p-3" key={item.slug}>
+                  <p className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">{familyRoleLabels[item.familyRole!]}</p>
+                  <Link className="mt-2 block text-sm font-bold leading-6 text-[var(--accent)] hover:underline" href={`/guides/${item.slug}`}>
+                    {item.searchQuestion ?? item.title}
+                  </Link>
                 </li>
               ))}
             </ul>

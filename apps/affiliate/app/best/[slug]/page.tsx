@@ -1,3 +1,5 @@
+import { articleRevision } from "@/lib/topic-guides";
+import { PracticalCheck } from "@/components/PracticalCheck";
 import { FieldNotes } from "@/components/FieldNotes";
 import { BottleLoadWorksheet } from "@/components/PurchaseWorksheet";
 import { conciseOfferNote } from "@/lib/reader-copy";
@@ -137,8 +139,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function RoundupPage({ params }: { params: Promise<{ slug: string }> }) {
   const site = await getCurrentSite();
   const { slug } = await params;
-  const roundup = findRoundup(site.key, slug);
-  if (!roundup) notFound();
+  const original = findRoundup(site.key, slug);
+  if (!original) notFound();
+  const roundup = articleRevision("best", original);
   if (site.key === "network") return <NetworkComparison site={site} roundup={roundup} />;
   const searchOpportunity = findSearchOpportunity(site.key, "roundup", slug);
   const effectiveUpdatedAt = effectiveContentUpdatedAt(roundup.updatedAt, searchOpportunity?.updatedAt);
@@ -234,6 +237,7 @@ export default async function RoundupPage({ params }: { params: Promise<{ slug: 
         <div className="mt-8 grid min-w-0 gap-5 lg:grid-cols-[minmax(0,1fr)_320px]">
           <div className="min-w-0 space-y-5">
             <FieldNotes site={site.key} path={"/best/"+slug} />
+            <PracticalCheck site={site.key} path={"/best/"+slug} />
         {!decisionFirst && picks.length ? (
               <section className="panel scroll-mt-6 overflow-hidden" id="quick-comparison">
                 <div className="border-b border-[var(--border)] p-5">
