@@ -1,0 +1,3999 @@
+{
+  "checkedDate": "2026-12-27",
+  "marketplace": "US",
+  "trackingIdSelector": "Verified the five tracking IDs in the US Associates Central reporting selector. Verified all six URLs under Website and Mobile App List.",
+  "registeredURLs": [
+    "https://madabase.com",
+    "https://baby.madabase.com",
+    "https://network.madabase.com",
+    "https://smarthome.madabase.com",
+    "https://homeoffice.madabase.com",
+    "https://pets.madabase.com"
+  ],
+  "bySite": [
+    {
+      "host": "baby.madabase.com",
+      "trackingId": "madabasebaby-20",
+      "asins": 126,
+      "publicPlacements": 522,
+      "clicksVerified": 126
+    },
+    {
+      "host": "network.madabase.com",
+      "trackingId": "madabasenet-20",
+      "asins": 132,
+      "publicPlacements": 360,
+      "clicksVerified": 132
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "trackingId": "madabasesmart-20",
+      "asins": 126,
+      "publicPlacements": 588,
+      "clicksVerified": 126
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "trackingId": "madabaseoffice-20",
+      "asins": 138,
+      "publicPlacements": 577,
+      "clicksVerified": 138
+    },
+    {
+      "host": "pets.madabase.com",
+      "trackingId": "madabasepets-20",
+      "asins": 134,
+      "publicPlacements": 501,
+      "clicksVerified": 134
+    }
+  ],
+  "source": "Public HTML replayed with production runtime assets in offline Chromium. Each product clicked on one subsite page. Popup URL and intercepted destination verified against ASIN and tag.",
+  "offlineBrowser": true,
+  "amazonRequestsSent": 0,
+  "ordersPlaced": 0,
+  "affiliateEarningsTested": false,
+  "pages": 461,
+  "checked": 656,
+  "passed": [
+    {
+      "asin": "B0HRHTZB4S",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C1KXS5D5",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D7S8THPM",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CS8D3KF2",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DV6G1VRY",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B09VK668CW",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C59LKXGS",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D696229L",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CF5MCTZZ",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FPJ72LKQ",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CNTVXW48",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DV6CDXKT",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DPL81FJM",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B00JX3Q28Y",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CZYSGKS6",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B071VT9J8F",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B6QCZB3R",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DTBLB6WY",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B07SSF4WT7",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B08NXV94QM",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CPT3K48S",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B07W7DDSMZ",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B07N48N5GR",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F2M2WC8F",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GCPJ4MBK",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B5W5NKKN",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D6DMMY23",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08MV5NRPZ",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B00NMXY2MO",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F1DV8Q7P",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DCLKQPXX",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B099FM4W4H",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B084P3NKGD",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C799BQJ3",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0779K9DG2",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B08RHD97QY",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B8BMG9F6",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B09DTFQMXC",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F8KFWDCP",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C3S52BJ9",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BSVNJVWH",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CWLKD9RP",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B099FL855W",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B00RM5OF70",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BXD31L4M",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D6Y2KBF5",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DXXH3S2P",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B00AQM8586",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FPRJ2ZL7",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GS5RKL8N",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0G26MGB4Y",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CNDH8RPH",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CR16KS3F",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C8S7SF4B",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B00O20OCVC",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BPNTCVHS",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FT4PX7VK",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DS6GHTNB",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B09MYW2ZX5",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B08F2GMKQ9",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B093XLXGK1",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BQJWKBMF",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B08QGD9HHG",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B000QWA9F8",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CS513KPP",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H53ZH9DT",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B00APIN8H4",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FVBHC3PQ",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DFWN8L7V",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DK5XT2D7",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DHJHMHFS",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DZSB9HYY",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B07JLCJF96",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CQ69VBLY",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B08LQP8CYD",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F8C53RT4",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BQ1CQ3YR",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B09SXSN3XT",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BTZVYN6C",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DX6KR79L",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B09G6BWM7T",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CYM2QDJ3",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B075NMVGP7",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CLV27V79",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0G2ZPXJN8",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C4ZPBNNV",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BDRK9BDV",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B014VBIEZQ",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B09T383F3Z",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0911TPSSW",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08DFXPG64",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F9YFY3BF",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B07Y3NDMXY",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CNDHY2T4",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D14L7VZ6",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B088KSW9Z7",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0G8CTGY1W",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0000AZK4D",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C2Z75PT8",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B07XGKG1T1",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B00MHWRYMQ",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B01E80N2E8",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CNDHQ5NT",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H8QXP9F5",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B09968FJCW",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BSP7M3QJ",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BPZYYMDC",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B09GS8LMSW",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BZJQL119",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D79Q4PDL",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B011DDXGVC",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B006Z0Q2SI",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B00M7MYFAU",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D4XL94GT",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D6B7M9CH",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B086967C9X",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D2X7ZN5B",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B09ZLBDZTV",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FSGH2ZRJ",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CYH24QZG",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B09QKVMMTB",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D6FMD45L",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CN79NZ8J",
+      "url": "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CT8W9NRB",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B09VGDGR4B",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H9WYN1RC",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CCHQ38D2",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D6RRQR9L",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F6CKH9BB",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F93ZBTZB",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B08FF4GV5C",
+      "url": "https://baby.madabase.com/reviews/infant-optics-dxr-8-pro",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0G4W6R4SG",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H25ZHWZ7",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DWK8318H",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D12NQBC8",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D5QPH3T6",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FDKQGRCK",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B07D19YXND",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CWLHKQNT",
+      "url": "https://baby.madabase.com/reviews/momcozy-kleanpal-pro-baby-bottle-washer",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B07B7NXV4R",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CGWS73FK",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FC2PXZL9",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BM8VS13P",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CLB4GFL9",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DWSK5H33",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C3DHK1LL",
+      "url": "https://baby.madabase.com/reviews/baby-brezza-sterilizer-dryer-advanced",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CLB5XRWH",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BVZC9Q31",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C7D1318X",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CZNZGGS7",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CLB51FYT",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BW4VYHLH",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C1RH2K82",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DPX6H1FY",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F7C6XJ3P",
+      "url": "https://baby.madabase.com/reviews/hatch-rest-sound-machine",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F6CJF9M9",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BLQ919T6",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DN63SFWL",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B01F38Q87M",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DND9LFDG",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D7XQ6YZ4",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BHWS3VTZ",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B082FQLQVK",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B08KYLR6WG",
+      "url": "https://baby.madabase.com/reviews/baby-tula-lite-carrier",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B08GM64R84",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DCFMTQ48",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B09QBR7XJD",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CLB5XD94",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DLN46519",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B089QWNQXC",
+      "url": "https://baby.madabase.com/reviews/dr-browns-all-in-one-sterilizer-dryer",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F649NVJL",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DQSJN72G",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B08H882MSC",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CR1B8T8H",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D8R3TXZ9",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BRQ5ZGKZ",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B09VJ1JPRT",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B07B41952V",
+      "url": "https://baby.madabase.com/reviews/babybjorn-carrier-harmony",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CJFHQZ7Y",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CVJR7GDX",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DCJB43TH",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DDQX3YV8",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FNMBRJ54",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B004A7X25O",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BG67HG7S",
+      "url": "https://baby.madabase.com/reviews/chicco-advanced-sterilizer-dryer",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B08HQ2N235",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BK1CCW81",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B092MQF456",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CKVW5ZNX",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0HGFQDBRX",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GX1RMYWR",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B09HH7HSGV",
+      "url": "https://baby.madabase.com/reviews/grownsy-bottle-sterilizer-dryer",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B5ZGGWBQ",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B08V57NDJQ",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0006N9I68",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B9TTCVS8",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H6Q2G76Z",
+      "url": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0002DHV16",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B9ZTZRBX",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B75T6CTH",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B004A7X24K",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B09J2CP8YS",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0070S62U2",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FKMH755Y",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0991536TH",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0876T9DQZ",
+      "url": "https://baby.madabase.com/reviews/philips-avent-premium-fast-bottle-warmer-scf358",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B01DOP5S9K",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GK1LBCM2",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DFYLFFG1",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DSJGGHDF",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DFYJ29XG",
+      "url": "https://pets.madabase.com/setups",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B08W1ZW47N",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B09H17F8F3",
+      "url": "https://baby.madabase.com/reviews/baby-brezza-smart-bottle-warmer",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B00821FLT4",
+      "url": "https://baby.madabase.com/reviews/ubbi-steel-diaper-pail",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B08CNM6DZT",
+      "url": "https://baby.madabase.com/guides/baby-bath-kneelers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CY2XFFJ5",
+      "url": "https://baby.madabase.com/guides/adjustable-high-chairs-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D4YFB6TC",
+      "url": "https://baby.madabase.com/guides/baby-bath-thermometers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B004OR1DTC",
+      "url": "https://baby.madabase.com/reviews/boon-lawn-bottle-drying-rack",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FB39V35S",
+      "url": "https://baby.madabase.com/guides/baby-bottle-drying-racks-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CLVMCHTJ",
+      "url": "https://baby.madabase.com/guides/baby-bouncers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BTFR9NZ4",
+      "url": "https://baby.madabase.com/guides/baby-food-makers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B079K734JH",
+      "url": "https://baby.madabase.com/guides/baby-food-storage-containers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0793D9WBY",
+      "url": "https://baby.madabase.com/guides/baby-play-gyms-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B08VPVLF95",
+      "url": "https://baby.madabase.com/guides/baby-travel-systems-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BJ5YJ26S",
+      "url": "https://baby.madabase.com/guides/baby-wipe-dispensers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CNP84VXZ",
+      "url": "https://baby.madabase.com/guides/baby-wipe-warmers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B091F86N38",
+      "url": "https://baby.madabase.com/guides/baby-wraps-slings-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D3XCK7JG",
+      "url": "https://baby.madabase.com/guides/bath-toy-organizers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CW2ZY3RN",
+      "url": "https://baby.madabase.com/guides/bathtub-spout-covers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FBGY1QXD",
+      "url": "https://baby.madabase.com/guides/bedside-bassinets-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B09PLD1WL5",
+      "url": "https://baby.madabase.com/guides/belt-positioning-booster-seats-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DDLGJG5J",
+      "url": "https://baby.madabase.com/guides/bottle-washer-vs-sterilizer-vs-dryer-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B00P84V1VK",
+      "url": "https://baby.madabase.com/guides/breast-milk-storage-bags-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B07Z18K282",
+      "url": "https://baby.madabase.com/guides/changing-pads-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B076QN2V4Q",
+      "url": "https://baby.madabase.com/guides/childproof-cabinet-locks-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F6ML8RFW",
+      "url": "https://baby.madabase.com/guides/childproof-corner-guards-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DK1KZ9RQ",
+      "url": "https://baby.madabase.com/guides/childproof-door-knob-covers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B01N7H7J47",
+      "url": "https://baby.madabase.com/guides/childproof-outlet-covers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B5VPJ4MD",
+      "url": "https://baby.madabase.com/guides/childproof-refrigerator-locks-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B00068O22S",
+      "url": "https://baby.madabase.com/guides/childproof-stove-knob-covers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DK87X7ZD",
+      "url": "https://baby.madabase.com/guides/childproof-toilet-locks-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D59KYGJ4",
+      "url": "https://baby.madabase.com/guides/convertible-baby-cribs-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DXMFYHNV",
+      "url": "https://baby.madabase.com/guides/convertible-car-seats-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B010S7VZI0",
+      "url": "https://baby.madabase.com/guides/crib-mattresses-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H8ZKN4CY",
+      "url": "https://baby.madabase.com/guides/crib-mobiles-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CLYXFLQQ",
+      "url": "https://baby.madabase.com/guides/diaper-caddies-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FRJ3B15Q",
+      "url": "https://baby.madabase.com/guides/double-strollers-compatibility-and-fit-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B2KTYW3F",
+      "url": "https://baby.madabase.com/guides/formula-mixing-pitchers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B09FM2H1N8",
+      "url": "https://baby.madabase.com/guides/full-size-strollers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B08C7T7L95",
+      "url": "https://baby.madabase.com/guides/furniture-anchor-kits-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B09YBV6PZP",
+      "url": "https://baby.madabase.com/guides/hardware-mounted-baby-gates-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DHSYPX6T",
+      "url": "https://baby.madabase.com/guides/high-chair-floor-mats-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B07R4C4VFX",
+      "url": "https://baby.madabase.com/guides/hip-seat-carriers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DJDQMHFT",
+      "url": "https://baby.madabase.com/guides/infant-bath-tubs-safety-and-skip-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B07Y5S4VWT",
+      "url": "https://baby.madabase.com/guides/infant-car-seats-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0829PMJ8D",
+      "url": "https://baby.madabase.com/guides/jogging-strollers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GDZLZGBK",
+      "url": "https://baby.madabase.com/guides/nursery-blackout-curtains-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0192SZGNQ",
+      "url": "https://baby.madabase.com/guides/nursery-glider-chairs-safety-and-skip-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C2C9NHZW",
+      "url": "https://baby.madabase.com/guides/nursery-humidifiers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CB15QFNL",
+      "url": "https://baby.madabase.com/guides/nursing-covers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B08J54C2Y8",
+      "url": "https://baby.madabase.com/guides/nursing-pillows-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CM9ZDFT7",
+      "url": "https://baby.madabase.com/guides/portable-changing-mats-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CQZS53HL",
+      "url": "https://baby.madabase.com/guides/potty-training-seats-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BC1Z8ZH8",
+      "url": "https://baby.madabase.com/guides/powder-formula-dispensers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B095L8KDT7",
+      "url": "https://baby.madabase.com/guides/reusable-baby-food-pouches-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CQPJWT65",
+      "url": "https://baby.madabase.com/guides/roll-up-feeding-bibs-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GT4Y3RVV",
+      "url": "https://baby.madabase.com/guides/silicone-feeding-placemats-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B07D6834FL",
+      "url": "https://baby.madabase.com/guides/stroller-cup-holders-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CQ2RMMFN",
+      "url": "https://baby.madabase.com/guides/stroller-fans-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B07W858MXB",
+      "url": "https://baby.madabase.com/guides/stroller-footmuffs-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B07JMZYJVW",
+      "url": "https://baby.madabase.com/guides/stroller-organizers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B08K75WMWR",
+      "url": "https://baby.madabase.com/guides/stroller-rain-covers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B09HJTBQJF",
+      "url": "https://baby.madabase.com/guides/stroller-wagons-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H2YVRMNT",
+      "url": "https://baby.madabase.com/guides/structured-diaper-bags-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FRZN3DTR",
+      "url": "https://baby.madabase.com/guides/suction-toddler-bowls-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DQVH7FBM",
+      "url": "https://baby.madabase.com/guides/table-booster-seats-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B07GNVH8NM",
+      "url": "https://baby.madabase.com/guides/toddler-learning-towers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B3M1Q183",
+      "url": "https://baby.madabase.com/guides/toddler-snack-containers-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C614CYDN",
+      "url": "https://baby.madabase.com/guides/toddler-step-stools-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GWM9TP74",
+      "url": "https://baby.madabase.com/guides/toddler-straw-cups-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B08GJ19G62",
+      "url": "https://baby.madabase.com/guides/toddler-training-utensils-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D79FRB52",
+      "url": "https://baby.madabase.com/guides/travel-cribs-playards-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B07WW54J8Y",
+      "url": "https://baby.madabase.com/reviews/bc-babycare-3-in-1-potty-chair",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B08H9QJVNZ",
+      "url": "https://baby.madabase.com/reviews/medela-harmony-manual-breast-pump",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DKHCWJ5G",
+      "url": "https://baby.madabase.com/reviews/momcozy-mw05-portable-milk-warmer",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FTSL4FXJ",
+      "url": "https://baby.madabase.com/reviews/nanit-pro-smart-baby-monitor",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DQ19YC9H",
+      "url": "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B06Y3PGPR2",
+      "url": "https://homeoffice.madabase.com/reviews/branch-ergonomic-chair",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CQXMT3QC",
+      "url": "https://homeoffice.madabase.com/reviews/amazon-basics-monitor-arm",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B097QZGRCQ",
+      "url": "https://homeoffice.madabase.com/reviews/logitech-litra-glow",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DK59YKRS",
+      "url": "https://homeoffice.madabase.com/reviews/benq-screenbar-halo",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BNZ4D72B",
+      "url": "https://homeoffice.madabase.com/reviews/anker-675-usb-c-docking-station",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BKLT853Z",
+      "url": "https://homeoffice.madabase.com/reviews/plugable-usbc-6950pdz-displaylink-dock",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CNTTVVN6",
+      "url": "https://homeoffice.madabase.com/reviews/plugable-tbt4-ud5-thunderbolt-dock",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B09GK8LBWS",
+      "url": "https://homeoffice.madabase.com/reviews/caldigit-ts4-thunderbolt-dock",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FDBL5MVM",
+      "url": "https://homeoffice.madabase.com/reviews/elgato-key-light-neo",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CN7BK69P",
+      "url": "https://homeoffice.madabase.com/reviews/lume-cube-edge-2-desk-light",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B01N5FTCJE",
+      "url": "https://homeoffice.madabase.com/reviews/ergotron-hx-monitor-arm",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FH4RDV1Q",
+      "url": "https://homeoffice.madabase.com/best/best-standing-desks-for-small-spaces",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H4QKZP56",
+      "url": "https://homeoffice.madabase.com/reviews/urevo-smart-walking-pad",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BFJ4CRKD",
+      "url": "https://homeoffice.madabase.com/reviews/logitech-mx-brio-4k-webcam",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DDTH3HX8",
+      "url": "https://homeoffice.madabase.com/reviews/insta360-link-2-webcam",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B01N6GD9JO",
+      "url": "https://homeoffice.madabase.com/reviews/ugreen-30768-usb-3-switch",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C836NB5X",
+      "url": "https://homeoffice.madabase.com/categories/desks",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BWKTR73Y",
+      "url": "https://homeoffice.madabase.com/reviews/jabra-speak2-40-usb-speakerphone",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0966YYP65",
+      "url": "https://homeoffice.madabase.com/reviews/asus-zenscreen-mb16acv-portable-monitor",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B41YH9B6",
+      "url": "https://homeoffice.madabase.com/reviews/ergear-48x24-electric-standing-desk",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DRHQCNVR",
+      "url": "https://homeoffice.madabase.com/guides/acoustic-desk-dividers-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FVGMPD2G",
+      "url": "https://homeoffice.madabase.com/guides/active-sitting-stools-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C7BKZ883",
+      "url": "https://homeoffice.madabase.com/guides/adjustable-laptop-stands-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D5RH4SS1",
+      "url": "https://homeoffice.madabase.com/guides/business-usb-c-monitors-vs-alternatives",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B089LGX4G6",
+      "url": "https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FMBTJLX6",
+      "url": "https://homeoffice.madabase.com/guides/compact-color-inkjet-printers-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BVZLS5GZ",
+      "url": "https://homeoffice.madabase.com/guides/conference-speakerphones-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CWY7X6ZJ",
+      "url": "https://homeoffice.madabase.com/guides/desk-cable-grommets-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B09DMDN294",
+      "url": "https://homeoffice.madabase.com/guides/desk-cable-sleeves-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BJ16TCMS",
+      "url": "https://homeoffice.madabase.com/guides/desk-pegboard-organizers-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C5JSHP7M",
+      "url": "https://homeoffice.madabase.com/guides/desktop-audio-interfaces-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H7H94XGS",
+      "url": "https://homeoffice.madabase.com/guides/desktop-computer-speakers-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CNRH8NNS",
+      "url": "https://homeoffice.madabase.com/guides/desktop-file-organizers-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B09VF4Z2WQ",
+      "url": "https://homeoffice.madabase.com/guides/desktop-label-printers-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0010JEJPC",
+      "url": "https://homeoffice.madabase.com/guides/desktop-laminators-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B09SG2Q23M",
+      "url": "https://homeoffice.madabase.com/guides/desktop-power-centers-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F4WK69GV",
+      "url": "https://homeoffice.madabase.com/guides/desktop-ring-lights-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F4CGXCNQ",
+      "url": "https://homeoffice.madabase.com/guides/desktop-shelf-systems-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CH3P9K1X",
+      "url": "https://homeoffice.madabase.com/guides/desktop-teleprompters-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GKVFMQ28",
+      "url": "https://homeoffice.madabase.com/guides/dual-monitor-kvm-switches-vs-alternatives",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FNRNK72C",
+      "url": "https://homeoffice.madabase.com/guides/dual-screen-portable-monitors-vs-alternatives",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B073ZN7B52",
+      "url": "https://homeoffice.madabase.com/guides/ergonomic-kneeling-chairs-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BKKYRQ31",
+      "url": "https://homeoffice.madabase.com/guides/ergonomic-split-keyboards-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B08DHL1YDL",
+      "url": "https://homeoffice.madabase.com/guides/fido-hardware-security-keys-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B08DQYSNGQ",
+      "url": "https://homeoffice.madabase.com/guides/flatbed-document-scanners-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B082FPMR14",
+      "url": "https://homeoffice.madabase.com/guides/floor-cable-covers-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DYMDGHKB",
+      "url": "https://homeoffice.madabase.com/guides/four-k-webcams-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0G92CQ7KH",
+      "url": "https://homeoffice.madabase.com/guides/home-office-acoustic-panels-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BSMSYM9N",
+      "url": "https://homeoffice.madabase.com/guides/ink-tank-printers-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B08C56DKS5",
+      "url": "https://homeoffice.madabase.com/guides/keyboard-wrist-rests-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B00NNMB3KS",
+      "url": "https://homeoffice.madabase.com/guides/laptop-cooling-pads-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B09TD2HVVQ",
+      "url": "https://homeoffice.madabase.com/guides/laptop-privacy-screens-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GFTJW96W",
+      "url": "https://homeoffice.madabase.com/guides/low-profile-keyboards-vs-alternatives",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CLLHSWRL",
+      "url": "https://homeoffice.madabase.com/guides/mechanical-office-keyboards-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B08DKQ3JG1",
+      "url": "https://homeoffice.madabase.com/guides/monitor-light-bars-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CJBHHGPG",
+      "url": "https://homeoffice.madabase.com/guides/monitor-privacy-screens-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0G2RTY746",
+      "url": "https://homeoffice.madabase.com/guides/monitor-riser-stands-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CPL7HRQN",
+      "url": "https://homeoffice.madabase.com/guides/monochrome-laser-printers-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B098P87YJX",
+      "url": "https://homeoffice.madabase.com/guides/mouse-wrist-rests-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DYDMB8ZZ",
+      "url": "https://homeoffice.madabase.com/guides/office-call-headsets-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0893BD69B",
+      "url": "https://homeoffice.madabase.com/guides/office-chair-mats-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FYMHKT45",
+      "url": "https://homeoffice.madabase.com/guides/office-footrests-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B074C9F45S",
+      "url": "https://homeoffice.madabase.com/guides/office-lumbar-cushions-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B00SY7XDP0",
+      "url": "https://homeoffice.madabase.com/guides/office-paper-shredders-vs-alternatives",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DBZ98D94",
+      "url": "https://homeoffice.madabase.com/guides/office-printer-stands-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CP2H7KBP",
+      "url": "https://homeoffice.madabase.com/guides/office-saddle-stools-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B01EBDV9BU",
+      "url": "https://homeoffice.madabase.com/guides/office-seat-cushions-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F54F8NWT",
+      "url": "https://homeoffice.madabase.com/guides/office-trackballs-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GXZJ5FC6",
+      "url": "https://homeoffice.madabase.com/guides/overhead-book-scanners-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F9L9RYFY",
+      "url": "https://homeoffice.madabase.com/guides/portable-photo-printers-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FY5M888K",
+      "url": "https://homeoffice.madabase.com/guides/productivity-mice-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C2Q2HV8Q",
+      "url": "https://homeoffice.madabase.com/guides/ptz-conference-cameras-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B08P3YM18F",
+      "url": "https://homeoffice.madabase.com/guides/receipt-scanners-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DZGLD3J1",
+      "url": "https://homeoffice.madabase.com/guides/rolling-file-cabinets-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B09LD2SXWC",
+      "url": "https://homeoffice.madabase.com/guides/sheetfed-document-scanners-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0797Q5HL7",
+      "url": "https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B06VSTLM7Z",
+      "url": "https://homeoffice.madabase.com/guides/standing-desk-balance-boards-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0784HWPN6",
+      "url": "https://homeoffice.madabase.com/guides/standing-desk-converters-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C74SWVD5",
+      "url": "https://homeoffice.madabase.com/guides/thunderbolt-kvm-docks-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GXB67GWK",
+      "url": "https://homeoffice.madabase.com/guides/ultrawide-office-monitors-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B089B7QQVK",
+      "url": "https://homeoffice.madabase.com/guides/under-desk-cable-trays-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B01MEDE9WO",
+      "url": "https://homeoffice.madabase.com/guides/under-desk-cpu-holders-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CX9GS4BC",
+      "url": "https://homeoffice.madabase.com/guides/under-desk-drawers-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B07C3M678F",
+      "url": "https://homeoffice.madabase.com/guides/under-desk-foot-hammocks-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F8HYWM8H",
+      "url": "https://homeoffice.madabase.com/guides/under-desk-keyboard-trays-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DF2WS15J",
+      "url": "https://homeoffice.madabase.com/guides/under-desk-pedal-exercisers-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B00MMKQOEM",
+      "url": "https://homeoffice.madabase.com/guides/usb-condenser-microphones-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B079DLTG9F",
+      "url": "https://homeoffice.madabase.com/guides/usb-document-cameras-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B078W3QSZY",
+      "url": "https://homeoffice.madabase.com/reviews/satechi-dual-vertical-laptop-stand",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DLN1V168",
+      "url": "https://homeoffice.madabase.com/guides/vertical-mice-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CMXK5QDD",
+      "url": "https://homeoffice.madabase.com/guides/vertical-office-monitors-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B09STXZRMS",
+      "url": "https://homeoffice.madabase.com/guides/vesa-monitor-adapters-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CJM9HRL8",
+      "url": "https://homeoffice.madabase.com/guides/webcam-key-lights-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D6JMDJH4",
+      "url": "https://homeoffice.madabase.com/guides/wireless-conference-headsets-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B07RZZMV62",
+      "url": "https://homeoffice.madabase.com/guides/wireless-number-pads-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B002GHBUTK",
+      "url": "https://homeoffice.madabase.com/guides/wireless-presentation-clickers-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0006H92QK",
+      "url": "https://homeoffice.madabase.com/guides/xlr-office-microphones-buying-guide",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CN8QLS4K",
+      "url": "https://network.madabase.com/reviews/asus-zenwifi-bt6-wifi-7-mesh",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FZCJ85L3",
+      "url": "https://network.madabase.com/reviews/amazon-eero-6-mesh-wifi-system",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CGJGXFCS",
+      "url": "https://network.madabase.com/reviews/netgear-orbi-970-wifi-7-mesh",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DVBP5L6Y",
+      "url": "https://network.madabase.com/reviews/tp-link-be400-wifi-7-router",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DGZZJ996",
+      "url": "https://network.madabase.com/reviews/asus-rt-be86u-wifi-7-gaming-router",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BPSGJN7T",
+      "url": "https://network.madabase.com/reviews/glinet-beryl-ax-travel-router",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08FMSC5WZ",
+      "url": "https://network.madabase.com/reviews/arris-surfboard-s33-cable-modem",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08DDFKXKC",
+      "url": "https://network.madabase.com/reviews/motorola-mb8611-cable-modem",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BKZ4DHNL",
+      "url": "https://network.madabase.com/reviews/hitron-coda56-cable-modem",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08XWK4HNT",
+      "url": "https://network.madabase.com/reviews/trendnet-teg-s350-2-5g-switch",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08XWKF55C",
+      "url": "https://network.madabase.com/reviews/trendnet-teg-s380-2-5g-switch",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DSCDGD4G",
+      "url": "https://network.madabase.com/reviews/tp-link-ue302c-2-5g-usb-c-ethernet-adapter",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CXBRNSC4",
+      "url": "https://network.madabase.com/reviews/sabrent-nt-25ga-2-5g-usb-c-ethernet-adapter",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08ML1TSXC",
+      "url": "https://network.madabase.com/reviews/screenbeam-ecb7250k02-moca-2-5-adapter-kit",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DKVDMPT9",
+      "url": "https://network.madabase.com/reviews/tp-link-deco-be25-wifi-7-mesh",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FQYQRZQX",
+      "url": "https://network.madabase.com/reviews/tp-link-deco-be67-wifi-7-mesh",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08ZHGT2ZP",
+      "url": "https://network.madabase.com/reviews/tp-link-tl-sg105-m2-2-5g-switch",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BGYS7731",
+      "url": "https://network.madabase.com/reviews/netgear-ms305-2-5g-switch",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C4W1L4B3",
+      "url": "https://network.madabase.com/reviews/tp-link-deco-be85-wifi-7-mesh",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B076HZFY3F",
+      "url": "https://network.madabase.com/reviews/tp-link-tl-sg1005p-poe-switch",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B01BW0AD1W",
+      "url": "https://network.madabase.com/reviews/tp-link-tl-sg108pe-poe-switch",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08MBF6JMQ",
+      "url": "https://network.madabase.com/reviews/netgear-gs308epp-poe-switch",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BWHKQ5N9",
+      "url": "https://network.madabase.com/reviews/reolink-rla-ps1-poe-switch",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B01FWAZEIU",
+      "url": "https://network.madabase.com/reviews/apc-be600m1-router-ups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B085JJZDFK",
+      "url": "https://network.madabase.com/reviews/apc-back-ups-router-modem-bundle",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B07SKX78PV",
+      "url": "https://network.madabase.com/reviews/cyberpower-sl700u-router-ups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B00A121WN6",
+      "url": "https://network.madabase.com/reviews/tp-link-tl-sg108-gigabit-switch",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D9W9YNWD",
+      "url": "https://network.madabase.com/reviews/netgear-gs308e-gigabit-switch",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B00WD017GQ",
+      "url": "https://network.madabase.com/reviews/jadaol-cat6-flat-ethernet-cable",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B01BGV2YP0",
+      "url": "https://network.madabase.com/reviews/monoprice-slimrun-cat6a-ethernet-patch-cable",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BW2TLQ8S",
+      "url": "https://network.madabase.com/reviews/ugreen-revodok-usb-c-gigabit-ethernet-hub",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B07C848GTK",
+      "url": "https://network.madabase.com/guides/bulk-ethernet-cable-reels-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CTL1Y9YR",
+      "url": "https://network.madabase.com/guides/cloud-managed-access-points-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D3HNXX38",
+      "url": "https://network.madabase.com/guides/coax-cable-testers-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B07JFJ9DJD",
+      "url": "https://network.madabase.com/guides/coax-compression-tools-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B01M09C9NZ",
+      "url": "https://network.madabase.com/guides/direct-attach-copper-cables-vs-alternatives",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C238XMVV",
+      "url": "https://network.madabase.com/guides/dual-wan-routers-compatibility-and-fit-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0925826M2",
+      "url": "https://network.madabase.com/guides/ethernet-cable-testers-compatibility-and-fit-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B01AZA4WGW",
+      "url": "https://network.madabase.com/guides/ethernet-inline-couplers-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B004D5PFGW",
+      "url": "https://network.madabase.com/guides/ethernet-keystone-jacks-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B007MWYCG2",
+      "url": "https://network.madabase.com/guides/ethernet-network-interface-cards-vs-alternatives",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B004EWVFAY",
+      "url": "https://network.madabase.com/guides/ethernet-network-taps-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DQTG6BBK",
+      "url": "https://network.madabase.com/guides/ethernet-patch-panels-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H56CH8M6",
+      "url": "https://network.madabase.com/guides/ethernet-surge-protectors-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B000P7GS18",
+      "url": "https://network.madabase.com/guides/fiber-cleaning-kits-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B09P8DN3HJ",
+      "url": "https://network.madabase.com/guides/fiber-media-converters-vs-alternatives",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CKS9ZK3H",
+      "url": "https://network.madabase.com/guides/fiber-optic-patch-cables-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B07LCHNFRH",
+      "url": "https://network.madabase.com/guides/fiber-optic-power-meters-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0002NYATC",
+      "url": "https://network.madabase.com/guides/fiber-visual-fault-locators-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C6XVCM6L",
+      "url": "https://network.madabase.com/guides/five-g-home-internet-gateways-compatibility-and-fit-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D8CR8LHJ",
+      "url": "https://network.madabase.com/guides/hardware-firewall-appliances-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D9GNCJXW",
+      "url": "https://network.madabase.com/guides/home-network-racks-vs-alternatives",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B12R9CYH",
+      "url": "https://network.madabase.com/guides/indoor-wifi-access-points-vs-alternatives",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08TBXGN7J",
+      "url": "https://network.madabase.com/guides/industrial-ethernet-switches-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B07N2M5YYR",
+      "url": "https://network.madabase.com/guides/kvm-over-ip-extenders-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D6TXDMB9",
+      "url": "https://network.madabase.com/guides/managed-2-5gbe-switches-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08G8FK29N",
+      "url": "https://network.madabase.com/guides/mobile-hotspots-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08XP8MMFG",
+      "url": "https://network.madabase.com/guides/moca-network-adapters-vs-alternatives",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B09M1JMJS7",
+      "url": "https://network.madabase.com/guides/multigig-poe-switches-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FB7KQLR1",
+      "url": "https://network.madabase.com/guides/network-attached-storage-vs-alternatives",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B07VYN98QV",
+      "url": "https://network.madabase.com/guides/network-cable-toner-probes-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08XK752YK",
+      "url": "https://network.madabase.com/guides/network-punch-down-tools-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B07NW127BN",
+      "url": "https://network.madabase.com/guides/network-rack-cooling-fans-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B071KW94ZC",
+      "url": "https://network.madabase.com/guides/network-rack-shelves-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CW3B9ZM8",
+      "url": "https://network.madabase.com/guides/optical-time-domain-reflectometers-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FQR55S6K",
+      "url": "https://network.madabase.com/guides/outdoor-wifi-access-points-vs-alternatives",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B076MGPQZQ",
+      "url": "https://network.madabase.com/guides/pass-through-ethernet-crimping-tools-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B07X462KRK",
+      "url": "https://network.madabase.com/guides/pcie-wifi-adapters-vs-alternatives",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BYYXPX4N",
+      "url": "https://network.madabase.com/guides/poe-extenders-vs-alternatives",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08LZZRX5N",
+      "url": "https://network.madabase.com/guides/poe-injectors-vs-alternatives",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GSVRTZVG",
+      "url": "https://network.madabase.com/guides/poe-network-video-recorders-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B003CFATQK",
+      "url": "https://network.madabase.com/guides/poe-splitters-vs-alternatives",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CX85WC61",
+      "url": "https://network.madabase.com/guides/point-to-point-wireless-bridges-vs-alternatives",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B008F537KC",
+      "url": "https://network.madabase.com/guides/powerline-network-adapters-vs-alternatives",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CYG3K7D6",
+      "url": "https://network.madabase.com/guides/preterminated-fiber-runs-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B6Q7ZQD9",
+      "url": "https://network.madabase.com/guides/rack-blanking-panels-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B00066HS4O",
+      "url": "https://network.madabase.com/guides/rack-cable-management-panels-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FWLTQ23S",
+      "url": "https://network.madabase.com/guides/rackmount-network-ups-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B00077INZU",
+      "url": "https://network.madabase.com/guides/rackmount-power-distribution-units-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CLV7VJ5Y",
+      "url": "https://network.madabase.com/guides/rj45-modular-plugs-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0798DT6SQ",
+      "url": "https://network.madabase.com/guides/serial-device-servers-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DPJPZS7S",
+      "url": "https://network.madabase.com/guides/sfp-plus-network-switches-vs-alternatives",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FFCZ9LM9",
+      "url": "https://network.madabase.com/guides/sfp-plus-transceivers-compatibility-and-fit-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C2K77M2G",
+      "url": "https://network.madabase.com/guides/sfp28-network-switches-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DWSJTBGT",
+      "url": "https://network.madabase.com/guides/sfp28-transceivers-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B082B5GYFD",
+      "url": "https://network.madabase.com/guides/structured-media-enclosures-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B09CYNHL4S",
+      "url": "https://network.madabase.com/guides/ten-gigabit-ethernet-switches-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B016A4MSA4",
+      "url": "https://network.madabase.com/guides/usb-print-servers-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B07P5PRK7J",
+      "url": "https://network.madabase.com/guides/usb-wifi-adapters-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08HSNYH57",
+      "url": "https://network.madabase.com/guides/wall-plate-access-points-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CN8Z4NX3",
+      "url": "https://network.madabase.com/guides/waterproof-rj45-couplers-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B09M7KSZB2",
+      "url": "https://network.madabase.com/reviews/trendnet-teg-s750-10gbe-switch",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BYD73PHN",
+      "url": "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0146QXOB0",
+      "url": "https://pets.madabase.com/reviews/catit-flower-cat-water-fountain",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BWN22T25",
+      "url": "https://pets.madabase.com/reviews/furbo-360-dog-camera",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B9TWY11Q",
+      "url": "https://pets.madabase.com/reviews/wyze-cam-pan-v3-pet-camera",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B007IRMTXE",
+      "url": "https://pets.madabase.com/reviews/litter-genie-plus-pail",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B017J9KPGS",
+      "url": "https://pets.madabase.com/reviews/petfusion-ultimate-dog-bed",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C2FMZMHP",
+      "url": "https://pets.madabase.com/reviews/chomchom-roller-pet-hair-remover",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C95R5CBW",
+      "url": "https://pets.madabase.com/reviews/shark-neverchange-max-air-purifier",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BGPF71Q6",
+      "url": "https://pets.madabase.com/reviews/levoit-vital-200s-p-air-purifier",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FJMFYPNH",
+      "url": "https://pets.madabase.com/reviews/petlibro-one-rfid-smart-feeder",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GS7FF1D6",
+      "url": "https://pets.madabase.com/reviews/coway-airmega-mighty2-air-purifier",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DJG1731C",
+      "url": "https://pets.madabase.com/reviews/winix-5510-air-purifier",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CSKBWBF6",
+      "url": "https://pets.madabase.com/reviews/neakasa-m1-plus-self-cleaning-litter-box",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DFYF2D7D",
+      "url": "https://pets.madabase.com/reviews/petkit-puramax-2-self-cleaning-litter-box",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D6Z4L6BW",
+      "url": "https://pets.madabase.com/reviews/tractive-dog-6-gps-tracker",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B09QRH6L3M",
+      "url": "https://pets.madabase.com/categories/feeding",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B07HFK7K8T",
+      "url": "https://pets.madabase.com/guides/airline-dog-crates-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CHHZW2VK",
+      "url": "https://pets.madabase.com/guides/airtag-pet-collar-holders-setup-and-daily-workflow",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0009YJ4NG",
+      "url": "https://pets.madabase.com/guides/aquarium-air-pumps-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B07JH4JHTC",
+      "url": "https://pets.madabase.com/guides/aquarium-canister-filters-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B003M7P9YU",
+      "url": "https://pets.madabase.com/guides/aquarium-heaters-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B073TDV9CN",
+      "url": "https://pets.madabase.com/guides/aquarium-led-lights-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B000255NCI",
+      "url": "https://pets.madabase.com/guides/aquarium-water-monitors-setup-and-daily-workflow",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BRCWP16K",
+      "url": "https://pets.madabase.com/guides/automatic-aquarium-feeders-setup-and-daily-workflow",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B072J4KCVP",
+      "url": "https://pets.madabase.com/guides/automatic-ball-launchers-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BL3L38CX",
+      "url": "https://pets.madabase.com/guides/cat-exercise-wheels-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FN6VND6J",
+      "url": "https://pets.madabase.com/guides/cat-gps-trackers-setup-and-daily-workflow",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B09437VRHX",
+      "url": "https://pets.madabase.com/guides/cat-grooming-gloves-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C7LRR4W4",
+      "url": "https://pets.madabase.com/guides/cat-litter-disposal-systems-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D62ML81W",
+      "url": "https://pets.madabase.com/guides/cat-litter-enclosures-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DKNGKHWH",
+      "url": "https://pets.madabase.com/guides/cat-litter-mats-compatibility-and-fit-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DNJKFFX5",
+      "url": "https://pets.madabase.com/guides/cat-play-tunnels-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BML72176",
+      "url": "https://pets.madabase.com/guides/cat-scratching-posts-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DZNX7R3L",
+      "url": "https://pets.madabase.com/guides/cat-trees-and-towers-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B07KNJXWD3",
+      "url": "https://pets.madabase.com/guides/cat-wall-shelves-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B09ZCM83Q8",
+      "url": "https://pets.madabase.com/guides/cat-window-perches-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GVYM8MHM",
+      "url": "https://pets.madabase.com/guides/ceramic-pet-fountains-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B07VT1468W",
+      "url": "https://pets.madabase.com/guides/collapsible-travel-pet-bowls-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B09G48LHVX",
+      "url": "https://pets.madabase.com/guides/collapsible-wire-dog-crates-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B07PJ7WSQD",
+      "url": "https://pets.madabase.com/guides/cooling-pet-beds-setup-and-daily-workflow",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H3PQ8Q27",
+      "url": "https://pets.madabase.com/guides/covered-self-cleaning-litter-boxes-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B00VC8DQX2",
+      "url": "https://pets.madabase.com/guides/deshedding-brushes-vs-alternatives",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D6Z7KPBP",
+      "url": "https://pets.madabase.com/guides/dog-activity-collars-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DKJN4XL6",
+      "url": "https://pets.madabase.com/guides/dog-backpacks-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B08B5LRXGR",
+      "url": "https://pets.madabase.com/guides/dog-bath-sprayers-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B089HT2RDW",
+      "url": "https://pets.madabase.com/guides/dog-bicycle-baskets-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BW2FKJF1",
+      "url": "https://pets.madabase.com/guides/dog-bike-trailers-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B01MR5M5YQ",
+      "url": "https://pets.madabase.com/guides/dog-boots-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B08398BV5S",
+      "url": "https://pets.madabase.com/guides/dog-car-seat-covers-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C2HN8D3G",
+      "url": "https://pets.madabase.com/guides/dog-cooling-bandanas-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GWQRG7L6",
+      "url": "https://pets.madabase.com/guides/dog-cooling-vests-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B075898NLN",
+      "url": "https://pets.madabase.com/guides/dog-exercise-pens-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0081XIKYG",
+      "url": "https://pets.madabase.com/guides/dog-life-jackets-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GDV9K26M",
+      "url": "https://pets.madabase.com/guides/dog-paw-washers-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CPYNF77V",
+      "url": "https://pets.madabase.com/guides/dog-raincoats-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B000RUJEUU",
+      "url": "https://pets.madabase.com/guides/dog-ramps-vs-alternatives",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0799Z9NH3",
+      "url": "https://pets.madabase.com/guides/elevated-dog-bowls-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GRJQMN32",
+      "url": "https://pets.madabase.com/guides/gravity-pet-waterers-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F6WBB2WR",
+      "url": "https://pets.madabase.com/guides/hands-free-dog-leashes-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B00OP6SVJW",
+      "url": "https://pets.madabase.com/guides/hard-sided-pet-carriers-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CLLLV8TD",
+      "url": "https://pets.madabase.com/guides/interactive-puzzle-feeders-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DXPTTKW2",
+      "url": "https://pets.madabase.com/guides/large-dog-water-fountains-vs-alternatives",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B009NH6NR0",
+      "url": "https://pets.madabase.com/guides/microchip-pet-doors-vs-alternatives",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B07RHZHHGN",
+      "url": "https://pets.madabase.com/guides/microchip-pet-feeders-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B000WJ0IGA",
+      "url": "https://pets.madabase.com/guides/motorized-smart-pet-doors-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B07BGHY8Z6",
+      "url": "https://pets.madabase.com/guides/no-pull-dog-harnesses-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B07KHPLFMS",
+      "url": "https://pets.madabase.com/guides/pet-carrier-backpacks-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B00JV33WJ8",
+      "url": "https://pets.madabase.com/guides/pet-dryers-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0002DJON4",
+      "url": "https://pets.madabase.com/guides/pet-food-storage-containers-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B001VPAEQS",
+      "url": "https://pets.madabase.com/guides/pet-grooming-tables-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B09ZTMMXTK",
+      "url": "https://pets.madabase.com/reviews/neakasa-p1-pro-pet-grooming-vacuum",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B01HRSZRXM",
+      "url": "https://pets.madabase.com/guides/pet-hair-clippers-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CB13Q834",
+      "url": "https://pets.madabase.com/guides/pet-hair-vacuum-tools-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F1TMFNLZ",
+      "url": "https://pets.madabase.com/guides/pet-monitoring-cameras-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DJ3JR93D",
+      "url": "https://pets.madabase.com/guides/pet-nail-grinders-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F32M21D3",
+      "url": "https://pets.madabase.com/guides/pet-stain-carpet-cleaners-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H1YG58ZP",
+      "url": "https://pets.madabase.com/guides/pet-stairs-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GQJTM9G4",
+      "url": "https://pets.madabase.com/guides/pet-strollers-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BQN9V4NS",
+      "url": "https://pets.madabase.com/guides/portable-dog-water-bottles-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B01DAGKAIM",
+      "url": "https://pets.madabase.com/guides/pressure-mounted-pet-gates-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0144B7LQQ",
+      "url": "https://pets.madabase.com/guides/quick-dry-dog-towels-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DXRTZ3X4",
+      "url": "https://pets.madabase.com/guides/reflective-dog-harnesses-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B08R29S2WB",
+      "url": "https://pets.madabase.com/guides/reptile-thermostat-controllers-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DV53XDDJ",
+      "url": "https://pets.madabase.com/guides/robot-vacuums-for-pet-hair-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C5HSCS8J",
+      "url": "https://pets.madabase.com/guides/slow-feeder-dog-bowls-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B56BFH7P",
+      "url": "https://pets.madabase.com/guides/smart-bird-feeders-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B000FLETX8",
+      "url": "https://pets.madabase.com/guides/soft-sided-pet-carriers-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C8MHHVPC",
+      "url": "https://pets.madabase.com/guides/stainless-steel-pet-fountains-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B01MRV5YNO",
+      "url": "https://pets.madabase.com/guides/top-entry-litter-boxes-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B08JQQF9YX",
+      "url": "https://pets.madabase.com/guides/vehicle-pet-restraints-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BDLGZCTY",
+      "url": "https://pets.madabase.com/guides/washable-orthopedic-pet-beds-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GRHQGDCB",
+      "url": "https://pets.madabase.com/guides/wet-food-automatic-feeders-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B073XD4XSD",
+      "url": "https://pets.madabase.com/guides/wireless-dog-doorbells-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B00O0UIPTY",
+      "url": "https://pets.madabase.com/reviews/surefeed-microchip-pet-feeder",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FRS6T6HL",
+      "url": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BZSD2L1W",
+      "url": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u100",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H2FZR33K",
+      "url": "https://smarthome.madabase.com/reviews/ring-battery-doorbell-plus-2nd-gen",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D8M6GNP3",
+      "url": "https://smarthome.madabase.com/reviews/tapo-d210-video-doorbell",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B1X7G9J2",
+      "url": "https://smarthome.madabase.com/reviews/ecobee-smart-thermostat-premium",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B01HHQZHRK",
+      "url": "https://smarthome.madabase.com/reviews/google-nest-learning-thermostat-4th-gen",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F9987FZ4",
+      "url": "https://smarthome.madabase.com/reviews/aqara-water-leak-sensor-3-pack-hub-kit",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DFCMJH5L",
+      "url": "https://smarthome.madabase.com/reviews/govee-wifi-water-leak-detector-3-pack",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F24K2R8T",
+      "url": "https://smarthome.madabase.com/reviews/yolink-lora-water-alarm-bundle",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FG2MD3YP",
+      "url": "https://smarthome.madabase.com/reviews/aqara-presence-multi-sensor-fp300",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BXWZMQJ3",
+      "url": "https://smarthome.madabase.com/reviews/aqara-presence-sensor-fp2",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DB8KS8Q3",
+      "url": "https://smarthome.madabase.com/reviews/aqara-valve-controller-t1",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B00C03D01Q",
+      "url": "https://smarthome.madabase.com/reviews/moen-flo-900-001-smart-water-shutoff",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DKG52WQ4",
+      "url": "https://smarthome.madabase.com/reviews/tapo-p110m-energy-monitoring-smart-plug",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BXMNJDW3",
+      "url": "https://smarthome.madabase.com/reviews/tapo-p125m-matter-smart-plug",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CWLHSKYC",
+      "url": "https://smarthome.madabase.com/reviews/aqara-hub-m3",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CD7NT4Y9",
+      "url": "https://smarthome.madabase.com/reviews/eufy-video-doorbell-e340",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BTL8B72D",
+      "url": "https://smarthome.madabase.com/reviews/aqara-door-and-window-sensor-p2",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B09RS1Z1ZN",
+      "url": "https://smarthome.madabase.com/reviews/schlage-encode-plus-smart-lock",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CBN9Z74M",
+      "url": "https://smarthome.madabase.com/reviews/yale-assure-lock-2-touch-fingerprint",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FQC6VCDW",
+      "url": "https://smarthome.madabase.com/reviews/ultraloq-bolt-se-smart-lock",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C79PNK84",
+      "url": "https://smarthome.madabase.com/reviews/emporia-vue-3-home-energy-monitor",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B08PW1YFYF",
+      "url": "https://smarthome.madabase.com/guides/diy-smart-alarm-kits-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0G2921742",
+      "url": "https://smarthome.madabase.com/guides/floodlight-security-cameras-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C2B8SP3W",
+      "url": "https://smarthome.madabase.com/reviews/tapo-s505d-matter-smart-dimmer",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B07YY7BH2W",
+      "url": "https://smarthome.madabase.com/guides/indoor-air-quality-monitors-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B09Y8TLP25",
+      "url": "https://smarthome.madabase.com/guides/indoor-security-cameras-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0G3YCFLJT",
+      "url": "https://smarthome.madabase.com/guides/matter-hubs-bridges-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BHS2JFZC",
+      "url": "https://smarthome.madabase.com/guides/matter-smart-bulbs-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FX7FXQGB",
+      "url": "https://smarthome.madabase.com/guides/mmwave-presence-sensors-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CH45HPZT",
+      "url": "https://smarthome.madabase.com/guides/outdoor-security-cameras-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B099KLNM24",
+      "url": "https://smarthome.madabase.com/guides/outdoor-smart-plugs-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0G3CBW2H8",
+      "url": "https://smarthome.madabase.com/guides/robot-lawn-mowers-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DGR1VDTB",
+      "url": "https://smarthome.madabase.com/guides/robot-mops-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B08R794ZMX",
+      "url": "https://smarthome.madabase.com/guides/smart-air-purifiers-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FWT27J86",
+      "url": "https://smarthome.madabase.com/guides/smart-aroma-diffusers-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FR3MRMCZ",
+      "url": "https://smarthome.madabase.com/guides/smart-bathroom-exhaust-fans-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BMLFZ4CP",
+      "url": "https://smarthome.madabase.com/reviews/switchbot-blind-tilt",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B071GVGVVH",
+      "url": "https://smarthome.madabase.com/guides/smart-ceiling-fan-controllers-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F1N5HPVH",
+      "url": "https://smarthome.madabase.com/guides/smart-ceiling-lights-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B5W2RM9D",
+      "url": "https://smarthome.madabase.com/guides/smart-coffee-makers-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F2697XCD",
+      "url": "https://smarthome.madabase.com/guides/smart-countertop-composters-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F9W85LWF",
+      "url": "https://smarthome.madabase.com/guides/smart-curtain-motors-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B08ZMY8BC8",
+      "url": "https://smarthome.madabase.com/guides/smart-dehumidifiers-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DKGXY4DL",
+      "url": "https://smarthome.madabase.com/guides/smart-dimmer-switches-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BZXT6R57",
+      "url": "https://smarthome.madabase.com/guides/smart-displays-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B09TSKDKCL",
+      "url": "https://smarthome.madabase.com/guides/smart-electric-kettles-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BHM31153",
+      "url": "https://smarthome.madabase.com/guides/smart-ev-chargers-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0GK5R7BC5",
+      "url": "https://smarthome.madabase.com/guides/smart-floor-lamps-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B07TJCMZ4T",
+      "url": "https://smarthome.madabase.com/guides/smart-floor-vents-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B084Z5QZR2",
+      "url": "https://smarthome.madabase.com/reviews/meross-msg100-homekit-garage-door-opener",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B07TZJYSR7",
+      "url": "https://smarthome.madabase.com/guides/smart-garage-door-controllers-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FP6FV2XX",
+      "url": "https://smarthome.madabase.com/guides/smart-glass-break-sensors-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H875ZMKF",
+      "url": "https://smarthome.madabase.com/guides/smart-home-sirens-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BWXZWJ1C",
+      "url": "https://smarthome.madabase.com/guides/smart-hose-faucet-timers-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CCVX6FSD",
+      "url": "https://smarthome.madabase.com/guides/smart-humidifiers-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DBHGMPXC",
+      "url": "https://smarthome.madabase.com/guides/smart-indoor-gardens-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DFBWZ1DZ",
+      "url": "https://smarthome.madabase.com/guides/smart-ir-rf-remotes-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B004INGS8S",
+      "url": "https://smarthome.madabase.com/guides/smart-irrigation-controllers-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FN46GW8Z",
+      "url": "https://smarthome.madabase.com/guides/smart-landscape-spotlights-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C66HKJC5",
+      "url": "https://smarthome.madabase.com/guides/smart-lever-locks-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0B2KY8X4M",
+      "url": "https://smarthome.madabase.com/guides/smart-light-strips-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B09MVKWBFF",
+      "url": "https://smarthome.madabase.com/guides/smart-motion-sensors-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FQ3KX7FL",
+      "url": "https://smarthome.madabase.com/guides/smart-pathway-lights-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D31TJHRK",
+      "url": "https://smarthome.madabase.com/guides/smart-peephole-cameras-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H5BQZY9M",
+      "url": "https://smarthome.madabase.com/guides/smart-pool-thermometers-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B083JKSSR5",
+      "url": "https://smarthome.madabase.com/guides/smart-power-strips-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B09J6MXJKT",
+      "url": "https://smarthome.madabase.com/guides/smart-propane-tank-monitors-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0D14FJSTJ",
+      "url": "https://smarthome.madabase.com/guides/smart-radiator-valves-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FMY5ZFWR",
+      "url": "https://smarthome.madabase.com/guides/smart-recessed-lights-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B09WN2P4F8",
+      "url": "https://smarthome.madabase.com/guides/smart-scene-buttons-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B004P2NG0K",
+      "url": "https://smarthome.madabase.com/guides/smart-slow-cookers-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DS2VG4P1",
+      "url": "https://smarthome.madabase.com/guides/smart-smoke-co-alarms-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FJYLZBVS",
+      "url": "https://smarthome.madabase.com/guides/smart-smoke-co-listeners-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H4KFQ83Y",
+      "url": "https://smarthome.madabase.com/guides/smart-sous-vide-cookers-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DPX33FCD",
+      "url": "https://smarthome.madabase.com/guides/smart-space-heaters-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FC4GVSYQ",
+      "url": "https://smarthome.madabase.com/guides/smart-speakers-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B09YK8KY9N",
+      "url": "https://smarthome.madabase.com/guides/smart-sump-pump-monitors-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B099MV5XMX",
+      "url": "https://smarthome.madabase.com/guides/smart-table-lamps-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BTY58CS4",
+      "url": "https://smarthome.madabase.com/guides/smart-tower-fans-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B08CCDH8P9",
+      "url": "https://smarthome.madabase.com/guides/smart-under-cabinet-lights-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B07PJT939B",
+      "url": "https://smarthome.madabase.com/guides/smart-vibration-sensors-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BNMRHYG5",
+      "url": "https://smarthome.madabase.com/guides/smart-wall-control-panels-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CBNX6Q51",
+      "url": "https://smarthome.madabase.com/guides/smart-wall-switches-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CJMVS4G3",
+      "url": "https://smarthome.madabase.com/guides/smart-window-air-conditioners-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0F4QVVW96",
+      "url": "https://smarthome.madabase.com/guides/temperature-humidity-sensors-buying-guide",
+      "tag": "madabasesmart-20",
+      "width": 390
+    }
+  ],
+  "failed": [],
+  "missing": [],
+  "pageErrors": [],
+  "scriptCount": 19
+}

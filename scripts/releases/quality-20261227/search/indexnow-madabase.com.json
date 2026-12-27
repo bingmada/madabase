@@ -1,0 +1,14 @@
+{
+  "revision": "1e65dc8cf4714a8a523c2bd164dc21b93f8f31b6",
+  "host": "madabase.com",
+  "urls": [
+    "https://madabase.com/",
+    "https://madabase.com/setups"
+  ],
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "status": "accepted",
+  "startedAt": "2026-12-27T11:11:00+00:00",
+  "ownershipVerified": true,
+  "http": 200,
+  "finishedAt": "2026-12-27T11:11:02+00:00"
+}

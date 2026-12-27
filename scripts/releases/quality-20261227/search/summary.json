@@ -1,0 +1,42 @@
+{
+  "revision": "1e65dc8cf4714a8a523c2bd164dc21b93f8f31b6",
+  "complete": false,
+  "accepted": {
+    "indexnow": 971,
+    "sitemap": 6,
+    "homepage": 0
+  },
+  "submittedUrls": 971,
+  "pending": [
+    [
+      "homepage",
+      "madabase.com",
+      "blocked"
+    ],
+    [
+      "homepage",
+      "network.madabase.com",
+      "blocked"
+    ],
+    [
+      "homepage",
+      "smarthome.madabase.com",
+      "blocked"
+    ],
+    [
+      "homepage",
+      "homeoffice.madabase.com",
+      "blocked"
+    ],
+    [
+      "homepage",
+      "baby.madabase.com",
+      "blocked"
+    ],
+    [
+      "homepage",
+      "pets.madabase.com",
+      "blocked"
+    ]
+  ]
+}

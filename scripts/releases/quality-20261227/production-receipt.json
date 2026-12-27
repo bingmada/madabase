@@ -1,0 +1,104 @@
+{
+  "revision": "1e65dc8cf4714a8a523c2bd164dc21b93f8f31b6",
+  "branch": "codex/quality-20261227",
+  "localSource": "923c0b5800f2c6a942e714cdc3430227d4db27b5",
+  "priorRuntime": "472b9b1b8f29546c558a0b538b5c3309fa46b2f8",
+  "activatedAt": "2026-12-27T10:44:45.236081+00:00",
+  "delivery": "Local build, Git upload, server pull, pinned digest check and activation.",
+  "remoteHeadVerified": true,
+  "serverHeadVerified": true,
+  "packageDigestsVerified": true,
+  "builds": {
+    "main": {
+      "buildId": "GHm0HBlRWpog8BoNkvKSP",
+      "sha256": "b491056e701de18929960b3e2dd1a978a4c4137cf28b984ea36431e6ca72c821",
+      "bytes": 32812353,
+      "distDir": ".next-release",
+      "archivePath": "apps/main/.release/main-runtime.tgz",
+      "archiveFiles": 5086,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    },
+    "affiliate": {
+      "buildId": "STYrTCWYnua5UCVaR4zLS",
+      "sha256": "24c21ceb4bde1fc9bd5f311a5ff8c193c57730bfeacba78112cee297756b78d1",
+      "bytes": 65527039,
+      "distDir": ".next-release",
+      "archivePath": "apps/affiliate/.release/affiliate-runtime.tgz",
+      "archiveFiles": 6372,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    }
+  },
+  "origin": {
+    "status": "origin-verified",
+    "currentPointersVerified": true,
+    "active": [
+      "main",
+      "affiliate"
+    ],
+    "restarts": {
+      "main": 0,
+      "affiliate": 0
+    },
+    "activation": "inactive",
+    "recoveryTimer": "inactive",
+    "verification": {
+      "main": {
+        "criticalPages": 4,
+        "hostSitemaps": 1,
+        "buildId": "GHm0HBlRWpog8BoNkvKSP"
+      },
+      "affiliate": {
+        "criticalPages": 35,
+        "hostSitemaps": 5,
+        "buildId": "STYrTCWYnua5UCVaR4zLS"
+      }
+    }
+  },
+  "public": {
+    "criticalPages": 39,
+    "sitemaps": 6,
+    "redirects": 96,
+    "failed": 0,
+    "studioAssets": 27,
+    "matchingScriptsAndStyles": 128,
+    "qaShoppingApiChecks": 21,
+    "qaCommerceApiChecks": 60,
+    "housePins": 5,
+    "roomPins": 16,
+    "retailerLinksFollowed": false,
+    "contentChecks": 100,
+    "topicChecks": 408,
+    "edits": 250,
+    "secondPass": 81,
+    "commercePages": 1072,
+    "asins": 656,
+    "placements": 2548
+  },
+  "local": {
+    "buildIds": {
+      "main": "GHm0HBlRWpog8BoNkvKSP",
+      "affiliate": "STYrTCWYnua5UCVaR4zLS"
+    },
+    "passed": true,
+    "offline": true,
+    "merchantNetworkRequests": 0,
+    "roomClicks": 42,
+    "shoppingClicks": 418,
+    "distinctSetupLinks": 200,
+    "searchCases": 800,
+    "mobileWidthsChecked": 1061,
+    "mobileWidth": 375,
+    "overflows": 0,
+    "wiringCases": 5184,
+    "calculatorTests": 5,
+    "deploymentTests": 40,
+    "previousAsins": 656,
+    "replaced": 10,
+    "checked": 1062,
+    "intentionalMerges": 7,
+    "unexpectedSeoChanges": 0,
+    "changedCanonicalPages": 971
+  }
+}

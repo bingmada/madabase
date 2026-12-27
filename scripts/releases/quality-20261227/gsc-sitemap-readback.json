@@ -1,0 +1,19 @@
+{
+  "revision": "1e65dc8cf4714a8a523c2bd164dc21b93f8f31b6",
+  "property": "sc-domain:madabase.com",
+  "observedDate": "2026-12-27",
+  "successfulDialogs": 6,
+  "afterRefresh": {
+    "madabase.com": "Sitemap submitted successfully. https://madabase.com/sitemap.xml | Submitted Dec 27, 2026 | Last read Dec 27, 2026 | Success | Discovered pages 14 | Discovered videos 0. New confirmation dialog observed, then reloaded the domain property sitemap list.",
+    "network.madabase.com": "Sitemap submitted successfully. https://network.madabase.com/sitemap.xml | Submitted Dec 27, 2026 | Last read Dec 27, 2026 | Success | Discovered pages 188 | Discovered videos 0. New confirmation dialog observed, then reloaded the domain property sitemap list.",
+    "smarthome.madabase.com": "Sitemap submitted successfully. https://smarthome.madabase.com/sitemap.xml | Submitted Dec 27, 2026 | Last read Dec 27, 2026 | Success | Discovered pages 225 | Discovered videos 0. New confirmation dialog observed, then reloaded the domain property sitemap list.",
+    "homeoffice.madabase.com": "Sitemap submitted successfully. https://homeoffice.madabase.com/sitemap.xml | Submitted Dec 27, 2026 | Last read Dec 27, 2026 | Success | Discovered pages 234 | Discovered videos 0. New confirmation dialog observed, then reloaded the domain property sitemap list.",
+    "baby.madabase.com": "Sitemap submitted successfully. https://baby.madabase.com/sitemap.xml | Submitted Dec 27, 2026 | Last read Dec 27, 2026 | Success | Discovered pages 227 | Discovered videos 0. New confirmation dialog observed, then reloaded the domain property sitemap list.",
+    "pets.madabase.com": "Sitemap submitted successfully. https://pets.madabase.com/sitemap.xml | Submitted Dec 27, 2026 | Last read Dec 27, 2026 | Success | Discovered pages 173 | Discovered videos 0. New confirmation dialog observed, then reloaded the domain property sitemap list."
+  },
+  "previousCount": {
+    "smarthome.madabase.com": 229,
+    "pets.madabase.com": 176
+  },
+  "discovered": 1061
+}

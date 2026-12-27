@@ -1,0 +1,164 @@
+{
+  "source": "Public HTTPS page responses from public-purchases, decoded and compared with signed-off runtime HTML",
+  "checked": 1072,
+  "fields": [
+    "title",
+    "h1",
+    "meta",
+    "canonical and alternates",
+    "JSON-LD",
+    "main text",
+    "links",
+    "purchase placements"
+  ],
+  "failed": {},
+  "rawEmailProtectionDifferences": {
+    "https://baby.madabase.com/about": [
+      "body",
+      "links"
+    ],
+    "https://baby.madabase.com/contact": [
+      "body",
+      "links"
+    ],
+    "https://baby.madabase.com/privacy": [
+      "body",
+      "links"
+    ],
+    "https://homeoffice.madabase.com/about": [
+      "body",
+      "links"
+    ],
+    "https://homeoffice.madabase.com/contact": [
+      "body",
+      "links"
+    ],
+    "https://homeoffice.madabase.com/privacy": [
+      "body",
+      "links"
+    ],
+    "https://madabase.com/contact": [
+      "body",
+      "links"
+    ],
+    "https://network.madabase.com/about": [
+      "body",
+      "links"
+    ],
+    "https://network.madabase.com/contact": [
+      "body",
+      "links"
+    ],
+    "https://network.madabase.com/privacy": [
+      "body",
+      "links"
+    ],
+    "https://pets.madabase.com/about": [
+      "body",
+      "links"
+    ],
+    "https://pets.madabase.com/contact": [
+      "body",
+      "links"
+    ],
+    "https://pets.madabase.com/privacy": [
+      "body",
+      "links"
+    ],
+    "https://smarthome.madabase.com/about": [
+      "body",
+      "links"
+    ],
+    "https://smarthome.madabase.com/contact": [
+      "body",
+      "links"
+    ],
+    "https://smarthome.madabase.com/privacy": [
+      "body",
+      "links"
+    ]
+  },
+  "renderedVerification": "Public and local HTML rendered in an isolated browser with only the site-provided email protection script allowed. Compared all main text and link targets.",
+  "browserChecks": [
+    {
+      "url": "https://baby.madabase.com/about",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    },
+    {
+      "url": "https://baby.madabase.com/contact",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    },
+    {
+      "url": "https://baby.madabase.com/privacy",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/about",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/contact",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/privacy",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    },
+    {
+      "url": "https://madabase.com/contact",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    },
+    {
+      "url": "https://network.madabase.com/about",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    },
+    {
+      "url": "https://network.madabase.com/contact",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    },
+    {
+      "url": "https://network.madabase.com/privacy",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    },
+    {
+      "url": "https://pets.madabase.com/about",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    },
+    {
+      "url": "https://pets.madabase.com/contact",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    },
+    {
+      "url": "https://pets.madabase.com/privacy",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/about",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/contact",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/privacy",
+      "renderedTextMatch": true,
+      "renderedLinksMatch": true
+    }
+  ]
+}

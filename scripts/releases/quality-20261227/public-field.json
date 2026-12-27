@@ -1,0 +1,610 @@
+{
+  "checked": 100,
+  "cases": 30,
+  "casePages": 82,
+  "toolPages": 14,
+  "notePages": 5,
+  "failed": [],
+  "results": [
+    {
+      "url": "https://baby.madabase.com/",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/best/best-travel-strollers",
+      "case": "The stroller fits, but the groceries do not",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/categories/feeding",
+      "case": "Four bottles can take sixteen drying spaces",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/categories/gear",
+      "case": "What would a cheaper refill actually save?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/categories/sleep",
+      "case": "How to use a Hatch sound machine without your phone",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/categories/travel",
+      "case": "One Air or Omni Breeze for a warm commute?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/adjustable-high-chairs-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-bottle-drying-rack-storage-workflow-guide",
+      "case": "Four bottles can take sixteen drying spaces",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-bottle-drying-racks-buying-guide",
+      "case": "Four bottles can take sixteen drying spaces",
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-carrier-hot-weather-and-caregiver-fit-guide",
+      "case": "One Air or Omni Breeze for a warm commute?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/babybjorn-harmony-newborn-fit-checklist",
+      "case": "The handoff between two caregivers",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/diaper-pail-replacement-bag-annual-cost-guide",
+      "case": "What would a cheaper refill actually save?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-sound-machine-night-light-guide",
+      "case": "How to use a Hatch sound machine without your phone",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/travel-stroller-folded-size-checklist",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/travel-stroller-for-small-car-guide",
+      "case": "The stroller fits, but the groceries do not",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+      "case": "The stroller fits, but the groceries do not",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/baby-tula-lite-carrier",
+      "case": "The handoff between two caregivers",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/babybjorn-carrier-harmony",
+      "case": "The handoff between two caregivers",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/boon-lawn-bottle-drying-rack",
+      "case": "Four bottles can take sixteen drying spaces",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/ergobaby-omni-breeze-carrier",
+      "case": "One Air or Omni Breeze for a warm commute?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/hatch-rest-sound-machine",
+      "case": "How to use a Hatch sound machine without your phone",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/ubbi-steel-diaper-pail",
+      "case": "What would a cheaper refill actually save?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/best/best-dual-monitor-docks-mac-windows",
+      "case": "Two HDMI sockets, one external desktop",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/best/best-ergonomic-chairs-under-500",
+      "case": "The chair fits until you slide under the desk",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/best/logitech-litra-glow-vs-elgato-key-light-neo",
+      "case": "A five-minute glasses glare test",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/categories/desks",
+      "case": "Two HDMI sockets, one external desktop",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/categories/ergonomics",
+      "case": "The clamp fits the thickness but misses the desk",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/categories/meetings",
+      "case": "A five-minute glasses glare test",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/compatibility/docks",
+      "case": "Two HDMI sockets, one external desktop",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/compatibility/mini-pcs",
+      "case": "Two Gen 3 Tiny PCs, two different memory carts",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/compatibility/monitor-arms",
+      "case": "The clamp fits the thickness but misses the desk",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/48-vs-55-inch-desk-guide",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/acoustic-desk-dividers-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/key-light-for-glasses-glare-placement",
+      "case": "A five-minute glasses glare test",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-arm-clamp-reinforcement-guide",
+      "case": "The clamp fits the thickness but misses the desk",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-arm-for-small-desk-guide",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/standing-desk-height-chart-guide",
+      "case": "The chair fits until you slide under the desk",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/elgato-key-light-neo",
+      "case": "A five-minute glasses glare test",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/hon-ignition-2-0-chair",
+      "case": "The chair fits until you slide under the desk",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+      "case": "The clamp fits the thickness but misses the desk",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/logitech-litra-glow",
+      "case": "A five-minute glasses glare test",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/plugable-tbt4-ud5-thunderbolt-dock",
+      "case": "Two HDMI sockets, one external desktop",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://madabase.com",
+      "case": null,
+      "tools": 5,
+      "note": false
+    },
+    {
+      "url": "https://madabase.com/guides/connected-home-buying-order",
+      "case": "A doorbell works on the bench and fails at the door",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://madabase.com/guides/home-office-network-and-ergonomics",
+      "case": "Two screens and a laptop on a 48-inch top",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://madabase.com/guides/household-tech-subscription-checklist",
+      "case": "When a cheaper camera becomes the costlier pair",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/categories/backup",
+      "case": "The router stays on. Why does the call still drop?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/categories/wifi",
+      "case": "The bedroom has full bars and slow calls",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/categories/wired",
+      "case": "A laptop gets 94 Mbps on a gigabit plan",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/2-5g-vs-10g-switch-for-home-nas-guide",
+      "case": "Keep a gigabit router for a faster NAS copy?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/2-5gbe-switch-port-budget-for-nas-mesh",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/ethernet-stuck-at-100-mbps-guide",
+      "case": "A laptop gets 94 Mbps on a gigabit plan",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/home-ethernet-switch-guide",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/netgear-gs908e-review",
+      "case": "How to check a suspect GS908E cable",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/router-ups-runtime-guide",
+      "case": "The router stays on. Why does the call still drop?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/wifi-7-mesh-budget-midrange-premium-guide",
+      "case": "The bedroom has full bars and slow calls",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/best/best-automatic-cat-feeders",
+      "case": "The schedule ran. Did the right cat eat?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/best/best-dog-beds-and-comfort-upgrades",
+      "case": "A 36-inch bed can have 28 inches inside",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/categories/comfort",
+      "case": "A 36-inch bed can have 28 inches inside",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/categories/feeding",
+      "case": "The schedule ran. Did the right cat eat?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/categories/home-care",
+      "case": "What a purifier can do in a litter room",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/air-purifier-pet-hair-dander-odor-guide",
+      "case": "What a purifier can do in a litter room",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/air-purifier-placement-near-litter-box",
+      "case": "What a purifier can do in a litter room",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/airline-dog-crates-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/apartment-litter-odor-control-guide",
+      "case": "What a purifier can do in a litter room",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/automatic-feeder-buying-guide",
+      "case": "The schedule ran. Did the right cat eat?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/automatic-feeder-portion-size-guide",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-fountain-filter-replacement-guide",
+      "case": "The stream weakened after a filter change",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-water-fountain-buying-guide",
+      "case": "The stream weakened after a filter change",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-bed-for-small-apartment-guide",
+      "case": "A 36-inch bed can have 28 inches inside",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/reviews/catit-flower-cat-water-fountain",
+      "case": "The stream weakened after a filter change",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/reviews/petfusion-ultimate-dog-bed",
+      "case": "A 36-inch bed can have 28 inches inside",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder",
+      "case": "The schedule ran. Did the right cat eat?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/aqara-fp300-vs-fp2",
+      "case": "Will the light stay on while you read?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/aqara-u400-vs-u100",
+      "case": "Two people, one lock, different phones",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/ecobee-premium-vs-nest-learning-thermostat-4th-gen",
+      "case": "A cold office and a warm hallway",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/eufy-e340-vs-ring-battery-doorbell-plus",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/ring-battery-doorbell-plus-2nd-gen-vs-tapo-d210",
+      "case": "A delivery came at noon. You check at six.",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/categories/access",
+      "case": "Two people, one lock, different phones",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/categories/automation",
+      "case": "Will the light stay on while you read?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/categories/cameras",
+      "case": "A delivery came at noon. You check at six.",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/categories/climate",
+      "case": "A cold office and a warm hallway",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide",
+      "case": "Does the second app see the event you need?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/aqara-hub-m3-matter-thread-setup",
+      "case": "Does the second app see the event you need?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/floodlight-security-cameras-buying-guide",
+      "case": null,
+      "tools": 0,
+      "note": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/tapo-p110m-home-assistant-energy-monitoring",
+      "case": "A lamp schedule or an electricity bill?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/video-doorbell-battery-storage-subscription-guide",
+      "case": null,
+      "tools": 1,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/aqara-hub-m3",
+      "case": "Does the second app see the event you need?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/aqara-presence-multi-sensor-fp300",
+      "case": "Will the light stay on while you read?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+      "case": "Two people, one lock, different phones",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/ecobee-smart-thermostat-premium",
+      "case": "A cold office and a warm hallway",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/google-nest-learning-thermostat-4th-gen",
+      "case": "A cold office and a warm hallway",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/ring-battery-doorbell-plus-2nd-gen",
+      "case": "A delivery came at noon. You check at six.",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/switchbot-blind-tilt",
+      "case": "Blind Tilt moves in SwitchBot but is missing from Apple Home",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/tapo-p110m-energy-monitoring-smart-plug",
+      "case": "A lamp schedule or an electricity bill?",
+      "tools": 0,
+      "note": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/tapo-p125m-matter-smart-plug",
+      "case": "A lamp schedule or an electricity bill?",
+      "tools": 0,
+      "note": false
+    }
+  ]
+}
