@@ -157,6 +157,45 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(len(self.calls),1)
         self.assertEqual(sr.read(self.out/"summary.json")["accepted"],dict(indexnow=1,sitemap=1,homepage=1))
 
+    def test_explicit_quota_refusal_can_be_reclaimed_once_next_day(self):
+        self.run_job()
+        plan = sr.read(self.out / "plan.json")
+        def record(action, *args):
+            return sr.google_record(self.folder, plan, "homepage", self.host, action, *args)
+        with patch.object(sr, "now", return_value="2026-12-27T02:45:00+00:00"):
+            record("claim")
+            first = record("block", self.home + " Quota Exceeded. Rejected.", "rejected")
+            with self.assertRaises(ValueError):
+                record("reclaim-quota")
+        with patch.object(sr, "now", return_value="2026-12-28T03:00:00+00:00"):
+            second = record("reclaim-quota")
+            self.assertEqual(second["previousAttempts"], [first])
+            self.assertNotIn("quotaResult", second)
+            with self.assertRaises(ValueError):
+                record("reclaim-quota")
+            record("confirm", "Indexing requested. Added to priority crawl queue.")
+            with self.assertRaises(ValueError):
+                record("reclaim-quota")
+
+    def test_unknown_or_stale_google_result_cannot_be_requeued(self):
+        self.run_job()
+        plan = sr.read(self.out / "plan.json")
+        def record(action, *args):
+            return sr.google_record(self.folder, plan, "homepage", self.host, action, *args)
+        with patch.object(sr, "now", return_value="2026-12-27T02:45:00+00:00"):
+            record("claim")
+            with self.assertRaises(ValueError):
+                record("block", "Timeout", "rejected")
+            record("block", self.home + " Quota Exceeded elsewhere. No request sent.", "not-sent")
+        with patch.object(sr, "now", return_value="2026-12-28T03:00:00+00:00"):
+            with self.assertRaises(ValueError):
+                sr.google_record(self.folder, dict(plan, revision="b"*40), "homepage", self.host, "reclaim-quota")
+            record("reclaim-quota")
+            record("block", "Unknown outcome")
+        with patch.object(sr, "now", return_value="2026-12-29T03:00:00+00:00"):
+            with self.assertRaises(ValueError):
+                record("reclaim-quota")
+
     def test_unknown_outcome_never_replays(self):
         self.outcome=None
         for _ in range(2):

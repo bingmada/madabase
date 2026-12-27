@@ -1,0 +1,91 @@
+{
+  "revision": "472b9b1b8f29546c558a0b538b5c3309fa46b2f8",
+  "branch": "codex/setups-20261227",
+  "localSource": "51cc1205a6310e5f9c828957ce96b25b24cc1547",
+  "priorRuntime": "ef2733a5258670b93eaab10688b07c6880457e4a",
+  "activatedAt": "2026-12-27T02:38:13.404940+00:00",
+  "delivery": "Local build, Git upload, server pull, pinned digest check and activation.",
+  "remoteHeadVerified": true,
+  "serverHeadVerified": true,
+  "packageDigestsVerified": true,
+  "builds": {
+    "main": {
+      "buildId": "4OzewgfNE4RPOmcvLMBKv",
+      "sha256": "620d6e694c03ff4184572cd1756a968b781bdd8e73589abd60a11064ea4cc4d5",
+      "bytes": 32813106,
+      "distDir": ".next-release",
+      "archivePath": "apps/main/.release/main-runtime.tgz",
+      "archiveFiles": 5084,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    },
+    "affiliate": {
+      "buildId": "2MVVsCR7Rs0hT4axz34iU",
+      "sha256": "96206fe3d3b49596aaf7e804902afbe4f8a5707035f91a240dcf628da77eb05b",
+      "bytes": 65449069,
+      "distDir": ".next-release",
+      "archivePath": "apps/affiliate/.release/affiliate-runtime.tgz",
+      "archiveFiles": 6368,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    }
+  },
+  "origin": {
+    "status": "origin-verified",
+    "currentPointersVerified": true,
+    "active": [
+      "main",
+      "affiliate"
+    ],
+    "restarts": {
+      "main": 0,
+      "affiliate": 0
+    },
+    "activation": "inactive",
+    "recoveryTimer": "inactive",
+    "verification": {
+      "main": {
+        "criticalPages": 4,
+        "hostSitemaps": 1,
+        "buildId": "4OzewgfNE4RPOmcvLMBKv"
+      },
+      "affiliate": {
+        "criticalPages": 35,
+        "hostSitemaps": 5,
+        "buildId": "2MVVsCR7Rs0hT4axz34iU"
+      }
+    }
+  },
+  "public": {
+    "criticalPages": 39,
+    "sitemaps": 6,
+    "redirects": 89,
+    "failed": 0,
+    "studioAssets": 27,
+    "matchingScriptsAndStyles": 128,
+    "qaShoppingApiChecks": 16,
+    "qaCommerceApiChecks": 60,
+    "housePins": 5,
+    "roomPins": 16,
+    "retailerLinksFollowed": false,
+    "contentChecks": 100,
+    "mergedSections": 83,
+    "examples": 63,
+    "newIntroductions": 149,
+    "setupPages": 6,
+    "uniqueSetupAsins": 200
+  },
+  "local": {
+    "pagesCompared": 1063,
+    "checked": 1069,
+    "unexpectedSeoChanges": 0,
+    "wiringCases": 5184,
+    "deploymentTests": 40,
+    "calculatorTests": true,
+    "changedCanonicalPages": 125,
+    "priorAsins": 453,
+    "addedAsins": 200,
+    "distinctAsins": 653,
+    "scenarios": 100
+  }
+}

@@ -324,12 +324,29 @@ def google_jobs(plan):
             yield "homepage", host, home
 
 
-def google_record(folder, plan, kind, host, action, evidence=""):
+def google_record(folder, plan, kind, host, action, evidence="", quota_result=None):
     target = next((url for k, h, url in google_jobs(plan) if (k, h) == (kind, host)), None)
     require(target, "No such Google job")
     path = folder / "search" / f"gsc-{kind}-{host}.json"
     row = dict(revision=plan["revision"], url=target, kind=kind)
-    if action == "claim":
+    if quota_result is not None:
+        require(action == "block" and kind == "homepage" and target in evidence
+                and "Quota Exceeded" in evidence and quota_result in ("rejected","not-sent"),
+                "Only document explicit daily quota failures or requests never sent")
+    if action == "reclaim-quota":
+        prior = read(path)
+        require(kind == "homepage" and all(prior.get(k) == v for k,v in row.items())
+                and prior.get("status") == "blocked"
+                and prior.get("quotaResult") in ("rejected","not-sent")
+                and target in prior.get("evidence","") and "Quota Exceeded" in prior["evidence"],
+                "Only a confirmed quota rejection or an unsent request is eligible")
+        last = dt.datetime.fromisoformat(prior["recordedAt"])
+        start = now()
+        require(last.tzinfo is not None and dt.datetime.fromisoformat(start) - last >= dt.timedelta(days=1),
+                "Wait at least a day after recording the quota limit")
+        history = prior.pop("previousAttempts", [])
+        row.update(status="in_progress", startedAt=start, previousAttempts=[*history,prior])
+    elif action == "claim":
         require(not path.exists(), "Already claimed. Reconcile existing receipt before proceeding.")
         row.update(status="in_progress", startedAt=now())
     else:
@@ -347,6 +364,9 @@ def google_record(folder, plan, kind, host, action, evidence=""):
                         "An existing indexed status is not a new crawl receipt")
         row.update(status="confirmed" if action=="confirm" else "blocked",
                    evidence=evidence, recordedAt=now())
+        row.pop("quotaResult", None)
+        if quota_result is not None:
+            row["quotaResult"] = quota_result
     save(path, row)
     return row
 
@@ -398,7 +418,7 @@ def process(folder, mode):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action",choices=["accept","stage","watch","publish","check","claim","confirm","block"])
+    parser.add_argument("action",choices=["accept","stage","watch","publish","check","claim","confirm","block","reclaim-quota"])
     parser.add_argument("release",nargs="?")
     parser.add_argument("--receipt",type=Path,help="Verified production receipt for accept (default: stdin)")
     parser.add_argument("--before",type=Path)
@@ -407,7 +427,9 @@ def main():
     parser.add_argument("--kind",choices=("sitemap","homepage"))
     parser.add_argument("--host",choices=HOSTS)
     parser.add_argument("--evidence",default="")
+    parser.add_argument("--quota-result",choices=("rejected","not-sent"))
     args = parser.parse_args()
+    require(not args.quota_result or args.action == "block", "Quota result applies to block only")
     gaps = []
     if args.action == "watch":
         require(not args.release,"Watch automatically selects the latest verified deployment")
@@ -434,13 +456,16 @@ def main():
             require(args.before and args.after, "Need both local HTML snapshots")
             result=stage(folder,read(args.before),read(args.after),args.also)
             print("Staged",len(result["urls"]),"URLs. No network writes.")
-        elif args.action in ("claim","confirm","block"):
+        elif args.action in ("claim","confirm","block","reclaim-quota"):
             prod,qa=verified_release(folder)
             plan=plan_for(folder,prod,qa)
             require(args.host and args.kind, "Need --host and --kind")
-            if args.action=="claim":
+            if args.action=="reclaim-quota":
+                current=max(RELEASES.glob("*/production-receipt.json"), key=lambda p:activated_at(read(p)))
+                require(current.parent == folder, "Do not reopen a superseded release")
+            if args.action in ("claim","reclaim-quota"):
                 live_guard(qa,[args.host])
-            print(json.dumps(google_record(folder,plan,args.kind,args.host,args.action,args.evidence)))
+            print(json.dumps(google_record(folder,plan,args.kind,args.host,args.action,args.evidence,args.quota_result)))
             save(folder / "search/summary.json",summary(folder,plan))
         elif not process(folder,args.action) or gaps:
             return 2

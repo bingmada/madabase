@@ -1,0 +1,1478 @@
+{
+  "mode": "public",
+  "full": false,
+  "buildIds": {
+    "main": "4OzewgfNE4RPOmcvLMBKv",
+    "affiliate": "2MVVsCR7Rs0hT4axz34iU"
+  },
+  "checked": 39,
+  "sitemaps": [
+    {
+      "host": "baby.madabase.com",
+      "urls": 227,
+      "plannedMerges": 0,
+      "added": [],
+      "removed": [],
+      "errors": []
+    },
+    {
+      "host": "homeoffice.madabase.com",
+      "urls": 234,
+      "plannedMerges": 0,
+      "added": [],
+      "removed": [],
+      "errors": []
+    },
+    {
+      "host": "madabase.com",
+      "urls": 14,
+      "plannedMerges": 0,
+      "added": [],
+      "removed": [],
+      "errors": []
+    },
+    {
+      "host": "network.madabase.com",
+      "urls": 188,
+      "plannedMerges": 0,
+      "added": [],
+      "removed": [],
+      "errors": []
+    },
+    {
+      "host": "pets.madabase.com",
+      "urls": 176,
+      "plannedMerges": 0,
+      "added": [],
+      "removed": [],
+      "errors": []
+    },
+    {
+      "host": "smarthome.madabase.com",
+      "urls": 229,
+      "plannedMerges": 0,
+      "added": [],
+      "removed": [],
+      "errors": []
+    }
+  ],
+  "redirects": [
+    {
+      "url": "https://network.madabase.com/editorial-policy",
+      "status": 308,
+      "location": "https://madabase.com/editorial-policy",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/editorial-policy",
+      "status": 308,
+      "location": "https://madabase.com/editorial-policy",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/editorial-policy",
+      "status": 308,
+      "location": "https://madabase.com/editorial-policy",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/editorial-policy",
+      "status": 308,
+      "location": "https://madabase.com/editorial-policy",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/editorial-policy",
+      "status": 308,
+      "location": "https://madabase.com/editorial-policy",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/infant-car-seats-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/infant-car-seats-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-car-seats-vs-alternatives",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/convertible-car-seats-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-car-seats-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/convertible-car-seats-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/belt-positioning-booster-seats-vs-alternatives",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/belt-positioning-booster-seats-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/full-size-strollers-compatibility-and-fit-guide",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/full-size-strollers-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/jogging-strollers-vs-alternatives",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/jogging-strollers-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/jogging-strollers-compatibility-and-fit-guide",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/jogging-strollers-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/jogging-strollers-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/jogging-strollers-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hip-seat-carriers-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/hip-seat-carriers-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/crib-mattresses-vs-alternatives",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/crib-mattresses-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/crib-mattresses-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/crib-mattresses-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/travel-cribs-playards-vs-alternatives",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/travel-cribs-playards-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/travel-cribs-playards-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/travel-cribs-playards-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-vs-alternatives",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/table-booster-seats-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/table-booster-seats-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-food-makers-compatibility-and-fit-guide",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/baby-food-makers-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/structured-diaper-bags-setup-and-daily-workflow",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/structured-diaper-bags-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-humidifiers-vs-alternatives",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/nursery-humidifiers-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-humidifiers-compatibility-and-fit-guide",
+      "status": 308,
+      "location": "https://baby.madabase.com/guides/nursery-humidifiers-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/microchip-pet-feeders-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/microchip-pet-feeders-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/microchip-pet-feeders-setup-and-daily-workflow",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/microchip-pet-feeders-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-vs-alternatives",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-compatibility-and-fit-guide",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/motorized-smart-pet-doors-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/motorized-smart-pet-doors-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/treat-dispensing-pet-cameras-vs-alternatives",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/treat-dispensing-pet-cameras-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/treat-dispensing-pet-cameras-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/treat-dispensing-pet-cameras-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/open-top-self-cleaning-litter-boxes-vs-alternatives",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/open-top-self-cleaning-litter-boxes-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/top-entry-litter-boxes-vs-alternatives",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/top-entry-litter-boxes-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/top-entry-litter-boxes-setup-and-daily-workflow",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/top-entry-litter-boxes-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-vacuum-tools-vs-alternatives",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/pet-hair-vacuum-tools-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-vacuum-tools-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/pet-hair-vacuum-tools-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-clippers-vs-alternatives",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/pet-hair-clippers-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-nail-grinders-vs-alternatives",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/pet-nail-grinders-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-dryers-vs-alternatives",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/pet-dryers-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/smart-bird-feeders-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/smart-bird-feeders-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/smart-bird-feeders-setup-and-daily-workflow",
+      "status": 308,
+      "location": "https://pets.madabase.com/guides/smart-bird-feeders-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-vs-alternatives",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ergonomic-split-keyboards-setup-and-daily-workflow",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/ergonomic-split-keyboards-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/productivity-mice-vs-alternatives",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/productivity-mice-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/productivity-mice-setup-and-daily-workflow",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/productivity-mice-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/vertical-mice-compatibility-and-fit-guide",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/vertical-mice-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/xlr-office-microphones-vs-alternatives",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/xlr-office-microphones-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/xlr-office-microphones-compatibility-and-fit-guide",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/xlr-office-microphones-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/thunderbolt-kvm-docks-setup-and-daily-workflow",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/thunderbolt-kvm-docks-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/flatbed-document-scanners-compatibility-and-fit-guide",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/flatbed-document-scanners-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/flatbed-document-scanners-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/flatbed-document-scanners-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monochrome-laser-printers-vs-alternatives",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/monochrome-laser-printers-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/adjustable-laptop-stands-setup-and-daily-workflow",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/adjustable-laptop-stands-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-vs-alternatives",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/home-office-acoustic-panels-compatibility-and-fit-guide",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/home-office-acoustic-panels-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/home-office-acoustic-panels-setup-and-daily-workflow",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/home-office-acoustic-panels-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-power-centers-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://homeoffice.madabase.com/guides/desktop-power-centers-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-smart-bulbs-vs-alternatives",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/matter-smart-bulbs-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-light-strips-vs-alternatives",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-light-strips-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-light-strips-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-light-strips-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-wall-switches-vs-alternatives",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-wall-switches-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-wall-switches-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-wall-switches-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-dimmer-switches-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-dimmer-switches-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-power-strips-vs-alternatives",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-power-strips-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-power-strips-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-power-strips-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-power-strips-setup-and-daily-workflow",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-power-strips-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/outdoor-smart-plugs-vs-alternatives",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/outdoor-smart-plugs-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/outdoor-smart-plugs-compatibility-and-fit-guide",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/outdoor-smart-plugs-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/outdoor-smart-plugs-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/outdoor-smart-plugs-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/mmwave-presence-sensors-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/mmwave-presence-sensors-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-contact-sensors-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-contact-sensors-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-contact-sensors-setup-and-daily-workflow",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-contact-sensors-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-motion-sensors-setup-and-daily-workflow",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-motion-sensors-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-curtain-motors-vs-alternatives",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-curtain-motors-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-curtain-motors-compatibility-and-fit-guide",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-curtain-motors-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/whole-home-energy-monitors-vs-alternatives",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/whole-home-energy-monitors-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-irrigation-controllers-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-irrigation-controllers-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-scene-buttons-setup-and-daily-workflow",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-scene-buttons-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-home-sirens-compatibility-and-fit-guide",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-home-sirens-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/outdoor-security-cameras-vs-alternatives",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/outdoor-security-cameras-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/floodlight-security-cameras-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/floodlight-security-cameras-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/robot-vacuums-vs-alternatives",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/robot-vacuums-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/robot-vacuums-compatibility-and-fit-guide",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/robot-vacuums-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/robot-mops-compatibility-and-fit-guide",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/robot-mops-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-speakers-ownership-cost-and-maintenance",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-speakers-buying-guide",
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-speakers-setup-and-daily-workflow",
+      "status": 308,
+      "location": "https://smarthome.madabase.com/guides/smart-speakers-buying-guide",
+      "errors": []
+    }
+  ],
+  "assetsChecked": 128,
+  "failed": 0,
+  "failures": [],
+  "results": [
+    {
+      "url": "https://madabase.com/",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/privacy",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/editorial-policy",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/setups",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/guides/deco-be63-vs-be67-vs-be85-buying-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/aqara-hub-m3-home-assistant-matter-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/privacy",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/privacy",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/privacy",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/privacy",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/privacy",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/papablic-safeguardplus-p8-plus-bottle-washer",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/momcozy-deepclean-d8-bottle-washer",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/best/momcozy-deepclean-d8-vs-kleanpal-pro",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/bottle-washer-vs-sterilizer-vs-dryer-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/robot-vacuums-buying-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-buying-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-buying-guide",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/amazon-eero-7-mesh-wifi-router",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/reviews/amazon-eero-pro-7-mesh-wifi-router",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/best/eero-7-vs-eero-pro-7",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/guides/deco-be63-ethernet-backhaul-setup",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/tapo-p125m-vs-p110m",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/tapo-p110m-energy-monitoring-smart-plug",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/tapo-p125m-matter-smart-plug",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/compatibility/ethernet",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/tools/mesh-node-and-backhaul-planner",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/setups",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/setups",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/setups",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/setups",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/setups",
+      "status": 200,
+      "cache": null,
+      "errors": []
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/18-536e344942e9442c.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/221-04b418d9be29b4c2.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/229-e0c3a571a4fbfb9c.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/363-7bfe13bb1bc55e7b.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/664-6d821dc1aacb6b48.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/764-fd9f94b0cec6e510.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/850-237988ed6e6be446.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/977-50e63185f2a42882.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/%5Bslug%5D/page-911d4459de5fed4b.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/best/%5Bslug%5D/page-b024e5d21ed300cb.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/guides/%5Bslug%5D/page-561c52b03a796e60.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/layout-74edd17396b197ca.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/page-c1ed26f6cfed18a1.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/reviews/%5Bslug%5D/page-67df7e11bc9d988a.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/setups/page-5ee7fbc0278c0618.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/main-app-c5e1dd1bbdc9fb1a.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/webpack-c766d0bb1c9d0f26.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/css/bf4c21b9daafa183.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/css/d7eb464ea890ee41.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/css/dcea8f4ae89724cb.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/18-536e344942e9442c.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/221-04b418d9be29b4c2.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/229-e0c3a571a4fbfb9c.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/363-7bfe13bb1bc55e7b.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/664-6d821dc1aacb6b48.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/764-fd9f94b0cec6e510.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/850-237988ed6e6be446.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/977-50e63185f2a42882.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/app/%5Bslug%5D/page-911d4459de5fed4b.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/app/guides/%5Bslug%5D/page-561c52b03a796e60.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/app/layout-74edd17396b197ca.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/app/page-c1ed26f6cfed18a1.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/app/setups/page-5ee7fbc0278c0618.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/main-app-c5e1dd1bbdc9fb1a.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/webpack-c766d0bb1c9d0f26.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/css/bf4c21b9daafa183.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/css/d7eb464ea890ee41.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/css/dcea8f4ae89724cb.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/18-536e344942e9442c.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/403-129f19357da07339.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/489-7239d0684fc3678d.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/664-6d821dc1aacb6b48.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/862-96f9688e97a0db3d.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/902-f78e3ca17f4ae275.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/app/editorial-policy/page-fd0abc948801dea2.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/app/layout-e4107607588b8ad7.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/app/page-f92572cb0c3467bf.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/app/privacy/page-fd0abc948801dea2.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/app/setups/page-38ea00d0225b8d59.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/main-app-c5e1dd1bbdc9fb1a.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/webpack-d3210641ebdf48bd.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://madabase.com/_next/static/css/c85f6b75a5614bc5.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/18-536e344942e9442c.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/221-04b418d9be29b4c2.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/229-e0c3a571a4fbfb9c.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/363-7bfe13bb1bc55e7b.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/664-6d821dc1aacb6b48.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/764-fd9f94b0cec6e510.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/850-237988ed6e6be446.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/977-50e63185f2a42882.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/%5Bslug%5D/page-911d4459de5fed4b.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/best/%5Bslug%5D/page-b024e5d21ed300cb.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/compatibility/%5Btopic%5D/page-12127e43f942286e.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/guides/%5Bslug%5D/page-561c52b03a796e60.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/layout-74edd17396b197ca.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/page-c1ed26f6cfed18a1.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/reviews/%5Bslug%5D/page-67df7e11bc9d988a.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/setups/page-5ee7fbc0278c0618.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/tools/%5Bslug%5D/page-d21d481b1c2b7da3.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/main-app-c5e1dd1bbdc9fb1a.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/webpack-c766d0bb1c9d0f26.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/css/bf4c21b9daafa183.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/css/d7eb464ea890ee41.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/css/dcea8f4ae89724cb.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/18-536e344942e9442c.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/221-04b418d9be29b4c2.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/229-e0c3a571a4fbfb9c.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/363-7bfe13bb1bc55e7b.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/664-6d821dc1aacb6b48.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/764-fd9f94b0cec6e510.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/850-237988ed6e6be446.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/977-50e63185f2a42882.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/app/%5Bslug%5D/page-911d4459de5fed4b.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/app/guides/%5Bslug%5D/page-561c52b03a796e60.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/app/layout-74edd17396b197ca.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/app/page-c1ed26f6cfed18a1.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/app/setups/page-5ee7fbc0278c0618.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/main-app-c5e1dd1bbdc9fb1a.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/webpack-c766d0bb1c9d0f26.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/css/bf4c21b9daafa183.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/css/d7eb464ea890ee41.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/css/dcea8f4ae89724cb.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/18-536e344942e9442c.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/221-04b418d9be29b4c2.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/229-e0c3a571a4fbfb9c.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/363-7bfe13bb1bc55e7b.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/664-6d821dc1aacb6b48.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/764-fd9f94b0cec6e510.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/850-237988ed6e6be446.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/977-50e63185f2a42882.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/app/%5Bslug%5D/page-911d4459de5fed4b.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/app/guides/%5Bslug%5D/page-561c52b03a796e60.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/app/layout-74edd17396b197ca.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/app/page-c1ed26f6cfed18a1.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/app/reviews/%5Bslug%5D/page-67df7e11bc9d988a.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/app/setups/page-5ee7fbc0278c0618.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/main-app-c5e1dd1bbdc9fb1a.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/webpack-c766d0bb1c9d0f26.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/css/bf4c21b9daafa183.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/css/d7eb464ea890ee41.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/css/dcea8f4ae89724cb.css",
+      "status": 200,
+      "errors": []
+    }
+  ],
+  "retailerLinksFollowed": false,
+  "javascriptExecuted": false
+}

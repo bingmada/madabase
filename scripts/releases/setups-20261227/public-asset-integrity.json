@@ -1,0 +1,902 @@
+{
+  "checked": 128,
+  "failed": [],
+  "results": [
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/18-536e344942e9442c.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "92d7cfa169323aa15202a9f6aa1394a6ae571ea8ef14c092721200a922ef3cc9",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/221-04b418d9be29b4c2.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "6892dab1e3076903384d73d1e7f17b4e2b8e9973133a1785a4300a64b2071d9e",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/229-e0c3a571a4fbfb9c.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "fe1da369528340daff26616d007d3807ebab799b5125de0c0255097cfee0b5a1",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/363-7bfe13bb1bc55e7b.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "02f350cd1a46604d28843fe8fd7bafcfef70620d23ee950afd79223c96e7eaf1",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/664-6d821dc1aacb6b48.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a9aa1686c9d127267fa7dc62395df4f7fdb1e962e073b29a7d1fe8f0d118e483",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "93eec16597906f7062efe1283e2b999470b9fb78d79ffee21992c9862d31649d",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/764-fd9f94b0cec6e510.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "582cdb4ef282c9c67c310a37c15f9650a55527cb0ed090ed5269133d92682409",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/850-237988ed6e6be446.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "e7d3c2c7d04fad89d076d10a598415ccd0086db33fe0c44b4189716d11478f4e",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "0d30e73d8f3c24eee6941dd0861b15e22d943c0aec3bfc571eecfecb0e06b7c3",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/977-50e63185f2a42882.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "c6d9dc1ae183315313bc579f607d56e0871fe14f74afa4d51ebb73280a326491",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/%5Bslug%5D/page-911d4459de5fed4b.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "f70922f2b4c8c98649265f0edf8094b11e5bd819b029ef5e8a3c3e5c45fb1a1b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/best/%5Bslug%5D/page-b024e5d21ed300cb.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "89f48c2dbf7668429b2bdc1bf4837ae770dd4394c51f6693bec513ab26de4288",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/guides/%5Bslug%5D/page-561c52b03a796e60.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "e57d2b2b8f9e4e50f614aba2ee2f7e69eff8d9581572e9427be8480afa332435",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/layout-74edd17396b197ca.js",
+      "matches": true,
+      "attempts": 2,
+      "sha256": "93bba32eaf0c2c1edfa1940195f28695cd0524d33f6176e66a9a5ed7a967357c",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/page-c1ed26f6cfed18a1.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "9925be5087c3688d0c6d613f1c3ab868e0a37f54092d016a48fa9f9365523e8a",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/reviews/%5Bslug%5D/page-67df7e11bc9d988a.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "d0cd8e7e00482b02ed399f2e4d78e4f290c66ad0c549e5e04f1a6414ccd1447b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/app/setups/page-5ee7fbc0278c0618.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "46e07080890809fc8b23c928aee9310a87d6be46a7df813f82124185faf7b20b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/main-app-c5e1dd1bbdc9fb1a.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "d5c259bc2121839345eca990ded49f6b07db33e117fb437246848935a11b6eaf",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/chunks/webpack-c766d0bb1c9d0f26.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a9daaf873fca2859f743ecc6e3d56c539cd2a4a50a4836370f60220e90ccaadc",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/css/bf4c21b9daafa183.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "c6cc612bbdb1bb520c73b9db0d2bf5d3d0d02d8967d29e60cb3e071036428879",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/css/d7eb464ea890ee41.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "7ae856bdc2bba5aba9ab36e67d1a6b47ca31ba7191d2754752f9f51c91b8cab4",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://baby.madabase.com/_next/static/css/dcea8f4ae89724cb.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a069ab865f6b0980d6e705822e7edf6089875ec589a03b45b21c194c4413d93b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/18-536e344942e9442c.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "92d7cfa169323aa15202a9f6aa1394a6ae571ea8ef14c092721200a922ef3cc9",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/221-04b418d9be29b4c2.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "6892dab1e3076903384d73d1e7f17b4e2b8e9973133a1785a4300a64b2071d9e",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/229-e0c3a571a4fbfb9c.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "fe1da369528340daff26616d007d3807ebab799b5125de0c0255097cfee0b5a1",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/363-7bfe13bb1bc55e7b.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "02f350cd1a46604d28843fe8fd7bafcfef70620d23ee950afd79223c96e7eaf1",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/664-6d821dc1aacb6b48.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a9aa1686c9d127267fa7dc62395df4f7fdb1e962e073b29a7d1fe8f0d118e483",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "93eec16597906f7062efe1283e2b999470b9fb78d79ffee21992c9862d31649d",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/764-fd9f94b0cec6e510.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "582cdb4ef282c9c67c310a37c15f9650a55527cb0ed090ed5269133d92682409",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/850-237988ed6e6be446.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "e7d3c2c7d04fad89d076d10a598415ccd0086db33fe0c44b4189716d11478f4e",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "0d30e73d8f3c24eee6941dd0861b15e22d943c0aec3bfc571eecfecb0e06b7c3",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/977-50e63185f2a42882.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "c6d9dc1ae183315313bc579f607d56e0871fe14f74afa4d51ebb73280a326491",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/app/%5Bslug%5D/page-911d4459de5fed4b.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "f70922f2b4c8c98649265f0edf8094b11e5bd819b029ef5e8a3c3e5c45fb1a1b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/app/guides/%5Bslug%5D/page-561c52b03a796e60.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "e57d2b2b8f9e4e50f614aba2ee2f7e69eff8d9581572e9427be8480afa332435",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/app/layout-74edd17396b197ca.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "93bba32eaf0c2c1edfa1940195f28695cd0524d33f6176e66a9a5ed7a967357c",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/app/page-c1ed26f6cfed18a1.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "9925be5087c3688d0c6d613f1c3ab868e0a37f54092d016a48fa9f9365523e8a",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/app/setups/page-5ee7fbc0278c0618.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "46e07080890809fc8b23c928aee9310a87d6be46a7df813f82124185faf7b20b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/main-app-c5e1dd1bbdc9fb1a.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "d5c259bc2121839345eca990ded49f6b07db33e117fb437246848935a11b6eaf",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/chunks/webpack-c766d0bb1c9d0f26.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a9daaf873fca2859f743ecc6e3d56c539cd2a4a50a4836370f60220e90ccaadc",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/css/bf4c21b9daafa183.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "c6cc612bbdb1bb520c73b9db0d2bf5d3d0d02d8967d29e60cb3e071036428879",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/css/d7eb464ea890ee41.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "7ae856bdc2bba5aba9ab36e67d1a6b47ca31ba7191d2754752f9f51c91b8cab4",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://homeoffice.madabase.com/_next/static/css/dcea8f4ae89724cb.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a069ab865f6b0980d6e705822e7edf6089875ec589a03b45b21c194c4413d93b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/18-536e344942e9442c.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "92d7cfa169323aa15202a9f6aa1394a6ae571ea8ef14c092721200a922ef3cc9",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/403-129f19357da07339.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "4408aa1a49b0080e25ba44222723bc3381fa8c7788f7da4ca6e29d9ed9a4612d",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/489-7239d0684fc3678d.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "c32af998a52c7704fff5422ad36df9f4d85a1071392303548e5542250437cb4e",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/664-6d821dc1aacb6b48.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a9aa1686c9d127267fa7dc62395df4f7fdb1e962e073b29a7d1fe8f0d118e483",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/862-96f9688e97a0db3d.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "b23daa40533939556939b4eb2791a90640ec8a754b2cd5d3c735bec03d635451",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "0d30e73d8f3c24eee6941dd0861b15e22d943c0aec3bfc571eecfecb0e06b7c3",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/902-f78e3ca17f4ae275.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "4d117046ec9ef00b96cc9deef78a91e8196a1c3b9e5ebab8e4b7d562f681a001",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/app/editorial-policy/page-fd0abc948801dea2.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "26c10a315c2290a31054767c928542a1252f2ebbe750b2e4db5bc18fd0cf8e8c",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/app/layout-e4107607588b8ad7.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "d0407cc3b8ef39b97d774bf07754687493827deaac2f3820a4d10c83417d9efd",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/app/page-f92572cb0c3467bf.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "146b513fdc0a0b024e5346ac449ff697f2d2e15384dec937831cabc8d3557bbb",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/app/privacy/page-fd0abc948801dea2.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "26c10a315c2290a31054767c928542a1252f2ebbe750b2e4db5bc18fd0cf8e8c",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/app/setups/page-38ea00d0225b8d59.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "ef737b5e0c50bb3b1ba093f7b6402113dd9a5a8479ada99998b40ed52d0144be",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/main-app-c5e1dd1bbdc9fb1a.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "d5c259bc2121839345eca990ded49f6b07db33e117fb437246848935a11b6eaf",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/chunks/webpack-d3210641ebdf48bd.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "8862beced84ba4adb31f9a1beeebdfaef36ea84dba213598366d9fa66ac3566e",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://madabase.com/_next/static/css/c85f6b75a5614bc5.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "731701b422c9e0ceb85e7d52bc2a177e39863c6f9cb807a306873dc55e945a3d",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/18-536e344942e9442c.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "92d7cfa169323aa15202a9f6aa1394a6ae571ea8ef14c092721200a922ef3cc9",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/221-04b418d9be29b4c2.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "6892dab1e3076903384d73d1e7f17b4e2b8e9973133a1785a4300a64b2071d9e",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/229-e0c3a571a4fbfb9c.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "fe1da369528340daff26616d007d3807ebab799b5125de0c0255097cfee0b5a1",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/363-7bfe13bb1bc55e7b.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "02f350cd1a46604d28843fe8fd7bafcfef70620d23ee950afd79223c96e7eaf1",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/664-6d821dc1aacb6b48.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a9aa1686c9d127267fa7dc62395df4f7fdb1e962e073b29a7d1fe8f0d118e483",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "93eec16597906f7062efe1283e2b999470b9fb78d79ffee21992c9862d31649d",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/764-fd9f94b0cec6e510.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "582cdb4ef282c9c67c310a37c15f9650a55527cb0ed090ed5269133d92682409",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/850-237988ed6e6be446.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "e7d3c2c7d04fad89d076d10a598415ccd0086db33fe0c44b4189716d11478f4e",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "0d30e73d8f3c24eee6941dd0861b15e22d943c0aec3bfc571eecfecb0e06b7c3",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/977-50e63185f2a42882.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "c6d9dc1ae183315313bc579f607d56e0871fe14f74afa4d51ebb73280a326491",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/%5Bslug%5D/page-911d4459de5fed4b.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "f70922f2b4c8c98649265f0edf8094b11e5bd819b029ef5e8a3c3e5c45fb1a1b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/best/%5Bslug%5D/page-b024e5d21ed300cb.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "89f48c2dbf7668429b2bdc1bf4837ae770dd4394c51f6693bec513ab26de4288",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/compatibility/%5Btopic%5D/page-12127e43f942286e.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "40240af1422b0fbb4ef2b1df4f31085c477b27de300744d45ebd5b5a4dd4bbaf",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/guides/%5Bslug%5D/page-561c52b03a796e60.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "e57d2b2b8f9e4e50f614aba2ee2f7e69eff8d9581572e9427be8480afa332435",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/layout-74edd17396b197ca.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "93bba32eaf0c2c1edfa1940195f28695cd0524d33f6176e66a9a5ed7a967357c",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/page-c1ed26f6cfed18a1.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "9925be5087c3688d0c6d613f1c3ab868e0a37f54092d016a48fa9f9365523e8a",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/reviews/%5Bslug%5D/page-67df7e11bc9d988a.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "d0cd8e7e00482b02ed399f2e4d78e4f290c66ad0c549e5e04f1a6414ccd1447b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/setups/page-5ee7fbc0278c0618.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "46e07080890809fc8b23c928aee9310a87d6be46a7df813f82124185faf7b20b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/app/tools/%5Bslug%5D/page-d21d481b1c2b7da3.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "0694e8afb46e88c3479e81c2d537601d793aad7ff75cbf2d2d28ec1335569d63",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/main-app-c5e1dd1bbdc9fb1a.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "d5c259bc2121839345eca990ded49f6b07db33e117fb437246848935a11b6eaf",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/chunks/webpack-c766d0bb1c9d0f26.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a9daaf873fca2859f743ecc6e3d56c539cd2a4a50a4836370f60220e90ccaadc",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/css/bf4c21b9daafa183.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "c6cc612bbdb1bb520c73b9db0d2bf5d3d0d02d8967d29e60cb3e071036428879",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/css/d7eb464ea890ee41.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "7ae856bdc2bba5aba9ab36e67d1a6b47ca31ba7191d2754752f9f51c91b8cab4",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://network.madabase.com/_next/static/css/dcea8f4ae89724cb.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a069ab865f6b0980d6e705822e7edf6089875ec589a03b45b21c194c4413d93b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/18-536e344942e9442c.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "92d7cfa169323aa15202a9f6aa1394a6ae571ea8ef14c092721200a922ef3cc9",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/221-04b418d9be29b4c2.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "6892dab1e3076903384d73d1e7f17b4e2b8e9973133a1785a4300a64b2071d9e",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/229-e0c3a571a4fbfb9c.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "fe1da369528340daff26616d007d3807ebab799b5125de0c0255097cfee0b5a1",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/363-7bfe13bb1bc55e7b.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "02f350cd1a46604d28843fe8fd7bafcfef70620d23ee950afd79223c96e7eaf1",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/664-6d821dc1aacb6b48.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a9aa1686c9d127267fa7dc62395df4f7fdb1e962e073b29a7d1fe8f0d118e483",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "93eec16597906f7062efe1283e2b999470b9fb78d79ffee21992c9862d31649d",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/764-fd9f94b0cec6e510.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "582cdb4ef282c9c67c310a37c15f9650a55527cb0ed090ed5269133d92682409",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/850-237988ed6e6be446.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "e7d3c2c7d04fad89d076d10a598415ccd0086db33fe0c44b4189716d11478f4e",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "0d30e73d8f3c24eee6941dd0861b15e22d943c0aec3bfc571eecfecb0e06b7c3",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/977-50e63185f2a42882.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "c6d9dc1ae183315313bc579f607d56e0871fe14f74afa4d51ebb73280a326491",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/app/%5Bslug%5D/page-911d4459de5fed4b.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "f70922f2b4c8c98649265f0edf8094b11e5bd819b029ef5e8a3c3e5c45fb1a1b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/app/guides/%5Bslug%5D/page-561c52b03a796e60.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "e57d2b2b8f9e4e50f614aba2ee2f7e69eff8d9581572e9427be8480afa332435",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/app/layout-74edd17396b197ca.js",
+      "matches": true,
+      "attempts": 2,
+      "sha256": "93bba32eaf0c2c1edfa1940195f28695cd0524d33f6176e66a9a5ed7a967357c",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/app/page-c1ed26f6cfed18a1.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "9925be5087c3688d0c6d613f1c3ab868e0a37f54092d016a48fa9f9365523e8a",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/app/setups/page-5ee7fbc0278c0618.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "46e07080890809fc8b23c928aee9310a87d6be46a7df813f82124185faf7b20b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/main-app-c5e1dd1bbdc9fb1a.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "d5c259bc2121839345eca990ded49f6b07db33e117fb437246848935a11b6eaf",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/chunks/webpack-c766d0bb1c9d0f26.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a9daaf873fca2859f743ecc6e3d56c539cd2a4a50a4836370f60220e90ccaadc",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/css/bf4c21b9daafa183.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "c6cc612bbdb1bb520c73b9db0d2bf5d3d0d02d8967d29e60cb3e071036428879",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/css/d7eb464ea890ee41.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "7ae856bdc2bba5aba9ab36e67d1a6b47ca31ba7191d2754752f9f51c91b8cab4",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://pets.madabase.com/_next/static/css/dcea8f4ae89724cb.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a069ab865f6b0980d6e705822e7edf6089875ec589a03b45b21c194c4413d93b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/18-536e344942e9442c.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "92d7cfa169323aa15202a9f6aa1394a6ae571ea8ef14c092721200a922ef3cc9",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/221-04b418d9be29b4c2.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "6892dab1e3076903384d73d1e7f17b4e2b8e9973133a1785a4300a64b2071d9e",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/229-e0c3a571a4fbfb9c.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "fe1da369528340daff26616d007d3807ebab799b5125de0c0255097cfee0b5a1",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/363-7bfe13bb1bc55e7b.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "02f350cd1a46604d28843fe8fd7bafcfef70620d23ee950afd79223c96e7eaf1",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/664-6d821dc1aacb6b48.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a9aa1686c9d127267fa7dc62395df4f7fdb1e962e073b29a7d1fe8f0d118e483",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/678-009a3064563a306d.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "93eec16597906f7062efe1283e2b999470b9fb78d79ffee21992c9862d31649d",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/764-fd9f94b0cec6e510.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "582cdb4ef282c9c67c310a37c15f9650a55527cb0ed090ed5269133d92682409",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/850-237988ed6e6be446.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "e7d3c2c7d04fad89d076d10a598415ccd0086db33fe0c44b4189716d11478f4e",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "0d30e73d8f3c24eee6941dd0861b15e22d943c0aec3bfc571eecfecb0e06b7c3",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/977-50e63185f2a42882.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "c6d9dc1ae183315313bc579f607d56e0871fe14f74afa4d51ebb73280a326491",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/app/%5Bslug%5D/page-911d4459de5fed4b.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "f70922f2b4c8c98649265f0edf8094b11e5bd819b029ef5e8a3c3e5c45fb1a1b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/app/guides/%5Bslug%5D/page-561c52b03a796e60.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "e57d2b2b8f9e4e50f614aba2ee2f7e69eff8d9581572e9427be8480afa332435",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/app/layout-74edd17396b197ca.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "93bba32eaf0c2c1edfa1940195f28695cd0524d33f6176e66a9a5ed7a967357c",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/app/page-c1ed26f6cfed18a1.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "9925be5087c3688d0c6d613f1c3ab868e0a37f54092d016a48fa9f9365523e8a",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/app/reviews/%5Bslug%5D/page-67df7e11bc9d988a.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "d0cd8e7e00482b02ed399f2e4d78e4f290c66ad0c549e5e04f1a6414ccd1447b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/app/setups/page-5ee7fbc0278c0618.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "46e07080890809fc8b23c928aee9310a87d6be46a7df813f82124185faf7b20b",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/main-app-c5e1dd1bbdc9fb1a.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "d5c259bc2121839345eca990ded49f6b07db33e117fb437246848935a11b6eaf",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/chunks/webpack-c766d0bb1c9d0f26.js",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a9daaf873fca2859f743ecc6e3d56c539cd2a4a50a4836370f60220e90ccaadc",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/css/bf4c21b9daafa183.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "c6cc612bbdb1bb520c73b9db0d2bf5d3d0d02d8967d29e60cb3e071036428879",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/css/d7eb464ea890ee41.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "7ae856bdc2bba5aba9ab36e67d1a6b47ca31ba7191d2754752f9f51c91b8cab4",
+      "curlStatus": 0
+    },
+    {
+      "url": "https://smarthome.madabase.com/_next/static/css/dcea8f4ae89724cb.css",
+      "matches": true,
+      "attempts": 1,
+      "sha256": "a069ab865f6b0980d6e705822e7edf6089875ec589a03b45b21c194c4413d93b",
+      "curlStatus": 0
+    }
+  ]
+}

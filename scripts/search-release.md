@@ -11,7 +11,7 @@
 
 ## Google Search Console
 
-使用已登录的 Chrome，打开 [madabase.com 域名资源](https://search.google.com/search-console/sitemaps?resource_id=sc-domain%3Amadabase.com)。只处理明确列为 missing 的任务。执行动作前用命令领取，并检查输出的精确网址。以下命令的版本、种类和主机取自当前清单。
+使用已登录的 Chrome，打开 [madabase.com 域名资源](https://search.google.com/search-console/sitemaps?resource_id=sc-domain%3Amadabase.com)。首次提交只处理明确列为 missing 的任务。执行动作前用命令领取，并检查输出的精确网址。以下命令的版本、种类和主机取自当前清单。
 
 ```sh
 python3 scripts/search_release.py claim <版本> --kind <sitemap或homepage> --host <域名>
@@ -23,6 +23,12 @@ python3 scripts/search_release.py block <版本> --kind <种类> --host <域名>
 - homepage 任务仅用于变动首页。网址检查出来后核实页面当前显示的完整 URL，等待上一个结果消失。点击 Request indexing 并等到 Indexing requested 和 priority crawl queue 回执后才确认。仅 URL is on Google 不能证明刚刚提交。不要提交商家网址。
 - 每个任务在 claim、confirm、block 之间只执行一次外部动作。遇到已领取、结果未知、超时、验证码、授权缺失或配额限制，先回读实际状态。已有确认可补记证据，无法证实时保留阻断项并报告。无法从现有回执判断是否送达时禁止自动重发。出现验证码或登录时交由用户在原界面处理。
 - IndexNow 的 HTTP 200 计为已接收，202 等待进一步验证，超时保留 unknown。已确认、已发但未确认的批次都不会自动重发。可在 [Bing IndexNow](https://www.bing.com/webmasters/indexnow?siteUrl=https://madabase.com/) 辅助核对主机和近期计数，明细可能延迟。抓取排队与搜索收录分别报告。
+
+### 首页请求遇到当日配额限制
+
+当 GSC 返回 Quota Exceeded 时，记录具体网址、实际提示和是否已发送，停止同一资源当天的后续请求。仅当 Google 明确拒绝该次请求时，使用 `block` 加 `--quota-result rejected`。已领取且确定从未发送的后续请求可以加 `--quota-result not-sent`。证据必须包含完整网址与 Quota Exceeded。超时、登录、验证码、已经排队或其他结果不明确的情况一律不得加这两个标记。
+
+隔天且距记录已满 24 小时，先核对最新生产版本和现有回执。仅对确定未送达且仍需执行的单个首页，运行 `python3 scripts/search_release.py reclaim-quota <版本> --kind homepage --host <完整域名>`。该命令核对版本、保留原始记录并重新领取，本身不会发送请求。核对输出后按原有流程发起一次、回读结果并 confirm 或 block。遇到新的配额限制就停下。常规 watch 不会自动重发已领取的 Google 任务。
 
 ## 补漏
 

@@ -1,0 +1,10 @@
+{
+  "revision": "472b9b1b8f29546c558a0b538b5c3309fa46b2f8",
+  "url": "https://homeoffice.madabase.com/",
+  "kind": "homepage",
+  "status": "blocked",
+  "startedAt": "2026-12-27T02:45:05+00:00",
+  "evidence": "BLOCK https://homeoffice.madabase.com/ | GSC displayed Quota Exceeded after live test. Request explicitly rejected for exceeding daily quota. Try again tomorrow. No queue confirmation.",
+  "recordedAt": "2026-12-27T02:49:07+00:00",
+  "quotaResult": "rejected"
+}
