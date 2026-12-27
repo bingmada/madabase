@@ -77,6 +77,8 @@ export type Product = Publishable & {
 };
 
 export type AffiliateOffer = {
+  /** Short model name for a shopping link on a page comparing multiple variants. */
+  purchaseModel?: string;
   merchant: string;
   url: string;
   label: string;

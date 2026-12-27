@@ -338,7 +338,7 @@ const paths: Record<string, TaskPaths> = {
   "homeoffice:video-call-setup-guide": {
     keep: "Keep the built-in camera, existing light and audio path when the test call already meets the job. Change one remaining bottleneck at a time.",
     choices: [
-      { when: "If face lighting remains inadequate after trying placement and brightness.", label: "Compare Litra Glow placement and power requirements", href: "/reviews/logitech-litra-glow" },
+      { when: "If face lighting remains inadequate after trying placement and brightness.", label: "Compare Litra Glow and Beam mounting options", href: "/reviews/logitech-litra-glow" },
       { when: "If a fixed camera upgrade is still useful after checking light, framing and the meeting app.", label: "Check MX Brio host, mount and image-control limits", href: "/reviews/logitech-mx-brio-4k-webcam" },
     ],
   },

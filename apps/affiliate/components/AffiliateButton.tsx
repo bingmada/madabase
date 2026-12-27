@@ -53,8 +53,11 @@ export function AffiliateButton({
   const networkUsListing = site === "network" && isAmazon && /^https:\/\/(?:www\.)?amazon\.com\//i.test(href);
   const amazonLabel = networkUsListing ? "Amazon US" : "Amazon";
   const merchantName = offer.merchant.replace(/\s+via\s+CJ$/i, "");
-  const visibleLabel = appearance ? `Check price at ${isAmazon ? "Amazon US" : merchantName}` : isAmazon
-    ? modelLabel ? `Check ${modelLabel} on ${amazonLabel}` : `Check current price & availability on ${amazonLabel}`
+  const purchaseModel = modelLabel ?? (amazonMarket === "us" ? offer.purchaseModel : undefined);
+  const visibleLabel = isAmazon && purchaseModel && !appearance
+    ? `Check ${purchaseModel} on ${amazonLabel}`
+    : appearance ? `Check price at ${isAmazon ? "Amazon US" : merchantName}` : isAmazon
+    ? `Check current price & availability on ${amazonLabel}`
     : `Check current price & availability at ${merchantName}`;
   const purchaseLink = useRef<HTMLAnchorElement>(null);
   const showStickyDock = useStickyCommerceDock({ enabled: sticky, buttonRef: purchaseLink, startId: stickyStartId, scopeKey: `${site}:${product.slug}:${amazonMarket}:${position}` });

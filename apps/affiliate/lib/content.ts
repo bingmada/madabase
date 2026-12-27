@@ -586,90 +586,101 @@ export const products: Product[] = [
 "amazonTitle": "Wyze Cam Pan v3 — White, 1-pack, WYZECPAN3",
 },
   {
-    site: "pet",
-    slug: "litter-genie-plus-pail",
-    asin: "B007IRMTXE",
-    amazonDetailUrl: "https://www.amazon.com/dp/B007IRMTXE",
-    seoTitle: "Litter Genie Plus Pail Guide: Refill Fit, Capacity & Cost",
-    updatedAt: "October 31, 2026",
-    evidenceMode: "official-spec",
-    researchNote: "Current official Plus Pail description, full relevant use/refill compatibility text and support FAQ read. October 31 US Silver Plus identity and four explicitly New seller-fulfilled offers observed. No individual seller return policy, odor performance, refill yield or received-package test; the old Easy Roll ASIN is not relabeled Plus.",
-    sources: [
-  {
-    "name": "Litter Genie Plus Pail",
-    "url": "https://www.littergenie.com/products/litter-genie-plus-pail",
-    "note": "Official included items, capacity framing, refill duration, compatible refills, and operating steps."
+    "asin": "B0CVHHF5MR",
+    "amazonTitle": "Litter Genie Style Pail with Standard Refill",
+    "updatedAt": "December 27, 2026",
+    "evidenceMode": "official-spec",
+    "rating": 0,
+    "scores": [],
+    "priceBand": "$",
+    "site": "pet",
+    "slug": "litter-genie-plus-pail",
+    "name": "Litter Genie Style Pail",
+    "brand": "Litter Genie",
+    "category": "home-care",
+    "image": "/images/affiliate/pet-litter-genie-plus-pail.webp",
+    "imageAlt": "A cat at home",
+    "amazonDetailUrl": "https://www.amazon.com/dp/B0CVHHF5MR",
+    "seoTitle": "Litter Genie Plus vs Style Pail: Refills and Daily Cost",
+    "summary": "Replacing a Litter Genie Plus Pail? Check the refill you already own. The Style Pail linked here includes one 14-foot Standard refill, a scoop and a holder.",
+    "verdict": "For a Plus Pail that still seals well, price a compatible refill first. Choose Style if you need a new pail and have enough room to use its wide opening beside the litter box.",
+    "whyItMatters": "Two homes with one cat can use the same roll at very different rates. Every early trip to the trash uses extra film for knots.",
+    "bestFor": "A litter box several doors away from the outside bin",
+    "researchNote": "Pail contents and refill types come from Litter Genie. Actual use depends on how often you tie off a bag.",
+    "sources": [
+      {
+        "name": "Litter Genie Style Pail",
+        "url": "https://www.littergenie.com/products/litter-genie-style-pail",
+        "note": "Pail opening, included scoop and holder, refill options and one-cat estimates."
+      },
+      {
+        "name": "Litter Genie Plus Pail",
+        "url": "https://www.littergenie.com/products/litter-genie-plus-pail",
+        "note": "Plus Pail refill options for existing owners."
+      },
+      {
+        "name": "Litter Genie refill chart",
+        "url": "https://www.littergenie.com/pages/litter-genie-refill-to-pail-compatibility-chart",
+        "note": "Identify the pail before selecting a cartridge."
+      },
+      {
+        "name": "Litter Genie Style Pail with Standard Refill on Amazon US",
+        "url": "https://www.amazon.com/dp/B0CVHHF5MR",
+        "note": "Style Pail with one 14-foot Standard refill."
+      }
+    ],
+    "editorialSections": [
+      {
+        "heading": "Start with the cartridge in the cupboard",
+        "body": "If you bought Standard refills for a Plus Pail, compare that box with the Style bundle. Both use Standard continuous film. Easy Roll uses a separate tear-off system. Check the pail name on the refill chart before stocking up."
+      },
+      {
+        "heading": "Two different clocks run in the same pail",
+        "body": "Litter Genie describes up to 14 days of waste capacity for one cat. The included Standard refill may last up to two months under the brand’s one-cat estimate. A full bag means a trip to the trash, while an empty cartridge means a trip to the store."
+      },
+      {
+        "heading": "Estimate the cost from one roll",
+        "body": "Write the date on the cartridge when you start it. Divide the refill price by the weeks it lasts. If you take a small bag outside every evening anyway, a covered bin and your usual bags may be simpler."
+      },
+      {
+        "heading": "Leave space for the scoop",
+        "body": "Try the motion with a loaded scoop before you fit the pail under a shelf. Leave room to lift the lid, slide the handle and remove a tied bag without carrying it over the clean litter."
+      }
+    ],
+    "pros": [
+      "Wide opening for the scoop",
+      "Includes a scoop holder and starter refill"
+    ],
+    "cons": [
+      "Ongoing refill expense",
+      "Frequent bag changes use more film"
+    ],
+    "specs": {
+      "ASIN": "B0CVHHF5MR",
+      "Selected bundle": "Style Pail with one 14-foot Standard refill",
+      "Also included": "Scoop and holder",
+      "Refill format": "Continuous film"
+    },
+    "evidence": [
+      "Measure lid clearance",
+      "Check local Standard refill availability",
+      "Compare the cost per week with your current bin"
+    ],
+    "alternatives": [
+      "Keep a functioning Plus Pail when the cartridge is the only expense.",
+      "Consider a covered bin for daily outdoor trash runs."
+    ],
+    "offers": [
+      {
+        "merchant": "Amazon US",
+        "url": "https://www.amazon.com/dp/B0CVHHF5MR?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "label": "View the Style Pail on Amazon",
+        "purchaseModel": "Style Pail",
+        "priceNote": "Check the one-time purchase and 14-foot Standard refill selection."
+      }
+    ],
+    "purchaseCheck": "Choose the Style Pail bundle B0CVHHF5MR with one 14-foot Standard refill. Check the refill family before reusing supplies from another pail."
   },
-  {
-    "name": "Litter Genie refill-to-pail compatibility",
-    "url": "https://www.littergenie.com/pages/litter-genie-refill-to-pail-compatibility-chart",
-    "note": "Text distinguishes square continuous film from Easy Roll tear-off bags; Plus product page lists Standard, Jumbo and Jumbo Eco."
-  },
-  {
-    "name": "Litter Genie support FAQ",
-    "url": "https://www.littergenie.com/pages/support-faq",
-    "note": "Relevant pail use and Easy Roll/square-refill differences read; duration figures remain conditional manufacturer examples."
-  },
-  {
-    "name": "Amazon Silver Plus Pail",
-    "url": "https://www.amazon.com/dp/B007IRMTXE",
-    "note": "October 31 selected Plus identity and four New seller-fulfilled offers observed; no featured offer or seller-specific return window established."
-  }
-],
-    editorialSections: [
-  {
-    "heading": "The Silver Plus Pail uses a corrected listing",
-    "body": "The current link is B007IRMTXE, Silver Plus Pail with a square refill. The previous B09V399NTV is Easy Roll with tear-off bags, which does not make the two refill systems interchangeable. The October 31 Silver selection had separate seller-fulfilled offers and no featured offer. Compare the seller, full delivered cost and that seller’s return conditions before choosing one; Amazon fulfillment or a particular return window is not established here."
-  },
-  {
-    "heading": "Refill compatibility is the recurring-cost decision",
-    "body": "Litter Genie lists Standard, Jumbo, and Jumbo Eco square refills as compatible with the Plus Pail. Compare live refill cost and local availability before buying the pail; a low initial price can be misleading when the refill system is inconvenient."
-  },
-  {
-    "heading": "Duration claims depend on one-cat use",
-    "body": "The brand frames the pail as holding up to 14 days of soiled litter for one cat and the included refill as lasting up to two and a half months. Scoop size, litter type, number of cats, bag length, and emptying preference can shorten both figures."
-  },
-  {
-    "heading": "Containment begins after prompt scooping",
-    "body": "The pail can contain tied-off waste between trash runs, but it does not clean the box, improve litter performance, or solve urine and odor sources elsewhere in the room. Keep the scoop-drop-lock routine and normal box cleaning separate."
-  }
-],
-    name: "Litter Genie Plus Pail",
-    brand: "Litter Genie",
-    category: "home-care",
-    image: "/images/affiliate/pet-litter-genie-plus-pail.webp",
-    summary: "Silver Plus Pail with a square-refill system. The buying link now matches Plus rather than Easy Roll; compare seller-fulfilled offers and recurring refill cost.",
-    verdict: "Consider Plus Pail when its square refills, disposal routine and current seller terms suit the home. Compare the total refill and delivery cost with keeping a suitable lidded bin. Neither the 14-day capacity nor the refill-duration headline is a measured result for this household.",
-    whyItMatters: "Odor control often fails after the box is scooped. A disposal pail can make daily maintenance easier if refill cost and placement are acceptable.",
-    bestFor: "Apartments where litter odor control is the priority",
-    priceBand: "$",
-    rating: 0,
-    scores: [],
-    pros: ["Keeps scooped litter contained near the box", "Useful for multi-day trash routines", "Small footprint for bathrooms or closets"],
-    cons: ["Refills add recurring cost", "Does not replace litter-box cleaning"],
-    specs: {
-  "ASIN": "B007IRMTXE; Silver Plus Pail with square refill",
-  "Product type": "Litter disposal pail",
-  "Brand capacity framing": "Up to 14 days for one cat",
-  "Included refill framing": "Up to 2.5 months for one cat",
-  "Compatible refill families": "Standard, Jumbo, and Jumbo Eco square refills listed",
-  "Before buying": "Confirm color, bundle, refill type, seller, and recurring cost",
-  "Historical mismatch": "B09V399NTV is Easy Roll, a different tear-off refill system, and is not this Plus Pail buying link."
-},
-    evidence: ["Confirm ASIN B09V399NTV, Plus Pail model, color, included refill, scoop, and seller", "Compare current compatible-refill price and availability", "Treat 14-day and 2.5-month figures as brand maxima dependent on one-cat usage", "Use with prompt scooping and regular litter-box cleaning rather than as an odor-source shortcut"],
-    alternatives: ["Choose a covered trash can if refill cost is the main concern.", "Use better litter and ventilation if odor starts before scooping."],
-    offers: [
-  {
-    "merchant": "Amazon US",
-    "url": "https://www.amazon.com/dp/B007IRMTXE?tag=madapets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
-    "label": "Compare Silver Plus Pail offers on Amazon",
-    "priceNote": "Choose Silver Plus Pail with square refill. Compare the specific seller, condition, delivery cost and return policy; no featured offer was observed."
-  }
-],
-
-"amazonTitle": "Litter Genie Plus Pail — Silver, Square Refill",
-"purchaseCheck": "Select Silver Plus Pail B007IRMTXE and the required square Standard/Jumbo/Jumbo Eco refill. Easy Roll tear-off bags are a different system. Current offers were seller-fulfilled with no featured offer; check the actual seller, condition, delivered price and seller-specific return terms.",
-},
   {
     "site": "pet",
     "slug": "petfusion-ultimate-dog-bed",
@@ -1386,53 +1397,93 @@ export const products: Product[] = [
 "researchNote": "Research-based guide; no hands-on, installed-fit, durability, comfort or performance test. November 1 exact merchant identity checks are separate from manufacturer specifications and any earlier manual review. Recheck the actual supplied model, accessories and current seller terms.",
 },
   {
-    site: "homeoffice",
-    slug: "logitech-litra-glow",
-    asin: "B097QZGRCQ",
-    amazonTitle: "Logitech Litra Glow 946-000001 · Graphite",
-    seoTitle: "Logitech Litra Glow Guide: Mount, Controls & Call-Lighting Fit",
-    updatedAt: "November 1, 2026",
-    evidenceMode: "official-spec",
-    researchNote: "Research-based guide; no hands-on, installed-fit, durability, comfort or performance test. November 1 exact merchant identity checks are separate from manufacturer specifications and any earlier manual review. Recheck the actual supplied model, accessories and current seller terms.",
-    sources: [
-  {
-    "name": "Logitech Litra Glow",
-    "url": "https://www.logitech.com/en-us/products/lighting/litra-glow.946-000001.html",
-    "note": "Official mounting, diffusion, controls, compatibility, and product details."
+    "asin": "B0BSQXDS71",
+    "amazonTitle": "Logitech G Litra Beam (Graphite)",
+    "updatedAt": "December 27, 2026",
+    "evidenceMode": "official-spec",
+    "rating": 0,
+    "scores": [],
+    "priceBand": "$",
+    "site": "homeoffice",
+    "slug": "logitech-litra-glow",
+    "name": "Logitech G Litra Beam",
+    "brand": "Logitech",
+    "category": "meetings",
+    "image": "/images/affiliate/homeoffice-desk-light-realistic.webp",
+    "imageAlt": "A desk lighting layout showing working space beside the screen",
+    "seoTitle": "Logitech Litra Glow vs Litra Beam for Video Calls",
+    "summary": "Litra Glow clips to a display. The linked Litra Beam stands on the desk, so you can move the light away from reflections in your glasses without moving the webcam.",
+    "verdict": "Choose Litra Beam if a webcam already occupies the bezel or a second monitor blocks your light. Keep a well-positioned Litra Glow if you need the desk space more than a wider range of angles.",
+    "whyItMatters": "A monitor arm moves a clipped light every time you adjust the screen. A separate stand lets you keep one lighting position while switching between the laptop and the big display.",
+    "bestFor": "Video calls with a crowded monitor edge",
+    "researchNote": "Compared Logitech mounting and control options. No independent light output or color measurements.",
+    "editorialSections": [
+      {
+        "heading": "What changes if you already have a Litra Glow?",
+        "body": "The Glow’s monitor mount saves desk space and travels with the screen. Beam needs room for its base and a clear path for the long light. Before ordering, put a book where the base would go and swing your monitor through its usual positions. Watch the lower corner as well as the arm."
+      },
+      {
+        "heading": "Move the reflection past the lens",
+        "body": "Open a meeting preview with your glasses on. Keep the webcam still and move the light sideways, then higher, until the bright stripe drops out of the lenses. If one cheek goes dark first, try turning the desk slightly toward a window before adding another light."
+      },
+      {
+        "heading": "A second setup for the evening",
+        "body": "The same brightness can wash out a face once the window goes dark. Set brightness and color with the onboard controls. If the computer supports G HUB, save a second preset and compare both in the meeting app you actually use."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Logitech G Litra Beam",
+        "url": "https://www-gaming.logitech.com/en-us/shop/p/litra-beam-streaming-light",
+        "note": "TrueSoft light, adjustable stand, physical controls and G HUB presets."
+      },
+      {
+        "name": "Logitech Litra Glow",
+        "url": "https://www.logitech.com/en-us/products/lighting/litra-glow.946-000001.html",
+        "note": "The monitor mount used for the Glow comparison."
+      },
+      {
+        "name": "Logitech G Litra Beam (Graphite) on Amazon US",
+        "url": "https://www.amazon.com/dp/B0BSQXDS71",
+        "note": "Graphite desktop Litra Beam selection with stand."
+      }
+    ],
+    "pros": [
+      "Light position stays independent of the display",
+      "Brightness and color controls on the light",
+      "Can sit away from the webcam mount"
+    ],
+    "cons": [
+      "The base needs desk space",
+      "The long light can overlap a second display"
+    ],
+    "specs": {
+      "ASIN": "B0BSQXDS71",
+      "Linked model": "Litra Beam in Graphite",
+      "Positioning": "Adjustable desktop stand",
+      "Light": "TrueSoft LED key light",
+      "Controls": "Onboard buttons or optional G HUB presets"
+    },
+    "evidence": [
+      "Trace the USB cable route to an available power source",
+      "Check clearance behind both screens",
+      "Preview the reflection with glasses on"
+    ],
+    "alternatives": [
+      "Keep Litra Glow for a free desk surface.",
+      "Choose a task lamp if the problem is reading paper notes."
+    ],
+    "offers": [
+      {
+        "merchant": "Amazon US",
+        "url": "https://www.amazon.com/dp/B0BSQXDS71?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "label": "View Litra Beam on Amazon",
+        "purchaseModel": "Litra Beam",
+        "priceNote": "Choose the Graphite stand version. Check the base, USB cable and available desk depth."
+      }
+    ],
+    "purchaseCheck": "The linked B0BSQXDS71 is Litra Beam in Graphite with a desk stand. For Litra Glow’s monitor-mount setup, keep the space above the screen free."
   },
-  {
-    "name": "Exact US Amazon selection B097QZGRCQ",
-    "url": "https://www.amazon.com/dp/B097QZGRCQ",
-    "note": "November 1, 2026, US 10001: exact selection, New offer and named seller observed. Visible return label recorded; detailed eligibility and exceptions were not fully expanded for this selection. Recheck condition, package and live terms."
-  }
-],
-    editorialSections: [
-      { heading: "A face light is different from a monitor light bar", body: "Litra Glow is designed to put diffused light toward the face near the camera. It is not the best choice when the actual goal is illuminating the keyboard, notes, or the entire room; compare a task lamp or monitor bar for those jobs." },
-      { heading: "Mount fit decides whether compact lighting stays compact", body: "Check monitor thickness and shape, laptop-lid strength, webcam location, vents, screen controls, and wall clearance. The mount should hold the light near the camera without blocking the lens or forcing the display into an awkward position." },
-      { heading: "Save a repeatable call setup", body: "Use a meeting preview to tune brightness, color, camera exposure, and angle for the room's normal window conditions. Record a comfortable preset and verify that the controls or supported software remain convenient on the computers used for calls." },
-    ],
-    name: "Logitech Litra Glow",
-    brand: "Logitech",
-    category: "meetings",
-    image: "/images/affiliate/homeoffice-logitech-litra-glow.webp",
-    summary: "A research-based Litra Glow guide covering mount fit, camera placement, glare, controls, power, and whether a compact face light matches the real desk-lighting job.",
-    verdict: "Logitech Litra Glow is the simpler recurring-call option when a compact diffused face light solves the problem. Skip it when the desk surface or room—not the face near the camera—is what needs illumination.",
-    whyItMatters: "Most bad video calls are lighting problems before they are webcam problems. A compact front light can make a normal laptop or webcam feed look cleaner and less shadowy.",
-    bestFor: "Laptop and monitor-based video calls in dim rooms",
-    priceBand: "$",
-    rating: 0,
-    scores: [],
-    pros: ["Compact face-light role is clearer than a general desk lamp", "Diffused official design targets close camera use", "Mount avoids adding a conventional lamp base to the desk"],
-    cons: ["Does not replace task or room lighting", "Mount can conflict with monitor shape, webcam, or laptop lid", "This guide does not independently measure color accuracy, heat, or long-session comfort"],
-    specs: { ASIN: "B097QZGRCQ", "Light type": "Compact diffused face light", "Primary use": "Video calls and streaming near the camera", "Before buying": "Confirm mount, camera clearance, power, controls, seller, bundle, and return terms", "Evidence basis": "Logitech official page and exact Amazon listing" },
-    evidence: ["Confirm ASIN B097QZGRCQ, selected bundle, seller, and current return window", "Measure monitor or laptop fit and check whether the mount conflicts with the webcam", "Use a call preview to test glasses glare, screen reflection, window backlight, and reachable controls", "Compare against a task lamp or monitor light bar when face exposure is not the only job"],
-    alternatives: ["Choose BenQ ScreenBar Halo if desk illumination matters more than face lighting.", "Use a regular lamp if it can sit in front of you without glare."],
-    offers: [
-      { merchant: "Amazon US", url: "https://www.amazon.com/dp/B097QZGRCQ?tag=bingmada-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl", label: "Check price on Amazon", priceNote: "Confirm ASIN B097QZGRCQ, seller, live price, and availability." },
-    ],
-
-"purchaseCheck": "Select Litra Glow Graphite 946-000001 / B097QZGRCQ for face lighting near the camera. Check monitor-edge support, webcam clearance, supplied USB cable and adequate USB power. G HUB controls require a supported computer; physical controls are separate. It is not a desk lamp, and diffuse light does not guarantee glare-free glasses or eye comfort.",
-},
   {
     site: "homeoffice",
     slug: "benq-screenbar-halo",
@@ -1486,7 +1537,7 @@ export const products: Product[] = [
   "Controller": "Wireless, rechargeable; confirm supplied package"
 },
     evidence: ["Confirm ASIN B0DK59YKRS and ScreenBar Halo 2 compatibility with the monitor shape and bezel", "Check whether the wireless controller, backlight, and motion sensor matter for your desk", "Compare with Logitech Litra Glow for camera-focused lighting"],
-    alternatives: ["Choose Logitech Litra Glow if your main issue is how your face looks on calls.", "Choose a standard desk lamp if you need room lighting, not just desktop lighting."],
+    alternatives: ["Consider a Litra Beam beside the screen if your face is too dark on calls.", "Choose a standard desk lamp if you need room lighting, not just desktop lighting."],
     offers: [
       { merchant: "Amazon US", url: "https://www.amazon.com/dp/B0DK59YKRS?tag=bingmada-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl", label: "Check price on Amazon", priceNote: "Confirm ASIN B0DK59YKRS, ScreenBar Halo 2, seller, live price, and availability." },
     ],
@@ -2171,16 +2222,16 @@ export const products: Product[] = [
   {
     site: "baby",
     slug: "hatch-rest-sound-machine",
-    asin: "B0F7C6XJ3P",
-    amazonTitle: "Hatch Baby Sound Machine and Night Light",
+    asin: "B0FL4HPWHY",
+    amazonTitle: "Hatch Baby Sound Machine and Night Light (Mint)",
     seoTitle: "Hatch Baby Sound Machine Guide: Setup, Power and Subscription",
-    updatedAt: "October 8, 2026",
+    updatedAt: "December 27, 2026",
     evidenceMode: "official-spec",
     researchNote: "Current Hatch Baby support and feature documentation reviewed; no hands-on sound-level, offline, network or sleep-outcome test.",
     sources: [
       {
         "name": "Hatch Baby current product information",
-        "url": "https://www.hatch.co/baby",
+        "url": "https://www.hatch.co/baby/mint",
         "note": "Current Hatch Baby family and color choices; distinct from older Rest generation."
       },
       {
@@ -2209,12 +2260,12 @@ export const products: Product[] = [
         "note": "Current support explicitly says plugged-in use and no backup battery."
       }
     ],
-    name: "Hatch Baby Sound Machine",
+    name: "Hatch Baby Sound Machine (Mint)",
     brand: "Hatch",
     category: "sleep",
     image: "/images/affiliate/baby-hatch-rest-sound-machine.webp",
     imageAlt: "Nursery context image; the Hatch device is not shown",
-    summary: "Hatch Baby Putty guidance for app setup, physical controls, power needs and free versus subscription features, using the current generation's support information.",
+    summary: "Hatch Baby Mint guidance for app setup, physical controls, power needs and free versus subscription features, using the current generation's support information.",
     verdict: "Consider Hatch Baby when combined sound, light and app routines solve a specific need. Confirm the current generation, continuous power, network setup and trial terms; keep a simpler existing device when it already provides the routine.",
     whyItMatters: "A combined sound/light device is useful only when its actual controls solve a routine gap. Check app and network setup, continuous power, placement and paid-content terms before adding it.",
     bestFor: "Nursery sound and night-light routines",
@@ -2236,29 +2287,29 @@ export const products: Product[] = [
       "Exact current retail trial and renewal terms need confirmation; no sleep outcome is guaranteed"
     ],
     specs: {
-      "ASIN": "B0F7C6XJ3P",
+      "ASIN": "B0FL4HPWHY",
       "Product type": "Wi-Fi sound machine and night light",
-      "Current listing": "Hatch Baby, Putty",
+      "Current listing": "Hatch Baby, Mint",
       "Use case": "Sleep routine",
-      "Model boundary": "Hatch Baby Putty; Rest/Rest+ and Rest Go instructions are different.",
+      "Model boundary": "Hatch Baby Mint; Rest/Rest+ and Rest Go instructions are different.",
       "Power": "Included adapter required; Hatch Baby has no backup battery.",
       "Setup": "Hatch Sleep app and Wi-Fi required for setup; Bluetooth pairing is not arbitrary speaker playback.",
       "Subscription": "Basic lights/sleep sounds remain without Hatch+; premium content/support and included trial terms need exact offer confirmation."
     },
     evidence: [
-      "Match B0F7C6XJ3P, Putty Hatch Baby and supplied adapter rather than older Rest hardware.",
+      "Match B0FL4HPWHY, Mint Hatch Baby and supplied adapter rather than older Rest hardware.",
       "Confirm Wi-Fi/app setup, power requirements and any needed offline behavior.",
       "Read exact free/premium, trial, renewal and retailer-return terms before subscribing.",
       "Place device and cord according to current instructions; do not infer a sleep or medical benefit."
     ],
     alternatives: ["Choose a simple white-noise machine if app features are unnecessary.", "Use a separate dim night light if sound is not needed."],
     offers: [
-      { merchant: "Amazon US", url: "https://www.amazon.com/dp/B0F7C6XJ3P?tag=bingmada-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl", label: "Check price on Amazon", priceNote: "Confirm ASIN B0F7C6XJ3P, Putty color, included content, seller, live price, and availability." },
+      { merchant: "Amazon US", url: "https://www.amazon.com/dp/B0FL4HPWHY?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl", label: "View Hatch Baby in Mint on Amazon", purchaseModel: "Hatch Baby in Mint", priceNote: "Confirm ASIN B0FL4HPWHY, Mint color, included content, seller, live price, and availability." },
     ],
     "editorialSections": [
       {
-        "heading": "This link is Hatch Baby, not Rest 2nd Gen",
-        "body": "Confirm the Putty Hatch Baby selection before ordering. Its redesigned controls and current support guides are separate from Rest and Rest+. A familiar brand name does not make the older generation's power, battery, setup or subscription instructions applicable."
+        "heading": "How to spot the Hatch Baby in Mint",
+        "body": "Confirm the Mint Hatch Baby selection before ordering. Its redesigned controls and current support guides are separate from Rest and Rest+. A familiar brand name does not make the older generation's power, battery, setup or subscription instructions applicable."
       },
       {
         "heading": "Plan app setup and continuous power",
@@ -2277,7 +2328,7 @@ export const products: Product[] = [
         "body": "Compare the physical button, nightlight, brightness and app workflow with a simple light or sound machine already owned. Check the seller's selected-item return terms; Hatch's direct-store trial does not automatically apply to Amazon. Keep existing suitable gear when app routines or the combined controls would add little."
       }
     ],
-    "purchaseCheck": "Match Hatch Baby Putty B0F7C6XJ3P and the included adapter, not older Rest hardware. Confirm app/Wi-Fi setup, continuous power without battery backup and the exact included trial/renewal terms. Basic lights and sounds remain available without premium content.",
+    "purchaseCheck": "Match Hatch Baby Mint B0FL4HPWHY and the included adapter, not older Rest hardware. Confirm app/Wi-Fi setup, continuous power without battery backup and the exact included trial/renewal terms. Basic lights and sounds remain available without premium content.",
   },
 ];
 
@@ -3092,7 +3143,7 @@ export const roundups: Roundup[] = [
       },
       {
         "heading": "Hatch Baby is a separate generation with power and setup needs",
-        "body": "The linked product is Hatch Baby Putty, not Rest 2nd Gen or Rest+. Current official setup uses the app, Wi-Fi and included power adapter; the device has no battery backup. Basic sounds and lights are available without paid Hatch+ content, while the exact current retail subscription trial must be checked. Keep the device and cord out of the sleep space and follow the maker’s placement guidance, including at least three feet from the sleep area."
+        "body": "The linked product is Hatch Baby Mint, not Rest 2nd Gen or Rest+. Current official setup uses the app, Wi-Fi and included power adapter; the device has no battery backup. Basic sounds and lights are available without paid Hatch+ content, while the exact current retail subscription trial must be checked. Keep the device and cord out of the sleep space and follow the maker’s placement guidance, including at least three feet from the sleep area."
       },
       {
         "heading": "Choose a specific benefit and keep a fallback",

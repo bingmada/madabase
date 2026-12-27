@@ -1,0 +1,4594 @@
+[
+  {
+    "original": "B07B41952V",
+    "asin": "B07B41952V",
+    "trackingId": "madabasebaby-20",
+    "placements": 26,
+    "example": "https://baby.madabase.com/best/babybjorn-harmony-vs-ergobaby-omni-breeze"
+  },
+  {
+    "original": "B0CWLHSKYC",
+    "asin": "B0CWLHSKYC",
+    "trackingId": "madabasesmart-20",
+    "placements": 18,
+    "example": "https://smarthome.madabase.com/best/best-tapo-matter-smart-plug-for-energy-or-compact-control"
+  },
+  {
+    "original": "B0DB8KS8Q3",
+    "asin": "B0DB8KS8Q3",
+    "trackingId": "madabasesmart-20",
+    "placements": 17,
+    "example": "https://smarthome.madabase.com/best/aqara-t1-vs-yolink-bulldog-vs-moen-flo"
+  },
+  {
+    "original": "B0DQ19YC9H",
+    "asin": "B0DQ19YC9H",
+    "trackingId": "madabaseoffice-20",
+    "placements": 17,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B0BGPF71Q6",
+    "asin": "B0BGPF71Q6",
+    "trackingId": "madabasepets-20",
+    "placements": 16,
+    "example": "https://pets.madabase.com/"
+  },
+  {
+    "original": "B01N5FTCJE",
+    "asin": "B01N5FTCJE",
+    "trackingId": "madabaseoffice-20",
+    "placements": 15,
+    "example": "https://homeoffice.madabase.com/best/best-monitor-arms-for-home-office"
+  },
+  {
+    "original": "B0BWN22T25",
+    "asin": "B0BWN22T25",
+    "trackingId": "madabasepets-20",
+    "placements": 15,
+    "example": "https://pets.madabase.com/"
+  },
+  {
+    "original": "B0CN8QLS4K",
+    "asin": "B0CN8QLS4K",
+    "trackingId": "madabasenet-20",
+    "placements": 15,
+    "example": "https://network.madabase.com/"
+  },
+  {
+    "original": "B089QWNQXC",
+    "asin": "B089QWNQXC",
+    "trackingId": "madabasebaby-20",
+    "placements": 13,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B0BTL8B72D",
+    "asin": "B0BTL8B72D",
+    "trackingId": "madabasesmart-20",
+    "placements": 13,
+    "example": "https://smarthome.madabase.com/best/matter-starter-kit-hub-sensor-smart-plug"
+  },
+  {
+    "original": "B0BYD73PHN",
+    "asin": "B0BYD73PHN",
+    "trackingId": "madabasepets-20",
+    "placements": 13,
+    "example": "https://pets.madabase.com/"
+  },
+  {
+    "original": "B0C95R5CBW",
+    "asin": "B0C95R5CBW",
+    "trackingId": "madabasepets-20",
+    "placements": 12,
+    "example": "https://pets.madabase.com/"
+  },
+  {
+    "original": "B0CN79NZ8J",
+    "asin": "B0CN79NZ8J",
+    "trackingId": "madabasebaby-20",
+    "placements": 12,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B0CY2XFFJ5",
+    "asin": "B0CY2XFFJ5",
+    "trackingId": "madabasebaby-20",
+    "placements": 12,
+    "example": "https://baby.madabase.com/guides/adjustable-high-chairs-buying-guide"
+  },
+  {
+    "original": "B0F9987FZ4",
+    "asin": "B0F9987FZ4",
+    "trackingId": "madabasesmart-20",
+    "placements": 12,
+    "example": "https://smarthome.madabase.com/"
+  },
+  {
+    "original": "B097QZGRCQ",
+    "asin": "B0BSQXDS71",
+    "trackingId": "madabaseoffice-20",
+    "placements": 11,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B09RS1Z1ZN",
+    "asin": "B09RS1Z1ZN",
+    "trackingId": "madabasesmart-20",
+    "placements": 11,
+    "example": "https://smarthome.madabase.com/best/schlage-encode-plus-vs-aqara-u100"
+  },
+  {
+    "original": "B08KYLR6WG",
+    "asin": "B08KYLR6WG",
+    "trackingId": "madabasebaby-20",
+    "placements": 11,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B0DFCMJH5L",
+    "asin": "B0DFCMJH5L",
+    "trackingId": "madabasesmart-20",
+    "placements": 11,
+    "example": "https://smarthome.madabase.com/"
+  },
+  {
+    "original": "B0GS7FF1D6",
+    "asin": "B0GS7FF1D6",
+    "trackingId": "madabasepets-20",
+    "placements": 11,
+    "example": "https://pets.madabase.com/best/best-pet-odor-and-litter-upgrades"
+  },
+  {
+    "original": "B0B9TWY11Q",
+    "asin": "B0B9TWY11Q",
+    "trackingId": "madabasepets-20",
+    "placements": 10,
+    "example": "https://pets.madabase.com/"
+  },
+  {
+    "original": "B0BKLT853Z",
+    "asin": "B0BKLT853Z",
+    "trackingId": "madabaseoffice-20",
+    "placements": 10,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B0CD7NT4Y9",
+    "asin": "B0CD7NT4Y9",
+    "trackingId": "madabasesmart-20",
+    "placements": 10,
+    "example": "https://smarthome.madabase.com/best/eufy-e340-vs-ring-battery-doorbell-plus"
+  },
+  {
+    "original": "B0CSKBWBF6",
+    "asin": "B0CSKBWBF6",
+    "trackingId": "madabasepets-20",
+    "placements": 9,
+    "example": "https://pets.madabase.com/best/neakasa-m1-plus-vs-petkit-puramax-2"
+  },
+  {
+    "original": "B0FRS6T6HL",
+    "asin": "B0FRS6T6HL",
+    "trackingId": "madabasesmart-20",
+    "placements": 10,
+    "example": "https://smarthome.madabase.com/"
+  },
+  {
+    "original": "B017J9KPGS",
+    "asin": "B017J9KPGS",
+    "trackingId": "madabasepets-20",
+    "placements": 9,
+    "example": "https://pets.madabase.com/"
+  },
+  {
+    "original": "B06Y3PGPR2",
+    "asin": "B06Y3PGPR2",
+    "trackingId": "madabaseoffice-20",
+    "placements": 9,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B091F86N38",
+    "asin": "B091F86N38",
+    "trackingId": "madabasebaby-20",
+    "placements": 9,
+    "example": "https://baby.madabase.com/guides/baby-wraps-slings-buying-guide"
+  },
+  {
+    "original": "B09GK8LBWS",
+    "asin": "B09GK8LBWS",
+    "trackingId": "madabaseoffice-20",
+    "placements": 9,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B09QKVMMTB",
+    "asin": "B09QKVMMTB",
+    "trackingId": "madabasesmart-20",
+    "placements": 9,
+    "example": "https://madabase.com/"
+  },
+  {
+    "original": "B09YBV6PZP",
+    "asin": "B09YBV6PZP",
+    "trackingId": "madabasebaby-20",
+    "placements": 9,
+    "example": "https://baby.madabase.com/guides/hardware-mounted-baby-gates-buying-guide"
+  },
+  {
+    "original": "B0B41YH9B6",
+    "asin": "B0B41YH9B6",
+    "trackingId": "madabaseoffice-20",
+    "placements": 9,
+    "example": "https://homeoffice.madabase.com/guides/48-vs-55-inch-desk-guide"
+  },
+  {
+    "original": "B0BMLFZ4CP",
+    "asin": "B0BMLFZ4CP",
+    "trackingId": "madabasesmart-20",
+    "placements": 8,
+    "example": "https://smarthome.madabase.com/guides/smart-blind-motor-hub-local-control-guide"
+  },
+  {
+    "original": "B0BNZ4D72B",
+    "asin": "B0BNZ4D72B",
+    "trackingId": "madabaseoffice-20",
+    "placements": 9,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B0C1KXS5D5",
+    "asin": "B0C1KXS5D5",
+    "trackingId": "madabaseoffice-20",
+    "placements": 9,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B0C2FMZMHP",
+    "asin": "B0C2FMZMHP",
+    "trackingId": "madabasepets-20",
+    "placements": 9,
+    "example": "https://pets.madabase.com/"
+  },
+  {
+    "original": "B0C3DHK1LL",
+    "asin": "B0C3DHK1LL",
+    "trackingId": "madabasebaby-20",
+    "placements": 9,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B0C79PNK84",
+    "asin": "B0C79PNK84",
+    "trackingId": "madabasesmart-20",
+    "placements": 9,
+    "example": "https://smarthome.madabase.com/categories/climate"
+  },
+  {
+    "original": "B0D59KYGJ4",
+    "asin": "B0D59KYGJ4",
+    "trackingId": "madabasebaby-20",
+    "placements": 9,
+    "example": "https://baby.madabase.com/guides/convertible-baby-cribs-buying-guide"
+  },
+  {
+    "original": "B0D6FMD45L",
+    "asin": "B0D6FMD45L",
+    "trackingId": "madabasepets-20",
+    "placements": 9,
+    "example": "https://madabase.com/"
+  },
+  {
+    "original": "B0D7S8THPM",
+    "asin": "B0FZBL8HXK",
+    "trackingId": "madabasenet-20",
+    "placements": 9,
+    "example": "https://madabase.com/"
+  },
+  {
+    "original": "B0D8M6GNP3",
+    "asin": "B0D8M6GNP3",
+    "trackingId": "madabasesmart-20",
+    "placements": 9,
+    "example": "https://smarthome.madabase.com/"
+  },
+  {
+    "original": "B0DGR1VDTB",
+    "asin": "B0DGR1VDTB",
+    "trackingId": "madabasesmart-20",
+    "placements": 8,
+    "example": "https://smarthome.madabase.com/guides/robot-mops-buying-guide"
+  },
+  {
+    "original": "B0DKG52WQ4",
+    "asin": "B0DKG52WQ4",
+    "trackingId": "madabasesmart-20",
+    "placements": 9,
+    "example": "https://smarthome.madabase.com/best/best-tapo-matter-smart-plug-for-energy-or-compact-control"
+  },
+  {
+    "original": "B0FJMFYPNH",
+    "asin": "B0FJMFYPNH",
+    "trackingId": "madabasepets-20",
+    "placements": 9,
+    "example": "https://pets.madabase.com/best/best-automatic-cat-feeders"
+  },
+  {
+    "original": "B0FQYQRZQX",
+    "asin": "B0FQYQRZQX",
+    "trackingId": "madabasenet-20",
+    "placements": 9,
+    "example": "https://network.madabase.com/best/best-deco-wifi-7-mesh-for-wired-backhaul"
+  },
+  {
+    "original": "B0H2FZR33K",
+    "asin": "B0H2FZR33K",
+    "trackingId": "madabasesmart-20",
+    "placements": 9,
+    "example": "https://smarthome.madabase.com/"
+  },
+  {
+    "original": "B0HRHTZB4S",
+    "asin": "B0HRHTZB4S",
+    "trackingId": "madabasebaby-20",
+    "placements": 9,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B00MMKQOEM",
+    "asin": "B00MMKQOEM",
+    "trackingId": "madabaseoffice-20",
+    "placements": 8,
+    "example": "https://homeoffice.madabase.com/guides/usb-condenser-microphones-buying-guide"
+  },
+  {
+    "original": "B01HRSZRXM",
+    "asin": "B01HRSZRXM",
+    "trackingId": "madabasepets-20",
+    "placements": 8,
+    "example": "https://pets.madabase.com/guides/pet-hair-clippers-buying-guide"
+  },
+  {
+    "original": "B07Y5S4VWT",
+    "asin": "B07Y5S4VWT",
+    "trackingId": "madabasebaby-20",
+    "placements": 8,
+    "example": "https://baby.madabase.com/guides/infant-car-seats-buying-guide"
+  },
+  {
+    "original": "B089B7QQVK",
+    "asin": "B089B7QQVK",
+    "trackingId": "madabaseoffice-20",
+    "placements": 8,
+    "example": "https://homeoffice.madabase.com/guides/under-desk-cable-trays-buying-guide"
+  },
+  {
+    "original": "B089LGX4G6",
+    "asin": "B089LGX4G6",
+    "trackingId": "madabaseoffice-20",
+    "placements": 8,
+    "example": "https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-buying-guide"
+  },
+  {
+    "original": "B08FF4GV5C",
+    "asin": "B08FF4GV5C",
+    "trackingId": "madabasebaby-20",
+    "placements": 8,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B09LD2SXWC",
+    "asin": "B09LD2SXWC",
+    "trackingId": "madabaseoffice-20",
+    "placements": 8,
+    "example": "https://homeoffice.madabase.com/guides/sheetfed-document-scanners-buying-guide"
+  },
+  {
+    "original": "B0BHM31153",
+    "asin": "B0BHM31153",
+    "trackingId": "madabasesmart-20",
+    "placements": 8,
+    "example": "https://smarthome.madabase.com/guides/smart-ev-chargers-buying-guide"
+  },
+  {
+    "original": "B0BZSD2L1W",
+    "asin": "B0BZSD2L1W",
+    "trackingId": "madabasesmart-20",
+    "placements": 8,
+    "example": "https://smarthome.madabase.com/"
+  },
+  {
+    "original": "B0C59LKXGS",
+    "asin": "B0C59LKXGS",
+    "trackingId": "madabaseoffice-20",
+    "placements": 8,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B0CCHQ38D2",
+    "asin": "B0CCHQ38D2",
+    "trackingId": "madabasesmart-20",
+    "placements": 8,
+    "example": "https://madabase.com/"
+  },
+  {
+    "original": "B0CF5MCTZZ",
+    "asin": "B0CF5MCTZZ",
+    "trackingId": "madabasenet-20",
+    "placements": 8,
+    "example": "https://madabase.com/"
+  },
+  {
+    "original": "B0CMXK5QDD",
+    "asin": "B0CMXK5QDD",
+    "trackingId": "madabaseoffice-20",
+    "placements": 8,
+    "example": "https://homeoffice.madabase.com/guides/vertical-office-monitors-buying-guide"
+  },
+  {
+    "original": "B0CNTTVVN6",
+    "asin": "B0CNTTVVN6",
+    "trackingId": "madabaseoffice-20",
+    "placements": 8,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B0CQXMT3QC",
+    "asin": "B0CQXMT3QC",
+    "trackingId": "madabaseoffice-20",
+    "placements": 8,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B0CWLHKQNT",
+    "asin": "B0CWLHKQNT",
+    "trackingId": "madabasebaby-20",
+    "placements": 8,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B0F24K2R8T",
+    "asin": "B0F24K2R8T",
+    "trackingId": "madabasesmart-20",
+    "placements": 8,
+    "example": "https://smarthome.madabase.com/"
+  },
+  {
+    "original": "B0F4QVVW96",
+    "asin": "B0F4QVVW96",
+    "trackingId": "madabasesmart-20",
+    "placements": 8,
+    "example": "https://smarthome.madabase.com/guides/temperature-humidity-sensors-buying-guide"
+  },
+  {
+    "original": "B0F8HYWM8H",
+    "asin": "B0F8HYWM8H",
+    "trackingId": "madabaseoffice-20",
+    "placements": 8,
+    "example": "https://homeoffice.madabase.com/guides/under-desk-keyboard-trays-buying-guide"
+  },
+  {
+    "original": "B0FQC6VCDW",
+    "asin": "B0FQC6VCDW",
+    "trackingId": "madabasesmart-20",
+    "placements": 8,
+    "example": "https://smarthome.madabase.com/best/ultraloq-bolt-se-vs-aqara-u400"
+  },
+  {
+    "original": "B0FYMHKT45",
+    "asin": "B0FYMHKT45",
+    "trackingId": "madabaseoffice-20",
+    "placements": 8,
+    "example": "https://homeoffice.madabase.com/guides/office-footrests-buying-guide"
+  },
+  {
+    "original": "B0G3YCFLJT",
+    "asin": "B0G3YCFLJT",
+    "trackingId": "madabasesmart-20",
+    "placements": 8,
+    "example": "https://smarthome.madabase.com/guides/matter-hubs-bridges-buying-guide"
+  },
+  {
+    "original": "B0GXB67GWK",
+    "asin": "B0GXB67GWK",
+    "trackingId": "madabaseoffice-20",
+    "placements": 8,
+    "example": "https://homeoffice.madabase.com/guides/ultrawide-office-monitors-buying-guide"
+  },
+  {
+    "original": "B0H2YVRMNT",
+    "asin": "B0H2YVRMNT",
+    "trackingId": "madabasebaby-20",
+    "placements": 8,
+    "example": "https://baby.madabase.com/guides/structured-diaper-bags-buying-guide"
+  },
+  {
+    "original": "B007IRMTXE",
+    "asin": "B0CVHHF5MR",
+    "trackingId": "madabasepets-20",
+    "placements": 7,
+    "example": "https://pets.madabase.com/"
+  },
+  {
+    "original": "B00C03D01Q",
+    "asin": "B00C03D01Q",
+    "trackingId": "madabasesmart-20",
+    "placements": 7,
+    "example": "https://smarthome.madabase.com/best/aqara-t1-vs-yolink-bulldog-vs-moen-flo"
+  },
+  {
+    "original": "B09FM2H1N8",
+    "asin": "B09FM2H1N8",
+    "trackingId": "madabasebaby-20",
+    "placements": 7,
+    "example": "https://baby.madabase.com/guides/full-size-strollers-buying-guide"
+  },
+  {
+    "original": "B09MVKWBFF",
+    "asin": "B09MVKWBFF",
+    "trackingId": "madabasesmart-20",
+    "placements": 7,
+    "example": "https://smarthome.madabase.com/guides/smart-motion-sensors-buying-guide"
+  },
+  {
+    "original": "B09PLD1WL5",
+    "asin": "B09PLD1WL5",
+    "trackingId": "madabasebaby-20",
+    "placements": 7,
+    "example": "https://baby.madabase.com/guides/belt-positioning-booster-seats-buying-guide"
+  },
+  {
+    "original": "B09VK668CW",
+    "asin": "B0C2JQ15P3",
+    "trackingId": "madabasenet-20",
+    "placements": 7,
+    "example": "https://madabase.com/"
+  },
+  {
+    "original": "B09WN2P4F8",
+    "asin": "B09WN2P4F8",
+    "trackingId": "madabasesmart-20",
+    "placements": 7,
+    "example": "https://smarthome.madabase.com/guides/smart-scene-buttons-buying-guide"
+  },
+  {
+    "original": "B0B1X7G9J2",
+    "asin": "B0B1X7G9J2",
+    "trackingId": "madabasesmart-20",
+    "placements": 7,
+    "example": "https://smarthome.madabase.com/"
+  },
+  {
+    "original": "B0BXMNJDW3",
+    "asin": "B0BXMNJDW3",
+    "trackingId": "madabasesmart-20",
+    "placements": 7,
+    "example": "https://smarthome.madabase.com/best/best-tapo-matter-smart-plug-for-energy-or-compact-control"
+  },
+  {
+    "original": "B0C74SWVD5",
+    "asin": "B0C74SWVD5",
+    "trackingId": "madabaseoffice-20",
+    "placements": 7,
+    "example": "https://homeoffice.madabase.com/guides/thunderbolt-kvm-docks-buying-guide"
+  },
+  {
+    "original": "B0C7BKZ883",
+    "asin": "B0C7BKZ883",
+    "trackingId": "madabaseoffice-20",
+    "placements": 7,
+    "example": "https://homeoffice.madabase.com/guides/adjustable-laptop-stands-buying-guide"
+  },
+  {
+    "original": "B0D696229L",
+    "asin": "B0D696229L",
+    "trackingId": "madabasebaby-20",
+    "placements": 7,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B0DJG1731C",
+    "asin": "B0DJG1731C",
+    "trackingId": "madabasepets-20",
+    "placements": 7,
+    "example": "https://pets.madabase.com/best/best-pet-odor-and-litter-upgrades"
+  },
+  {
+    "original": "B0DKVDMPT9",
+    "asin": "B0DKVDMPT9",
+    "trackingId": "madabasenet-20",
+    "placements": 7,
+    "example": "https://network.madabase.com/best/best-deco-wifi-7-mesh-for-wired-backhaul"
+  },
+  {
+    "original": "B0FDBL5MVM",
+    "asin": "B0FDBL5MVM",
+    "trackingId": "madabaseoffice-20",
+    "placements": 7,
+    "example": "https://homeoffice.madabase.com/best/best-home-office-lighting-for-video-calls-in-small-rooms"
+  },
+  {
+    "original": "B0FX7FXQGB",
+    "asin": "B0FX7FXQGB",
+    "trackingId": "madabasesmart-20",
+    "placements": 7,
+    "example": "https://smarthome.madabase.com/guides/mmwave-presence-sensors-buying-guide"
+  },
+  {
+    "original": "B0G2921742",
+    "asin": "B0G2921742",
+    "trackingId": "madabasesmart-20",
+    "placements": 7,
+    "example": "https://smarthome.madabase.com/guides/floodlight-security-cameras-buying-guide"
+  },
+  {
+    "original": "B0H4QKZP56",
+    "asin": "B0H4QKZP56",
+    "trackingId": "madabaseoffice-20",
+    "placements": 7,
+    "example": "https://homeoffice.madabase.com/best/best-walking-pad-and-monitor-arm-setup"
+  },
+  {
+    "original": "B0H9WYN1RC",
+    "asin": "B0H9WYN1RC",
+    "trackingId": "madabasepets-20",
+    "placements": 7,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B00JX3Q28Y",
+    "asin": "B00JX3Q28Y",
+    "trackingId": "madabaseoffice-20",
+    "placements": 6,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B00NMXY2MO",
+    "asin": "B00NMXY2MO",
+    "trackingId": "madabaseoffice-20",
+    "placements": 6,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B0146QXOB0",
+    "asin": "B0146QXOB0",
+    "trackingId": "madabasepets-20",
+    "placements": 6,
+    "example": "https://pets.madabase.com/"
+  },
+  {
+    "original": "B01HHQZHRK",
+    "asin": "B01HHQZHRK",
+    "trackingId": "madabasesmart-20",
+    "placements": 6,
+    "example": "https://smarthome.madabase.com/"
+  },
+  {
+    "original": "B01MRV5YNO",
+    "asin": "B01MRV5YNO",
+    "trackingId": "madabasepets-20",
+    "placements": 6,
+    "example": "https://pets.madabase.com/guides/top-entry-litter-boxes-buying-guide"
+  },
+  {
+    "original": "B07RHZHHGN",
+    "asin": "B07RHZHHGN",
+    "trackingId": "madabasepets-20",
+    "placements": 6,
+    "example": "https://pets.madabase.com/guides/microchip-pet-feeders-buying-guide"
+  },
+  {
+    "original": "B07Z18K282",
+    "asin": "B07Z18K282",
+    "trackingId": "madabasebaby-20",
+    "placements": 6,
+    "example": "https://baby.madabase.com/guides/changing-pads-buying-guide"
+  },
+  {
+    "original": "B0876T9DQZ",
+    "asin": "B0876T9DQZ",
+    "trackingId": "madabasebaby-20",
+    "placements": 6,
+    "example": "https://baby.madabase.com/best/philips-avent-scf358-vs-baby-brezza-smart-bottle-warmer"
+  },
+  {
+    "original": "B08NXV94QM",
+    "asin": "B08NXV94QM",
+    "trackingId": "madabaseoffice-20",
+    "placements": 6,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B08VPVLF95",
+    "asin": "B08VPVLF95",
+    "trackingId": "madabasebaby-20",
+    "placements": 6,
+    "example": "https://baby.madabase.com/guides/baby-travel-systems-buying-guide"
+  },
+  {
+    "original": "B09HJTBQJF",
+    "asin": "B08529C6HS",
+    "trackingId": "madabasebaby-20",
+    "placements": 6,
+    "example": "https://baby.madabase.com/guides/stroller-wagons-buying-guide"
+  },
+  {
+    "original": "B09VGDGR4B",
+    "asin": "B09VGDGR4B",
+    "trackingId": "madabasepets-20",
+    "placements": 6,
+    "example": "https://madabase.com/"
+  },
+  {
+    "original": "B0B6QCZB3R",
+    "asin": "B0B6QCZB3R",
+    "trackingId": "madabaseoffice-20",
+    "placements": 6,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B0BFJ4CRKD",
+    "asin": "B0BFJ4CRKD",
+    "trackingId": "madabaseoffice-20",
+    "placements": 6,
+    "example": "https://homeoffice.madabase.com/best/logitech-mx-brio-vs-insta360-link-2"
+  },
+  {
+    "original": "B0BHS2JFZC",
+    "asin": "B0BHS2JFZC",
+    "trackingId": "madabasesmart-20",
+    "placements": 6,
+    "example": "https://smarthome.madabase.com/guides/matter-smart-bulbs-buying-guide"
+  },
+  {
+    "original": "B0C4W1L4B3",
+    "asin": "B0C4W1L4B3",
+    "trackingId": "madabasenet-20",
+    "placements": 6,
+    "example": "https://network.madabase.com/best/best-mesh-wifi-for-2-5gbps-internet"
+  },
+  {
+    "original": "B0C7D1318X",
+    "asin": "B0C7D1318X",
+    "trackingId": "madabasepets-20",
+    "placements": 6,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0CB13Q834",
+    "asin": "B0CB13Q834",
+    "trackingId": "madabasepets-20",
+    "placements": 6,
+    "example": "https://pets.madabase.com/guides/pet-hair-vacuum-tools-buying-guide"
+  },
+  {
+    "original": "B0CLB4GFL9",
+    "asin": "B0CLB4GFL9",
+    "trackingId": "madabasepets-20",
+    "placements": 6,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0CN7BK69P",
+    "asin": "B0CN7BK69P",
+    "trackingId": "madabaseoffice-20",
+    "placements": 6,
+    "example": "https://homeoffice.madabase.com/best/best-home-office-lighting-for-video-calls-in-small-rooms"
+  },
+  {
+    "original": "B0CNTVXW48",
+    "asin": "B0CNTVXW48",
+    "trackingId": "madabaseoffice-20",
+    "placements": 6,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B0CPL7HRQN",
+    "asin": "B0CPL7HRQN",
+    "trackingId": "madabaseoffice-20",
+    "placements": 6,
+    "example": "https://homeoffice.madabase.com/guides/monochrome-laser-printers-buying-guide"
+  },
+  {
+    "original": "B0CS8D3KF2",
+    "asin": "B0CS8D3KF2",
+    "trackingId": "madabaseoffice-20",
+    "placements": 6,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B0CT8W9NRB",
+    "asin": "B0CT8W9NRB",
+    "trackingId": "madabasesmart-20",
+    "placements": 6,
+    "example": "https://madabase.com/"
+  },
+  {
+    "original": "B0CZNZGGS7",
+    "asin": "B0CZNZGGS7",
+    "trackingId": "madabasesmart-20",
+    "placements": 6,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0CZYSGKS6",
+    "asin": "B0CZYSGKS6",
+    "trackingId": "madabasenet-20",
+    "placements": 6,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0D6DMMY23",
+    "asin": "B0FB1W85FN",
+    "trackingId": "madabasenet-20",
+    "placements": 6,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DDTH3HX8",
+    "asin": "B0DDTH3HX8",
+    "trackingId": "madabaseoffice-20",
+    "placements": 6,
+    "example": "https://homeoffice.madabase.com/best/logitech-mx-brio-vs-insta360-link-2"
+  },
+  {
+    "original": "B0DK59YKRS",
+    "asin": "B0DK59YKRS",
+    "trackingId": "madabaseoffice-20",
+    "placements": 6,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B0DPX6H1FY",
+    "asin": "B0DPX6H1FY",
+    "trackingId": "madabasesmart-20",
+    "placements": 6,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DQVFC92P",
+    "asin": "B0DQVFC92P",
+    "trackingId": "madabasebaby-20",
+    "placements": 6,
+    "example": "https://baby.madabase.com/guides/table-booster-seats-buying-guide"
+  },
+  {
+    "original": "B0DV6G1VRY",
+    "asin": "B0DV6G1VRY",
+    "trackingId": "madabasebaby-20",
+    "placements": 6,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B0DWSK5H33",
+    "asin": "B0DWSK5H33",
+    "trackingId": "madabasesmart-20",
+    "placements": 6,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DXMFYHNV",
+    "asin": "B0DXMFYHNV",
+    "trackingId": "madabasebaby-20",
+    "placements": 6,
+    "example": "https://baby.madabase.com/guides/convertible-car-seats-buying-guide"
+  },
+  {
+    "original": "B0DYDMB8ZZ",
+    "asin": "B0DYDMB8ZZ",
+    "trackingId": "madabaseoffice-20",
+    "placements": 6,
+    "example": "https://homeoffice.madabase.com/guides/office-call-headsets-buying-guide"
+  },
+  {
+    "original": "B0F6CKH9BB",
+    "asin": "B0F6CKH9BB",
+    "trackingId": "madabasesmart-20",
+    "placements": 6,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0F7C6XJ3P",
+    "asin": "B0FL4HPWHY",
+    "trackingId": "madabasebaby-20",
+    "placements": 6,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B0F93ZBTZB",
+    "asin": "B0F93ZBTZB",
+    "trackingId": "madabasepets-20",
+    "placements": 6,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0FBGY1QXD",
+    "asin": "B0FBGY1QXD",
+    "trackingId": "madabasebaby-20",
+    "placements": 6,
+    "example": "https://baby.madabase.com/guides/bedside-bassinets-buying-guide"
+  },
+  {
+    "original": "B0FC4GVSYQ",
+    "asin": "B0FC4GVSYQ",
+    "trackingId": "madabasesmart-20",
+    "placements": 6,
+    "example": "https://smarthome.madabase.com/guides/smart-speakers-buying-guide"
+  },
+  {
+    "original": "B0G4W6R4SG",
+    "asin": "B0G4W6R4SG",
+    "trackingId": "madabasesmart-20",
+    "placements": 6,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DLN1V168",
+    "asin": "B0DLN1V168",
+    "trackingId": "madabaseoffice-20",
+    "placements": 6,
+    "example": "https://homeoffice.madabase.com/guides/vertical-mice-buying-guide"
+  },
+  {
+    "original": "B0H875ZMKF",
+    "asin": "B0H875ZMKF",
+    "trackingId": "madabasesmart-20",
+    "placements": 6,
+    "example": "https://smarthome.madabase.com/guides/smart-home-sirens-buying-guide"
+  },
+  {
+    "original": "B000FLETX8",
+    "asin": "B000FLETX8",
+    "trackingId": "madabasepets-20",
+    "placements": 5,
+    "example": "https://pets.madabase.com/guides/soft-sided-pet-carriers-buying-guide"
+  },
+  {
+    "original": "B000QWA9F8",
+    "asin": "B000QWA9F8",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/categories/travel"
+  },
+  {
+    "original": "B00APIN8H4",
+    "asin": "B00APIN8H4",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/categories/travel"
+  },
+  {
+    "original": "B00O20OCVC",
+    "asin": "B00O20OCVC",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/categories/travel"
+  },
+  {
+    "original": "B01FWAZEIU",
+    "asin": "B01FWAZEIU",
+    "trackingId": "madabasenet-20",
+    "placements": 5,
+    "example": "https://network.madabase.com/best/best-ups-for-router-and-modem"
+  },
+  {
+    "original": "B071VT9J8F",
+    "asin": "B071VT9J8F",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B0797Q5HL7",
+    "asin": "B0797Q5HL7",
+    "trackingId": "madabaseoffice-20",
+    "placements": 5,
+    "example": "https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-buying-guide"
+  },
+  {
+    "original": "B07B7NXV4R",
+    "asin": "B07B7NXV4R",
+    "trackingId": "madabasesmart-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B07N48N5GR",
+    "asin": "B07N48N5GR",
+    "trackingId": "madabaseoffice-20",
+    "placements": 5,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B07R4C4VFX",
+    "asin": "B07R4C4VFX",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/guides/hip-seat-carriers-buying-guide"
+  },
+  {
+    "original": "B07SSF4WT7",
+    "asin": "B07SSF4WT7",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B07W7DDSMZ",
+    "asin": "B07W7DDSMZ",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B07YY7BH2W",
+    "asin": "B07YY7BH2W",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://smarthome.madabase.com/guides/indoor-air-quality-monitors-buying-guide"
+  },
+  {
+    "original": "B084P3NKGD",
+    "asin": "B0FTB29NZ8",
+    "trackingId": "madabasenet-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B08DQYSNGQ",
+    "asin": "B08DQYSNGQ",
+    "trackingId": "madabaseoffice-20",
+    "placements": 5,
+    "example": "https://homeoffice.madabase.com/guides/flatbed-document-scanners-buying-guide"
+  },
+  {
+    "original": "B08JQQF9YX",
+    "asin": "B08JQQF9YX",
+    "trackingId": "madabasepets-20",
+    "placements": 5,
+    "example": "https://pets.madabase.com/guides/vehicle-pet-restraints-buying-guide"
+  },
+  {
+    "original": "B08MV5NRPZ",
+    "asin": "B08MV5NRPZ",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B08XWK4HNT",
+    "asin": "B08XWK4HNT",
+    "trackingId": "madabasenet-20",
+    "placements": 5,
+    "example": "https://network.madabase.com/best/best-2-5g-home-network-upgrades"
+  },
+  {
+    "original": "B099FL855W",
+    "asin": "B099FL855W",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/categories/gear"
+  },
+  {
+    "original": "B099FM4W4H",
+    "asin": "B099FM4W4H",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/categories/gear"
+  },
+  {
+    "original": "B09H17F8F3",
+    "asin": "B09H17F8F3",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/best/philips-avent-scf358-vs-baby-brezza-smart-bottle-warmer"
+  },
+  {
+    "original": "B09HH7HSGV",
+    "asin": "B09HH7HSGV",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/best/best-bottle-sterilizers-and-dryers"
+  },
+  {
+    "original": "B09QBR7XJD",
+    "asin": "B09QBR7XJD",
+    "trackingId": "madabasesmart-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B09Y8TLP25",
+    "asin": "B09Y8TLP25",
+    "trackingId": "madabasesmart-20",
+    "placements": 5,
+    "example": "https://smarthome.madabase.com/guides/indoor-security-cameras-buying-guide"
+  },
+  {
+    "original": "B0B5W5NKKN",
+    "asin": "B0B5W5NKKN",
+    "trackingId": "madabaseoffice-20",
+    "placements": 5,
+    "example": "https://homeoffice.madabase.com/"
+  },
+  {
+    "original": "B0BG67HG7S",
+    "asin": "B0BG67HG7S",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/best/best-bottle-sterilizers-and-dryers"
+  },
+  {
+    "original": "B0BK1CCW81",
+    "asin": "B0BK1CCW81",
+    "trackingId": "madabasepets-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0BKKYRQ31",
+    "asin": "B0BKKYRQ31",
+    "trackingId": "madabaseoffice-20",
+    "placements": 5,
+    "example": "https://homeoffice.madabase.com/guides/ergonomic-split-keyboards-buying-guide"
+  },
+  {
+    "original": "B0BTFR9NZ4",
+    "asin": "B0BTFR9NZ4",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/guides/baby-food-makers-buying-guide"
+  },
+  {
+    "original": "B0BVZC9Q31",
+    "asin": "B0BVZC9Q31",
+    "trackingId": "madabasesmart-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0BW4VYHLH",
+    "asin": "B0BW4VYHLH",
+    "trackingId": "madabasesmart-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0BXD31L4M",
+    "asin": "B0BXD31L4M",
+    "trackingId": "madabasenet-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0C1RH2K82",
+    "asin": "B0C1RH2K82",
+    "trackingId": "madabasepets-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0C2C9NHZW",
+    "asin": "B0C2C9NHZW",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/guides/nursery-humidifiers-buying-guide"
+  },
+  {
+    "original": "B0C5JSHP7M",
+    "asin": "B0C5JSHP7M",
+    "trackingId": "madabaseoffice-20",
+    "placements": 5,
+    "example": "https://homeoffice.madabase.com/guides/desktop-audio-interfaces-buying-guide"
+  },
+  {
+    "original": "B0C799BQJ3",
+    "asin": "B0C799BQJ3",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/categories/gear"
+  },
+  {
+    "original": "B0C836NB5X",
+    "asin": "B0C836NB5X",
+    "trackingId": "madabaseoffice-20",
+    "placements": 5,
+    "example": "https://homeoffice.madabase.com/categories/desks"
+  },
+  {
+    "original": "B0CBN9Z74M",
+    "asin": "B0CBN9Z74M",
+    "trackingId": "madabasesmart-20",
+    "placements": 5,
+    "example": "https://smarthome.madabase.com/best/schlage-encode-plus-vs-yale-assure-lock-2-touch"
+  },
+  {
+    "original": "B0CGWS73FK",
+    "asin": "B0CGWS73FK",
+    "trackingId": "madabasepets-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0CKVW5ZNX",
+    "asin": "B0CKVW5ZNX",
+    "trackingId": "madabasepets-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0CPT3K48S",
+    "asin": "B0DDTJPG9R",
+    "trackingId": "madabasenet-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0D12NQBC8",
+    "asin": "B0D12NQBC8",
+    "trackingId": "madabasepets-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0D5QPH3T6",
+    "asin": "B0D5QPH3T6",
+    "trackingId": "madabasesmart-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0G38NKGY1",
+    "asin": "B0G38NKGY1",
+    "trackingId": "madabasepets-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0D6Z4L6BW",
+    "asin": "B0D6Z4L6BW",
+    "trackingId": "madabasepets-20",
+    "placements": 5,
+    "example": "https://pets.madabase.com/categories/comfort"
+  },
+  {
+    "original": "B0DHJHMHFS",
+    "asin": "B0DHJHMHFS",
+    "trackingId": "madabaseoffice-20",
+    "placements": 5,
+    "example": "https://homeoffice.madabase.com/categories/meetings"
+  },
+  {
+    "original": "B0DLN46519",
+    "asin": "B0DLN46519",
+    "trackingId": "madabasesmart-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DPL81FJM",
+    "asin": "B0DPL81FJM",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B0DS6GHTNB",
+    "asin": "B0DS6GHTNB",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/categories/travel"
+  },
+  {
+    "original": "B0DV6CDXKT",
+    "asin": "B0CCD9X4QT",
+    "trackingId": "madabasenet-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DXXH3S2P",
+    "asin": "B0DXXH3S2P",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/categories/gear"
+  },
+  {
+    "original": "B0F1DV8Q7P",
+    "asin": "B0FM478KK5",
+    "trackingId": "madabasenet-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0F6CJF9M9",
+    "asin": "B0F6CJF9M9",
+    "trackingId": "madabasesmart-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0F8KFWDCP",
+    "asin": "B0F8KFWDCP",
+    "trackingId": "madabasenet-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0FG2MD3YP",
+    "asin": "B0FG2MD3YP",
+    "trackingId": "madabasesmart-20",
+    "placements": 5,
+    "example": "https://smarthome.madabase.com/best/aqara-fp300-vs-fp2"
+  },
+  {
+    "original": "B0FPJ72LKQ",
+    "asin": "B0FPJ72LKQ",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B0FVBHC3PQ",
+    "asin": "B0FVBHC3PQ",
+    "trackingId": "madabaseoffice-20",
+    "placements": 5,
+    "example": "https://homeoffice.madabase.com/categories/meetings"
+  },
+  {
+    "original": "B0G92CQ7KH",
+    "asin": "B0G92CQ7KH",
+    "trackingId": "madabaseoffice-20",
+    "placements": 5,
+    "example": "https://homeoffice.madabase.com/guides/home-office-acoustic-panels-buying-guide"
+  },
+  {
+    "original": "B0GCPJ4MBK",
+    "asin": "B0GCPJ4MBK",
+    "trackingId": "madabasebaby-20",
+    "placements": 5,
+    "example": "https://baby.madabase.com/"
+  },
+  {
+    "original": "B0GRHQGDCB",
+    "asin": "B0GRHQGDCB",
+    "trackingId": "madabasepets-20",
+    "placements": 5,
+    "example": "https://pets.madabase.com/guides/wet-food-automatic-feeders-buying-guide"
+  },
+  {
+    "original": "B0H25ZHWZ7",
+    "asin": "B0H25ZHWZ7",
+    "trackingId": "madabasepets-20",
+    "placements": 5,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0006H92QK",
+    "asin": "B0006H92QK",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/guides/xlr-office-microphones-buying-guide"
+  },
+  {
+    "original": "B0006N9I68",
+    "asin": "B0006N9I68",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B000WJ0IGA",
+    "asin": "B000WJ0IGA",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://pets.madabase.com/guides/motorized-smart-pet-doors-buying-guide"
+  },
+  {
+    "original": "B004A7X24K",
+    "asin": "B004A7X24K",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B004INGS8S",
+    "asin": "B004INGS8S",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://smarthome.madabase.com/guides/smart-irrigation-controllers-buying-guide"
+  },
+  {
+    "original": "B00A121WN6",
+    "asin": "B00A121WN6",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://network.madabase.com/best/best-wired-networking-upgrades"
+  },
+  {
+    "original": "B00JV33WJ8",
+    "asin": "B00JV33WJ8",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://pets.madabase.com/guides/pet-dryers-buying-guide"
+  },
+  {
+    "original": "B00RM5OF70",
+    "asin": "B00RM5OF70",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/desks"
+  },
+  {
+    "original": "B010S7VZI0",
+    "asin": "B010S7VZI0",
+    "trackingId": "madabasebaby-20",
+    "placements": 4,
+    "example": "https://baby.madabase.com/guides/crib-mattresses-buying-guide"
+  },
+  {
+    "original": "B01BW0AD1W",
+    "asin": "B01BW0AD1W",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://network.madabase.com/best/best-poe-switches-for-home-cameras-and-access-points"
+  },
+  {
+    "original": "B01F38Q87M",
+    "asin": "B01F38Q87M",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B01N6GD9JO",
+    "asin": "B01N6GD9JO",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/desks"
+  },
+  {
+    "original": "B076HZFY3F",
+    "asin": "B076HZFY3F",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://network.madabase.com/best/best-poe-switches-for-home-cameras-and-access-points"
+  },
+  {
+    "original": "B0779K9DG2",
+    "asin": "B0779K9DG2",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/desks"
+  },
+  {
+    "original": "B078W3QSZY",
+    "asin": "B078W3QSZY",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/guides/vertical-laptop-stands-buying-guide"
+  },
+  {
+    "original": "B07JLCJF96",
+    "asin": "B07JLCJF96",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/meetings"
+  },
+  {
+    "original": "B082FQLQVK",
+    "asin": "B082FQLQVK",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B083JKSSR5",
+    "asin": "B083JKSSR5",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://smarthome.madabase.com/guides/smart-power-strips-buying-guide"
+  },
+  {
+    "original": "B084Z5QZR2",
+    "asin": "B084Z5QZR2",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://smarthome.madabase.com/guides/smart-garage-door-controller-compatibility-hub-offline-guide"
+  },
+  {
+    "original": "B08DDFKXKC",
+    "asin": "B08DDFKXKC",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://network.madabase.com/best/arris-s33-vs-motorola-mb8611-vs-hitron-coda56"
+  },
+  {
+    "original": "B08FMSC5WZ",
+    "asin": "B08FMSC5WZ",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://network.madabase.com/best/arris-s33-vs-motorola-mb8611-vs-hitron-coda56"
+  },
+  {
+    "original": "B08H882MSC",
+    "asin": "B08H882MSC",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B08HQ2N235",
+    "asin": "B08HQ2N235",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B08LQP8CYD",
+    "asin": "B0DCXYXR71",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B08QGD9HHG",
+    "asin": "B0973T7BGL",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B08RHD97QY",
+    "asin": "B08RHD97QY",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B08XWKF55C",
+    "asin": "B08XWKF55C",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://network.madabase.com/best/best-2-5g-home-network-upgrades"
+  },
+  {
+    "original": "B08ZHGT2ZP",
+    "asin": "B08ZHGT2ZP",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://network.madabase.com/best/best-fanless-2-5gbe-switches-home-nas-mesh"
+  },
+  {
+    "original": "B093XLXGK1",
+    "asin": "B093XLXGK1",
+    "trackingId": "madabasebaby-20",
+    "placements": 4,
+    "example": "https://baby.madabase.com/categories/travel"
+  },
+  {
+    "original": "B0966YYP65",
+    "asin": "B0966YYP65",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/meetings"
+  },
+  {
+    "original": "B09DTFQMXC",
+    "asin": "B09DTFQMXC",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/desks"
+  },
+  {
+    "original": "B09MYW2ZX5",
+    "asin": "B09MYW2ZX5",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/ergonomics"
+  },
+  {
+    "original": "B09QRH6L3M",
+    "asin": "B09QRH6L3M",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://pets.madabase.com/categories/feeding"
+  },
+  {
+    "original": "B09SG2Q23M",
+    "asin": "B09SG2Q23M",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/guides/desktop-power-centers-buying-guide"
+  },
+  {
+    "original": "B09VJ1JPRT",
+    "asin": "B09VJ1JPRT",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B09ZTMMXTK",
+    "asin": "B09ZTMMXTK",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://pets.madabase.com/guides/pet-grooming-vacuum-noise-coat-cleaning-guide"
+  },
+  {
+    "original": "B0B75T6CTH",
+    "asin": "B0B75T6CTH",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0B8BMG9F6",
+    "asin": "B0B8BMG9F6",
+    "trackingId": "madabasebaby-20",
+    "placements": 4,
+    "example": "https://baby.madabase.com/categories/gear"
+  },
+  {
+    "original": "B0B9TTCVS8",
+    "asin": "B0B9TTCVS8",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0BHWS3VTZ",
+    "asin": "B0BHWS3VTZ",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0BKZ4DHNL",
+    "asin": "B0BKZ4DHNL",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://network.madabase.com/best/arris-s33-vs-motorola-mb8611-vs-hitron-coda56"
+  },
+  {
+    "original": "B0BPNTCVHS",
+    "asin": "B0BPNTCVHS",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/ergonomics"
+  },
+  {
+    "original": "B0BPSGJN7T",
+    "asin": "B0BPSGJN7T",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://network.madabase.com/"
+  },
+  {
+    "original": "B0BQJWKBMF",
+    "asin": "B0BQJWKBMF",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/ergonomics"
+  },
+  {
+    "original": "B0BRQ5ZGKZ",
+    "asin": "B0BRQ5ZGKZ",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0BSVNJVWH",
+    "asin": "B0BSVNJVWH",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/desks"
+  },
+  {
+    "original": "B0BWKTR73Y",
+    "asin": "B0BWKTR73Y",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/meetings"
+  },
+  {
+    "original": "B0BXWZMQJ3",
+    "asin": "B0BXWZMQJ3",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://smarthome.madabase.com/best/aqara-fp300-vs-fp2"
+  },
+  {
+    "original": "B0C3S52BJ9",
+    "asin": "B0C3S52BJ9",
+    "trackingId": "madabasebaby-20",
+    "placements": 4,
+    "example": "https://baby.madabase.com/categories/gear"
+  },
+  {
+    "original": "B0CGJGXFCS",
+    "asin": "B0CGJGXFCS",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://network.madabase.com/"
+  },
+  {
+    "original": "B0CH45HPZT",
+    "asin": "B0CH45HPZT",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://smarthome.madabase.com/guides/outdoor-security-cameras-buying-guide"
+  },
+  {
+    "original": "B0CJFHQZ7Y",
+    "asin": "B0CJFHQZ7Y",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0CLB51FYT",
+    "asin": "B0CLB51FYT",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0CLB5XD94",
+    "asin": "B0CLB5XD94",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0CLB5XRWH",
+    "asin": "B0CLB5XRWH",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0CNDH8RPH",
+    "asin": "B0CNDH8RPH",
+    "trackingId": "madabasebaby-20",
+    "placements": 4,
+    "example": "https://baby.madabase.com/categories/gear"
+  },
+  {
+    "original": "B0CR16KS3F",
+    "asin": "B0CR16KS3F",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/ergonomics"
+  },
+  {
+    "original": "B0CS513KPP",
+    "asin": "B0CS513KPP",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/meetings"
+  },
+  {
+    "original": "B0D6Y2KBF5",
+    "asin": "B0D6Y2KBF5",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/ergonomics"
+  },
+  {
+    "original": "B0D79FRB52",
+    "asin": "B0D79FRB52",
+    "trackingId": "madabasebaby-20",
+    "placements": 4,
+    "example": "https://baby.madabase.com/guides/travel-cribs-playards-buying-guide"
+  },
+  {
+    "original": "B0D9W9YNWD",
+    "asin": "B0D9W9YNWD",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://network.madabase.com/best/best-wired-networking-upgrades"
+  },
+  {
+    "original": "B0DCJB43TH",
+    "asin": "B0DCJB43TH",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DCLKQPXX",
+    "asin": "B0DCLKQPXX",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/desks"
+  },
+  {
+    "original": "B0DDQX3YV8",
+    "asin": "B0DDQX3YV8",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DFWN8L7V",
+    "asin": "B0H528HJT5",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DFYF2D7D",
+    "asin": "B0DFYF2D7D",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://pets.madabase.com/best/neakasa-m1-plus-vs-petkit-puramax-2"
+  },
+  {
+    "original": "B0DFYJ29XG",
+    "asin": "B0DFYJ29XG",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DFYLFFG1",
+    "asin": "B0DFYLFFG1",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DGZZJ996",
+    "asin": "B0DGZZJ996",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://network.madabase.com/"
+  },
+  {
+    "original": "B0DJ3JR93D",
+    "asin": "B0DJ3JR93D",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://pets.madabase.com/guides/pet-nail-grinders-buying-guide"
+  },
+  {
+    "original": "B0DK5XT2D7",
+    "asin": "B0DK5XT2D7",
+    "trackingId": "madabasebaby-20",
+    "placements": 4,
+    "example": "https://baby.madabase.com/categories/travel"
+  },
+  {
+    "original": "B0DKGXY4DL",
+    "asin": "B0DKGXY4DL",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://smarthome.madabase.com/guides/smart-dimmer-switches-buying-guide"
+  },
+  {
+    "original": "B0DN63SFWL",
+    "asin": "B0DN63SFWL",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DQSJN72G",
+    "asin": "B0DQSJN72G",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DSCDGD4G",
+    "asin": "B0DSCDGD4G",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://network.madabase.com/best/best-2-5g-home-network-upgrades"
+  },
+  {
+    "original": "B0DTBLB6WY",
+    "asin": "B0DTBLB6WY",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DVBP5L6Y",
+    "asin": "B0DVBP5L6Y",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://network.madabase.com/"
+  },
+  {
+    "original": "B0DWK8318H",
+    "asin": "B0DWK8318H",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0F9W85LWF",
+    "asin": "B0F9W85LWF",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://smarthome.madabase.com/guides/smart-curtain-motors-buying-guide"
+  },
+  {
+    "original": "B0FKMH755Y",
+    "asin": "B0FKMH755Y",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0FNMBRJ54",
+    "asin": "B0FNMBRJ54",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0FPRJ2ZL7",
+    "asin": "B0FPRJ2ZL7",
+    "trackingId": "madabasebaby-20",
+    "placements": 4,
+    "example": "https://baby.madabase.com/categories/gear"
+  },
+  {
+    "original": "B0FT4PX7VK",
+    "asin": "B0HBQ8HS71",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0FY5M888K",
+    "asin": "B0FY5M888K",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/guides/productivity-mice-buying-guide"
+  },
+  {
+    "original": "B0FZCJ85L3",
+    "asin": "B0FZCJ85L3",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://network.madabase.com/"
+  },
+  {
+    "original": "B0G26MGB4Y",
+    "asin": "B0C8814GKB",
+    "trackingId": "madabasenet-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0GK1LBCM2",
+    "asin": "B0GK1LBCM2",
+    "trackingId": "madabasesmart-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0GS5RKL8N",
+    "asin": "B0GS5RKL8N",
+    "trackingId": "madabaseoffice-20",
+    "placements": 4,
+    "example": "https://homeoffice.madabase.com/categories/ergonomics"
+  },
+  {
+    "original": "B0GX1RMYWR",
+    "asin": "B0GX1RMYWR",
+    "trackingId": "madabasepets-20",
+    "placements": 4,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0H6Q2G76Z",
+    "asin": "B0H6Q2G76Z",
+    "trackingId": "madabasebaby-20",
+    "placements": 4,
+    "example": "https://baby.madabase.com/best/momcozy-deepclean-d8-vs-kleanpal-pro"
+  },
+  {
+    "original": "B0000AZK4D",
+    "asin": "B0000AZK4D",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0002DHV16",
+    "asin": "B0002DHV16",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B004A7X25O",
+    "asin": "B004A7X25O",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B004OR1DTC",
+    "asin": "B004OR1DTC",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/baby-bottle-drying-rack-storage-workflow-guide"
+  },
+  {
+    "original": "B006Z0Q2SI",
+    "asin": "B006Z0Q2SI",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/guides/usb-switch-vs-kvm-vs-dock-guide"
+  },
+  {
+    "original": "B0070S62U2",
+    "asin": "B0070S62U2",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B00821FLT4",
+    "asin": "B00821FLT4",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/categories/gear"
+  },
+  {
+    "original": "B00AQM8586",
+    "asin": "B00AQM8586",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B00M7MYFAU",
+    "asin": "B07V5K6LSF",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B00MHWRYMQ",
+    "asin": "B00MHWRYMQ",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B00WD017GQ",
+    "asin": "B00WD017GQ",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://network.madabase.com/best/best-wired-networking-upgrades"
+  },
+  {
+    "original": "B011DDXGVC",
+    "asin": "B011DDXGVC",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B014VBIEZQ",
+    "asin": "B014VBIEZQ",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/diaper-caddies-buying-guide"
+  },
+  {
+    "original": "B01BGV2YP0",
+    "asin": "B01BGV2YP0",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://network.madabase.com/best/best-wired-networking-upgrades"
+  },
+  {
+    "original": "B01DOP5S9K",
+    "asin": "B01DOP5S9K",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B01E80N2E8",
+    "asin": "B01E80N2E8",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/guides/thinkcentre-m920q-upgrade-compatibility-guide"
+  },
+  {
+    "original": "B075NMVGP7",
+    "asin": "B075NMVGP7",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/guides/desktop-power-centers-buying-guide"
+  },
+  {
+    "original": "B07D19YXND",
+    "asin": "B07D19YXND",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B07SKX78PV",
+    "asin": "B07SKX78PV",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://network.madabase.com/best/best-ups-for-router-and-modem"
+  },
+  {
+    "original": "B07XGKG1T1",
+    "asin": "B07XGKG1T1",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/reusable-baby-food-pouches-buying-guide"
+  },
+  {
+    "original": "B07Y3NDMXY",
+    "asin": "B07Y3NDMXY",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0829PMJ8D",
+    "asin": "B0829PMJ8D",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/jogging-strollers-buying-guide"
+  },
+  {
+    "original": "B085JJZDFK",
+    "asin": "B085JJZDFK",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://network.madabase.com/best/best-ups-for-router-and-modem"
+  },
+  {
+    "original": "B086967C9X",
+    "asin": "B086967C9X",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B088KSW9Z7",
+    "asin": "B088KSW9Z7",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B08DFXPG64",
+    "asin": "B08DFXPG64",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/high-chair-floor-mats-buying-guide"
+  },
+  {
+    "original": "B08F2GMKQ9",
+    "asin": "B0HBQ5H68J",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B08GM64R84",
+    "asin": "B08GM64R84",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B08MBF6JMQ",
+    "asin": "B08MBF6JMQ",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://network.madabase.com/best/best-poe-switches-for-home-cameras-and-access-points"
+  },
+  {
+    "original": "B08V57NDJQ",
+    "asin": "B08V57NDJQ",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0CV3WHB7T",
+    "asin": "B0CV3WHB7T",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0911TPSSW",
+    "asin": "B0911TPSSW",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B092MQF456",
+    "asin": "B092MQF456",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0991536TH",
+    "asin": "B0991536TH",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B09968FJCW",
+    "asin": "B09968FJCW",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B099KLNM24",
+    "asin": "B099KLNM24",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://smarthome.madabase.com/guides/outdoor-smart-plugs-buying-guide"
+  },
+  {
+    "original": "B09CYNHL4S",
+    "asin": "B09CYNHL4S",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://network.madabase.com/guides/ten-gigabit-ethernet-switches-buying-guide"
+  },
+  {
+    "original": "B09G6BWM7T",
+    "asin": "B09G6BWM7T",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B09GS8LMSW",
+    "asin": "B09GS8LMSW",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B09J2CP8YS",
+    "asin": "B09J2CP8YS",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B09SXSN3XT",
+    "asin": "B09SXSN3XT",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B09T383F3Z",
+    "asin": "B09T383F3Z",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/guides/home-office-cable-management-guide"
+  },
+  {
+    "original": "B09ZLBDZTV",
+    "asin": "B0H52DGV92",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0B2KY8X4M",
+    "asin": "B0B2KY8X4M",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://smarthome.madabase.com/guides/smart-light-strips-buying-guide"
+  },
+  {
+    "original": "B0B56BFH7P",
+    "asin": "B0B56BFH7P",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://pets.madabase.com/guides/smart-bird-feeders-buying-guide"
+  },
+  {
+    "original": "B0B5ZGGWBQ",
+    "asin": "B0B5ZGGWBQ",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0B9ZTZRBX",
+    "asin": "B0C4D813FP",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0BDRK9BDV",
+    "asin": "B0BDRK9BDV",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0BGYS7731",
+    "asin": "B0BGYS7731",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://network.madabase.com/best/best-fanless-2-5gbe-switches-home-nas-mesh"
+  },
+  {
+    "original": "B0BLQ919T6",
+    "asin": "B0BLQ919T6",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0BM8VS13P",
+    "asin": "B0BM8VS13P",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0BPZYYMDC",
+    "asin": "B0BPZYYMDC",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/guides/usb-c-dock-ports-explained-guide"
+  },
+  {
+    "original": "B0BQ1CQ3YR",
+    "asin": "B0BQ1CQ3YR",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/guides/business-usb-c-monitors-vs-alternatives"
+  },
+  {
+    "original": "B0BSP7M3QJ",
+    "asin": "B0BSP7M3QJ",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/silicone-feeding-placemats-buying-guide"
+  },
+  {
+    "original": "B0BTZVYN6C",
+    "asin": "B0BTZVYN6C",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/changing-pads-buying-guide"
+  },
+  {
+    "original": "B0BW2TLQ8S",
+    "asin": "B0BW2TLQ8S",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://network.madabase.com/best/best-wired-networking-upgrades"
+  },
+  {
+    "original": "B0BZJQL119",
+    "asin": "B0BZJQL119",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/toddler-snack-containers-buying-guide"
+  },
+  {
+    "original": "B0C2B8SP3W",
+    "asin": "B0C2B8SP3W",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://smarthome.madabase.com/guides/in-wall-smart-relays-buying-guide"
+  },
+  {
+    "original": "B0C2Z75PT8",
+    "asin": "B0C2Z75PT8",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/guides/productivity-mice-buying-guide"
+  },
+  {
+    "original": "B0C4ZPBNNV",
+    "asin": "B0C4ZPBNNV",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/guides/desktop-shelf-systems-buying-guide"
+  },
+  {
+    "original": "B0C8S7SF4B",
+    "asin": "B0C8S7SF4B",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0CBNX6Q51",
+    "asin": "B0CBNX6Q51",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://smarthome.madabase.com/guides/smart-wall-switches-buying-guide"
+  },
+  {
+    "original": "B0CLV27V79",
+    "asin": "B0CLV27V79",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0CNDHQ5NT",
+    "asin": "B0CNDHQ5NT",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/roll-up-feeding-bibs-buying-guide"
+  },
+  {
+    "original": "B0CNDHY2T4",
+    "asin": "B0CNDHY2T4",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/high-chair-floor-mats-buying-guide"
+  },
+  {
+    "original": "B0CQ69VBLY",
+    "asin": "B0CQ69VBLY",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/baby-food-storage-containers-buying-guide"
+  },
+  {
+    "original": "B0CR1B8T8H",
+    "asin": "B0CR1B8T8H",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0CVJR7GDX",
+    "asin": "B0CVJR7GDX",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0CWLKD9RP",
+    "asin": "B0H4P7XX8G",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0CXBRNSC4",
+    "asin": "B0CXBRNSC4",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://network.madabase.com/best/best-2-5g-home-network-upgrades"
+  },
+  {
+    "original": "B0CYH24QZG",
+    "asin": "B0CYH24QZG",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/guides/wireless-number-pads-buying-guide"
+  },
+  {
+    "original": "B0CYM2QDJ3",
+    "asin": "B0CYM2QDJ3",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/changing-pads-buying-guide"
+  },
+  {
+    "original": "B0D14L7VZ6",
+    "asin": "B0D14L7VZ6",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/guides/mechanical-office-keyboards-buying-guide"
+  },
+  {
+    "original": "B0D2X7ZN5B",
+    "asin": "B0D2X7ZN5B",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/toddler-training-utensils-buying-guide"
+  },
+  {
+    "original": "B0D4XL94GT",
+    "asin": "B0D4XL94GT",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/toddler-straw-cups-buying-guide"
+  },
+  {
+    "original": "B0D6B7M9CH",
+    "asin": "B0D6B7M9CH",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/guides/vertical-mice-buying-guide"
+  },
+  {
+    "original": "B0D79Q4PDL",
+    "asin": "B0D79Q4PDL",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/guides/usb-switch-vs-kvm-vs-dock-guide"
+  },
+  {
+    "original": "B0D7XQ6YZ4",
+    "asin": "B0D7XQ6YZ4",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0D8CR8LHJ",
+    "asin": "B0D8CR8LHJ",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://network.madabase.com/guides/hardware-firewall-appliances-buying-guide"
+  },
+  {
+    "original": "B0D8R3TXZ9",
+    "asin": "B0D8R3TXZ9",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DCFMTQ48",
+    "asin": "B0DCFMTQ48",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DND9LFDG",
+    "asin": "B0DND9LFDG",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DSJGGHDF",
+    "asin": "B0DSJGGHDF",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0DX6KR79L",
+    "asin": "B0DX6KR79L",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/guides/desktop-power-centers-buying-guide"
+  },
+  {
+    "original": "B0DZSB9HYY",
+    "asin": "B0HBQWMDWW",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0F2M2WC8F",
+    "asin": "B0DDTH64CK",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0F649NVJL",
+    "asin": "B0F649NVJL",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0F8C53RT4",
+    "asin": "B0F8C53RT4",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/baby-food-storage-containers-buying-guide"
+  },
+  {
+    "original": "B0F9YFY3BF",
+    "asin": "B0F9YFY3BF",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/guides/low-profile-keyboards-vs-alternatives"
+  },
+  {
+    "original": "B0FC2PXZL9",
+    "asin": "B0FC2PXZL9",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0FDKQGRCK",
+    "asin": "B0FDKQGRCK",
+    "trackingId": "madabasepets-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0FH4RDV1Q",
+    "asin": "B0FH4RDV1Q",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/best/best-standing-desks-for-small-spaces"
+  },
+  {
+    "original": "B0FSGH2ZRJ",
+    "asin": "B0FSGH2ZRJ",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/travel-bottle-warmer-heating-cleaning-battery-guide"
+  },
+  {
+    "original": "B0G2ZPXJN8",
+    "asin": "B0G2ZPXJN8",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/diaper-caddies-buying-guide"
+  },
+  {
+    "original": "B0G8CTGY1W",
+    "asin": "B0G8CTGY1W",
+    "trackingId": "madabasebaby-20",
+    "placements": 3,
+    "example": "https://baby.madabase.com/guides/reusable-baby-food-pouches-buying-guide"
+  },
+  {
+    "original": "B0H53ZH9DT",
+    "asin": "B0H53ZH9DT",
+    "trackingId": "madabasenet-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0H8QXP9F5",
+    "asin": "B0H8QXP9F5",
+    "trackingId": "madabaseoffice-20",
+    "placements": 3,
+    "example": "https://homeoffice.madabase.com/guides/thunderbolt-kvm-docks-buying-guide"
+  },
+  {
+    "original": "B0HGFQDBRX",
+    "asin": "B0HGFQDBRX",
+    "trackingId": "madabasesmart-20",
+    "placements": 3,
+    "example": "https://madabase.com/setups"
+  },
+  {
+    "original": "B0002DJON4",
+    "asin": "B0002DJON4",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/pet-food-storage-containers-buying-guide"
+  },
+  {
+    "original": "B0009YJ4NG",
+    "asin": "B004PB8SNQ",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/aquarium-air-pumps-buying-guide"
+  },
+  {
+    "original": "B001VPAEQS",
+    "asin": "B001VPAEQS",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/pet-grooming-tables-buying-guide"
+  },
+  {
+    "original": "B002GHBUTK",
+    "asin": "B002GHBUTK",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/wireless-presentation-clickers-buying-guide"
+  },
+  {
+    "original": "B003M7P9YU",
+    "asin": "B003M7P9YU",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/aquarium-heaters-buying-guide"
+  },
+  {
+    "original": "B004P2NG0K",
+    "asin": "B004P2NG0K",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-slow-cookers-buying-guide"
+  },
+  {
+    "original": "B0081XIKYG",
+    "asin": "B0081XIKYG",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/dog-life-jackets-buying-guide"
+  },
+  {
+    "original": "B009NH6NR0",
+    "asin": "B009NH6NR0",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/microchip-pet-doors-vs-alternatives"
+  },
+  {
+    "original": "B00NNMB3KS",
+    "asin": "B00NNMB3KS",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/laptop-cooling-pads-buying-guide"
+  },
+  {
+    "original": "B00O0UIPTY",
+    "asin": "B00O0UIPTY",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/reviews/surefeed-microchip-pet-feeder"
+  },
+  {
+    "original": "B00OP6SVJW",
+    "asin": "B00OP6SVJW",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/hard-sided-pet-carriers-buying-guide"
+  },
+  {
+    "original": "B00P84V1VK",
+    "asin": "B00P84V1VK",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/breast-milk-storage-bags-buying-guide"
+  },
+  {
+    "original": "B00VC8DQX2",
+    "asin": "B00VC8DQX2",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/deshedding-brushes-vs-alternatives"
+  },
+  {
+    "original": "B0144B7LQQ",
+    "asin": "B0144B7LQQ",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/quick-dry-dog-towels-buying-guide"
+  },
+  {
+    "original": "B01DAGKAIM",
+    "asin": "B01DAGKAIM",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/pressure-mounted-pet-gates-buying-guide"
+  },
+  {
+    "original": "B01EBDV9BU",
+    "asin": "B01EBDV9BU",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/office-seat-cushions-buying-guide"
+  },
+  {
+    "original": "B01MEDE9WO",
+    "asin": "B01MEDE9WO",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/under-desk-cpu-holders-buying-guide"
+  },
+  {
+    "original": "B01MR5M5YQ",
+    "asin": "B01MR5M5YQ",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/dog-boots-buying-guide"
+  },
+  {
+    "original": "B01N7H7J47",
+    "asin": "B01N7H7J47",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/childproof-outlet-covers-buying-guide"
+  },
+  {
+    "original": "B06VSTLM7Z",
+    "asin": "B06VSTLM7Z",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/standing-desk-balance-boards-buying-guide"
+  },
+  {
+    "original": "B071GVGVVH",
+    "asin": "B071GVGVVH",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-ceiling-fan-controllers-buying-guide"
+  },
+  {
+    "original": "B073TDV9CN",
+    "asin": "B073TDV9CN",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/aquarium-led-lights-buying-guide"
+  },
+  {
+    "original": "B073XD4XSD",
+    "asin": "B073XD4XSD",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/wireless-dog-doorbells-buying-guide"
+  },
+  {
+    "original": "B073ZN7B52",
+    "asin": "B073ZN7B52",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/ergonomic-kneeling-chairs-buying-guide"
+  },
+  {
+    "original": "B074C9F45S",
+    "asin": "B074C9F45S",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/office-lumbar-cushions-buying-guide"
+  },
+  {
+    "original": "B075898NLN",
+    "asin": "B075898NLN",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/dog-exercise-pens-buying-guide"
+  },
+  {
+    "original": "B076QN2V4Q",
+    "asin": "B076QN2V4Q",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/childproof-cabinet-locks-buying-guide"
+  },
+  {
+    "original": "B0784HWPN6",
+    "asin": "B0784HWPN6",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/standing-desk-converters-buying-guide"
+  },
+  {
+    "original": "B0793D9WBY",
+    "asin": "B0793D9WBY",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/baby-play-gyms-buying-guide"
+  },
+  {
+    "original": "B0799Z9NH3",
+    "asin": "B0799Z9NH3",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/elevated-dog-bowls-buying-guide"
+  },
+  {
+    "original": "B079DLTG9F",
+    "asin": "B079DLTG9F",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/usb-document-cameras-buying-guide"
+  },
+  {
+    "original": "B079K734JH",
+    "asin": "B079K734JH",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/baby-food-storage-containers-buying-guide"
+  },
+  {
+    "original": "B07BGHY8Z6",
+    "asin": "B07BGHY8Z6",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/no-pull-dog-harnesses-buying-guide"
+  },
+  {
+    "original": "B07C3M678F",
+    "asin": "B07C3M678F",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/under-desk-foot-hammocks-buying-guide"
+  },
+  {
+    "original": "B07D6834FL",
+    "asin": "B07D6834FL",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/stroller-cup-holders-buying-guide"
+  },
+  {
+    "original": "B07GNVH8NM",
+    "asin": "B07GNVH8NM",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/toddler-learning-towers-buying-guide"
+  },
+  {
+    "original": "B07HFK7K8T",
+    "asin": "B07HFK7K8T",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/airline-dog-crates-buying-guide"
+  },
+  {
+    "original": "B07JH4JHTC",
+    "asin": "B07JH4JHTC",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/aquarium-canister-filters-buying-guide"
+  },
+  {
+    "original": "B07JMZYJVW",
+    "asin": "B07JMZYJVW",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/stroller-organizers-buying-guide"
+  },
+  {
+    "original": "B07KHPLFMS",
+    "asin": "B07KHPLFMS",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/pet-carrier-backpacks-buying-guide"
+  },
+  {
+    "original": "B07KNJXWD3",
+    "asin": "B07KNJXWD3",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/cat-wall-shelves-buying-guide"
+  },
+  {
+    "original": "B07PJT939B",
+    "asin": "B07PJT939B",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-vibration-sensors-buying-guide"
+  },
+  {
+    "original": "B07RZZMV62",
+    "asin": "B07RZZMV62",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/wireless-number-pads-buying-guide"
+  },
+  {
+    "original": "B07TJCMZ4T",
+    "asin": "B07TJCMZ4T",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-floor-vents-buying-guide"
+  },
+  {
+    "original": "B07TZJYSR7",
+    "asin": "B07TZJYSR7",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-garage-door-controllers-buying-guide"
+  },
+  {
+    "original": "B07VT1468W",
+    "asin": "B07VT1468W",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/collapsible-travel-pet-bowls-buying-guide"
+  },
+  {
+    "original": "B07W858MXB",
+    "asin": "B07W858MXB",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/stroller-footmuffs-buying-guide"
+  },
+  {
+    "original": "B07WW54J8Y",
+    "asin": "B07WW54J8Y",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/reviews/bc-babycare-3-in-1-potty-chair"
+  },
+  {
+    "original": "B082FPMR14",
+    "asin": "B082FPMR14",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/floor-cable-covers-buying-guide"
+  },
+  {
+    "original": "B08398BV5S",
+    "asin": "B08398BV5S",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/dog-car-seat-covers-buying-guide"
+  },
+  {
+    "original": "B0893BD69B",
+    "asin": "B0893BD69B",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/office-chair-mats-buying-guide"
+  },
+  {
+    "original": "B089HT2RDW",
+    "asin": "B089HT2RDW",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/dog-bicycle-baskets-buying-guide"
+  },
+  {
+    "original": "B08B5LRXGR",
+    "asin": "B08B5LRXGR",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/dog-bath-sprayers-buying-guide"
+  },
+  {
+    "original": "B08C56DKS5",
+    "asin": "B08C56DKS5",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/keyboard-wrist-rests-buying-guide"
+  },
+  {
+    "original": "B08C7T7L95",
+    "asin": "B08C7T7L95",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/furniture-anchor-kits-buying-guide"
+  },
+  {
+    "original": "B08CCDH8P9",
+    "asin": "B08CCDH8P9",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-under-cabinet-lights-buying-guide"
+  },
+  {
+    "original": "B08CNM6DZT",
+    "asin": "B08CNM6DZT",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/baby-bath-kneelers-buying-guide"
+  },
+  {
+    "original": "B08DHL1YDL",
+    "asin": "B08DHL1YDL",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/fido-hardware-security-keys-buying-guide"
+  },
+  {
+    "original": "B08DKQ3JG1",
+    "asin": "B08DKQ3JG1",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/monitor-light-bars-buying-guide"
+  },
+  {
+    "original": "B08GJ19G62",
+    "asin": "B08GJ19G62",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/toddler-training-utensils-buying-guide"
+  },
+  {
+    "original": "B08H9QJVNZ",
+    "asin": "B08H9QJVNZ",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/reviews/medela-harmony-manual-breast-pump"
+  },
+  {
+    "original": "B08J54C2Y8",
+    "asin": "B08J54C2Y8",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/nursing-pillows-buying-guide"
+  },
+  {
+    "original": "B08K75WMWR",
+    "asin": "B08K75WMWR",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/stroller-rain-covers-buying-guide"
+  },
+  {
+    "original": "B08ML1TSXC",
+    "asin": "B08ML1TSXC",
+    "trackingId": "madabasenet-20",
+    "placements": 2,
+    "example": "https://network.madabase.com/best/best-2-5g-home-network-upgrades"
+  },
+  {
+    "original": "B08P3YM18F",
+    "asin": "B08P3YM18F",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/receipt-scanners-buying-guide"
+  },
+  {
+    "original": "B08R29S2WB",
+    "asin": "B08R29S2WB",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/reptile-thermostat-controllers-buying-guide"
+  },
+  {
+    "original": "B08R794ZMX",
+    "asin": "B08R794ZMX",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-air-purifiers-buying-guide"
+  },
+  {
+    "original": "B08ZMY8BC8",
+    "asin": "B08ZMY8BC8",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-dehumidifiers-buying-guide"
+  },
+  {
+    "original": "B09437VRHX",
+    "asin": "B09437VRHX",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/cat-grooming-gloves-buying-guide"
+  },
+  {
+    "original": "B095L8KDT7",
+    "asin": "B095L8KDT7",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/reusable-baby-food-pouches-buying-guide"
+  },
+  {
+    "original": "B098P87YJX",
+    "asin": "B098P87YJX",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/mouse-wrist-rests-buying-guide"
+  },
+  {
+    "original": "B099MV5XMX",
+    "asin": "B099MV5XMX",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-table-lamps-buying-guide"
+  },
+  {
+    "original": "B09DMDN294",
+    "asin": "B09DMDN294",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/desk-cable-sleeves-buying-guide"
+  },
+  {
+    "original": "B09G48LHVX",
+    "asin": "B09G48LHVX",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/collapsible-wire-dog-crates-buying-guide"
+  },
+  {
+    "original": "B09J6MXJKT",
+    "asin": "B09J6MXJKT",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-propane-tank-monitors-buying-guide"
+  },
+  {
+    "original": "B0010JEJPC",
+    "asin": "B0010JEJPC",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/desktop-laminators-buying-guide"
+  },
+  {
+    "original": "B09STXZRMS",
+    "asin": "B09STXZRMS",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/vesa-monitor-adapters-buying-guide"
+  },
+  {
+    "original": "B09TD2HVVQ",
+    "asin": "B09TD2HVVQ",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/laptop-privacy-screens-buying-guide"
+  },
+  {
+    "original": "B09TSKDKCL",
+    "asin": "B09TSKDKCL",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-electric-kettles-buying-guide"
+  },
+  {
+    "original": "B09YK8KY9N",
+    "asin": "B09YK8KY9N",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-sump-pump-monitors-buying-guide"
+  },
+  {
+    "original": "B09ZCM83Q8",
+    "asin": "B09ZCM83Q8",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/cat-window-perches-buying-guide"
+  },
+  {
+    "original": "B0B2KTYW3F",
+    "asin": "B0B2KTYW3F",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/formula-mixing-pitchers-buying-guide"
+  },
+  {
+    "original": "B0B3M1Q183",
+    "asin": "B0B3M1Q183",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/toddler-snack-containers-buying-guide"
+  },
+  {
+    "original": "B0B5VPJ4MD",
+    "asin": "B0B5VPJ4MD",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/childproof-refrigerator-locks-buying-guide"
+  },
+  {
+    "original": "B0B5W2RM9D",
+    "asin": "B0B5W2RM9D",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-coffee-makers-buying-guide"
+  },
+  {
+    "original": "B0BC1Z8ZH8",
+    "asin": "B0BC1Z8ZH8",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/powder-formula-dispensers-buying-guide"
+  },
+  {
+    "original": "B0BDLGZCTY",
+    "asin": "B0BDLGZCTY",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/washable-orthopedic-pet-beds-buying-guide"
+  },
+  {
+    "original": "B0BJ16TCMS",
+    "asin": "B0BJ16TCMS",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/desk-pegboard-organizers-buying-guide"
+  },
+  {
+    "original": "B0BJ5YJ26S",
+    "asin": "B0BJ5YJ26S",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/baby-wipe-dispensers-buying-guide"
+  },
+  {
+    "original": "B0BL3L38CX",
+    "asin": "B0BL3L38CX",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/cat-exercise-wheels-buying-guide"
+  },
+  {
+    "original": "B0BML72176",
+    "asin": "B0BML72176",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/cat-scratching-posts-buying-guide"
+  },
+  {
+    "original": "B0BNMRHYG5",
+    "asin": "B0BNMRHYG5",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-wall-control-panels-buying-guide"
+  },
+  {
+    "original": "B0BQN9V4NS",
+    "asin": "B0BQN9V4NS",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/portable-dog-water-bottles-buying-guide"
+  },
+  {
+    "original": "B0BRCWP16K",
+    "asin": "B0BRCWP16K",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/automatic-aquarium-feeders-setup-and-daily-workflow"
+  },
+  {
+    "original": "B0BSMSYM9N",
+    "asin": "B0BSMSYM9N",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/ink-tank-printers-buying-guide"
+  },
+  {
+    "original": "B0BTY58CS4",
+    "asin": "B0BTY58CS4",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-tower-fans-buying-guide"
+  },
+  {
+    "original": "B0BVZLS5GZ",
+    "asin": "B0BVZLS5GZ",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/conference-speakerphones-buying-guide"
+  },
+  {
+    "original": "B0BW2FKJF1",
+    "asin": "B0BW2FKJF1",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/dog-bike-trailers-buying-guide"
+  },
+  {
+    "original": "B0BWHKQ5N9",
+    "asin": "B0BWHKQ5N9",
+    "trackingId": "madabasenet-20",
+    "placements": 2,
+    "example": "https://network.madabase.com/best/best-poe-switches-for-home-cameras-and-access-points"
+  },
+  {
+    "original": "B0BWXZWJ1C",
+    "asin": "B0BWXZWJ1C",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-hose-faucet-timers-buying-guide"
+  },
+  {
+    "original": "B0BZXT6R57",
+    "asin": "B0BZXT6R57",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-displays-buying-guide"
+  },
+  {
+    "original": "B0C2HN8D3G",
+    "asin": "B0C2HN8D3G",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/dog-cooling-bandanas-buying-guide"
+  },
+  {
+    "original": "B0C2Q2HV8Q",
+    "asin": "B0C2Q2HV8Q",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/ptz-conference-cameras-buying-guide"
+  },
+  {
+    "original": "B0C5HSCS8J",
+    "asin": "B0C5HSCS8J",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/slow-feeder-dog-bowls-buying-guide"
+  },
+  {
+    "original": "B0C614CYDN",
+    "asin": "B0C614CYDN",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/toddler-step-stools-buying-guide"
+  },
+  {
+    "original": "B0FN6VND6J",
+    "asin": "B0FN6VND6J",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/cat-gps-trackers-setup-and-daily-workflow"
+  },
+  {
+    "original": "B0C7LRR4W4",
+    "asin": "B0C7LRR4W4",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/cat-litter-disposal-systems-buying-guide"
+  },
+  {
+    "original": "B0C8MHHVPC",
+    "asin": "B0C8MHHVPC",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/stainless-steel-pet-fountains-buying-guide"
+  },
+  {
+    "original": "B0CB15QFNL",
+    "asin": "B0CB15QFNL",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/nursing-covers-buying-guide"
+  },
+  {
+    "original": "B0CCVX6FSD",
+    "asin": "B0CCVX6FSD",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-humidifiers-buying-guide"
+  },
+  {
+    "original": "B0CH3P9K1X",
+    "asin": "B0CH3P9K1X",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/desktop-teleprompters-buying-guide"
+  },
+  {
+    "original": "B0CHHZW2VK",
+    "asin": "B0CHHZW2VK",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/airtag-pet-collar-holders-setup-and-daily-workflow"
+  },
+  {
+    "original": "B0CJBHHGPG",
+    "asin": "B0CJBHHGPG",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/monitor-privacy-screens-buying-guide"
+  },
+  {
+    "original": "B0CJM9HRL8",
+    "asin": "B0CJM9HRL8",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/webcam-key-lights-buying-guide"
+  },
+  {
+    "original": "B0CJMVS4G3",
+    "asin": "B0CJMVS4G3",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-window-air-conditioners-buying-guide"
+  },
+  {
+    "original": "B0C66HKJC5",
+    "asin": "B0C66HKJC5",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-lever-locks-buying-guide"
+  },
+  {
+    "original": "B0CLLHSWRL",
+    "asin": "B0CLLHSWRL",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/mechanical-office-keyboards-buying-guide"
+  },
+  {
+    "original": "B0CLLLV8TD",
+    "asin": "B0CLLLV8TD",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/interactive-puzzle-feeders-buying-guide"
+  },
+  {
+    "original": "B0CLVMCHTJ",
+    "asin": "B0CLVMCHTJ",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/baby-bouncers-buying-guide"
+  },
+  {
+    "original": "B0CLYXFLQQ",
+    "asin": "B0CLYXFLQQ",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/diaper-caddies-buying-guide"
+  },
+  {
+    "original": "B0CM9ZDFT7",
+    "asin": "B0CM9ZDFT7",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/portable-changing-mats-buying-guide"
+  },
+  {
+    "original": "B0CNP84VXZ",
+    "asin": "B0CNP84VXZ",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/baby-wipe-warmers-buying-guide"
+  },
+  {
+    "original": "B0CNRH8NNS",
+    "asin": "B0CNRH8NNS",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/desktop-file-organizers-buying-guide"
+  },
+  {
+    "original": "B0CP2H7KBP",
+    "asin": "B0CP2H7KBP",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/office-saddle-stools-buying-guide"
+  },
+  {
+    "original": "B0CPYNF77V",
+    "asin": "B0CPYNF77V",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/dog-raincoats-buying-guide"
+  },
+  {
+    "original": "B0CQ2RMMFN",
+    "asin": "B0CQ2RMMFN",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/stroller-fans-buying-guide"
+  },
+  {
+    "original": "B0CQPJWT65",
+    "asin": "B0CQPJWT65",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/roll-up-feeding-bibs-buying-guide"
+  },
+  {
+    "original": "B0CQZS53HL",
+    "asin": "B0CQZS53HL",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/potty-training-seats-buying-guide"
+  },
+  {
+    "original": "B0CW2ZY3RN",
+    "asin": "B0CW2ZY3RN",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/bathtub-spout-covers-buying-guide"
+  },
+  {
+    "original": "B0CWY7X6ZJ",
+    "asin": "B0CWY7X6ZJ",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/desk-cable-grommets-buying-guide"
+  },
+  {
+    "original": "B0CX9GS4BC",
+    "asin": "B0CX9GS4BC",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/under-desk-drawers-buying-guide"
+  },
+  {
+    "original": "B0D14FJSTJ",
+    "asin": "B0D14FJSTJ",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-radiator-valves-buying-guide"
+  },
+  {
+    "original": "B0D31TJHRK",
+    "asin": "B0D31TJHRK",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-peephole-cameras-buying-guide"
+  },
+  {
+    "original": "B0D3XCK7JG",
+    "asin": "B0D3XCK7JG",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/bath-toy-organizers-buying-guide"
+  },
+  {
+    "original": "B0D4YFB6TC",
+    "asin": "B0D4YFB6TC",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/baby-bath-thermometers-buying-guide"
+  },
+  {
+    "original": "B0D62ML81W",
+    "asin": "B0D62ML81W",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/cat-litter-enclosures-buying-guide"
+  },
+  {
+    "original": "B0D6JMDJH4",
+    "asin": "B0D6JMDJH4",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/wireless-conference-headsets-buying-guide"
+  },
+  {
+    "original": "B0D6Z7KPBP",
+    "asin": "B0D6Z7KPBP",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/dog-activity-collars-buying-guide"
+  },
+  {
+    "original": "B0DBHGMPXC",
+    "asin": "B0DBHGMPXC",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-indoor-gardens-buying-guide"
+  },
+  {
+    "original": "B0DBZ98D94",
+    "asin": "B0DBZ98D94",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/office-printer-stands-buying-guide"
+  },
+  {
+    "original": "B0DDLGJG5J",
+    "asin": "B0DDLGJG5J",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/bottle-washer-vs-sterilizer-vs-dryer-guide"
+  },
+  {
+    "original": "B0DF2WS15J",
+    "asin": "B0DF2WS15J",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/under-desk-pedal-exercisers-buying-guide"
+  },
+  {
+    "original": "B0DFBWZ1DZ",
+    "asin": "B0DFBWZ1DZ",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-ir-rf-remotes-buying-guide"
+  },
+  {
+    "original": "B0DHSYPX6T",
+    "asin": "B0DHSYPX6T",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/high-chair-floor-mats-buying-guide"
+  },
+  {
+    "original": "B0DK1KZ9RQ",
+    "asin": "B0DK1KZ9RQ",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/childproof-door-knob-covers-buying-guide"
+  },
+  {
+    "original": "B0DK87X7ZD",
+    "asin": "B0DK87X7ZD",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/childproof-toilet-locks-buying-guide"
+  },
+  {
+    "original": "B0DKHCWJ5G",
+    "asin": "B0DKHCWJ5G",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/reviews/momcozy-mw05-portable-milk-warmer"
+  },
+  {
+    "original": "B0DKJN4XL6",
+    "asin": "B0DKJN4XL6",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/dog-backpacks-buying-guide"
+  },
+  {
+    "original": "B0DKNGKHWH",
+    "asin": "B0DKNGKHWH",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/cat-litter-mats-compatibility-and-fit-guide"
+  },
+  {
+    "original": "B0DNJKFFX5",
+    "asin": "B0DNJKFFX5",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/cat-play-tunnels-buying-guide"
+  },
+  {
+    "original": "B0DPX33FCD",
+    "asin": "B0DPX33FCD",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-space-heaters-buying-guide"
+  },
+  {
+    "original": "B0DRHQCNVR",
+    "asin": "B0DRHQCNVR",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/acoustic-desk-dividers-buying-guide"
+  },
+  {
+    "original": "B0DS2VG4P1",
+    "asin": "B0DS2VG4P1",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-smoke-co-alarms-buying-guide"
+  },
+  {
+    "original": "B0DV53XDDJ",
+    "asin": "B0DV53XDDJ",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/robot-vacuums-for-pet-hair-buying-guide"
+  },
+  {
+    "original": "B0DXPTTKW2",
+    "asin": "B0DXPTTKW2",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/large-dog-water-fountains-vs-alternatives"
+  },
+  {
+    "original": "B0DXRTZ3X4",
+    "asin": "B0DXRTZ3X4",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/reflective-dog-harnesses-buying-guide"
+  },
+  {
+    "original": "B0DYMDGHKB",
+    "asin": "B0DYMDGHKB",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/four-k-webcams-buying-guide"
+  },
+  {
+    "original": "B0DZGLD3J1",
+    "asin": "B0DZGLD3J1",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/rolling-file-cabinets-buying-guide"
+  },
+  {
+    "original": "B0DZNX7R3L",
+    "asin": "B0DZNX7R3L",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/cat-trees-and-towers-buying-guide"
+  },
+  {
+    "original": "B0F1N5HPVH",
+    "asin": "B0F1N5HPVH",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-ceiling-lights-buying-guide"
+  },
+  {
+    "original": "B0F1TMFNLZ",
+    "asin": "B0F1TMFNLZ",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/pet-monitoring-cameras-buying-guide"
+  },
+  {
+    "original": "B0F2697XCD",
+    "asin": "B0F2697XCD",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-countertop-composters-buying-guide"
+  },
+  {
+    "original": "B0F32M21D3",
+    "asin": "B0F32M21D3",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/pet-stain-carpet-cleaners-buying-guide"
+  },
+  {
+    "original": "B0F4CGXCNQ",
+    "asin": "B0F4CGXCNQ",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/desktop-shelf-systems-buying-guide"
+  },
+  {
+    "original": "B0F4WK69GV",
+    "asin": "B0F4WK69GV",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/desktop-ring-lights-buying-guide"
+  },
+  {
+    "original": "B0F54F8NWT",
+    "asin": "B0F54F8NWT",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/office-trackballs-buying-guide"
+  },
+  {
+    "original": "B0F6ML8RFW",
+    "asin": "B0F6ML8RFW",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/childproof-corner-guards-buying-guide"
+  },
+  {
+    "original": "B0F6WBB2WR",
+    "asin": "B0F6WBB2WR",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/hands-free-dog-leashes-buying-guide"
+  },
+  {
+    "original": "B0F9L9RYFY",
+    "asin": "B0F9L9RYFY",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/portable-photo-printers-buying-guide"
+  },
+  {
+    "original": "B0FB39V35S",
+    "asin": "B0FB39V35S",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/baby-bottle-drying-racks-buying-guide"
+  },
+  {
+    "original": "B0FJYLZBVS",
+    "asin": "B0FJYLZBVS",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-smoke-co-listeners-buying-guide"
+  },
+  {
+    "original": "B0FMBTJLX6",
+    "asin": "B0FMBTJLX6",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/compact-color-inkjet-printers-buying-guide"
+  },
+  {
+    "original": "B0FMY5ZFWR",
+    "asin": "B0FMY5ZFWR",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-recessed-lights-buying-guide"
+  },
+  {
+    "original": "B0FN46GW8Z",
+    "asin": "B0FN46GW8Z",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-landscape-spotlights-buying-guide"
+  },
+  {
+    "original": "B0FNRNK72C",
+    "asin": "B0FNRNK72C",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/dual-screen-portable-monitors-vs-alternatives"
+  },
+  {
+    "original": "B0FP6FV2XX",
+    "asin": "B0FP6FV2XX",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-glass-break-sensors-buying-guide"
+  },
+  {
+    "original": "B0FQ3KX7FL",
+    "asin": "B0FQ3KX7FL",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-pathway-lights-buying-guide"
+  },
+  {
+    "original": "B0FR3MRMCZ",
+    "asin": "B0FR3MRMCZ",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-bathroom-exhaust-fans-buying-guide"
+  },
+  {
+    "original": "B0FRJ3B15Q",
+    "asin": "B0FRJ3B15Q",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/double-strollers-compatibility-and-fit-guide"
+  },
+  {
+    "original": "B0FRZN3DTR",
+    "asin": "B0FRZN3DTR",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/suction-toddler-bowls-buying-guide"
+  },
+  {
+    "original": "B0FTSL4FXJ",
+    "asin": "B0FTSL4FXJ",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/reviews/nanit-pro-smart-baby-monitor"
+  },
+  {
+    "original": "B0FVGMPD2G",
+    "asin": "B0FVGMPD2G",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/active-sitting-stools-buying-guide"
+  },
+  {
+    "original": "B0FWT27J86",
+    "asin": "B0FWT27J86",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-aroma-diffusers-buying-guide"
+  },
+  {
+    "original": "B0G2RTY746",
+    "asin": "B0G2RTY746",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/monitor-riser-stands-buying-guide"
+  },
+  {
+    "original": "B0GDV9K26M",
+    "asin": "B0GDV9K26M",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/dog-paw-washers-buying-guide"
+  },
+  {
+    "original": "B0GDZLZGBK",
+    "asin": "B0GDZLZGBK",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/nursery-blackout-curtains-buying-guide"
+  },
+  {
+    "original": "B0GFTJW96W",
+    "asin": "B0GFTJW96W",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/low-profile-keyboards-vs-alternatives"
+  },
+  {
+    "original": "B0GK5R7BC5",
+    "asin": "B0GK5R7BC5",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-floor-lamps-buying-guide"
+  },
+  {
+    "original": "B0GKVFMQ28",
+    "asin": "B0GKVFMQ28",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/dual-monitor-kvm-switches-vs-alternatives"
+  },
+  {
+    "original": "B0H73Q97TY",
+    "asin": "B0H73Q97TY",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/pet-strollers-buying-guide"
+  },
+  {
+    "original": "B0GRJQMN32",
+    "asin": "B0GRJQMN32",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/gravity-pet-waterers-buying-guide"
+  },
+  {
+    "original": "B0GT4Y3RVV",
+    "asin": "B0GT4Y3RVV",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/silicone-feeding-placemats-buying-guide"
+  },
+  {
+    "original": "B0GVYM8MHM",
+    "asin": "B0GVYM8MHM",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/ceramic-pet-fountains-buying-guide"
+  },
+  {
+    "original": "B0GWM9TP74",
+    "asin": "B0GWM9TP74",
+    "trackingId": "madabasebaby-20",
+    "placements": 2,
+    "example": "https://baby.madabase.com/guides/toddler-straw-cups-buying-guide"
+  },
+  {
+    "original": "B0GWQRG7L6",
+    "asin": "B0GWQRG7L6",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/dog-cooling-vests-buying-guide"
+  },
+  {
+    "original": "B0GXZJ5FC6",
+    "asin": "B0GXZJ5FC6",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/overhead-book-scanners-buying-guide"
+  },
+  {
+    "original": "B0H1YG58ZP",
+    "asin": "B0H1YG58ZP",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/pet-stairs-buying-guide"
+  },
+  {
+    "original": "B0G3CBW2H8",
+    "asin": "B0G3CBW2H8",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/robot-lawn-mowers-buying-guide"
+  },
+  {
+    "original": "B0H3PQ8Q27",
+    "asin": "B0H3PQ8Q27",
+    "trackingId": "madabasepets-20",
+    "placements": 2,
+    "example": "https://pets.madabase.com/guides/covered-self-cleaning-litter-boxes-buying-guide"
+  },
+  {
+    "original": "B0H4KFQ83Y",
+    "asin": "B0H4KFQ83Y",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-sous-vide-cookers-buying-guide"
+  },
+  {
+    "original": "B0H5BQZY9M",
+    "asin": "B0H5BQZY9M",
+    "trackingId": "madabasesmart-20",
+    "placements": 2,
+    "example": "https://smarthome.madabase.com/guides/smart-pool-thermometers-buying-guide"
+  },
+  {
+    "original": "B0H7H94XGS",
+    "asin": "B0H7H94XGS",
+    "trackingId": "madabaseoffice-20",
+    "placements": 2,
+    "example": "https://homeoffice.madabase.com/guides/desktop-computer-speakers-buying-guide"
+  },
+  {
+    "original": "B000255NCI",
+    "asin": "B000255NCI",
+    "trackingId": "madabasepets-20",
+    "placements": 1,
+    "example": "https://pets.madabase.com/guides/aquarium-water-monitors-setup-and-daily-workflow"
+  },
+  {
+    "original": "B0002NYATC",
+    "asin": "B0002NYATC",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/fiber-visual-fault-locators-buying-guide"
+  },
+  {
+    "original": "B00066HS4O",
+    "asin": "B00066HS4O",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/rack-cable-management-panels-buying-guide"
+  },
+  {
+    "original": "B00068O22S",
+    "asin": "B00068O22S",
+    "trackingId": "madabasebaby-20",
+    "placements": 1,
+    "example": "https://baby.madabase.com/guides/childproof-stove-knob-covers-buying-guide"
+  },
+  {
+    "original": "B00077INZU",
+    "asin": "B00077INZU",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/rackmount-power-distribution-units-buying-guide"
+  },
+  {
+    "original": "B000P7GS18",
+    "asin": "B000P7GS18",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/fiber-cleaning-kits-buying-guide"
+  },
+  {
+    "original": "B000RUJEUU",
+    "asin": "B000RUJEUU",
+    "trackingId": "madabasepets-20",
+    "placements": 1,
+    "example": "https://pets.madabase.com/guides/dog-ramps-vs-alternatives"
+  },
+  {
+    "original": "B003CFATQK",
+    "asin": "B003CFATQK",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/poe-splitters-vs-alternatives"
+  },
+  {
+    "original": "B004D5PFGW",
+    "asin": "B004D5PFGW",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/ethernet-keystone-jacks-buying-guide"
+  },
+  {
+    "original": "B004EWVFAY",
+    "asin": "B004EWVFAY",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/ethernet-network-taps-buying-guide"
+  },
+  {
+    "original": "B007MWYCG2",
+    "asin": "B007MWYCG2",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/ethernet-network-interface-cards-vs-alternatives"
+  },
+  {
+    "original": "B008F537KC",
+    "asin": "B008F537KC",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/powerline-network-adapters-vs-alternatives"
+  },
+  {
+    "original": "B00SY7XDP0",
+    "asin": "B00SY7XDP0",
+    "trackingId": "madabaseoffice-20",
+    "placements": 1,
+    "example": "https://homeoffice.madabase.com/guides/office-paper-shredders-vs-alternatives"
+  },
+  {
+    "original": "B016A4MSA4",
+    "asin": "B016A4MSA4",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/usb-print-servers-buying-guide"
+  },
+  {
+    "original": "B0192SZGNQ",
+    "asin": "B0192SZGNQ",
+    "trackingId": "madabasebaby-20",
+    "placements": 1,
+    "example": "https://baby.madabase.com/guides/nursery-glider-chairs-safety-and-skip-guide"
+  },
+  {
+    "original": "B01AZA4WGW",
+    "asin": "B01AZA4WGW",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/ethernet-inline-couplers-buying-guide"
+  },
+  {
+    "original": "B01M09C9NZ",
+    "asin": "B01M09C9NZ",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/direct-attach-copper-cables-vs-alternatives"
+  },
+  {
+    "original": "B071KW94ZC",
+    "asin": "B071KW94ZC",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/network-rack-shelves-buying-guide"
+  },
+  {
+    "original": "B072J4KCVP",
+    "asin": "B072J4KCVP",
+    "trackingId": "madabasepets-20",
+    "placements": 1,
+    "example": "https://pets.madabase.com/guides/automatic-ball-launchers-buying-guide"
+  },
+  {
+    "original": "B076MGPQZQ",
+    "asin": "B076MGPQZQ",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/pass-through-ethernet-crimping-tools-buying-guide"
+  },
+  {
+    "original": "B0798DT6SQ",
+    "asin": "B0798DT6SQ",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/serial-device-servers-buying-guide"
+  },
+  {
+    "original": "B07C848GTK",
+    "asin": "B07C848GTK",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/bulk-ethernet-cable-reels-buying-guide"
+  },
+  {
+    "original": "B07JFJ9DJD",
+    "asin": "B07JFJ9DJD",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/coax-compression-tools-buying-guide"
+  },
+  {
+    "original": "B07LCHNFRH",
+    "asin": "B07LCHNFRH",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/fiber-optic-power-meters-buying-guide"
+  },
+  {
+    "original": "B07N2M5YYR",
+    "asin": "B07N2M5YYR",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/kvm-over-ip-extenders-buying-guide"
+  },
+  {
+    "original": "B07NW127BN",
+    "asin": "B07NW127BN",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/network-rack-cooling-fans-buying-guide"
+  },
+  {
+    "original": "B07P5PRK7J",
+    "asin": "B07P5PRK7J",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/usb-wifi-adapters-buying-guide"
+  },
+  {
+    "original": "B07PJ7WSQD",
+    "asin": "B07PJ7WSQD",
+    "trackingId": "madabasepets-20",
+    "placements": 1,
+    "example": "https://pets.madabase.com/guides/cooling-pet-beds-setup-and-daily-workflow"
+  },
+  {
+    "original": "B07VYN98QV",
+    "asin": "B07VYN98QV",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/network-cable-toner-probes-buying-guide"
+  },
+  {
+    "original": "B07X462KRK",
+    "asin": "B07X462KRK",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/pcie-wifi-adapters-vs-alternatives"
+  },
+  {
+    "original": "B08PW1YFYF",
+    "asin": "B08PW1YFYF",
+    "trackingId": "madabasesmart-20",
+    "placements": 1,
+    "example": "https://smarthome.madabase.com/guides/diy-smart-alarm-kits-buying-guide"
+  },
+  {
+    "original": "B082B5GYFD",
+    "asin": "B07G3B6V65",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/structured-media-enclosures-buying-guide"
+  },
+  {
+    "original": "B08G8FK29N",
+    "asin": "B08G8FK29N",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/mobile-hotspots-buying-guide"
+  },
+  {
+    "original": "B08HSNYH57",
+    "asin": "B08HSNYH57",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/wall-plate-access-points-buying-guide"
+  },
+  {
+    "original": "B08LZZRX5N",
+    "asin": "B08LZZRX5N",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/poe-injectors-vs-alternatives"
+  },
+  {
+    "original": "B08TBXGN7J",
+    "asin": "B08TBXGN7J",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/industrial-ethernet-switches-buying-guide"
+  },
+  {
+    "original": "B08XK752YK",
+    "asin": "B08XK752YK",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/network-punch-down-tools-buying-guide"
+  },
+  {
+    "original": "B08XP8MMFG",
+    "asin": "B08XP8MMFG",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/moca-network-adapters-vs-alternatives"
+  },
+  {
+    "original": "B0925826M2",
+    "asin": "B0925826M2",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/ethernet-cable-testers-compatibility-and-fit-guide"
+  },
+  {
+    "original": "B09M1JMJS7",
+    "asin": "B09M1JMJS7",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/multigig-poe-switches-buying-guide"
+  },
+  {
+    "original": "B09M7KSZB2",
+    "asin": "B09M7KSZB2",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/reviews/trendnet-teg-s750-10gbe-switch"
+  },
+  {
+    "original": "B09P8DN3HJ",
+    "asin": "B09P8DN3HJ",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/fiber-media-converters-vs-alternatives"
+  },
+  {
+    "original": "B09VF4Z2WQ",
+    "asin": "B09VF4Z2WQ",
+    "trackingId": "madabaseoffice-20",
+    "placements": 1,
+    "example": "https://homeoffice.madabase.com/guides/desktop-label-printers-buying-guide"
+  },
+  {
+    "original": "B0B12R9CYH",
+    "asin": "B0B12R9CYH",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/indoor-wifi-access-points-vs-alternatives"
+  },
+  {
+    "original": "B0B6Q7ZQD9",
+    "asin": "B0B6Q7ZQD9",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/rack-blanking-panels-buying-guide"
+  },
+  {
+    "original": "B0BYYXPX4N",
+    "asin": "B0BYYXPX4N",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/poe-extenders-vs-alternatives"
+  },
+  {
+    "original": "B0C238XMVV",
+    "asin": "B0C238XMVV",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/dual-wan-routers-compatibility-and-fit-guide"
+  },
+  {
+    "original": "B0C2K77M2G",
+    "asin": "B0C2K77M2G",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/sfp28-network-switches-buying-guide"
+  },
+  {
+    "original": "B0C6XVCM6L",
+    "asin": "B0C6XVCM6L",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/five-g-home-internet-gateways-compatibility-and-fit-guide"
+  },
+  {
+    "original": "B0CKS9ZK3H",
+    "asin": "B0CKS9ZK3H",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/fiber-optic-patch-cables-buying-guide"
+  },
+  {
+    "original": "B0CLV7VJ5Y",
+    "asin": "B0CLV7VJ5Y",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/rj45-modular-plugs-buying-guide"
+  },
+  {
+    "original": "B0CN8Z4NX3",
+    "asin": "B0CN8Z4NX3",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/waterproof-rj45-couplers-buying-guide"
+  },
+  {
+    "original": "B0CTL1Y9YR",
+    "asin": "B0CTL1Y9YR",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/cloud-managed-access-points-buying-guide"
+  },
+  {
+    "original": "B0CW3B9ZM8",
+    "asin": "B0CW3B9ZM8",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/optical-time-domain-reflectometers-buying-guide"
+  },
+  {
+    "original": "B0CX85WC61",
+    "asin": "B0CX85WC61",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/point-to-point-wireless-bridges-vs-alternatives"
+  },
+  {
+    "original": "B0CYG3K7D6",
+    "asin": "B0CYG3K7D6",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/preterminated-fiber-runs-buying-guide"
+  },
+  {
+    "original": "B0D3HNXX38",
+    "asin": "B0D3HNXX38",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/coax-cable-testers-buying-guide"
+  },
+  {
+    "original": "B0D5RH4SS1",
+    "asin": "B0D5RH4SS1",
+    "trackingId": "madabaseoffice-20",
+    "placements": 1,
+    "example": "https://homeoffice.madabase.com/guides/business-usb-c-monitors-vs-alternatives"
+  },
+  {
+    "original": "B0D6TXDMB9",
+    "asin": "B0D6TXDMB9",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/managed-2-5gbe-switches-buying-guide"
+  },
+  {
+    "original": "B0D9GNCJXW",
+    "asin": "B0D9GNCJXW",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/home-network-racks-vs-alternatives"
+  },
+  {
+    "original": "B07FK7BG98",
+    "asin": "B07FK7BG98",
+    "trackingId": "madabasebaby-20",
+    "placements": 1,
+    "example": "https://baby.madabase.com/guides/infant-bath-tubs-safety-and-skip-guide"
+  },
+  {
+    "original": "B0DPJPZS7S",
+    "asin": "B0DPJPZS7S",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/sfp-plus-network-switches-vs-alternatives"
+  },
+  {
+    "original": "B0DQTG6BBK",
+    "asin": "B0DQTG6BBK",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/ethernet-patch-panels-buying-guide"
+  },
+  {
+    "original": "B0DWSJTBGT",
+    "asin": "B0DWSJTBGT",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/sfp28-transceivers-buying-guide"
+  },
+  {
+    "original": "B0FB7KQLR1",
+    "asin": "B0FB7KQLR1",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/network-attached-storage-vs-alternatives"
+  },
+  {
+    "original": "B0FFCZ9LM9",
+    "asin": "B0FFCZ9LM9",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/sfp-plus-transceivers-compatibility-and-fit-guide"
+  },
+  {
+    "original": "B0FQR55S6K",
+    "asin": "B0FQR55S6K",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/outdoor-wifi-access-points-vs-alternatives"
+  },
+  {
+    "original": "B0FWLTQ23S",
+    "asin": "B0FWLTQ23S",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/rackmount-network-ups-buying-guide"
+  },
+  {
+    "original": "B0GSVRTZVG",
+    "asin": "B0GSVRTZVG",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/poe-network-video-recorders-buying-guide"
+  },
+  {
+    "original": "B0H56CH8M6",
+    "asin": "B0H56CH8M6",
+    "trackingId": "madabasenet-20",
+    "placements": 1,
+    "example": "https://network.madabase.com/guides/ethernet-surge-protectors-buying-guide"
+  },
+  {
+    "original": "B0H8ZKN4CY",
+    "asin": "B0H8ZKN4CY",
+    "trackingId": "madabasebaby-20",
+    "placements": 1,
+    "example": "https://baby.madabase.com/guides/crib-mobiles-buying-guide"
+  }
+]

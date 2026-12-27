@@ -384,7 +384,7 @@ export const gscPriorityProducts: Product[] = [
       "Listing bullets describe adjustable brightness and color temperature, monitor mounting, edge-lit lighting, and USB power",
       "Buyer should confirm mount version, monitor compatibility, USB power source, seller, and return window",
     ],
-    alternatives: ["Choose Logitech Litra Glow for a simpler lower-cost call light.", "Choose Lume Cube Edge 2.0 or BenQ ScreenBar Halo when desk/task lighting matters as much as camera lighting."],
+    alternatives: ["Consider Logitech Litra Beam when you have space for a separate stand.", "Choose Lume Cube Edge 2.0 or BenQ ScreenBar Halo when desk/task lighting matters as much as camera lighting."],
     compareSlugs: ["logitech-litra-glow", "lume-cube-edge-2-desk-light", "benq-screenbar-halo"],
     offers: [
       { merchant: "Amazon US", url: "https://www.amazon.com/dp/B0FDBL5MVM?tag=bingmada-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl", label: "Check Elgato Key Light Neo on Amazon", priceNote: "Confirm ASIN B0FDBL5MVM, mount bundle, USB power needs, and live price." },
@@ -611,11 +611,11 @@ export const gscPriorityRoundups: Roundup[] = [
     ],
     comparisonTable: {
       title: "Small-room video-call lighting comparison",
-      columns: ["Logitech Litra Glow", "Elgato Key Light Neo", "Lume Cube Edge 2.0", "BenQ ScreenBar Halo 2"],
+      columns: ["Logitech Litra Beam", "Elgato Key Light Neo", "Lume Cube Edge 2.0", "BenQ ScreenBar Halo 2"],
       rows: [
-        { label: "Primary job", values: ["Compact face light", "Stronger monitor-mounted face light", "Task lamp plus webcam light", "Keyboard and desk illumination"] },
-        { label: "Space use", values: ["Monitor or laptop mount", "Monitor mount", "Desk-edge clamp and swing arm", "Monitor-mounted light bar"] },
-        { label: "Main check", values: ["Mount and camera clearance", "Monitor fit and USB power", "Clamp, wall clearance, and camera angle", "Monitor shape and face-light expectations"] },
+        { label: "Primary job", values: ["Adjustable face light", "Stronger monitor-mounted face light", "Task lamp plus webcam light", "Keyboard and desk illumination"] },
+        { label: "Space use", values: ["Desktop stand", "Monitor mount", "Desk-edge clamp and swing arm", "Monitor-mounted light bar"] },
+        { label: "Main check", values: ["Base and second-screen clearance", "Monitor fit and USB power", "Clamp, wall clearance, and camera angle", "Monitor shape and face-light expectations"] },
         { label: "Best for", values: ["Simple recurring calls", "Dedicated call-light upgrade", "One light for desk and meetings", "Task lighting without a lamp base"] },
       ],
     },

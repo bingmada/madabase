@@ -473,8 +473,8 @@
     "referenceDate": "October 31, 2026"
   },
   "pet:guide:aquarium-air-pumps-buying-guide": {
-    "description": "Match Tetra Whisper 60 Non-UL to tank depth, two air outlets and accessories. Check dry placement, backflow protection and serviceable parts.",
-    "referenceDate": "October 31, 2026"
+    "description": "Match a Tetra Whisper 30–60 gallon pump to the depth of your airstone or sponge filter. Check airflow, dry placement and backflow protection.",
+    "referenceDate": "December 27, 2026"
   },
   "pet:guide:aquarium-heaters-buying-guide": {
     "description": "Check EHEIM Jager 150 W model 3616, vertical clearance, regional voltage, immersion marks and thermometer checks before choosing a heater.",
@@ -700,9 +700,9 @@
     "referenceDate": "November 1, 2026"
   },
   "network:guide:structured-media-enclosures-buying-guide": {
-    "description": "Lay out connected equipment, power and service clearance before choosing the exact enclosure kit.",
-    "answer": "Lay out the connected devices, cables, power and service access before choosing an enclosure. The Legrand ENP3050NA reference is the 30-inch enclosure with hinged door and trim, not the door-only or enclosure-only kit. Its instructions require an indoor, low-humidity installation in a non-fire-rated wall and professional electrical or low-voltage installation. Leave the purchase unresolved if the wall or power arrangement is unknown.",
-    "referenceDate": "November 1, 2026"
+    "description": "Size a 30-inch Primex P3000K around connected equipment, plug depth, power and the space needed to open the hinged lid.",
+    "answer": "Lay out the router, switch and power supplies with cables attached. The Primex P3000K kit (125-0990) includes the 30-inch base and hinged lid. Allow for plug depth, cable bends and the swing of the lid before choosing a wall opening.",
+    "referenceDate": "December 27, 2026"
   },
   "smarthome:guide:smart-smoke-co-alarms-buying-guide": {
     "description": "Compare the US hardwired SC5 with a qualified installer around required coverage and exact compatibility.",
@@ -1126,8 +1126,8 @@
     "referenceDate": "2026-11-01"
   },
   "baby:guide:stroller-wagons-buying-guide": {
-    "description": "Compare Baby Trend WG01D94B for supervised walking with children who sit unaided. Check per-seat and total limits; EVER ADVANCED revisions remain unresolved.",
-    "referenceDate": "2026-11-01"
+    "description": "Check Baby Trend Expedition PLUS seat limits, folded size and walking restrictions. Learn why the EVER ADVANCED manual revision matters.",
+    "referenceDate": "December 27, 2026"
   },
   "baby:guide:travel-cribs-playards-buying-guide": {
     "description": "Compare Chicco Alfa Lite Dove with its 2023+ pad, buckle and stopping rules. The old Lotus retail link is unavailable; keep a suitable existing sleep space.",
@@ -1216,8 +1216,8 @@
   },
   "homeoffice:roundup:logitech-litra-glow-vs-elgato-key-light-neo": {
     "description": "Compare Litra Glow and Key Light Neo by power-dependent output, mounting and the complete video-call setup. Manufacturer specifications; no hands-on test.",
-    "answer": "Choose Litra Glow for compact, close-range video calls and G HUB controls. Choose Key Light Neo when more output is useful and its mount fits, after budgeting for the required power source. Compare the power-dependent figures below before paying for the maximum-output setup.",
-    "referenceDate": "November 3, 2026",
+    "answer": "Litra Glow saves space on a small desk. Key Light Neo has more output with the right power supply. The linked Logitech alternative is Litra Beam, which needs room for a stand.",
+    "referenceDate": "December 27, 2026",
     "rationale": "Align the related-answer record with the reviewed comparison and its limitations; no observed ranking or CTR benefit claimed."
   }
 }

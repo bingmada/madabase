@@ -1,0 +1,313 @@
+{
+  "buildIds": {
+    "main": "BxsU0i66QC8e1qCXftChz",
+    "affiliate": "WzoZao4K95hDuWdLvjhof"
+  },
+  "passed": true,
+  "offline": true,
+  "amazonRequests": 0,
+  "setupClicks": 400,
+  "productClicks": 50,
+  "checks": [
+    {
+      "asin": "B07G3B6V65",
+      "url": "https://network.madabase.com/guides/structured-media-enclosures-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0HBQ8HS71",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C4D813FP",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H52DGV92",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C2JQ15P3",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0BSQXDS71",
+      "url": "https://homeoffice.madabase.com/reviews/logitech-litra-glow",
+      "tag": "madabaseoffice-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FM478KK5",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FL4HPWHY",
+      "url": "https://baby.madabase.com/reviews/hatch-rest-sound-machine",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DDTJPG9R",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CVHHF5MR",
+      "url": "https://pets.madabase.com/reviews/litter-genie-plus-pail",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DDTH64CK",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B004PB8SNQ",
+      "url": "https://pets.madabase.com/guides/aquarium-air-pumps-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H528HJT5",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B08529C6HS",
+      "url": "https://baby.madabase.com/guides/stroller-wagons-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FZBL8HXK",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0HBQ5H68J",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B07V5K6LSF",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0C8814GKB",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FTB29NZ8",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0H4P7XX8G",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0CCD9X4QT",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0FB1W85FN",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0DCXYXR71",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0973T7BGL",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B0HBQWMDWW",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 390
+    },
+    {
+      "asin": "B07G3B6V65",
+      "url": "https://network.madabase.com/guides/structured-media-enclosures-buying-guide",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0HBQ8HS71",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0C4D813FP",
+      "url": "https://smarthome.madabase.com/setups",
+      "tag": "madabasesmart-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0H52DGV92",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0C2JQ15P3",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0BSQXDS71",
+      "url": "https://homeoffice.madabase.com/reviews/logitech-litra-glow",
+      "tag": "madabaseoffice-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0FL4HPWHY",
+      "url": "https://baby.madabase.com/reviews/hatch-rest-sound-machine",
+      "tag": "madabasebaby-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0FM478KK5",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0DDTJPG9R",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0CVHHF5MR",
+      "url": "https://pets.madabase.com/reviews/litter-genie-plus-pail",
+      "tag": "madabasepets-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0DDTH64CK",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B004PB8SNQ",
+      "url": "https://pets.madabase.com/guides/aquarium-air-pumps-buying-guide",
+      "tag": "madabasepets-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0H528HJT5",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B08529C6HS",
+      "url": "https://baby.madabase.com/guides/stroller-wagons-buying-guide",
+      "tag": "madabasebaby-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0FZBL8HXK",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0HBQ5H68J",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B07V5K6LSF",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0C8814GKB",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0FTB29NZ8",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0H4P7XX8G",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0CCD9X4QT",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0FB1W85FN",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0DCXYXR71",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0973T7BGL",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0HBQWMDWW",
+      "url": "https://network.madabase.com/setups",
+      "tag": "madabasenet-20",
+      "width": 1280
+    }
+  ]
+}

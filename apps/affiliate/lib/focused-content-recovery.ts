@@ -266,7 +266,7 @@ const roundups: Array<Pick<Roundup, "site" | "slug"> & Partial<Roundup>> = [
   {
     site: "homeoffice", slug: "logitech-litra-glow-vs-elgato-key-light-neo",
     dek: "Compare Litra Glow's 250-lumen output with Key Light Neo's power-dependent 400/700/1,000-lumen modes, plus monitor fit, controls and placement for video calls.",
-    intro: "Litra Glow is a compact choice when modest close-range fill and Logitech G HUB controls suit the desk. Key Light Neo offers more stated output, but its 1,000-lumen mode needs the specified external power supply. Choose from your available power, camera framing and mounting space; manufacturer lumen ratings do not prove how either light will look on your face.",
+    intro: "The table compares the original Litra Glow and Key Light Neo. The Logitech shopping card offers Litra Beam as a separate desk-stand option. Allow space beside the screen if you choose it. Litra Glow is a compact choice when modest close-range fill and Logitech G HUB controls suit the desk. Key Light Neo offers more stated output, but its 1,000-lumen mode needs the specified external power supply. Choose from your available power, camera framing and mounting space; manufacturer lumen ratings do not prove how either light will look on your face.",
     comparisonTable: {
       title: "Manufacturer specifications: output is not a measured webcam result",
       columns: ["Logitech Litra Glow", "Elgato Key Light Neo"],
@@ -293,6 +293,11 @@ const roundups: Array<Pick<Roundup, "site" | "slug"> & Partial<Roundup>> = [
     ],
     methodology: ["Official-spec comparison checked October 13, 2026; no hands-on brightness or camera test", "Power modes checked against Elgato's brightness support article", "Mount and control claims checked against manufacturer documentation", "Suggested buyer checks are procedures, not measured product scores"],
     sources: [
+      {
+        "name": "Logitech G Litra Beam",
+        "url": "https://www-gaming.logitech.com/en-us/shop/p/litra-beam-streaming-light",
+        "note": "TrueSoft light, adjustable stand, physical controls and G HUB presets."
+      },
       { name: "Logitech: Litra Glow specifications", url: "https://support.logi.com/hc/en-gb/articles/4418106727447-Specification-Litra-Glow", note: "Output, colour range, USB requirement, mount and G HUB support." },
       { name: "Elgato: Key Light Neo brightness information", url: "https://help.elgato.com/hc/en-us/articles/25946490270477-Elgato-Key-Light-Neo-Brightness-Information", note: "400/700/1,000-lumen modes, power requirements and separately supplied accessories." },
       { name: "Elgato: Key Light Neo quick-start guide", url: "https://www.elgato.com/us/en/explorer/products/lighting/elgato-key-light-neo-quick-start-guide/", note: "Connection and control setup; use the documented power path." },

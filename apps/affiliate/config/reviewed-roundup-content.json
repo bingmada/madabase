@@ -1151,8 +1151,8 @@
   },
   "homeoffice:logitech-litra-glow-vs-elgato-key-light-neo": {
     "decisionFirst": true,
-    "updatedAt": "November 3, 2026",
-    "quickAnswer": "Choose Litra Glow for compact, close-range video calls and G HUB controls. Choose Key Light Neo when more output is useful and its mount fits, after budgeting for the required power source. Compare the power-dependent figures below before paying for the maximum-output setup.",
+    "updatedAt": "December 27, 2026",
+    "quickAnswer": "Litra Glow saves space on a small desk. Key Light Neo has more output with the right power supply. The linked Logitech alternative is Litra Beam, which needs room for a stand.",
     "methodology": [
       "Official-spec comparison checked October 13, 2026; no hands-on brightness or camera test",
       "Power modes checked against Elgato's brightness support article",

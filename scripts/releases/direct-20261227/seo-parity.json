@@ -1,0 +1,439 @@
+{
+  "total": 1062,
+  "changes": [],
+  "approved": [
+    {
+      "url": "https://baby.madabase.com/",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/best/best-baby-carriers-and-sleep-routine-upgrades",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/categories/sleep",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-buying-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "meta",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-compatibility-and-fit-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-ownership-cost-and-maintenance",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-safety-and-skip-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-setup-and-daily-workflow",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-vs-alternatives",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/hatch-rest-sound-machine",
+      "fields": [
+        "links",
+        "merchants",
+        "meta",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/best/best-home-office-lighting-for-video-calls-in-small-rooms",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/best/logitech-litra-glow-vs-elgato-key-light-neo",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/categories/meetings",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/key-light-for-glasses-glare-placement",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-mounted-key-light-vs-desk-light",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/video-call-setup-guide",
+      "fields": [
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/benq-screenbar-halo",
+      "fields": [
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/elgato-key-light-neo",
+      "fields": [
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/logitech-litra-glow",
+      "fields": [
+        "h1",
+        "links",
+        "merchants",
+        "meta",
+        "pageContent",
+        "script",
+        "title"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/logitech-mx-brio-4k-webcam",
+      "fields": [
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/lume-cube-edge-2-desk-light",
+      "fields": [
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/categories/wifi",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/categories/wired",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/dual-wan-routers-compatibility-and-fit-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/hardware-firewall-appliances-buying-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/indoor-wifi-access-points-vs-alternatives",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/managed-2-5gbe-switches-buying-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/multigig-poe-switches-buying-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/network-attached-storage-vs-alternatives",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/outdoor-wifi-access-points-vs-alternatives",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/poe-injectors-vs-alternatives",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/poe-network-video-recorders-buying-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/point-to-point-wireless-bridges-vs-alternatives",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/structured-media-enclosures-buying-guide",
+      "fields": [
+        "h1",
+        "links",
+        "merchants",
+        "meta",
+        "pageContent",
+        "script",
+        "title"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/ten-gigabit-ethernet-switches-buying-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/usb-c-ethernet-adapter-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/vpn-gateways-buying-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/best/best-pet-odor-and-litter-upgrades",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/categories/home-care",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/guides/aquarium-air-pumps-buying-guide",
+      "fields": [
+        "h1",
+        "links",
+        "merchants",
+        "meta",
+        "pageContent",
+        "script",
+        "title"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/guides/aquarium-canister-filters-buying-guide",
+      "fields": [
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/guides/aquarium-heaters-buying-guide",
+      "fields": [
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/guides/aquarium-led-lights-buying-guide",
+      "fields": [
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/reviews/litter-genie-plus-pail",
+      "fields": [
+        "h1",
+        "links",
+        "merchants",
+        "meta",
+        "pageContent",
+        "script",
+        "title"
+      ]
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/floodlight-security-cameras-buying-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://madabase.com/setups",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/setups",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://smarthome.madabase.com/setups",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://madabase.com/",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    }
+  ],
+  "canonicalChanges": 0,
+  "robotsChanges": 0,
+  "addedOrRemoved": 0
+}

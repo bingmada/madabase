@@ -4,26 +4,24 @@
     "batch": 1,
     "guide": "outdoor-wifi-access-points-vs-alternatives",
     "title": "Is the weak spot a patio table or the far garden?",
-    "check": "Stand at the chair where calls break up. From the mounting point, does everyone sit in one direction, or do guests spread out on both sides of the house?",
+    "check": "Try a call at the patio table and again at the garden gate. Mark where the signal drops, then trace the cable from a powered switch to a sheltered mounting point facing that area.",
     "skip": "A metal blind can make the difference. Repeat the call with the blind open before drilling a hole for a cable.",
     "options": [
       {
-        "name": "UniFi U7 Outdoor",
-        "condition": "Long sightline",
-        "detail": "Point the built-in directional antenna down the garden toward the problem spot. A clear mounting position and a powered cable run matter more here than the router in the house.",
-        "url": "https://store.ui.com/us/en/products/u7-outdoor",
+        "name": "Zyxel NWA55BE",
+        "condition": "An exposed garden wall",
+        "detail": "The IP55 NWA55BE brings dual-band Wi-Fi 7 to a cable run with PoE. For a 2.5 GbE uplink, check the speed of the powered port back in the house.",
         "verified": "2026-12-27",
-        "identity": "Access Point U7 Outdoor",
-        "asin": "B0D7S8THPM"
+        "maker": "Zyxel",
+        "asin": "B0FZBL8HXK"
       },
       {
-        "name": "UniFi U6 Mesh",
-        "condition": "Around the patio",
-        "detail": "A patio with seats on several sides calls for coverage around the mount. With a wireless uplink, try a call beside the proposed mount first. A weak uplink limits every chair.",
-        "url": "https://store.ui.com/us/en/products/u6-mesh",
+        "name": "Omada EAP650-Outdoor",
+        "condition": "An existing Omada patio",
+        "detail": "The Wi-Fi 6 EAP650-Outdoor fits a yard already managed in Omada. This kit lists a PoE injector. For a wireless hop, confirm controller and mesh support on both ends first.",
         "verified": "2026-12-27",
-        "identity": "Access Point U6 Mesh",
-        "asin": "B09VK668CW"
+        "maker": "TP-Link",
+        "asin": "B0C2JQ15P3"
       }
     ],
     "related": "camera-location",
@@ -51,13 +49,12 @@
         "asin": "B0CF5MCTZZ"
       },
       {
-        "name": "UniFi Switch Flex 2.5G PoE",
-        "condition": "More powered ports",
-        "detail": "Eight powered 2.5 GbE ports leave space for more cameras. The available wattage depends on how the switch itself gets power. Include that supply in the price.",
-        "url": "https://store.ui.com/us/en/products/usw-flex-2-5g-8-poe",
+        "name": "MokerLink 8-Port 2.5G PoE Switch",
+        "condition": "Five devices need power",
+        "detail": "Eight powered 2.5G ports share a 120 W budget. Match each camera and the radio to 802.3af/at. Reserve a copper port for the router unless you have a compatible 10G SFP+ link.",
         "verified": "2026-12-27",
-        "identity": "Switch Flex 2.5G PoE",
-        "asin": "B0DV6CDXKT"
+        "maker": "MokerLink",
+        "asin": "B0CCD9X4QT"
       }
     ],
     "related": "two-camera-layout"
@@ -100,22 +97,20 @@
     "skip": "Running a single cable to the console may be enough. Leave a TV that already streams smoothly on Wi-Fi.",
     "options": [
       {
-        "name": "UniFi Flex Mini 2.5G",
-        "condition": "Desk or TV shelf",
-        "detail": "Five 2.5 GbE ports suit a small cluster. USB-C or PoE can power the switch. Do not count that input as power for attached devices.",
-        "url": "https://store.ui.com/us/en/products/usw-flex-2-5g-5",
+        "name": "Tenda SM105",
+        "condition": "Three devices and a wall jack",
+        "detail": "The fanless SM105 has five unmanaged 2.5 GbE ports. Use one for the wall, three for the TV, console and player, and leave the last for a guest laptop.",
         "verified": "2026-12-27",
-        "identity": "Switch Flex Mini 2.5G",
-        "asin": "B0CPT3K48S"
+        "maker": "Tenda",
+        "asin": "B0DDTJPG9R"
       },
       {
-        "name": "UniFi Switch Flex 2.5G",
-        "condition": "Several wired rooms",
-        "detail": "Eight 2.5 GbE ports and a 10G combination uplink suit a busier cabinet. The two connectors on a combination port share one uplink.",
-        "url": "https://store.ui.com/us/en/products/usw-flex-2-5g-8",
+        "name": "Tenda SM108",
+        "condition": "The next four cables",
+        "detail": "Use the eight-port unmanaged SM108 for up to seven local devices and one uplink. All ports top out at 2.5 GbE. A camera needing PoE still needs its own power source.",
         "verified": "2026-12-27",
-        "identity": "Switch Flex 2.5G",
-        "asin": "B0F2M2WC8F"
+        "maker": "Tenda",
+        "asin": "B0DDTH64CK"
       }
     ],
     "route": [
@@ -134,22 +129,20 @@
     "skip": "One stubborn desktop at the end of the hall may be cheaper to wire directly than to cover with another radio.",
     "options": [
       {
-        "name": "UniFi U7 Pro Wall",
-        "condition": "Use an existing wall drop",
-        "detail": "A wall-mounted Wi-Fi 7 unit with 6 GHz support. Check clearance from furniture and whether the intended devices can use that band.",
-        "url": "https://store.ui.com/us/en/products/u7-pro-wall",
+        "name": "Omada EAP725-Wall",
+        "condition": "An outlet behind the desk",
+        "detail": "The dual-band EAP725-Wall provides Wi-Fi 7 and a 2.5 GbE downlink for a wired device. Check wall-box fit and the incoming PoE supply before covering the jack.",
         "verified": "2026-12-27",
-        "identity": "Access Point U7 Pro Wall",
-        "asin": "B0D6DMMY23"
+        "maker": "TP-Link",
+        "asin": "B0FB1W85FN"
       },
       {
-        "name": "UniFi U7 Lite",
-        "condition": "Reach from the ceiling",
-        "detail": "A compact ceiling radio with a 2.5 GbE uplink. Choose the mount for room coverage and confirm band requirements before buying for a Wi-Fi 7 label.",
-        "url": "https://store.ui.com/us/en/products/u7-lite",
+        "name": "Zyxel NWA50BE",
+        "condition": "A cable above the hall",
+        "detail": "The NWA50BE takes PoE+ and offers a 2.5 GbE uplink. Put it where both bedrooms have a clear path and choose local management or Zyxel Nebula before installation.",
         "verified": "2026-12-27",
-        "identity": "Access Point U7 Lite",
-        "asin": "B0F1DV8Q7P"
+        "maker": "Zyxel",
+        "asin": "B0FM478KK5"
       }
     ],
     "related": "power-cameras"
@@ -163,13 +156,12 @@
     "skip": "If a working Ethernet or fiber path already reaches the workshop, reuse it and address only local coverage.",
     "options": [
       {
-        "name": "UniFi Building-to-Building Bridge",
-        "condition": "Two fixed endpoints",
-        "detail": "A 60 GHz point-to-point bridge with a 5 GHz backup radio. Check clear sightlines, mounting and power. Budget separately for the workshop radio.",
-        "url": "https://store.ui.com/us/en/products/ubb",
+        "name": "NanoBeam 5AC Gen2 bridge pair by Virelli",
+        "condition": "A clear path between buildings",
+        "detail": "This Virelli kit pairs two 5 GHz NanoBeam radios. Allow a mounting point and matching power supply at each end. To use phones in the shop, add local Wi-Fi on the far side.",
         "verified": "2026-12-27",
-        "identity": "Building-to-Building Bridge",
-        "asin": "B084P3NKGD"
+        "maker": "Ubiquiti",
+        "asin": "B0FTB29NZ8"
       },
       {
         "name": "TP-Link RE315",
@@ -205,13 +197,12 @@
         "asin": "B0F8KFWDCP"
       },
       {
-        "name": "UniFi Cloud Gateway Ultra",
-        "condition": "Router in a cabinet",
-        "detail": "Multi-WAN routing in a compact gateway. Plan separate wireless coverage and check service handoff and failover requirements.",
-        "url": "https://store.ui.com/us/en/products/ucg-ultra",
+        "name": "Omada Fusion 2.5G Multi-WAN VPN Router",
+        "condition": "Wired routing inside the cabinet",
+        "detail": "The Fusion router has five 2.5G ports and an Omada controller. Allocate a port to each internet feed and run a cable to an access point outside the cabinet.",
         "verified": "2026-12-27",
-        "identity": "Cloud Gateway Ultra",
-        "asin": "B0CWLKD9RP"
+        "maker": "TP-Link",
+        "asin": "B0H4P7XX8G"
       }
     ],
     "related": "gateway-growth"
@@ -255,13 +246,12 @@
     "skip": "A single photographer at one workstation may be better served by local storage and a separate backup. Shared access is the reason to put the archive on the network.",
     "options": [
       {
-        "name": "UniFi UNAS 2",
-        "condition": "A compact archive",
-        "detail": "Two 3.5-inch drive bays and 2.5 GbE fit a modest shelf installation. Check drive compatibility, airflow and usable capacity with your chosen protection settings.",
-        "url": "https://store.ui.com/us/en/products/unas-2",
+        "name": "Synology DiskStation DS223j",
+        "condition": "One household photo library",
+        "detail": "The two-bay DS223j ships diskless. Budget for compatible drives and an independent backup. With a mirrored pair, plan around the smaller drive’s capacity.",
         "verified": "2026-12-27",
-        "identity": "UNAS 2",
-        "asin": "B0G26MGB4Y"
+        "maker": "Synology",
+        "asin": "B0C8814GKB"
       },
       {
         "name": "Synology DiskStation DS925+",
@@ -283,22 +273,20 @@
     "skip": "Before expanding storage, try finding and exporting last Tuesday’s clip. The useful retention period ends where playback stops working.",
     "options": [
       {
-        "name": "UniFi Network Video Recorder Instant",
-        "condition": "Put the recorder near the cameras",
-        "detail": "A compact Protect recorder with an integrated six-port PoE switch and HDMI viewing. Check its drive and camera limits for your actual resolution.",
-        "url": "https://store.ui.com/us/en/products/unvr-instant",
+        "name": "UniFi Protect UNVR-Instant",
+        "condition": "Camera cables meet at one shelf",
+        "detail": "Six PoE ports and one drive bay keep a small Protect installation together. Check total camera draw and price a compatible disk of the required capacity.",
         "verified": "2026-12-27",
-        "identity": "Network Video Recorder Instant",
-        "asin": "B0FT4PX7VK"
+        "maker": "Ubiquiti",
+        "asin": "B0HBQ8HS71"
       },
       {
-        "name": "UniFi Network Video Recorder",
-        "condition": "More drive bays",
-        "detail": "Four bays allow a larger Protect archive. Include a separate powered switch where needed and a usable-capacity calculation before buying drives.",
-        "url": "https://store.ui.com/us/en/products/unvr",
+        "name": "UniFi Protect UNVR-G2-Pro",
+        "condition": "Several weeks of footage",
+        "detail": "Eight bays in the UNVR-G2-Pro give a Protect system room to grow. Budget separately for drives and camera power. Subtract redundancy and overhead before estimating playback history.",
         "verified": "2026-12-27",
-        "identity": "Network Video Recorder",
-        "asin": "B08F2GMKQ9"
+        "maker": "Ubiquiti",
+        "asin": "B0HBQ5H68J"
       }
     ],
     "related": "two-camera-layout"
@@ -312,13 +300,12 @@
     "skip": "One fast workstation and one NAS with a free port can sometimes use a supported direct connection. Look up that option on both machines.",
     "options": [
       {
-        "name": "UniFi Switch Aggregation",
-        "condition": "SFP+ endpoints",
-        "detail": "Eight SFP+ ports suit compatible DAC or optical links. Verify transceiver support at both ends and any limits on copper modules.",
-        "url": "https://store.ui.com/us/en/products/usw-aggregation",
+        "name": "Omada SX3008F",
+        "condition": "Several SFP+ links",
+        "detail": "The managed SX3008F has eight 10G SFP+ slots. Pair each run with a supported direct-attach cable or matched optics, and reserve a slot for the link back to the network.",
         "verified": "2026-12-27",
-        "identity": "Switch Aggregation",
-        "asin": "B08QGD9HHG"
+        "maker": "TP-Link",
+        "asin": "B0973T7BGL"
       },
       {
         "name": "UniFi Switch Pro XG 8 PoE",
@@ -346,22 +333,20 @@
     "skip": "Separate boxes have one useful property during maintenance. You can change the router without also moving your video archive.",
     "options": [
       {
-        "name": "UniFi Cloud Gateway Max (512 GB)",
-        "condition": "2.5G and optional recording",
-        "detail": "The 512 GB configuration gives recordings a place to go. A no-storage variant has a different starting cost. Estimate the footage you plan to keep first.",
-        "url": "https://store.ui.com/us/en/products/ucg-max",
+        "name": "Ubiquiti WiFi 7 Desktop 10G Cloud Gateway",
+        "condition": "A desktop router with Wi-Fi",
+        "detail": "A 10G gateway with Wi-Fi 7 and PoE can sit near the first camera. Confirm the exact model, supported microSD storage and recording limits before counting on a week of footage.",
         "verified": "2026-12-27",
-        "identity": "Cloud Gateway Max",
-        "asin": "B0DFWN8L7V"
+        "maker": "Ubiquiti",
+        "asin": "B0H528HJT5"
       },
       {
-        "name": "UniFi Cloud Gateway Fiber",
-        "condition": "A 10G edge",
-        "detail": "A 10G gateway with an integrated four-port 2.5 GbE switch. Confirm the physical service handoff. The product name alone does not guarantee direct fiber-provider compatibility.",
-        "url": "https://store.ui.com/us/en/products/ucg-fiber",
+        "name": "UniFi Cloud Gateway Industrial (270W)",
+        "condition": "A utility room with powered runs",
+        "detail": "Consider the 270W Industrial gateway when several cables meet here. Check each PoE load and the available recording capacity. For long retention, price a dedicated recorder as well.",
         "verified": "2026-12-27",
-        "identity": "Cloud Gateway Fiber",
-        "asin": "B0DZSB9HYY"
+        "maker": "Ubiquiti",
+        "asin": "B0HBQWMDWW"
       }
     ]
   },
@@ -374,12 +359,12 @@
     "skip": "Count unused powered sockets on the existing switch, then subtract the load already in use. A free socket with enough power saves an outlet.",
     "options": [
       {
-        "name": "TP-Link Omada TL-POE160S",
-        "maker": "TP-Link",
-        "condition": "One PoE+ endpoint",
-        "detail": "A 30 W Gigabit PoE+ injector for a compatible endpoint. Count the wall outlet and two patch leads when working out where it can sit.",
+        "name": "TP-Link TL-PI30G",
+        "condition": "A single Gigabit run",
+        "detail": "The TL-PI30G supplies up to 30 W at the injector for a compatible af/at device. Check the power the far end needs and accept a Gigabit data path before using it with a faster radio.",
         "verified": "2026-12-27",
-        "asin": "B08LQP8CYD"
+        "maker": "TP-Link",
+        "asin": "B0DCXYXR71"
       },
       {
         "name": "TP-Link Omada TL-POE170S",
@@ -561,13 +546,12 @@
         "asin": "B011DDXGVC"
       },
       {
-        "name": "Plugable USB3-HUB3ME",
-        "condition": "USB-A and peripherals",
-        "detail": "Consolidate a wired connection and small USB devices through a compatible host. Check total USB power before attaching a drive.",
-        "url": "https://plugable.com/products/usb3-hub3me",
+        "name": "Amazon Basics USB 3.0 Hub with Gigabit Ethernet",
+        "condition": "USB-A and a full desk",
+        "detail": "One USB-A connection gives you Gigabit Ethernet and three USB 3.0 ports. Leave power-hungry drives on their own supply and check the laptop has the larger rectangular socket.",
         "verified": "2026-12-27",
-        "identity": "Plugable USB 3.0 3-Port Bus Powered Hub with Gigabit Ethernet",
-        "asin": "B00M7MYFAU"
+        "maker": "Amazon Basics",
+        "asin": "B07V5K6LSF"
       }
     ],
     "related": "desk-hub"
@@ -592,11 +576,10 @@
       {
         "name": "UniFi Dream Machine Special Edition",
         "condition": "Power devices at the rack",
-        "detail": "Moving power into the gateway can free rack space. Map each camera to a compatible powered port and work through the combined wattage before retiring the switch.",
-        "url": "https://store.ui.com/us/en/products/udm-se",
+        "detail": "The Special Edition can feed compatible cameras from the gateway. List each port’s power rating and add the camera loads before taking the existing switch out of service.",
         "verified": "2026-12-27",
-        "identity": "Dream Machine Special Edition",
-        "asin": "B09ZLBDZTV"
+        "maker": "Ubiquiti",
+        "asin": "B0H52DGV92"
       }
     ],
     "related": "recorder-sizing",

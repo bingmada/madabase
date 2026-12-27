@@ -46,13 +46,12 @@
         "asin": "B0H9WYN1RC"
       },
       {
-        "name": "PETLIBRO Dockstream RFID Smart Fountain",
+        "name": "PETLIBRO 3 L RFID Fountain (2 tags)",
         "condition": "Multiple cat profiles",
-        "detail": "A shared bowl can still yield separate drinking histories when the right tags are in use. Count the compatible tags in the box and find a route for the power lead.",
-        "url": "https://petlibro.com/products/dockstream-rfid-smart-fountain",
+        "detail": "The two included collar tags distinguish visits to the same tray. Check the route for the power cord and 2.4 GHz Wi-Fi at the bowl. The pump-free design alone tells you nothing about battery life.",
         "verified": "2026-12-27",
-        "identity": "Dockstream RFID Smart Fountain",
-        "asin": "B0D6RRQR9L"
+        "maker": "PETLIBRO",
+        "asin": "B0G38NKGY1"
       }
     ],
     "related": "water-trail"

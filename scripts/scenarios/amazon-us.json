@@ -1,24 +1,20 @@
 {
-  "B0D7S8THPM": {
+  "B0FZBL8HXK": {
     "site": "network",
     "project": "garden-signal",
-    "model": "UniFi U7 Outdoor",
+    "model": "Zyxel NWA55BE",
     "checked": "2026-12-27",
     "references": [
-      "https://pricehistory.app/p/ubiquiti-u7-outdoor-hPi3tnQ2",
-      "https://manuals.plus/asin/B0D7S8THPM",
-      "https://device.report/ubiquiti-networks/u7-outdoor-us"
+      "https://www.amazon.com/dp/B0FZBL8HXK"
     ]
   },
-  "B09VK668CW": {
+  "B0C2JQ15P3": {
     "site": "network",
     "project": "garden-signal",
-    "model": "UniFi U6 Mesh",
+    "model": "Omada EAP650-Outdoor",
     "checked": "2026-12-27",
     "references": [
-      "https://manuals.plus/asin/B09VK668CW",
-      "https://lapsonmexico.com/p/B09VK668CW/punto-de-acceso-inalambrico-de-doble-banda-ubiquiti-ieee-802-11a-b-g-de-5-30-gbit-s-interior-exterior",
-      "https://device.report/ubiquiti/u6mesh"
+      "https://www.amazon.com/dp/B0C2JQ15P3"
     ]
   },
   "B0CF5MCTZZ": {
@@ -32,15 +28,13 @@
       "https://manualsee.com/product/ubiquiti-unifi-switch-lite-8-poe_3465"
     ]
   },
-  "B0DV6CDXKT": {
+  "B0CCD9X4QT": {
     "site": "network",
     "project": "power-cameras",
-    "model": "UniFi Switch Flex 2.5G PoE",
+    "model": "MokerLink 8-Port 2.5G PoE Switch",
     "checked": "2026-12-27",
     "references": [
-      "https://www.xydc.com/opendata/asin-research/US/B0DV6CDXKT",
-      "https://device.report/ubiquiti-networks/usw-flex-2-5g-8-poe",
-      "https://farmazon.app/dp/B0DV6CDXKT"
+      "https://www.amazon.com/dp/B0CCD9X4QT"
     ]
   },
   "B0CZYSGKS6": {
@@ -65,59 +59,49 @@
       "https://pricehistory.app/p/plugable-usb-c-ethernet-adapter-windows-macos-727tBrG5"
     ]
   },
-  "B0CPT3K48S": {
+  "B0DDTJPG9R": {
     "site": "network",
     "project": "wired-room",
-    "model": "UniFi Flex Mini 2.5G",
+    "model": "Tenda SM105",
     "checked": "2026-12-27",
     "references": [
-      "https://pricehistory.app/p/switch-ubiquiti-usw-flex-2-5g-5-RrcPHE2h",
-      "https://www.asinsight.com/report/US/managed-network-switch",
-      "https://camelcamelcamel.co.kr/product/B0CPT3K48S"
+      "https://www.amazon.com/dp/B0DDTJPG9R"
     ]
   },
-  "B0F2M2WC8F": {
+  "B0DDTH64CK": {
     "site": "network",
     "project": "wired-room",
-    "model": "UniFi Switch Flex 2.5G",
+    "model": "Tenda SM108",
     "checked": "2026-12-27",
     "references": [
-      "https://www.xydc.com/opendata/asin-research/US/B0F2M2WC8F",
-      "https://www.u-buy.jp/en/productde/Q786JYQMI-ubiquiti-flexible-8-port-2-5-gbe-switch-with-a-10-gbe-usw-flex-2-5g-8",
-      "https://www.preisgenau.de/5194595150-product"
+      "https://www.amazon.com/dp/B0DDTH64CK"
     ]
   },
-  "B0D6DMMY23": {
+  "B0FB1W85FN": {
     "site": "network",
     "project": "wall-or-ceiling",
-    "model": "UniFi U7 Pro Wall",
+    "model": "Omada EAP725-Wall",
     "checked": "2026-12-27",
     "references": [
-      "https://trackpin.co/p/B0D6DMMY23",
-      "https://pricehistory.app/p/ubiquiti-unifi-u7-pro-wall-u7-pro-3IcVyrG5",
-      "https://community.ui.com/questions/Performance-of-switching-country-codes-for-us-device/dc2de4e5-7cf4-4cf2-93c2-2b1c10fcb9c3"
+      "https://www.amazon.com/dp/B0FB1W85FN"
     ]
   },
-  "B0F1DV8Q7P": {
+  "B0FM478KK5": {
     "site": "network",
     "project": "wall-or-ceiling",
-    "model": "UniFi U7 Lite",
+    "model": "Zyxel NWA50BE",
     "checked": "2026-12-27",
     "references": [
-      "https://lapsonmexico.com/p/B0F1DV8Q7P/punto-de-acceso-inalambrico-ubiquiti-u7-lite-doble-banda-wi-fi-7-ieee-802-11n-ac-ax-be-v-r-k-4-30-gbit-s",
-      "https://device.report/ubiquiti-networks/u7-lite",
-      "https://dealtargets.com/products/ubiquiti-u7-lite-2-5-gbe-wifi-7-acess-point-u7-lite"
+      "https://www.amazon.com/dp/B0FM478KK5"
     ]
   },
-  "B084P3NKGD": {
+  "B0FTB29NZ8": {
     "site": "network",
     "project": "shed-bridge",
-    "model": "UniFi Building-to-Building Bridge",
+    "model": "NanoBeam 5AC Gen2 bridge pair by Virelli",
     "checked": "2026-12-27",
     "references": [
-      "https://pricehistory.app/p/ubiquiti-unifi-ubb-us-ieee-802-11ad-RviJUBSj",
-      "https://www.asgardathome.com/artifact/ubiquiti-uni-fi-ubb-us-building-bridge",
-      "https://www.tiendamia.cr/p/amz/b084p3nkgd/ubiquiti-unifi-ubb-us-ieee-802-11ad-1-70-gbit-s-puente-inalambrico"
+      "https://www.amazon.com/dp/B0FTB29NZ8"
     ]
   },
   "B08RHD97QY": {
@@ -142,15 +126,13 @@
       "https://www.basketprice.com/p/ubiquiti-unifi-express-7-cloud-gateway-ux7-compact-gateway"
     ]
   },
-  "B0CWLKD9RP": {
+  "B0H4P7XX8G": {
     "site": "network",
     "project": "gateway-layout",
-    "model": "UniFi Cloud Gateway Ultra",
+    "model": "Omada Fusion 2.5G Multi-WAN VPN Router",
     "checked": "2026-12-27",
     "references": [
-      "https://community.ui.com/questions/Can-the-AP-in-a-cloud-gateway-ultra-be-disabled/dedd9ee1-e551-47eb-b0cf-d41c821c021f",
-      "https://trackpin.co/christmas/ubiquiti",
-      "https://www.xydc.com/opendata/search-term-analysis/US/ucg-ultra"
+      "https://www.amazon.com/dp/B0H4P7XX8G"
     ]
   },
   "B0BXD31L4M": {
@@ -175,15 +157,13 @@
       "https://www.dell.com/community/en/conversations/inspiron/improve-inspiron-5567-ethernet-download-much-slower-than-xps-8930/647f8df9f4ccf8a8deeaf617"
     ]
   },
-  "B0G26MGB4Y": {
+  "B0C8814GKB": {
     "site": "network",
     "project": "nas-drive-bays",
-    "model": "UniFi UNAS 2",
+    "model": "Synology DiskStation DS223j",
     "checked": "2026-12-27",
     "references": [
-      "https://www.xydc.com/opendata/asin-research/US/B0G26MGB4Y",
-      "https://qchart.org/en/research/amazon/B0G26MGB4Y",
-      "https://toptecnologia.blog/2026/11/19/nas-unifi-unas-2-ironwolf-8tb-backup/"
+      "https://www.amazon.com/dp/B0C8814GKB"
     ]
   },
   "B0C8S7SF4B": {
@@ -197,37 +177,31 @@
       "https://slickdeals.net/f/19674819-synology-4-bay-diskstation-ds925-diskless-511-99"
     ]
   },
-  "B0FT4PX7VK": {
+  "B0HBQ8HS71": {
     "site": "network",
     "project": "recorder-sizing",
-    "model": "UniFi Network Video Recorder Instant",
+    "model": "UniFi Protect UNVR-Instant",
     "checked": "2026-12-27",
     "references": [
-      "https://manuals.plus/asin/B0FT4PX7VK",
-      "https://device.report/ubiquiti-networks/unvr-instant",
-      "https://snipr.shop/products/ubiquiti-unifi-unvr-network-video-recorder-instant-unvr-instant-B0FT4PX7VK"
+      "https://www.amazon.com/dp/B0HBQ8HS71"
     ]
   },
-  "B08F2GMKQ9": {
+  "B0HBQ5H68J": {
     "site": "network",
     "project": "recorder-sizing",
-    "model": "UniFi Network Video Recorder",
+    "model": "UniFi Protect UNVR-G2-Pro",
     "checked": "2026-12-27",
     "references": [
-      "https://snipr.shop/products/ubiquiti-networks-ubiquiti-unifi-network-video-recorder-unvr-B08F2GMKQ9",
-      "https://dealtargets.com/products/ob-810010073037-1",
-      "https://www.aztekcomputers.com/unvr-unifi-protect-network-video-recorder-with-raid-ubiquiti/p"
+      "https://www.amazon.com/dp/B0HBQ5H68J"
     ]
   },
-  "B08QGD9HHG": {
+  "B0973T7BGL": {
     "site": "network",
     "project": "ten-gig-media",
-    "model": "UniFi Switch Aggregation",
+    "model": "Omada SX3008F",
     "checked": "2026-12-27",
     "references": [
-      "https://trackpin.co/p/B08QGD9HHG",
-      "https://device.report/ubiquiti/usw-aggregation",
-      "https://manuals.plus/asin/B08QGD9HHG.pdf"
+      "https://www.amazon.com/dp/B0973T7BGL"
     ]
   },
   "B0H53ZH9DT": {
@@ -240,37 +214,31 @@
       "https://avahit.com/p/ubiquiti-networks-usw-pro-xg-8-poe-155w-8-port-10gbe-poe-net"
     ]
   },
-  "B0DFWN8L7V": {
+  "B0H528HJT5": {
     "site": "network",
     "project": "gateway-growth",
-    "model": "UniFi Cloud Gateway Max (512 GB)",
+    "model": "Ubiquiti WiFi 7 Desktop 10G Cloud Gateway",
     "checked": "2026-12-27",
     "references": [
-      "https://rankedbysales.com/p/ubiquiti-ucg-max-cloud-gateway-max-w-512gb-ssd-b0dfwn8l7v/",
-      "https://device.report/ubiquiti-networks/ucg-max",
-      "https://dealtargets.com/products/ubiquiti-ucg-max-cloud-gateway-with-512-gb-nvme-ssd-storage-for-nvr-ucg-max"
+      "https://www.amazon.com/dp/B0H528HJT5"
     ]
   },
-  "B0DZSB9HYY": {
+  "B0HBQWMDWW": {
     "site": "network",
     "project": "gateway-growth",
-    "model": "UniFi Cloud Gateway Fiber",
+    "model": "UniFi Cloud Gateway Industrial (270W)",
     "checked": "2026-12-27",
     "references": [
-      "https://device.report/ubiquiti/ucg-fiber",
-      "https://dealtargets.com/products/ubiquiti-ucg-fiber-cloud-gateway-ucg-fiber",
-      "https://www.aztekcomputers.com/ucg-fiber-advanced-10g-cloud-gateway-with-integrated-poe-ubiquiti/p"
+      "https://www.amazon.com/dp/B0HBQWMDWW"
     ]
   },
-  "B08LQP8CYD": {
+  "B0DCXYXR71": {
     "site": "network",
     "project": "add-poe",
-    "model": "TP-Link Omada TL-POE160S",
+    "model": "TP-Link TL-PI30G",
     "checked": "2026-12-27",
     "references": [
-      "https://www.iship.me/shop/p/7b21d92d-2cb2-42f0-a06b-bc8aaf2ea76f",
-      "https://community.raspberryshake.org/t/power-over-ethernet-poe/4304",
-      "https://buralog.jp/amazon-b08lqp8cyd-guide/"
+      "https://www.amazon.com/dp/B0DCXYXR71"
     ]
   },
   "B09SXSN3XT": {
@@ -349,15 +317,13 @@
       "https://gamefaqs.gamespot.com/boards/189706-nintendo-switch/77320899"
     ]
   },
-  "B00M7MYFAU": {
+  "B07V5K6LSF": {
     "site": "network",
     "project": "gigabit-at-desk",
-    "model": "Plugable USB3-HUB3ME",
+    "model": "Amazon Basics USB 3.0 Hub with Gigabit Ethernet",
     "checked": "2026-12-27",
     "references": [
-      "https://plugable.com/products/usb3-hub3me",
-      "https://www.cloudynights.com/forums/topic/533619-intel-compute-stick-interm-review/page/7/",
-      "https://slickdeals.net/f/16923484-hiearcool-usb-c-hub-usb-c-hub-multi-port-adapter-for-macbook-pro-air-m1-m2-4k-hdmi-usb-c-dock-dongle-for-ipad-and-other-type-c-devices-9-99?p=165852442"
+      "https://www.amazon.com/dp/B07V5K6LSF"
     ]
   },
   "B086967C9X": {
@@ -371,15 +337,13 @@
       "https://pcgamingsite.com/best-commercial-routers/"
     ]
   },
-  "B09ZLBDZTV": {
+  "B0H52DGV92": {
     "site": "network",
     "project": "rack-gateway",
     "model": "UniFi Dream Machine Special Edition",
     "checked": "2026-12-27",
     "references": [
-      "https://www.xydc.com/opendata/asin-research/IT/B09ZLBDZTV",
-      "https://de.scribd.com/document/901369355/2021-Ubiquiti-UniFi-Dream-Machine-Special-Edi",
-      "https://www.preisgenau.de/3775236649-product?hl=en"
+      "https://www.amazon.com/dp/B0H52DGV92"
     ]
   },
   "B09QKVMMTB": {
@@ -709,15 +673,13 @@
       "https://slickdeals.net/f/17708058-wyze-3000-lumen-leds-180-wide-view-2k-hd-outdoor-security-camera-99-98-fs"
     ]
   },
-  "B0B9ZTZRBX": {
+  "B0C4D813FP": {
     "site": "smarthome",
     "project": "porch-camera",
-    "model": "Wyze Battery Cam Pro",
+    "model": "Wyze 2.5K Battery Camera with Spotlight",
     "checked": "2026-12-27",
     "references": [
-      "https://www.merchantwords.com/asin/us/B0B9ZTZRBX",
-      "https://pricehistory.app/p/wyze-wireless-outdoor-indoor-battery-security-camera-eWb1ciQ2",
-      "https://slickdeals.net/f/19351542-wyze-battery-cam-pro-54"
+      "https://www.amazon.com/dp/B0C4D813FP"
     ]
   },
   "B0B75T6CTH": {
@@ -1177,15 +1139,13 @@
       "https://www.xydc.com/opendata/search-term-analysis/US/battery%20powered%20cat%20water%20fountain"
     ]
   },
-  "B0D6RRQR9L": {
+  "B0G38NKGY1": {
     "site": "pet",
     "project": "fountain-location",
-    "model": "PETLIBRO Dockstream RFID Smart Fountain",
+    "model": "PETLIBRO 3 L RFID Fountain (2 tags)",
     "checked": "2026-12-27",
     "references": [
-      "https://qchart.org/ko/research/amazon/B0D6RRQR9L",
-      "https://www.reddit.com/r/Petlibro/comments/1f9qle0",
-      "https://www.mac.bid/products/B0D6RRQR9L"
+      "https://www.amazon.com/dp/B0G38NKGY1"
     ]
   },
   "B0F93ZBTZB": {
@@ -2053,13 +2013,13 @@
     ],
     "previousAsin": "B0FPRJ2ZL7"
   },
-  "B08W1ZW47N": {
+  "B0CV3WHB7T": {
     "site": "smarthome",
     "project": "lamp-mood",
-    "model": "Wyze Bulb White A19 (2-pack)",
+    "model": "Wyze Lifestyle A19 Tunable White (2-pack)",
     "checked": "2026-12-27",
     "references": [
-      "https://www.amazon.com/dp/B08W1ZW47N"
+      "https://www.amazon.com/dp/B0CV3WHB7T"
     ],
     "previousAsin": "B08W1ZW47N"
   },

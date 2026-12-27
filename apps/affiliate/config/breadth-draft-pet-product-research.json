@@ -880,23 +880,18 @@
       "familyName": "Aquarium air pumps",
       "category": "home-care",
       "alternative": "surface agitation from the main filter",
-      "asin": "B0009YJ4NG",
-      "title": "Tetra Whisper Air Pump for Aquariums Up to 60 Gallons, Non-UL",
+      "asin": "B004PB8SNQ",
+      "title": "Tetra Whisper Aquarium Air Pump (30–60 Gallons)",
       "brand": "Tetra",
-      "detailUrl": "https://www.amazon.com/dp/B0009YJ4NG",
-      "verifiedAt": "2026-10-31T13:43:07.901Z",
-      "searchRank": 1,
-      "sponsoredSearchResult": false,
+      "detailUrl": "https://www.amazon.com/dp/B004PB8SNQ",
+      "verifiedAt": "2026-12-27",
       "relevanceScore": 15,
-      "anchorConfidence": "preferred-brand-exact",
       "validation": {
-        "directStatus": 200,
         "asinMatched": true,
         "unavailable": false,
-        "verificationChannel": "Current visible Amazon US selection, item details and buying panel, New York 10001",
-        "preferredBrandMatched": true,
-        "observationFile": "reverse-merchant36/retail-observations.json",
-        "suitability": "Conditional; see exact guide for unresolved limits"
+        "verificationChannel": "Amazon US purchase panel, ZIP 10001",
+        "observationFile": "scripts/releases/direct-20261227/stock-audit.json",
+        "suitability": "Check depth and the connected accessory."
       }
     },
     {

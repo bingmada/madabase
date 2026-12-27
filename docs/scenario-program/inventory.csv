@@ -14,14 +14,14 @@ baby,double-strollers,Double strollers,1,https://baby.madabase.com/guides/double
 baby,full-size-strollers,Full-size strollers,5,https://baby.madabase.com/guides/full-size-strollers-buying-guide,1,B09FM2H1N8,是,
 baby,hardware-mounted-baby-gates,Hardware-mounted baby gates,6,https://baby.madabase.com/guides/hardware-mounted-baby-gates-buying-guide,1,B09YBV6PZP,是,
 baby,hip-seat-carriers,Hip-seat baby carriers,5,https://baby.madabase.com/guides/hip-seat-carriers-buying-guide,1,B07R4C4VFX,否,
-baby,infant-bath-tubs,Infant bath tubs,1,https://baby.madabase.com/guides/infant-bath-tubs-safety-and-skip-guide,1,B0DJDQMHFT,否,bath-footprint towel-reach
+baby,infant-bath-tubs,Infant bath tubs,1,https://baby.madabase.com/guides/infant-bath-tubs-safety-and-skip-guide,1,B07FK7BG98,否,bath-footprint towel-reach
 baby,infant-car-seats,Infant car seats,5,https://baby.madabase.com/guides/infant-car-seats-buying-guide,1,B07Y5S4VWT,是,
 baby,jogging-strollers,Jogging strollers,3,https://baby.madabase.com/guides/jogging-strollers-buying-guide,1,B0829PMJ8D,否,
 baby,nursery-glider-chairs,Nursery glider chairs,1,https://baby.madabase.com/guides/nursery-glider-chairs-safety-and-skip-guide,1,B0192SZGNQ,否,
 baby,nursery-humidifiers,Nursery humidifiers,4,https://baby.madabase.com/guides/nursery-humidifiers-buying-guide,1,B0C2C9NHZW,是,
-baby,stroller-wagons,Stroller wagons,6,https://baby.madabase.com/guides/stroller-wagons-buying-guide,1,B09HJTBQJF,否,
+baby,stroller-wagons,Stroller wagons,6,https://baby.madabase.com/guides/stroller-wagons-buying-guide,1,B08529C6HS,否,
 baby,structured-diaper-bags,Structured diaper bags,5,https://baby.madabase.com/guides/structured-diaper-bags-buying-guide,1,B0H2YVRMNT,是,day-bag
-baby,table-booster-seats,Table booster seats,4,https://baby.madabase.com/guides/table-booster-seats-buying-guide,1,B0DQVH7FBM,是,
+baby,table-booster-seats,Table booster seats,4,https://baby.madabase.com/guides/table-booster-seats-buying-guide,1,B0DQVFC92P,否,
 baby,travel-cribs-playards,Travel cribs and playards,4,https://baby.madabase.com/guides/travel-cribs-playards-buying-guide,1,B0D79FRB52,否,
 homeoffice,adjustable-laptop-stands,Adjustable laptop stands,4,https://homeoffice.madabase.com/guides/adjustable-laptop-stands-buying-guide,1,B0C7BKZ883,是,narrow-desk
 homeoffice,business-usb-c-monitors,Business USB-C monitors,1,https://homeoffice.madabase.com/guides/business-usb-c-monitors-vs-alternatives,1,B0D5RH4SS1,否,dock-display-count
@@ -157,9 +157,9 @@ baby,baby-bouncers,Baby bouncers,1,https://baby.madabase.com/guides/baby-bouncer
 baby,baby-play-gyms,Baby play gyms,1,https://baby.madabase.com/guides/baby-play-gyms-buying-guide,1,B0793D9WBY,是,
 pet,collapsible-wire-dog-crates,Collapsible wire dog crates,1,https://pets.madabase.com/guides/collapsible-wire-dog-crates-buying-guide,1,B09G48LHVX,是,
 pet,cat-trees-and-towers,Cat trees and towers,1,https://pets.madabase.com/guides/cat-trees-and-towers-buying-guide,1,B0DZNX7R3L,是,
-pet,pet-strollers,Pet strollers,1,https://pets.madabase.com/guides/pet-strollers-buying-guide,1,B0GQJTM9G4,是,
+pet,pet-strollers,Pet strollers,1,https://pets.madabase.com/guides/pet-strollers-buying-guide,1,B0H73Q97TY,否,
 network,ethernet-keystone-jacks,Ethernet keystone jacks,1,https://network.madabase.com/guides/ethernet-keystone-jacks-buying-guide,1,B004D5PFGW,是,finish-wall
-network,structured-media-enclosures,Structured media enclosures,1,https://network.madabase.com/guides/structured-media-enclosures-buying-guide,1,B082B5GYFD,是,
+network,structured-media-enclosures,Structured media enclosures,1,https://network.madabase.com/guides/structured-media-enclosures-buying-guide,1,B07G3B6V65,否,
 network,pass-through-ethernet-crimping-tools,Pass-through Ethernet crimping tools,1,https://network.madabase.com/guides/pass-through-ethernet-crimping-tools-buying-guide,1,B076MGPQZQ,是,
 smarthome,smart-smoke-co-alarms,Smart smoke and carbon monoxide alarms,1,https://smarthome.madabase.com/guides/smart-smoke-co-alarms-buying-guide,1,B0DS2VG4P1,是,
 smarthome,smart-hose-faucet-timers,Smart hose faucet timers,1,https://smarthome.madabase.com/guides/smart-hose-faucet-timers-buying-guide,1,B0BWXZWJ1C,是,
@@ -346,7 +346,7 @@ pet,pet-food-storage-containers,Pet food storage containers,1,https://pets.madab
 pet,hard-sided-pet-carriers,Hard-sided pet carriers,1,https://pets.madabase.com/guides/hard-sided-pet-carriers-buying-guide,1,B00OP6SVJW,是,
 pet,quick-dry-dog-towels,Quick-dry dog towels,1,https://pets.madabase.com/guides/quick-dry-dog-towels-buying-guide,1,B0144B7LQQ,是,
 pet,aquarium-canister-filters,Aquarium canister filters,1,https://pets.madabase.com/guides/aquarium-canister-filters-buying-guide,1,B07JH4JHTC,是,
-pet,aquarium-air-pumps,Aquarium air pumps,1,https://pets.madabase.com/guides/aquarium-air-pumps-buying-guide,1,B0009YJ4NG,是,
+pet,aquarium-air-pumps,Aquarium air pumps,1,https://pets.madabase.com/guides/aquarium-air-pumps-buying-guide,1,B004PB8SNQ,否,
 pet,aquarium-heaters,Aquarium heaters,1,https://pets.madabase.com/guides/aquarium-heaters-buying-guide,1,B003M7P9YU,是,
 pet,reptile-thermostat-controllers,Reptile thermostat controllers,1,https://pets.madabase.com/guides/reptile-thermostat-controllers-buying-guide,1,B08R29S2WB,是,
 pet,airline-dog-crates,Airline dog crates,1,https://pets.madabase.com/guides/airline-dog-crates-buying-guide,1,B07HFK7K8T,是,

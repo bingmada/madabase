@@ -530,20 +530,26 @@
     "id": "homeoffice:logitech-litra-glow",
     "site": "homeoffice",
     "category": "meetings",
-    "name": "Logitech Litra Glow",
+    "name": "Logitech G Litra Beam",
     "brand": "Logitech",
     "href": "https://homeoffice.madabase.com/reviews/logitech-litra-glow",
     "task": "lighting",
     "taskLabel": "Light a desk or video call",
     "priceBand": "$",
-    "summary": "A research-based Litra Glow guide covering mount fit, camera placement, glare, controls, power, and whether a compact face light matches the real desk-lighting job.",
-    "bestFor": "Laptop and monitor-based video calls in dim rooms",
-    "caution": "Does not replace task or room lighting",
-    "purchaseCheck": "Select Litra Glow Graphite 946-000001 / B097QZGRCQ for face lighting near the camera. Check monitor-edge support, webcam clearance, supplied USB cable and adequate USB power. G HUB controls require a supported computer; physical controls are separate. It is not a desk lamp, and diffuse light does not guarantee glare-free glasses or eye comfort.",
+    "summary": "Litra Glow clips to a display. The linked Litra Beam stands on the desk, so you can move the light away from reflections in your glasses without moving the webcam.",
+    "bestFor": "Video calls with a crowded monitor edge",
+    "caution": "The base needs desk space",
+    "purchaseCheck": "The linked B0BSQXDS71 is Litra Beam in Graphite with a desk stand. For Litra Glow’s monitor-mount setup, keep the space above the screen free.",
     "retailerLinkProvided": true,
-    "revisedAt": "November 1, 2026",
+    "revisedAt": "December 27, 2026",
     "requirements": [],
-    "attributes": []
+    "attributes": [
+      {
+        "key": "connections",
+        "label": "Connections & controls",
+        "value": "Controls: Onboard buttons or optional G HUB presets"
+      }
+    ]
   },
   {
     "id": "network:tp-link-be400-wifi-7-router",
@@ -756,18 +762,18 @@
     "id": "baby:hatch-rest-sound-machine",
     "site": "baby",
     "category": "sleep",
-    "name": "Hatch Baby Sound Machine",
+    "name": "Hatch Baby Sound Machine (Mint)",
     "brand": "Hatch",
     "href": "https://baby.madabase.com/reviews/hatch-rest-sound-machine",
     "task": "sound",
     "taskLabel": "Choose a sound machine",
     "priceBand": "$",
-    "summary": "Hatch Baby Putty guidance for app setup, physical controls, power needs and free versus subscription features, using the current generation's support information.",
+    "summary": "Hatch Baby Mint guidance for app setup, physical controls, power needs and free versus subscription features, using the current generation's support information.",
     "bestFor": "Nursery sound and night-light routines",
     "caution": "App and Wi-Fi setup may add a dependency the routine does not need",
-    "purchaseCheck": "Match Hatch Baby Putty B0F7C6XJ3P and the included adapter, not older Rest hardware. Confirm app/Wi-Fi setup, continuous power without battery backup and the exact included trial/renewal terms. Basic lights and sounds remain available without premium content.",
+    "purchaseCheck": "Match Hatch Baby Mint B0FL4HPWHY and the included adapter, not older Rest hardware. Confirm app/Wi-Fi setup, continuous power without battery backup and the exact included trial/renewal terms. Basic lights and sounds remain available without premium content.",
     "retailerLinkProvided": true,
-    "revisedAt": "October 8, 2026",
+    "revisedAt": "December 27, 2026",
     "requirements": [],
     "attributes": [
       {
@@ -786,26 +792,20 @@
     "id": "pet:litter-genie-plus-pail",
     "site": "pet",
     "category": "home-care",
-    "name": "Litter Genie Plus Pail",
+    "name": "Litter Genie Style Pail",
     "brand": "Litter Genie",
     "href": "https://pets.madabase.com/reviews/litter-genie-plus-pail",
     "task": "cleaning",
     "taskLabel": "Manage pet hair and household care",
     "priceBand": "$",
-    "summary": "Silver Plus Pail with a square-refill system. The buying link now matches Plus rather than Easy Roll; compare seller-fulfilled offers and recurring refill cost.",
-    "bestFor": "Apartments where litter odor control is the priority",
-    "caution": "Refills add recurring cost",
-    "purchaseCheck": "Select Silver Plus Pail B007IRMTXE and the required square Standard/Jumbo/Jumbo Eco refill. Easy Roll tear-off bags are a different system. Current offers were seller-fulfilled with no featured offer; check the actual seller, condition, delivered price and seller-specific return terms.",
+    "summary": "Replacing a Litter Genie Plus Pail? Check the refill you already own. The Style Pail linked here includes one 14-foot Standard refill, a scoop and a holder.",
+    "bestFor": "A litter box several doors away from the outside bin",
+    "caution": "Ongoing refill expense",
+    "purchaseCheck": "Choose the Style Pail bundle B0CVHHF5MR with one 14-foot Standard refill. Check the refill family before reusing supplies from another pail.",
     "retailerLinkProvided": true,
-    "revisedAt": "October 31, 2026",
+    "revisedAt": "December 27, 2026",
     "requirements": [],
-    "attributes": [
-      {
-        "key": "capacity",
-        "label": "Capacity & limits",
-        "value": "Brand capacity framing: Up to 14 days for one cat"
-      }
-    ]
+    "attributes": []
   },
   {
     "id": "homeoffice:anker-675-usb-c-docking-station",

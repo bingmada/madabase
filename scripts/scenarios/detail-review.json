@@ -1,16 +1,16 @@
 [
   {
-    "asin": "B0D7S8THPM",
+    "asin": "B0FZBL8HXK",
     "site": "network",
-    "model": "UniFi U7 Outdoor",
+    "model": "Zyxel NWA55BE",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B09VK668CW",
+    "asin": "B0C2JQ15P3",
     "site": "network",
-    "model": "UniFi U6 Mesh",
+    "model": "Omada EAP650-Outdoor",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
@@ -88,9 +88,9 @@
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B0DV6CDXKT",
+    "asin": "B0CCD9X4QT",
     "site": "network",
-    "model": "UniFi Switch Flex 2.5G PoE",
+    "model": "MokerLink 8-Port 2.5G PoE Switch",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
@@ -136,9 +136,9 @@
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B0D6RRQR9L",
+    "asin": "B0G38NKGY1",
     "site": "pet",
-    "model": "PETLIBRO Dockstream RFID Smart Fountain",
+    "model": "PETLIBRO 3 L RFID Fountain (2 tags)",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
@@ -240,17 +240,17 @@
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B0CPT3K48S",
+    "asin": "B0DDTJPG9R",
     "site": "network",
-    "model": "UniFi Flex Mini 2.5G",
+    "model": "Tenda SM105",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B0F2M2WC8F",
+    "asin": "B0DDTH64CK",
     "site": "network",
-    "model": "UniFi Switch Flex 2.5G",
+    "model": "Tenda SM108",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
@@ -320,17 +320,17 @@
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B0D6DMMY23",
+    "asin": "B0FB1W85FN",
     "site": "network",
-    "model": "UniFi U7 Pro Wall",
+    "model": "Omada EAP725-Wall",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B0F1DV8Q7P",
+    "asin": "B0FM478KK5",
     "site": "network",
-    "model": "UniFi U7 Lite",
+    "model": "Zyxel NWA50BE",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
@@ -400,9 +400,9 @@
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B084P3NKGD",
+    "asin": "B0FTB29NZ8",
     "site": "network",
-    "model": "UniFi Building-to-Building Bridge",
+    "model": "NanoBeam 5AC Gen2 bridge pair by Virelli",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
@@ -488,9 +488,9 @@
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B0CWLKD9RP",
+    "asin": "B0H4P7XX8G",
     "site": "network",
-    "model": "UniFi Cloud Gateway Ultra",
+    "model": "Omada Fusion 2.5G Multi-WAN VPN Router",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
@@ -640,9 +640,9 @@
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B0G26MGB4Y",
+    "asin": "B0C8814GKB",
     "site": "network",
-    "model": "UniFi UNAS 2",
+    "model": "Synology DiskStation DS223j",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
@@ -720,17 +720,17 @@
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B0FT4PX7VK",
+    "asin": "B0HBQ8HS71",
     "site": "network",
-    "model": "UniFi Network Video Recorder Instant",
+    "model": "UniFi Protect UNVR-Instant",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B08F2GMKQ9",
+    "asin": "B0HBQ5H68J",
     "site": "network",
-    "model": "UniFi Network Video Recorder",
+    "model": "UniFi Protect UNVR-G2-Pro",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
@@ -800,9 +800,9 @@
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B08QGD9HHG",
+    "asin": "B0973T7BGL",
     "site": "network",
-    "model": "UniFi Switch Aggregation",
+    "model": "Omada SX3008F",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
@@ -880,17 +880,17 @@
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B0DFWN8L7V",
+    "asin": "B0H528HJT5",
     "site": "network",
-    "model": "UniFi Cloud Gateway Max (512 GB)",
+    "model": "Ubiquiti WiFi 7 Desktop 10G Cloud Gateway",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B0DZSB9HYY",
+    "asin": "B0HBQWMDWW",
     "site": "network",
-    "model": "UniFi Cloud Gateway Fiber",
+    "model": "UniFi Cloud Gateway Industrial (270W)",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
@@ -960,9 +960,9 @@
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B08LQP8CYD",
+    "asin": "B0DCXYXR71",
     "site": "network",
-    "model": "TP-Link Omada TL-POE160S",
+    "model": "TP-Link TL-PI30G",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
@@ -1304,9 +1304,9 @@
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B0B9ZTZRBX",
+    "asin": "B0C4D813FP",
     "site": "smarthome",
-    "model": "Wyze Battery Cam Pro",
+    "model": "Wyze 2.5K Battery Camera with Spotlight",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
@@ -1448,9 +1448,9 @@
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B00M7MYFAU",
+    "asin": "B07V5K6LSF",
     "site": "network",
-    "model": "Plugable USB3-HUB3ME",
+    "model": "Amazon Basics USB 3.0 Hub with Gigabit Ethernet",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"
@@ -1528,7 +1528,7 @@
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B09ZLBDZTV",
+    "asin": "B0H52DGV92",
     "site": "network",
     "model": "UniFi Dream Machine Special Edition",
     "matched": true,
@@ -1544,9 +1544,9 @@
     "checkedOn": "2026-12-27"
   },
   {
-    "asin": "B08W1ZW47N",
+    "asin": "B0CV3WHB7T",
     "site": "smarthome",
-    "model": "Wyze Bulb White A19 (2-pack)",
+    "model": "Wyze Lifestyle A19 Tunable White (2-pack)",
     "matched": true,
     "availabilityNotice": false,
     "checkedOn": "2026-12-27"

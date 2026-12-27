@@ -838,9 +838,16 @@ export const broadProductPilot2Guides: Guide[] = [
       { heading: "Design for the next service visit", body: "Leave enough slack to swing out or remove equipment without unplugging unrelated circuits, while respecting bend radius. Label both cable ends, ports, power adapters, and upstream services. Photograph the finished layout and keep the module list nearby. Choose a larger enclosure when the smaller size only works by stacking devices or hiding connectors behind permanent hardware." },
     ],
     sources: [
-      { name: "Legrand On-Q ENP3050NA product page", url: "https://www.legrand.us/audio-visual/structured-wiring-enclosures/plastic-enclosures/30-inch-plastic-enclosure-with-trim-ring-and-hinged-door/p/enp3050na", note: "Official material, enclosure, door, trim, installation positioning, and current model information." },
-      { name: "Legrand structured wiring and connectivity guide", url: "https://www.legrand.us/p/view-asset?downloadUrl=https%3A%2F%2Flegrand.webdamdb.com%2Fdirectdownload.php%3Fti%3D55669725%26tok%3DJXtWd6CVbiz4GWVpVBwE3ARR&fileExtension=pdf&title=Structured+Wiring+%26+Connectivity+Guide", note: "Manufacturer dimensions and compatible enclosure family and accessory context." },
-      { name: "Amazon ASIN B082B5GYFD", url: "https://www.amazon.com/dp/B082B5GYFD", note: "Exact Legrand On-Q ENP3050NA draft anchor; recheck model, included door and trim, seller, and availability." },
+      {
+        "name": "Primex SOHO Pro P3000 media panel",
+        "url": "https://primex.com/products/soho-pro-p3000-media-panel/",
+        "note": "Primex lists 125-0990 as the P3000K base and hinged lid kit."
+      },
+      {
+        "name": "Primex SOHO Pro P3000K 30-Inch Enclosure with Base and Hinged Lid on Amazon US",
+        "url": "https://www.amazon.com/dp/B07G3B6V65",
+        "note": "Check the 30-inch kit and any additional mounting hardware separately."
+      },
     ],
     relatedGuides: ["home-network-racks-buying-guide", "ethernet-patch-panels-buying-guide"],
     relatedRoundups: ["best-wired-networking-upgrades"],

@@ -503,14 +503,12 @@
         "asin": "B0B9TTCVS8"
       },
       {
-        "name": "Wyze Battery Cam Pro",
-        "condition": "Move the camera independently",
-        "detail": "Find an accessible mounting point for charging. Check Wi-Fi reception, recording modes and event limits before relying on a battery camera.",
-        "url": "https://www.wyze.com/products/wyze-battery-cam-pro",
+        "name": "Wyze 2.5K Battery Camera with Spotlight",
+        "condition": "A second view of the gate",
+        "detail": "The battery-powered 2.5K camera puts a small spotlight near the subject. Keep the porch light for wider coverage and pick a mounting height you can reach for recharging.",
         "verified": "2026-12-27",
-        "identity": "Wyze Battery Cam Pro | 2.5K Wireless Outdoor Cam, Works w/Solar Panel",
-        "evidence": "manufacturer-title",
-        "asin": "B0B9ZTZRBX"
+        "maker": "Wyze",
+        "asin": "B0C4D813FP"
       }
     ]
   },
@@ -593,12 +591,12 @@
         "asin": "B0DSJGGHDF"
       },
       {
-        "name": "Wyze Bulb White A19 (2-pack)",
+        "name": "Wyze Lifestyle A19 Tunable White (2-pack)",
         "condition": "A softer reading light",
-        "detail": "Two 800-lumen bulbs let you adjust brightness and the warmth of white light. They do not produce colors. Check the fixture and leave the lamp switch on for app control.",
+        "detail": "Keep the bedside lamp powered so a schedule can change the light. Each A19 bulb is rated at 800 lumens. Check the shade clearance and 2.4 GHz Wi-Fi coverage before choosing this two-pack.",
         "verified": "2026-12-27",
-        "asin": "B08W1ZW47N",
-        "maker": "Wyze"
+        "maker": "Wyze Lifestyle",
+        "asin": "B0CV3WHB7T"
       }
     ]
   }

@@ -163,12 +163,12 @@ export const merchant14TaskOptions: Merchant14TaskOptionEntry[] = [
     ],
     "product": {
       "site": "baby",
-      "slug": "babytrend-wg01d94b-separate-option",
-      "asin": "B09HJTBQJF",
-      "name": "Baby Trend Expedition 2-in-1 — Liberty Midnight WG01D94B",
+      "slug": "babytrend-expedition-plus-ultra-grey-option",
+      "asin": "B08529C6HS",
+      "name": "Baby Trend Expedition 2-in-1 Stroller Wagon PLUS (Ultra Grey)",
       "brand": "Baby Trend",
       "category": "travel",
-      "updatedAt": "November 1, 2026",
+      "updatedAt": "December 27, 2026",
       "publicationStatus": "draft",
       "sitemapExcluded": true,
       "discoveryExcluded": true,
@@ -177,47 +177,48 @@ export const merchant14TaskOptions: Merchant14TaskOptionEntry[] = [
       "rating": 0,
       "scores": [],
       "priceBand": "$$",
-      "summary": "A separate two-seat walking wagon with WG01XXXB instructions, not a resolution of EVER ADVANCED’s conflicting manual revisions.",
-      "verdict": "Consider it for supervised walking with children at least six months old who can sit upright unassisted. Each seat is limited to 55 lb and the complete wagon including accessories to 110 lb. Follow the matching WG01XXXB assembly, secure both wheel sets and frame locks, fit each harness, and set both rear brakes when stationary. Never run or jog with it.",
-      "bestFor": "A separate two-seat walking wagon with WG01XXXB instructions, not a resolution of EVER ADVANCED’s conflicting manual revisions.",
+      "summary": "A push-or-pull wagon for two seated children. Check the folded length against the car opening before counting on the second seat.",
+      "verdict": "Use the PLUS for supervised walking with children at least six months old who can sit upright unaided. Allow up to 55 lb per seat and 110 lb total including accessories. Match the wagon label to the supplied manual, secure the frame and wheels, and use each harness. Never run or jog with it.",
+      "bestFor": "Two seated children on a permitted walking route",
       "pros": [
-        "A separately identified option with model-specific primary documentation"
+        "A pull handle for switching direction on a walking route"
       ],
       "cons": [
-        "A tray is not a restraint and the wagon is not a sleep surface. Check the actual folded size, lifting route, supplied revision and permitted destination. Car-seat use needs its separate approved combination; no infant seat, Seat2Mat accessory or universal adapter is assumed included. The manufacturer page now defaults to a different color/model, so its selected stock and color are not transferred to Liberty Midnight."
+        "Allow room to fold and lift the wagon. A tray cannot restrain a child. Keep car-seat use outside this seated-child comparison."
       ],
       "specs": {
-        "ASIN": "B09HJTBQJF",
-        "Selected configuration": "Baby Trend Expedition 2-in-1 — Liberty Midnight WG01D94B",
-        "Return check": "Buy New Amazon.com offer and free holiday-return label observed. Expanded holiday eligibility and exceptions were not read; recheck before ordering."
+        "ASIN": "B08529C6HS",
+        "Selected configuration": "Baby Trend Expedition 2-in-1 Stroller Wagon PLUS (Ultra Grey)",
+        "Folded size": "Baby Trend lists 26.25 × 45 × 18.5 inches for the PLUS. Measure your cargo opening.",
+        "Passenger fit": "At least 6 months and sitting upright unassisted. Up to 55 lb each and 110 lb total including accessories."
       },
       "evidence": [
-        "Selected US/New York 10001 listing observed 2026-11-01T11:18:30.444Z. No physical product, received revision or seller authorization inspection."
+        "Check the supplied wagon label and manual revision, wheel locks, harnesses and brakes before use."
       ],
-      "purchaseCheck": "Consider it for supervised walking with children at least six months old who can sit upright unassisted. Each seat is limited to 55 lb and the complete wagon including accessories to 110 lb. Follow the matching WG01XXXB assembly, secure both wheel sets and frame locks, fit each harness, and set both rear brakes when stationary. Never run or jog with it.",
+      "purchaseCheck": "Use the PLUS for supervised walking with children at least six months old who can sit upright unaided. Allow up to 55 lb per seat and 110 lb total including accessories. Match the wagon label to the supplied manual, secure the frame and wheels, and use each harness. Never run or jog with it.",
       "offers": [
         {
           "merchant": "Amazon US",
-          "url": "https://www.amazon.com/dp/B09HJTBQJF?tag=madababy-20",
-          "label": "Compare Baby Trend Expedition 2-in-1 — Liberty Midnight WG01D94B on Amazon",
-          "priceNote": "Separately named choice. Recheck exact model, supplied parts, condition, seller, delivered total and current return eligibility."
+          "url": "https://www.amazon.com/dp/B08529C6HS?tag=madabasebaby-20",
+          "label": "View the Expedition PLUS in Ultra Grey on Amazon",
+          "priceNote": "Confirm the complete PLUS wagon, supplied parts and return shipping terms."
         }
       ],
       "sources": [
         {
-          "name": "Baby Trend Expedition 2-in-1 family",
-          "url": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight",
-          "note": "Current family page defaults to Smokey Navy WG01E41B; selected Amazon item separately identifies WG01D94B."
+          "name": "Baby Trend Expedition 2-in-1 Stroller Wagon PLUS",
+          "url": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-plus",
+          "note": "PLUS family, Ultra Grey option, folded measurements and passenger limits."
         },
         {
-          "name": "Baby Trend WG01XXXB original instructions",
-          "url": "https://babytrend.com/cdn/shop/files/WG01XXXB_2L_040423.1_EX.pdf?v=4316118178864415850",
-          "note": "2023 WG01 family guide: warnings, setup, wheels, fold, harness, brakes and care sections read; key diagrams checked. Optional car-seat/Seat2Mat instructions are not purchase-bundle permission."
+          "name": "Baby Trend PLUS instructions",
+          "url": "https://babytrend.com/cdn/shop/files/WG01XXXA_2L_071624.pdf?v=9954411494427213958",
+          "note": "Manufacturer-linked WG01XXXA manual, walking restrictions, passenger readiness and load limits. Follow the manual matching the actual wagon."
         },
         {
-          "name": "Selected US listing: Baby Trend Expedition 2-in-1 — Liberty Midnight WG01D94B",
-          "url": "https://www.amazon.com/dp/B09HJTBQJF",
-          "note": "November 1, 2026 selected identity and dated offer observation. Current terms can change; no warranty or received-unit qualification."
+          "name": "Baby Trend Expedition 2-in-1 Stroller Wagon PLUS (Ultra Grey) on Amazon US",
+          "url": "https://www.amazon.com/dp/B08529C6HS",
+          "note": "Ultra Grey PLUS wagon selection."
         }
       ]
     },

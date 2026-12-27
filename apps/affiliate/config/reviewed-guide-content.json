@@ -44310,51 +44310,36 @@
   "network:structured-media-enclosures:merchant23:structured-media-enclosures-buying-guide": {
     "sources": [
       {
-        "name": "Legrand On-Q ENP3050NA product page",
-        "url": "https://www.legrand.us/audio-visual/structured-wiring-enclosures/plastic-enclosures/30-inch-plastic-enclosure-with-trim-ring-and-hinged-door/p/enp3050na",
-        "note": "Official material, enclosure, door, trim, installation positioning, and current model information."
+        "name": "Primex SOHO Pro P3000 media panel",
+        "url": "https://primex.com/products/soho-pro-p3000-media-panel/",
+        "note": "Primex lists 125-0990 as the P3000K base and hinged lid kit."
       },
       {
-        "name": "Legrand original plastic enclosure installation instructions",
-        "url": "https://legrand.webdamdb.com/directdownload.php?ti=55657841&tok=G4MoJAzpPTZg/6NA9YmQDgRR",
-        "note": "1507319 Rev E, four pages: all applicable English instructions and figures read. ENP3050-NA includes enclosure, hinged door and trim; not the ENP3080 enclosure-only or ENP3060 door/trim kit."
-      },
-      {
-        "name": "Legrand plastic enclosure cut sheet",
-        "url": "https://legrand.webdamdb.com/directdownload.php?ti=55656577&tok=yUNID5/S1S3nkh/NUNuvTQRR",
-        "note": "DM0810161R4, November 2019, four pages text and drawings read. Distinguishes bucket, mounting tabs, trim and separate accessories; these dimensions are not an internal usable-volume measurement."
-      },
-      {
-        "name": "Amazon ASIN B082B5GYFD",
-        "url": "https://www.amazon.com/dp/B082B5GYFD",
-        "note": "Retailer reference for Legrand On-Q ENP3050NA; confirm the model, included door and trim, seller and current availability."
-      },
-      {
-        "name": "November 1 exact retailer observation",
-        "url": "https://www.amazon.com/dp/B082B5GYFD",
-        "note": "US 10001 exact selected listing observed November 1. Recheck condition, seller, delivery and current return terms; details and observation limits are recorded separately. A listing check is not product testing."
+        "name": "Primex SOHO Pro P3000K 30-Inch Enclosure with Base and Hinged Lid on Amazon US",
+        "url": "https://www.amazon.com/dp/B07G3B6V65",
+        "note": "Check the 30-inch kit and any additional mounting hardware separately."
       }
     ],
     "pages": {
       "structured-media-enclosures-buying-guide": {
-        "dek": "Lay out connected equipment, power and service clearance before choosing the exact enclosure kit.",
-        "quickAnswer": "Lay out the connected devices, cables, power and service access before choosing an enclosure. The Legrand ENP3050NA reference is the 30-inch enclosure with hinged door and trim, not the door-only or enclosure-only kit. Its instructions require an indoor, low-humidity installation in a non-fire-rated wall and professional electrical or low-voltage installation. Leave the purchase unresolved if the wall or power arrangement is unknown.",
+        "dek": "Size a 30-inch Primex P3000K around connected equipment, plug depth, power and the space needed to open the hinged lid.",
+        "quickAnswer": "Lay out the router, switch and power supplies with cables attached. The Primex P3000K kit (125-0990) includes the 30-inch base and hinged lid. Allow for plug depth, cable bends and the swing of the lid before choosing a wall opening.",
         "sections": [
           {
-            "heading": "Lay out the installed system before picking a height",
-            "body": "Draw the modem or ONT, router, switch, power adapters, plugs, cable loops and removal routes at connected size. For ENP3050NA, distinguish the 30.8 × 14.32 × 4.17-inch bucket drawing from its 17.1-inch width with mounting tabs and the larger external trim. These are not confirmed usable inside dimensions. Check door swing, connector clearance and each approved mounting accessory before choosing the kit. A nominal 30-inch label does not prove every device will fit."
+            "heading": "Start with the deepest plug",
+            "body": "Set the largest power brick and the router on a sheet of paper. With an Ethernet plug inserted, mark the space needed to turn its cable gently. Add room to press the latch and pull the plug back out. Compare this outline with the usable cavity on the Primex drawing."
           },
           {
-            "heading": "Treat power as an enclosure design constraint",
-            "body": "The original enclosure instructions specify professional electrical-contractor or low-voltage-technician installation, a 30 lb maximum load and a non-fire-rated wall. Use only subassemblies permitted by their own installation instructions. Power hardware is a separate choice: do not assume the enclosure includes a receptacle, surge protector, shelf or power supply. Have the installer resolve the circuit, required separation and local requirements before ordering power parts."
+            "heading": "Choose the power arrangement before cutting",
+            "body": "Have the installer confirm wall suitability, cable entries and an approved power arrangement for this enclosure. Check which supports and modules are sold separately. Refer new receptacles or mains work to a qualified electrician."
           },
           {
             "heading": "Plastic helps radios but does not guarantee coverage",
             "body": "A wireless-transparent plastic door avoids the shielding effect of a steel cabinet, yet radios can still be compromised by wall location, wiring, power supplies, neighboring ductwork, and heat. Test Wi-Fi and smart-home coverage with the equipment in its final position and the door closed. Ceiling or room access points are usually easier to place for intentional coverage."
           },
           {
-            "heading": "Budget for heat and passive airflow",
-            "body": "The instructions locate the enclosure indoors in low humidity, within 32–120°F. Vent slots and a plastic door do not establish acceptable temperatures for a full set of powered devices. Confirm each device limit, clear its vents and keep access for inspection. A ventilated rack or existing open shelf may be the better choice for hot or bulky equipment; do not buy a recessed box merely to hide a layout that cannot be serviced."
+            "heading": "Check temperature with the lid shut",
+            "body": "List the operating temperature limits of the modem, switch and router. Keep vents clear and verify the installed temperature under load. Move a heat-heavy switch to a ventilated shelf if needed."
           },
           {
             "heading": "Design for the next service visit",
@@ -44372,7 +44357,7 @@
               "label": "Wall cavity",
               "values": [
                 "Stud spacing, depth, obstructions, drywall opening",
-                "Whether the box can recess safely and the trim ring can cover the cutout."
+                "Whether the base fits the opening and the hinged lid can swing freely."
               ]
             },
             {
@@ -44413,21 +44398,19 @@
           ]
         },
         "searchQuestion": "What size structured media enclosure do I need for a router, switch, coax, fiber handoff, and home Ethernet wiring?",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "editorialMethod": [
-          "Reviewed the current ENP3050NA product information, the four-page 1507319 Rev E installation instructions and the four-page DM0810161R4 cut sheet, including the applicable English figures.",
-          "Kept enclosure, door and trim variants separate, and distinguished bucket, mounting-tab and trim dimensions from usable inside clearance. Wall, power accessories and professional installation remain site-specific checks.",
-          "No enclosure was installed or loaded, and no wall, wiring, power, thermal or wireless-coverage test was performed. Historical retailer identity remains separate from current stock and the selected kit.",
-          "November 1 US 10001 retailer observation is a dated listing check, not a physical test or guarantee of current price, stock, seller, delivery or returns. Recheck the selected condition and terms before ordering."
+          "The Primex parts list identifies the base and hinged lid. Confirm accessories and mounting requirements on the installation drawing for the kit you receive.",
+          "No wall, power load or equipment temperature was tested."
         ],
         "decisionPurchase": {
-          "asin": "B082B5GYFD",
-          "model": "On-Q ENP3050NA — 30-inch enclosure with door and trim",
-          "qualifies": "Compare the exact enclosure/door/trim kit after the wall, connected equipment, service clearance, dry indoor location and professional installation requirements fit. A New offer was observed in buying options from Legrand AV, shipped by Amazon.",
-          "stop": "Skip unresolved wall or fire-barrier suitability, power work, heat clearance or kit identity. Return terms were not confirmed in the opened offer pane; check the selected seller’s terms before ordering.",
+          "asin": "B07G3B6V65",
+          "model": "Primex P3000K · 125-0990 base and hinged lid",
+          "qualifies": "The connected layout fits and the wall, mounting kit and power plan have been confirmed.",
+          "stop": "Pause if the wall rating, power arrangement or ventilation is unresolved. Verify the base is included before purchasing.",
           "keep": "Keep a safe accessible existing cabinet or open mounting arrangement when it already provides adequate space, ventilation and service access."
         },
-        "title": "Media Enclosures: ENP3050NA Kit & Wall Fit"
+        "title": "Structured Media Enclosures: Primex P3000K Wall Fit"
       }
     }
   },
@@ -48420,44 +48403,39 @@
   "pet:aquarium-air-pumps:merchant36": {
     "sources": [
       {
-        "name": "Tetra Whisper Non-UL product range",
-        "url": "https://www.tetra-fish.com/products/aeration/whisper-aquarium-air-pump-non-ul",
-        "note": "Exact Non-UL range reference; distinct from the UL product family."
+        "name": "Tetra Whisper Aquarium Air Pump",
+        "url": "https://www.tetra-fish.com/products/aeration/whisper-aquarium-air-pump.aspx",
+        "note": "Whisper pump family. Use the selected package for size, outlet count and safety markings."
       },
       {
-        "name": "Whisper air-pump instructions supplied on this listing",
-        "url": "https://m.media-amazon.com/images/I/B16zyLEY6GS.pdf",
-        "note": "Both physical pages visually reviewed: model family, dry-pump placement, check valve, drip loop and maintenance. The document does not establish a measured noise level."
-      },
-      {
-        "name": "Amazon: Whisper 40–60 gallon Non-UL",
-        "url": "https://www.amazon.com/dp/B0009YJ4NG",
-        "note": "October 31: model 77854, Monster Pets / Amazon fulfillment, active new offer and expanded 30-day return summary; recheck the selected package."
+        "name": "Tetra Whisper Aquarium Air Pump (30–60 Gallons) on Amazon US",
+        "url": "https://www.amazon.com/dp/B004PB8SNQ",
+        "note": "The selected size is 30–60 gallons. Verify what comes in the box."
       }
     ],
     "pages": {
       "aquarium-air-pumps-buying-guide": {
-        "title": "Tetra Whisper 60 Non-UL: outlets, depth and backflow protection",
-        "dek": "Match Tetra Whisper 60 Non-UL to tank depth, two air outlets and accessories. Check dry placement, backflow protection and serviceable parts.",
-        "quickAnswer": "The selected Tetra Whisper is the 40–60 gallon Non-UL version, model 77854. Choose it for a specific air-driven device and tank depth, then budget for compatible tubing, airstones and backflow protection. A tank-size label alone does not establish airflow at depth, oxygenation or quietness in your room.",
-        "searchQuestion": "Will the Tetra Whisper 60 Non-UL suit my tank depth and air-driven accessories?",
-        "updatedAt": "October 31, 2026",
+        "title": "Tetra Whisper 30–60 Gallon Air Pump: Tank Depth and Fit",
+        "dek": "Match a Tetra Whisper 30–60 gallon pump to the depth of your airstone or sponge filter. Check airflow, dry placement and backflow protection.",
+        "quickAnswer": "Start with the accessory that needs air. A stone near the surface and a sponge filter at the bottom of a tall tank can put very different loads on a pump. Check the air requirement at operating depth before choosing the 30–60 gallon Whisper.",
+        "searchQuestion": "Will the 30–60 gallon Whisper run the filter at the bottom of my tank?",
+        "updatedAt": "December 27, 2026",
         "sections": [
           {
-            "heading": "Do not confuse the two Whisper ranges",
-            "body": "ASIN B0009YJ4NG selects the Non-UL 40–60 gallon pump, not the separately listed UL range. Tetra’s current Non-UL range includes the Whisper 60. A certification or specification from a different Whisper page must not be transferred to this selection. The October 31 offer was sold by Monster Pets and fulfilled by Amazon."
+            "heading": "Measure down from the waterline",
+            "body": "Measure to the outlet of the stone or filter, then trace the airline back to the pump. Include each valve and splitter. Ask the accessory maker for the required air supply at that depth if the filter instructions give only a tank size."
           },
           {
-            "heading": "Plan both air outlets and the required accessories",
-            "body": "The Whisper 60 has two air outlets. Decide which sponge filter, airstone or other air-driven accessory each will serve; tubing length, water depth and restriction affect the result. Confirm the selected package contents rather than assuming tubing, valves or airstones are included. Do not promise a measured flow or noise level from the gallon label."
+            "heading": "What the size selector changes",
+            "body": "The link selects the Tetra Whisper 30–60 gallon option. Match the number of lines you need against the package. Check for tubing, check valves and stones in the parts list before adding a separate kit."
           },
           {
-            "heading": "Keep the pump dry and prevent back-siphoning",
-            "body": "The linked Whisper instructions show above-tank placement on a secure shelf at least 12 inches above the water level, not directly above the aquarium, and a check valve between pump and tank. Follow the supplied instructions for the actual installation, use a drip loop and never immerse the pump. A check valve must face the correct direction and remain accessible for inspection."
+            "heading": "Keep water out of the air line",
+            "body": "Use a secure, dry location and follow the supplied pump instructions for placement, drip loop and backflow protection. Check the flow arrow on each non-return valve. Leave it where you can inspect the tubing."
           },
           {
-            "heading": "Check a blocked airstone before replacing a pump",
-            "body": "The manual identifies clogged airstones and worn diaphragms as possible causes of reduced air output. Inspect the air path and use compatible replacement parts rather than oiling or enclosing the pump to suppress sound. Keep the present arrangement if it supplies the required surface movement and air-driven filtration; a mains-powered pump is not battery backup."
+            "heading": "When one stone stops bubbling",
+            "body": "Start with a kinked hose, a clogged stone or a loose joint. If only one branch has faded, servicing that branch may restore airflow without replacing the pump."
           }
         ],
         "comparisonTable": {
@@ -48470,14 +48448,14 @@
             {
               "label": "Selection",
               "values": [
-                "Whisper 60 Non-UL / 77854",
-                "Do not describe this selected item as UL certified."
+                "Whisper, 30–60 gallons",
+                "Match the size printed on the selected package."
               ]
             },
             {
               "label": "Load",
               "values": [
-                "Actual depth and two outlet destinations",
+                "Depth and number of air-driven devices",
                 "Choose tubing and restrictions for the devices being supplied."
               ]
             },
@@ -48498,20 +48476,19 @@
           ]
         },
         "decisionPurchase": {
-          "asin": "B0009YJ4NG",
-          "model": "Tetra Whisper 60 Non-UL (77854)",
-          "qualifies": "You need two air outlets for a compatible air-driven setup and can install the pump dry with appropriate backflow protection.",
+          "asin": "B004PB8SNQ",
+          "model": "Tetra Whisper Aquarium Air Pump (30–60 Gallons)",
+          "qualifies": "Your airstone or filter requirements match the pump at operating depth and the pump can stay dry.",
           "stop": "Do not buy if the required airflow at your depth is unestablished, or the only possible location exposes the pump to water.",
           "keep": "Keep adequate existing surface agitation or an air pump whose accessories can simply be serviced."
         },
         "editorialMethod": [
-          "Product information and current retail selection were reviewed separately. The US offer observation is dated October 31, 2026, for New York 10001; stock, seller and return terms can change.",
-          "No hands-on performance, installation, durability or animal-use test was performed. Manufacturer and retailer statements are identified as such; unresolved details are not certified specifications."
+          "The Amazon size selector identifies the linked pump. Actual flow at depth and noise were not measured."
         ],
         "communityEvidence": [],
         "governance": {
           "decision": "rewrite",
-          "independentDemand": "The selected Tetra Whisper is the 40–60 gallon Non-UL version, model 77854. Choose it for a specific air-driven device and tank depth, then budget for compatible tubing, airstones and backflow protection. A tank-size label alone does not establish airflow at depth, oxygenation or quietness in your room.",
+          "independentDemand": "Start with the accessory that needs air. A stone near the surface and a sponge filter at the bottom of a tall tank can put very different loads on a pump. Check the air requirement at operating depth before choosing the 30–60 gallon Whisper.",
           "distinctFrom": "A decision for this exact product family and selected variant, including a useful existing-equipment option.",
           "benchmark": "Exact selection, relevant sources, explicit uncertainty and a conditional purchase route; no hands-on result is claimed."
         },
@@ -70986,7 +70963,7 @@
         "title": "Stroller Wagon Guide: Child Limits, Revision & Real Handling",
         "dek": "Confirm passenger instructions and the exact revision before choosing two-seat convenience.",
         "category": "travel",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-baby-travel-editorial-v2.webp",
         "imageAlt": "Original editorial scene with unbranded baby travel equipment shown without a child",
         "searchQuestion": "When is a stroller wagon useful for a family?",
@@ -70995,7 +70972,7 @@
           "All six wagon pages read and rewritten after the selected Black US offer, current EVER ADVANCED product/manual index, all 16 retailer-linked manual pages and all 16 scanned primary manual pages were reviewed on October 23, 2026.",
           "The two original TR-21827 documents conflict on minimum age and show different hardware instructions. The received exact label/revision was not verified; direct purchase is paused until manufacturer clarification. Current new availability is not evidence of EOL, safety clearance or permission for the lower advertised age.",
           "No wagon assembled, folded, lifted, braked or used with children. No car-seat, sleep, running, trail or vehicle-transport approval is inferred from a passenger-wagon name, canopy, cargo capacity or marketing image.",
-          "November 1 merchant update: current selected identity/offer or separately named option checked. Existing full primary/body reviews retain their original scope and dates; no new received-unit, physical-use or blanket recall clearance."
+          "Baby Trend PLUS passenger limits were checked separately against the manufacturer’s product page and WG01XXXA instructions."
         ],
         "communityEvidence": [],
         "governance": {
@@ -71006,8 +70983,8 @@
         },
         "sections": [
           {
-            "heading": "Current purchase boundary and a separate option",
-            "body": "The earlier model-specific purchase pause remains in place; current retail stock alone does not resolve that original model’s documented identity or operating limits. A separately named Baby Trend Expedition 2-in-1 — Liberty Midnight WG01D94B option is described below with its own fit checks, source links and current offer. Its specifications do not apply to the original B0BNVFF95N selection. Keep an adequate existing setup when it meets the task."
+            "heading": "Does the second seat earn its space?",
+            "body": "For two children who sit upright unaided, compare the Baby Trend Expedition PLUS in Ultra Grey against your usual stroller. The folded PLUS is 45 inches along its longest dimension. Try that length against the trunk opening with your everyday bags still inside. The separate EVER ADVANCED option stays on hold because its manual revisions conflict."
           },
           {
             "heading": "Choose the actual passenger task",
@@ -71089,7 +71066,7 @@
         "title": "Stroller Wagon vs Double Stroller: Seats, Route & Lift",
         "dek": "Compare documented child fit and handling instead of assuming more cargo space is better.",
         "category": "travel",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-baby-travel-editorial-v2.webp",
         "imageAlt": "Original editorial scene with unbranded baby travel equipment shown without a child",
         "searchQuestion": "Should I choose a two-child wagon or a double stroller?",
@@ -71098,7 +71075,7 @@
           "All six wagon pages read and rewritten after the selected Black US offer, current EVER ADVANCED product/manual index, all 16 retailer-linked manual pages and all 16 scanned primary manual pages were reviewed on October 23, 2026.",
           "The two original TR-21827 documents conflict on minimum age and show different hardware instructions. The received exact label/revision was not verified; direct purchase is paused until manufacturer clarification. Current new availability is not evidence of EOL, safety clearance or permission for the lower advertised age.",
           "No wagon assembled, folded, lifted, braked or used with children. No car-seat, sleep, running, trail or vehicle-transport approval is inferred from a passenger-wagon name, canopy, cargo capacity or marketing image.",
-          "November 1 merchant update: current selected identity/offer or separately named option checked. Existing full primary/body reviews retain their original scope and dates; no new received-unit, physical-use or blanket recall clearance."
+          "Baby Trend PLUS passenger limits were checked separately against the manufacturer’s product page and WG01XXXA instructions."
         ],
         "communityEvidence": [],
         "governance": {
@@ -71109,8 +71086,8 @@
         },
         "sections": [
           {
-            "heading": "Current purchase boundary and a separate option",
-            "body": "The earlier model-specific purchase pause remains in place; current retail stock alone does not resolve that original model’s documented identity or operating limits. A separately named Baby Trend Expedition 2-in-1 — Liberty Midnight WG01D94B option is described below with its own fit checks, source links and current offer. Its specifications do not apply to the original B0BNVFF95N selection. Keep an adequate existing setup when it meets the task."
+            "heading": "Which part of the route is hardest?",
+            "body": "A push-or-pull Expedition PLUS may help on a wide path with two seated riders. If the difficult part is lifting a folded wagon up apartment stairs, try carrying your current stroller and a separate bag instead. The separate EVER ADVANCED option stays on hold because its manual revisions conflict."
           },
           {
             "heading": "Compare each child’s real seating needs",
@@ -71192,7 +71169,7 @@
         "title": "EVER ADVANCED Wagon Fit: Conflicting Manuals & Passenger Limits",
         "dek": "Verify the supplied TR-21827 revision before applying ages, controls or accessories.",
         "category": "travel",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-baby-travel-editorial-v2.webp",
         "imageAlt": "Original editorial scene with unbranded baby travel equipment shown without a child",
         "searchQuestion": "Will the selected EVER ADVANCED wagon fit my children and route?",
@@ -71201,7 +71178,7 @@
           "All six wagon pages read and rewritten after the selected Black US offer, current EVER ADVANCED product/manual index, all 16 retailer-linked manual pages and all 16 scanned primary manual pages were reviewed on October 23, 2026.",
           "The two original TR-21827 documents conflict on minimum age and show different hardware instructions. The received exact label/revision was not verified; direct purchase is paused until manufacturer clarification. Current new availability is not evidence of EOL, safety clearance or permission for the lower advertised age.",
           "No wagon assembled, folded, lifted, braked or used with children. No car-seat, sleep, running, trail or vehicle-transport approval is inferred from a passenger-wagon name, canopy, cargo capacity or marketing image.",
-          "November 1 merchant update: current selected identity/offer or separately named option checked. Existing full primary/body reviews retain their original scope and dates; no new received-unit, physical-use or blanket recall clearance."
+          "Baby Trend PLUS passenger limits were checked separately against the manufacturer’s product page and WG01XXXA instructions."
         ],
         "communityEvidence": [],
         "governance": {
@@ -71212,8 +71189,8 @@
         },
         "sections": [
           {
-            "heading": "Current purchase boundary and a separate option",
-            "body": "The earlier model-specific purchase pause remains in place; current retail stock alone does not resolve that original model’s documented identity or operating limits. A separately named Baby Trend Expedition 2-in-1 — Liberty Midnight WG01D94B option is described below with its own fit checks, source links and current offer. Its specifications do not apply to the original B0BNVFF95N selection. Keep an adequate existing setup when it meets the task."
+            "heading": "Count passengers and cargo together",
+            "body": "The Expedition PLUS has a 55 lb limit per seat and a 110 lb total including accessories. Two children weighing 48 lb each leave at most 14 lb under that total. Individual storage limits still apply. The separate EVER ADVANCED option stays on hold because its manual revisions conflict."
           },
           {
             "heading": "Match the actual label and supplied revision",
@@ -71295,7 +71272,7 @@
         "title": "Stroller Wagon Upkeep: Fabric, Harness, Wheels & Parts",
         "dek": "Maintain the exact passenger configuration and keep revision-specific instructions together.",
         "category": "travel",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-baby-travel-editorial-v2.webp",
         "imageAlt": "Original editorial scene with unbranded baby travel equipment shown without a child",
         "searchQuestion": "What upkeep and service planning does a stroller wagon need?",
@@ -71304,7 +71281,7 @@
           "All six wagon pages read and rewritten after the selected Black US offer, current EVER ADVANCED product/manual index, all 16 retailer-linked manual pages and all 16 scanned primary manual pages were reviewed on October 23, 2026.",
           "The two original TR-21827 documents conflict on minimum age and show different hardware instructions. The received exact label/revision was not verified; direct purchase is paused until manufacturer clarification. Current new availability is not evidence of EOL, safety clearance or permission for the lower advertised age.",
           "No wagon assembled, folded, lifted, braked or used with children. No car-seat, sleep, running, trail or vehicle-transport approval is inferred from a passenger-wagon name, canopy, cargo capacity or marketing image.",
-          "November 1 merchant update: current selected identity/offer or separately named option checked. Existing full primary/body reviews retain their original scope and dates; no new received-unit, physical-use or blanket recall clearance."
+          "Baby Trend PLUS passenger limits were checked separately against the manufacturer’s product page and WG01XXXA instructions."
         ],
         "communityEvidence": [],
         "governance": {
@@ -71315,8 +71292,8 @@
         },
         "sections": [
           {
-            "heading": "Current purchase boundary and a separate option",
-            "body": "The earlier model-specific purchase pause remains in place; current retail stock alone does not resolve that original model’s documented identity or operating limits. A separately named Baby Trend Expedition 2-in-1 — Liberty Midnight WG01D94B option is described below with its own fit checks, source links and current offer. Its specifications do not apply to the original B0BNVFF95N selection. Keep an adequate existing setup when it meets the task."
+            "heading": "Price the part that takes the most wear",
+            "body": "Before ordering an Expedition PLUS, look up a replacement wheel for the exact wagon revision. Include shipping and find out whether you can return the full folded wagon locally. The separate EVER ADVANCED option stays on hold because its manual revisions conflict."
           },
           {
             "heading": "Price the actual useful configuration",
@@ -71398,7 +71375,7 @@
         "title": "Stroller Wagon Daily Use: Revision, Loading, Harness & Fold",
         "dek": "Resolve the original instructions, then prepare and load only the documented passenger arrangement.",
         "category": "travel",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-baby-travel-editorial-v2.webp",
         "imageAlt": "Original editorial scene with unbranded baby travel equipment shown without a child",
         "searchQuestion": "How should I set up and use the selected stroller wagon?",
@@ -71407,7 +71384,7 @@
           "All six wagon pages read and rewritten after the selected Black US offer, current EVER ADVANCED product/manual index, all 16 retailer-linked manual pages and all 16 scanned primary manual pages were reviewed on October 23, 2026.",
           "The two original TR-21827 documents conflict on minimum age and show different hardware instructions. The received exact label/revision was not verified; direct purchase is paused until manufacturer clarification. Current new availability is not evidence of EOL, safety clearance or permission for the lower advertised age.",
           "No wagon assembled, folded, lifted, braked or used with children. No car-seat, sleep, running, trail or vehicle-transport approval is inferred from a passenger-wagon name, canopy, cargo capacity or marketing image.",
-          "November 1 merchant update: current selected identity/offer or separately named option checked. Existing full primary/body reviews retain their original scope and dates; no new received-unit, physical-use or blanket recall clearance."
+          "Baby Trend PLUS passenger limits were checked separately against the manufacturer’s product page and WG01XXXA instructions."
         ],
         "communityEvidence": [],
         "governance": {
@@ -71418,8 +71395,8 @@
         },
         "sections": [
           {
-            "heading": "Current purchase boundary and a separate option",
-            "body": "The earlier model-specific purchase pause remains in place; current retail stock alone does not resolve that original model’s documented identity or operating limits. A separately named Baby Trend Expedition 2-in-1 — Liberty Midnight WG01D94B option is described below with its own fit checks, source links and current offer. Its specifications do not apply to the original B0BNVFF95N selection. Keep an adequate existing setup when it meets the task."
+            "heading": "Rehearse the change from car to sidewalk",
+            "body": "Try the Expedition PLUS fold with an empty wagon first. When opening it again, follow the supplied instructions to confirm frame and wheel locks and test the brakes before loading children. The separate EVER ADVANCED option stays on hold because its manual revisions conflict."
           },
           {
             "heading": "Start with the exact governing manual",
@@ -71501,7 +71478,7 @@
         "title": "Stroller Wagon Stop Guide: Age Conflict, Harness & Brakes",
         "dek": "Pause for unresolved passenger approval, failed controls or an unsupported use mode.",
         "category": "travel",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-baby-travel-editorial-v2.webp",
         "imageAlt": "Original editorial scene with unbranded baby travel equipment shown without a child",
         "searchQuestion": "When should I avoid or stop using the selected wagon?",
@@ -71510,7 +71487,7 @@
           "All six wagon pages read and rewritten after the selected Black US offer, current EVER ADVANCED product/manual index, all 16 retailer-linked manual pages and all 16 scanned primary manual pages were reviewed on October 23, 2026.",
           "The two original TR-21827 documents conflict on minimum age and show different hardware instructions. The received exact label/revision was not verified; direct purchase is paused until manufacturer clarification. Current new availability is not evidence of EOL, safety clearance or permission for the lower advertised age.",
           "No wagon assembled, folded, lifted, braked or used with children. No car-seat, sleep, running, trail or vehicle-transport approval is inferred from a passenger-wagon name, canopy, cargo capacity or marketing image.",
-          "November 1 merchant update: current selected identity/offer or separately named option checked. Existing full primary/body reviews retain their original scope and dates; no new received-unit, physical-use or blanket recall clearance."
+          "Baby Trend PLUS passenger limits were checked separately against the manufacturer’s product page and WG01XXXA instructions."
         ],
         "communityEvidence": [],
         "governance": {
@@ -71521,8 +71498,8 @@
         },
         "sections": [
           {
-            "heading": "Current purchase boundary and a separate option",
-            "body": "The earlier model-specific purchase pause remains in place; current retail stock alone does not resolve that original model’s documented identity or operating limits. A separately named Baby Trend Expedition 2-in-1 — Liberty Midnight WG01D94B option is described below with its own fit checks, source links and current offer. Its specifications do not apply to the original B0BNVFF95N selection. Keep an adequate existing setup when it meets the task."
+            "heading": "When to leave the wagon at home",
+            "body": "Skip the Expedition PLUS seated setup if either child is under six months or cannot sit upright unaided. Use the harnesses and supervise both children. This walking wagon is unsuitable for running, jogging or sleep. The separate EVER ADVANCED option stays on hold because its manual revisions conflict."
           },
           {
             "heading": "Resolve conflicting passenger approval first",
