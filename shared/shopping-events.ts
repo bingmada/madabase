@@ -1,6 +1,6 @@
 export const shoppingRelease = "shopping-20261205";
 export const decisionRelease = "decision-20261217";
-export const shoppingEventTypes = ["shopping_view", "shopping_filter", "shopping_compare_add", "shopping_compare_remove", "shopping_compare_clear", "shopping_model_open", "shopping_more", "decision_complete", "decision_save", "decision_view"] as const;
+export const shoppingEventTypes = ["affiliate_click", "shopping_view", "shopping_filter", "shopping_compare_add", "shopping_compare_remove", "shopping_compare_clear", "shopping_model_open", "shopping_more", "decision_complete", "decision_save", "decision_view"] as const;
 export type ShoppingEventType = typeof shoppingEventTypes[number];
 export const eventRelease = (type:ShoppingEventType, position:string) =>
   type.startsWith("decision_") || position==="tapo-choice" ? decisionRelease : shoppingRelease;
@@ -23,6 +23,7 @@ export function validJourneySession(value: unknown, now: number): value is Journ
 }
 export function shoppingPage(path: string) {
   if (path==="/") return {pageType:"home",market:"us"};
+  if (path==="/setups") return {pageType:"setups",market:"us"};
   if (path==="/search") return {pageType:"search",market:"us"};
   const m=/^\/(?:(en-gb|en-ca|de-de|nl-nl)\/)?(guides|reviews|best|tools|compatibility|categories)\/([a-z0-9-]+)\/?$/.exec(path);
   return m ? {pageType:m[2],market:({"en-gb":"gb","en-ca":"ca","de-de":"de","nl-nl":"nl"} as Record<string,string>)[m[1]]??"us"} : undefined;

@@ -5,7 +5,10 @@ const leadingMethodologyPatterns = [
 ];
 
 export function buyerFacingBody(value: string) {
-  let result = value.trim();
+  let result = value.trim().replace(
+    "The earlier model-specific purchase pause remains in place; current retail stock alone does not resolve that original model’s documented identity or operating limits.",
+    "The original model and its operating limits remain unconfirmed. Check the separate option below against your requirements."
+  );
 
   for (let pass = 0; pass < 3; pass += 1) {
     const previous = result;

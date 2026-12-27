@@ -1,3 +1,4 @@
+import { ResearchLink } from "@/components/ResearchLink";
 import Image from "next/image";
 import { NetworkRegionalContent, RegionalProductReferencePanel } from "./NetworkRegional";
 import { NetworkHome } from "./NetworkHome";
@@ -352,7 +353,7 @@ export function LocalizedMarketContent({
           <p className="mt-3 text-sm leading-6">Keep a working system when coverage and the required ports already meet the job.</p>
           <Link className="mt-3 block font-bold underline" href="/tools/mesh-node-and-backhaul-planner">Plan node placement and backhaul (English)</Link>
           <Link className="mt-3 block font-bold underline" href={basePathForMarketPage(page)}>Read the full US comparison and its sources</Link>
-          <ul className="mt-4 space-y-2 text-sm">{(page.sourceLinks ?? []).filter(source => !isBlockedAmazonSource(site.key, source.url)).map(source => <li key={source.url}><a className="underline" href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</a></li>)}</ul>
+          <ul className="mt-4 space-y-2 text-sm">{(page.sourceLinks ?? []).filter(source => !isBlockedAmazonSource(site.key, source.url)).map(source => <li key={source.url}><ResearchLink className="underline" href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</ResearchLink></li>)}</ul>
         </section>
         <MarketEditionNav site={site} currentMarket={market} basePath={basePathForMarketPage(page)} />
       </div>
@@ -567,7 +568,7 @@ export function LocalizedMarketContent({
                       <>{isBlockedAmazonSource(site.key, source.url) || (commercePausedReason && regionalProductReference && /^https:\/\/(?:[a-z0-9-]+\.)?amazon\.[a-z.]+\//i.test(source.url)) ? (
                         <span className="font-bold" data-source-link-paused="true">{source.name}</span>
                       ) : (
-                        <a className="font-bold text-[var(--brand-strong)] hover:underline" href={source.url} rel="noopener noreferrer" target="_blank">{source.name}</a>
+                        <ResearchLink className="font-bold text-[var(--brand-strong)] hover:underline" href={source.url} rel="noopener noreferrer" target="_blank">{source.name}</ResearchLink>
                       )}
                       {source.note ? <p className="mt-1 text-sm leading-6 text-[var(--muted)]">{source.note}</p> : null}</>
                     </li>

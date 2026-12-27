@@ -188,11 +188,11 @@ const ergearFixedDeskAlternative: Product = {
   ]
 };
 
-const omniBreezeBloomsAlternative: Product = {
+const omniClassicMeshAlternative: Product = {
   "site": "baby",
   "brand": "Ergobaby",
   "category": "travel",
-  "updatedAt": "October 31, 2026",
+  "updatedAt": "December 27, 2026",
   "publicationStatus": "draft",
   "sitemapExcluded": true,
   "discoveryExcluded": true,
@@ -202,46 +202,41 @@ const omniBreezeBloomsAlternative: Product = {
   "scores": [],
   "priceBand": "$$",
   "evidence": [],
-  "slug": "ergobaby-omni-breeze-onyx-blooms-retailer-alternative",
-  "asin": "B0BQCPHV9J",
-  "name": "Ergobaby Omni Breeze — Onyx Blooms",
-  "summary": "A separately selected Omni Breeze mesh carrier in Onyx Blooms. It is not the unavailable Onyx Black ASIN, Classic, Dream or Deluxe.",
-  "verdict": "Compare this independently named Breeze variant only when its own child, position and caregiver fit checks suit the task. No individual comfort or cooling result is established.",
-  "bestFor": "Comparing a structured carrier with its own position-specific fit conditions",
+  "slug": "ergobaby-omni-classic-midnight-blue-alternative",
+  "asin": "B07B41952V",
+  "name": "Ergobaby Omni Classic Mesh — Midnight Blue",
+  "summary": "An alternative for families comparing a structured mesh carrier. The original Breeze selection is paused.",
+  "verdict": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup.",
+  "bestFor": "Comparing the fit of a structured mesh carrier",
   "pros": [
-    "Breeze family instructions distinguish inward, outward, hip and back positions",
-    "Current exact variant and manufacturer model visible in the selected listing"
+    "The linked selection identifies both the fabric and color."
   ],
   "cons": [
-    "Retail description also spells Oynx Blue; match the Onyx Blooms selection and BCZ360PONYXBLM model",
-    "Not a detachable rigid hip seat or a guarantee of newborn or caregiver fit"
+    "Fit depends on the child and wearer. Check both before committing to a different model."
   ],
   "specs": {
-    "ASIN": "B0BQCPHV9J",
-    "Selection": "Omni Breeze, Onyx Blooms; BCZ360PONYXBLM",
-    "UPC": "191653007062",
-    "Inward starting checks": "At least 7 lb AND 20 in, plus instructed seat/head support and actual fit",
-    "Later positions": "Separate size, development, setup and no-outward-sleep conditions"
+    "ASIN": "B07B41952V",
+    "Selection": "Ergobaby Omni Classic Mesh — Midnight Blue"
   },
-  "purchaseCheck": "Different option: Onyx Blooms B0BQCPHV9J, model BCZ360PONYXBLM. Meet both 7 lb / 20 in inward minimums and all fit checks; later modes need their own readiness. Match supplied instructions, condition, seller and returns.",
+  "purchaseCheck": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup.",
   "sources": [
     {
-      "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
-      "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-      "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+      "name": "Ergobaby Omni Classic carrier options",
+      "url": "https://ergobaby.com/en-us/products/omni-classic-baby-carrier",
+      "note": "Check Mesh and Midnight Blue on the Classic page. Follow the instructions supplied with the chosen carrier."
     },
     {
-      "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-      "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-      "note": "October 31, 2026, US ZIP 10001: selected Onyx Blooms, BCZ360PONYXBLM, UPC191653007062, Amazon.com offer and expanded 90-day returns observed. Description also spells Oynx Blue; match selection/model rather than treating it as original Onyx Black. Selected New not explicitly displayed."
+      "name": "Ergobaby Omni Classic Mesh — Midnight Blue",
+      "url": "https://www.amazon.com/dp/B07B41952V",
+      "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
     }
   ],
   "offers": [
     {
       "merchant": "Amazon US",
-      "url": "https://www.amazon.com/dp/B0BQCPHV9J?tag=madababy-20",
-      "label": "Compare Omni Breeze Onyx Blooms on Amazon",
-      "priceNote": "Confirm Onyx Blooms BCZ360PONYXBLM, not original Onyx Black. Recheck condition, supplied instructions, current seller/delivery and returns; no tested fit or cooling claim."
+      "url": "https://www.amazon.com/dp/B07B41952V?tag=madabasebaby-20",
+      "label": "Compare Omni Classic Mesh on Amazon",
+      "priceNote": "Midnight Blue single carrier. Confirm the Classic model and included instructions."
     }
   ]
 };
@@ -311,7 +306,7 @@ const babybjornSmartPottyAlternative: Product = {
 // These are intentionally excluded from editorial discovery, but their offers
 // are rendered as explicitly labelled alternatives on selected pages.
 export function explicitCommerceAlternatives() {
-  return [okinRollingDeskAlternative, omotonDualStandAlternative, nanitCameraFloorStandAlternative, ergearFixedDeskAlternative, omniBreezeBloomsAlternative, babybjornSmartPottyAlternative, ...merchant20TaskAlternatives.map(({ product }) => product), ...merchant21Alternatives.map(({ product }) => product), ...merchant13TaskOptions.map(({ product }) => product), ...merchant14TaskOptions.map(({ product }) => product), ...additionalCommerceProducts]
+  return [okinRollingDeskAlternative, omotonDualStandAlternative, nanitCameraFloorStandAlternative, ergearFixedDeskAlternative, omniClassicMeshAlternative, babybjornSmartPottyAlternative, ...merchant20TaskAlternatives.map(({ product }) => product), ...merchant21Alternatives.map(({ product }) => product), ...merchant13TaskOptions.map(({ product }) => product), ...merchant14TaskOptions.map(({ product }) => product), ...additionalCommerceProducts]
     .map((product) => applySiteAffiliateTracking(applyReviewedProductContent(product)));
 }
 
@@ -322,7 +317,7 @@ export function findCommerceProduct(site: SiteKey, slug: string) {
 }
 
 function explicitGuideAlternative(site: SiteKey, guide: Guide) {
-  if (site === "baby" && ["ergobaby-omni-breeze-positions-by-age","ergobaby-omni-breeze-newborn-fit-checklist","ergobaby-omni-breeze-cleaning-guide","babybjorn-harmony-newborn-fit-checklist","baby-carrier-hot-weather-and-caregiver-fit-guide","newborn-carrier-vs-all-stage-carrier-guide","ergobaby-omni-breeze-forward-facing-age-guide","ergobaby-omni-breeze-vs-babybjorn-harmony-by-age"].includes(guide.slug)) return findCommerceProduct(site, omniBreezeBloomsAlternative.slug);
+  if (site === "baby" && ["ergobaby-omni-breeze-positions-by-age","ergobaby-omni-breeze-newborn-fit-checklist","ergobaby-omni-breeze-cleaning-guide","babybjorn-harmony-newborn-fit-checklist","baby-carrier-hot-weather-and-caregiver-fit-guide","newborn-carrier-vs-all-stage-carrier-guide","ergobaby-omni-breeze-forward-facing-age-guide","ergobaby-omni-breeze-vs-babybjorn-harmony-by-age"].includes(guide.slug)) return findCommerceProduct(site, omniClassicMeshAlternative.slug);
   if (site === "homeoffice" && guide.slug === "standing-desk-casters-stability-guide") {
     return findCommerceProduct(site, okinRollingDeskAlternative.slug);
   }

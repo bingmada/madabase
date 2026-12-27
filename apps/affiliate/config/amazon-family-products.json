@@ -416,22 +416,12 @@
       "familySlug": "desktop-laminators",
       "familyName": "Desktop laminators",
       "category": "desks",
-      "asin": "B09RBHPLB7",
-      "title": "Amazon Basics 9-inch VL203 thermal laminator",
-      "brand": "Amazon Basics",
-      "detailUrl": "https://www.amazon.com/dp/B09RBHPLB7",
-      "verifiedAt": "2026-11-01T11:20:58.487Z",
-      "relevanceScore": 12.46,
-      "validation": {
-        "asinMatched": true,
-        "unavailable": false,
-        "verificationChannel": "Visible Amazon US selected identity and dated offer, New York10001",
-        "observationFile": "continuous-merchant14/retail/B09RBHPLB7.json",
-        "suitability": "Conditional, with current seller and exact fit/operating limits in the guide",
-        "issues": [
-          "The selected 9-inch ASIN B09RBHPLB7 still shows an active Buy New Amazon.com offer on November 1. A free holiday-return label through January 31, 2027 was observed, but expanded eligibility and exceptions were not established in this refresh. The accepted original manual mapping B09RBHPLB7=VL203 and its 120V, pouch/paper and rear-clearance conditions remain separate evidence. No new heat, jam, seal or received-unit test was performed; 12-inch VL303 is a different size, not a silent replacement."
-        ]
-      }
+      "asin": "B0010JEJPC",
+      "title": "Scotch TL901X 9-inch thermal laminator",
+      "brand": "Scotch",
+      "detailUrl": "https://www.amazon.com/dp/B0010JEJPC",
+      "verifiedAt": "2026-12-27T17:39:08.935844+08:00",
+      "relevanceScore": 12.46
     },
     {
       "site": "homeoffice",
@@ -750,20 +740,12 @@
       "familySlug": "vertical-mice",
       "familyName": "Vertical mice",
       "category": "ergonomics",
-      "asin": "B0GT194G4K",
-      "title": "TECKNET TK-MS007 rechargeable tri-mode mouse, Grey",
+      "asin": "B0DLN1V168",
+      "title": "TECKNET rechargeable right-hand vertical mouse, Black",
       "brand": "TECKNET",
-      "detailUrl": "https://www.amazon.com/dp/B0GT194G4K",
-      "verifiedAt": "2026-11-01",
-      "relevanceScore": 15.44,
-      "validation": {
-        "method": "visible US retailer primary offer and exact model fields",
-        "checkedAt": "2026-11-01",
-        "asinMatched": true,
-        "unavailable": false,
-        "condition": "not independently established as a qualified New offer",
-        "evidence": "independent-merchant16/us-offer-observations.json"
-      }
+      "detailUrl": "https://www.amazon.com/dp/B0DLN1V168",
+      "verifiedAt": "2026-12-27T17:10:27.111633+08:00",
+      "relevanceScore": 15.44
     },
     {
       "site": "homeoffice",
@@ -1374,11 +1356,11 @@
       "familySlug": "cat-gps-trackers",
       "familyName": "Cat GPS trackers",
       "category": "comfort",
-      "asin": "B0C75D8QZ9",
-      "title": "Tractive Smart Cat GPS Tracker | Real-Time Location & Wellness Monitoring for Cats 6.5 lbs+ | Territory & Location History | Up to 5-Day Battery | Breakaway Collar Included (Dark Blue)",
+      "asin": "B0FN6VND6J",
+      "title": "Tractive cat GPS tracker — Dark Blue, six months of service included",
       "brand": "Tractive",
-      "detailUrl": "https://www.amazon.com/dp/B0C75D8QZ9",
-      "verifiedAt": "2026-10-24T02:24:30.543110+00:00",
+      "detailUrl": "https://www.amazon.com/dp/B0FN6VND6J",
+      "verifiedAt": "2026-12-27T17:17:59.478100+08:00",
       "relevanceScore": 17.46
     },
     {

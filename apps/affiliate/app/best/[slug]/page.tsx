@@ -1,4 +1,6 @@
-import { articleRevision } from "@/lib/topic-guides";
+import { ResearchLink } from "@/components/ResearchLink";
+import { articleRevision, taskComparison } from "@/lib/topic-guides";
+import { ReaderDecision } from "@/components/ReaderDecision";
 import { PracticalCheck } from "@/components/PracticalCheck";
 import { FieldNotes } from "@/components/FieldNotes";
 import { BottleLoadWorksheet } from "@/components/PurchaseWorksheet";
@@ -141,6 +143,7 @@ export default async function RoundupPage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const original = findRoundup(site.key, slug);
   if (!original) notFound();
+  const task = taskComparison(site.key, "/best/" + slug);
   const roundup = articleRevision("best", original);
   if (site.key === "network") return <NetworkComparison site={site} roundup={roundup} />;
   const searchOpportunity = findSearchOpportunity(site.key, "roundup", slug);
@@ -237,6 +240,7 @@ export default async function RoundupPage({ params }: { params: Promise<{ slug: 
         <div className="mt-8 grid min-w-0 gap-5 lg:grid-cols-[minmax(0,1fr)_320px]">
           <div className="min-w-0 space-y-5">
             <FieldNotes site={site.key} path={"/best/"+slug} />
+            <ReaderDecision site={site.key} path={"/best/" + slug} />
             <PracticalCheck site={site.key} path={"/best/"+slug} />
         {!decisionFirst && picks.length ? (
               <section className="panel scroll-mt-6 overflow-hidden" id="quick-comparison">
@@ -285,8 +289,8 @@ export default async function RoundupPage({ params }: { params: Promise<{ slug: 
               </section>
             ) : null}
             {!decisionFirst && picks.length ? (
-              <section className="panel p-5">
-                <h2 className="text-xl font-bold">Compare the current options</h2>
+              <details className="panel p-5" open={!task}>
+                <summary className="cursor-pointer text-xl font-bold">Listing details and last review dates</summary>
                 <p className="mt-2 text-sm leading-6 text-[var(--muted)]">
                   Match the exact model, bundle, seller, coupon, and return window before choosing between the picks.
                 </p>
@@ -329,7 +333,7 @@ export default async function RoundupPage({ params }: { params: Promise<{ slug: 
                     </tbody>
                   </table>
                 </div>
-              </section>
+              </details>
             ) : null}
             {!decisionFirst && roundup.decisionGuide?.length ? (
               <section className="panel p-5">
@@ -473,13 +477,13 @@ export default async function RoundupPage({ params }: { params: Promise<{ slug: 
                   {sources.map((source) => (
                     preservePageEvidence ? (
                       <div className="rounded-md border border-[var(--border)] bg-[var(--surface-muted)] p-3 text-sm break-words" key={source.url}>
-                        <a className="font-semibold text-[var(--brand-strong)] hover:underline" href={source.url} rel="noopener noreferrer" target="_blank">{source.name}</a>
+                        <ResearchLink className="font-semibold text-[var(--brand-strong)] hover:underline" href={source.url} rel="noopener noreferrer" target="_blank">{source.name}</ResearchLink>
                         {source.note ? <p className="mt-1 leading-6 text-[var(--muted)]">{source.note}</p> : null}
                       </div>
                     ) : (
-                      <a className="rounded-md border border-[var(--border)] bg-[var(--surface-muted)] p-3 text-sm font-semibold text-[var(--brand-strong)] hover:underline" href={source.url} key={source.url} rel="noopener noreferrer" target="_blank">
+                      <ResearchLink className="rounded-md border border-[var(--border)] bg-[var(--surface-muted)] p-3 text-sm font-semibold text-[var(--brand-strong)] hover:underline" href={source.url} key={source.url} rel="noopener noreferrer" target="_blank">
                         {source.name}
-                      </a>
+                      </ResearchLink>
                     )
                   ))}
                 </div>

@@ -1,0 +1,453 @@
+{
+  "buildIds": {
+    "main": "GHm0HBlRWpog8BoNkvKSP",
+    "affiliate": "STYrTCWYnua5UCVaR4zLS"
+  },
+  "passed": true,
+  "offline": true,
+  "merchantNetworkRequests": 0,
+  "roomClicks": 42,
+  "shoppingClicks": 418,
+  "distinctSetupLinks": 200,
+  "searchCases": 800,
+  "mobileWidthsChecked": 1061,
+  "mobileWidth": 375,
+  "overflows": 0,
+  "wiringCases": 5184,
+  "calculatorTests": 5,
+  "deploymentTests": 40,
+  "screens": [
+    {
+      "key": "main-375-home",
+      "width": 375,
+      "overflow": 0,
+      "docH": 20187,
+      "nButtons": 18,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Amazon · Paid link",
+        "Amazon · Paid link",
+        "Amazon · Paid link"
+      ],
+      "withNearby": 10,
+      "h1": "Find gear that fits your home.",
+      "short": 0,
+      "docTop": 1062.734375,
+      "dual": 0
+    },
+    {
+      "key": "main-375-setups",
+      "width": 375,
+      "overflow": 0,
+      "docH": 26243,
+      "nButtons": 200,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Amazon · Paid link",
+        "Amazon · Paid link",
+        "Amazon · Paid link"
+      ],
+      "withNearby": 200,
+      "h1": "Start with your space.",
+      "short": 0,
+      "docTop": 633.171875,
+      "dual": 0
+    },
+    {
+      "key": "network-375-home",
+      "width": 375,
+      "overflow": 0,
+      "docH": 14446,
+      "nButtons": 12,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases, at no ",
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Amazon · Paid link",
+        "Amazon · Paid link"
+      ],
+      "withNearby": 4,
+      "h1": "Find the weak link in your home network.",
+      "short": 0,
+      "docTop": 1819.15625,
+      "dual": 0
+    },
+    {
+      "key": "network-375-setups",
+      "width": 375,
+      "overflow": 0,
+      "docH": 34632,
+      "nButtons": 40,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Paid link",
+        "Paid link",
+        "Paid link"
+      ],
+      "withNearby": 40,
+      "h1": "Where does the connection slow down?",
+      "short": 0,
+      "docTop": 1072.234375,
+      "dual": 20
+    },
+    {
+      "key": "baby-375-home",
+      "width": 375,
+      "overflow": 0,
+      "docH": 22128,
+      "nButtons": 12,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases. NestCh",
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Amazon · Paid link",
+        "Amazon · Paid link"
+      ],
+      "withNearby": 4,
+      "h1": "Find baby gear for your daily routine.",
+      "short": 0,
+      "docTop": 1740.546875,
+      "dual": 0
+    },
+    {
+      "key": "baby-375-setups",
+      "width": 375,
+      "overflow": 0,
+      "docH": 32979,
+      "nButtons": 40,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Paid link",
+        "Paid link",
+        "Paid link"
+      ],
+      "withNearby": 40,
+      "h1": "Between the sink and the stroller.",
+      "short": 0,
+      "docTop": 1097.609375,
+      "dual": 20
+    },
+    {
+      "key": "smarthome-375-home",
+      "width": 375,
+      "overflow": 0,
+      "docH": 22983,
+      "nButtons": 12,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases, at no ",
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Amazon · Paid link",
+        "Amazon · Paid link"
+      ],
+      "withNearby": 4,
+      "h1": "Choose smart-home gear that fits your home.",
+      "short": 0,
+      "docTop": 1802.28125,
+      "dual": 0
+    },
+    {
+      "key": "smarthome-375-setups",
+      "width": 375,
+      "overflow": 0,
+      "docH": 32321,
+      "nButtons": 40,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Paid link",
+        "Paid link",
+        "Paid link"
+      ],
+      "withNearby": 40,
+      "h1": "Walk through the house.",
+      "short": 0,
+      "docTop": 1095.4375,
+      "dual": 20
+    },
+    {
+      "key": "homeoffice-375-home",
+      "width": 375,
+      "overflow": 0,
+      "docH": 23341,
+      "nButtons": 12,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases, at no ",
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Amazon · Paid link",
+        "Amazon · Paid link"
+      ],
+      "withNearby": 4,
+      "h1": "Find the right fit for your home office.",
+      "short": 0,
+      "docTop": 1746.296875,
+      "dual": 0
+    },
+    {
+      "key": "homeoffice-375-setups",
+      "width": 375,
+      "overflow": 0,
+      "docH": 33031,
+      "nButtons": 40,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Paid link",
+        "Paid link",
+        "Paid link"
+      ],
+      "withNearby": 40,
+      "h1": "Make room for the work.",
+      "short": 0,
+      "docTop": 1149.8125,
+      "dual": 20
+    },
+    {
+      "key": "pet-375-home",
+      "width": 375,
+      "overflow": 0,
+      "docH": 21686,
+      "nButtons": 12,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases, at no ",
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Amazon · Paid link",
+        "Amazon · Paid link"
+      ],
+      "withNearby": 4,
+      "h1": "Find gear for your pet’s daily routine.",
+      "short": 0,
+      "docTop": 1746.203125,
+      "dual": 0
+    },
+    {
+      "key": "pet-375-setups",
+      "width": 375,
+      "overflow": 0,
+      "docH": 32501,
+      "nButtons": 40,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Paid link",
+        "Paid link",
+        "Paid link"
+      ],
+      "withNearby": 40,
+      "h1": "A day with your pet.",
+      "short": 0,
+      "docTop": 1113.875,
+      "dual": 20
+    },
+    {
+      "key": "main-1440-home",
+      "width": 1440,
+      "overflow": 0,
+      "docH": 11980,
+      "nButtons": 18,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Amazon · Paid link",
+        "Amazon · Paid link",
+        "Amazon · Paid link"
+      ],
+      "withNearby": 10,
+      "h1": "Find gear that fits your home.",
+      "short": 0,
+      "docTop": 1246.5,
+      "dual": 0
+    },
+    {
+      "key": "main-1440-setups",
+      "width": 1440,
+      "overflow": 0,
+      "docH": 11326,
+      "nButtons": 200,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Amazon · Paid link",
+        "Amazon · Paid link",
+        "Amazon · Paid link"
+      ],
+      "withNearby": 200,
+      "h1": "Start with your space.",
+      "short": 0,
+      "docTop": 775.765625,
+      "dual": 0
+    },
+    {
+      "key": "network-1440-home",
+      "width": 1440,
+      "overflow": 0,
+      "docH": 8634,
+      "nButtons": 12,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases, at no ",
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Amazon · Paid link",
+        "Amazon · Paid link"
+      ],
+      "withNearby": 4,
+      "h1": "Find the weak link in your home network.",
+      "short": 0,
+      "docTop": 1560.765625,
+      "dual": 0
+    },
+    {
+      "key": "network-1440-setups",
+      "width": 1440,
+      "overflow": 0,
+      "docH": 18718,
+      "nButtons": 40,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Paid link",
+        "Paid link",
+        "Paid link"
+      ],
+      "withNearby": 40,
+      "h1": "Where does the connection slow down?",
+      "short": 0,
+      "docTop": 1206.40625,
+      "dual": 20
+    },
+    {
+      "key": "baby-1440-home",
+      "width": 1440,
+      "overflow": 0,
+      "docH": 11553,
+      "nButtons": 12,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases. NestCh",
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Amazon · Paid link",
+        "Amazon · Paid link"
+      ],
+      "withNearby": 7,
+      "h1": "Find baby gear for your daily routine.",
+      "short": 0,
+      "docTop": 1511.515625,
+      "dual": 0
+    },
+    {
+      "key": "baby-1440-setups",
+      "width": 1440,
+      "overflow": 0,
+      "docH": 17997,
+      "nButtons": 40,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Paid link",
+        "Paid link",
+        "Paid link"
+      ],
+      "withNearby": 40,
+      "h1": "Between the sink and the stroller.",
+      "short": 0,
+      "docTop": 1179.21875,
+      "dual": 20
+    },
+    {
+      "key": "smarthome-1440-home",
+      "width": 1440,
+      "overflow": 0,
+      "docH": 12166,
+      "nButtons": 12,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases, at no ",
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Amazon · Paid link",
+        "Amazon · Paid link"
+      ],
+      "withNearby": 10,
+      "h1": "Choose smart-home gear that fits your home.",
+      "short": 0,
+      "docTop": 1482.9375,
+      "dual": 0
+    },
+    {
+      "key": "smarthome-1440-setups",
+      "width": 1440,
+      "overflow": 0,
+      "docH": 17705,
+      "nButtons": 40,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Paid link",
+        "Paid link",
+        "Paid link"
+      ],
+      "withNearby": 40,
+      "h1": "Walk through the house.",
+      "short": 0,
+      "docTop": 1179.21875,
+      "dual": 20
+    },
+    {
+      "key": "homeoffice-1440-home",
+      "width": 1440,
+      "overflow": 0,
+      "docH": 12677,
+      "nButtons": 12,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases, at no ",
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Amazon · Paid link",
+        "Amazon · Paid link"
+      ],
+      "withNearby": 10,
+      "h1": "Find the right fit for your home office.",
+      "short": 0,
+      "docTop": 1482.9375,
+      "dual": 0
+    },
+    {
+      "key": "homeoffice-1440-setups",
+      "width": 1440,
+      "overflow": 0,
+      "docH": 17948,
+      "nButtons": 40,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Paid link",
+        "Paid link",
+        "Paid link"
+      ],
+      "withNearby": 40,
+      "h1": "Make room for the work.",
+      "short": 0,
+      "docTop": 1118.28125,
+      "dual": 20
+    },
+    {
+      "key": "pet-1440-home",
+      "width": 1440,
+      "overflow": 0,
+      "docH": 11516,
+      "nButtons": 12,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases, at no ",
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Amazon · Paid link",
+        "Amazon · Paid link"
+      ],
+      "withNearby": 10,
+      "h1": "Find gear for your pet’s daily routine.",
+      "short": 0,
+      "docTop": 1485.140625,
+      "dual": 0
+    },
+    {
+      "key": "pet-1440-setups",
+      "width": 1440,
+      "overflow": 0,
+      "docH": 17570,
+      "nButtons": 40,
+      "disclosure": [
+        "As an Amazon Associate I earn from qualifying purchases.",
+        "Paid link",
+        "Paid link",
+        "Paid link"
+      ],
+      "withNearby": 40,
+      "h1": "A day with your pet.",
+      "short": 0,
+      "docTop": 1118.28125,
+      "dual": 20
+    }
+  ]
+}

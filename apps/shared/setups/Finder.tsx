@@ -37,21 +37,22 @@ function Compare({ item }: { item: Setup }) {
     {share.startsWith("http") && <input aria-label="Copy this setup URL" readOnly onFocus={e => e.currentTarget.select()} value={share} />}
     <h2>{item.title}</h2>
     <p>{item.check}</p>
-    <ProjectTools item={item} />
+
     {item.question && <h3>{item.question}</h3>}
     <div role="group" aria-label={"Choose a priority for " + item.title} className="su-filter">
       {item.options.map((o, i) => <button key={o.url} aria-pressed={focus === i}
         onClick={() => setFocus(i === focus ? -1 : i)}>{o.condition}</button>)}
       {focused && <button onClick={() => setFocus(-1)}>Clear selection</button>}
     </div>
-    <div className="su-grid">
+    <div className="su-grid" id={"options-" + item.id}>
       {item.options.map((o, i) => <div className="su-option" key={o.url} data-selected={focus === i}>
         {focus === i && <span className="su-tag"><Check size={16} aria-hidden="true" />{o.condition}</span>}
         <h3>{o.name}</h3>
-        <p>{o.detail}</p>
         <BrandLink choice={o} position="project" />
+        <p>{o.detail}</p>
       </div>)}
     </div>
+    <ProjectTools item={item} />
     <p className="su-skip">{item.skip}</p>
     <div className="su-notes">
       <a href="#project-filters" onClick={e => {
@@ -81,7 +82,7 @@ export function Finder({ directory, site, cases = [], index = [] }: Props) {
     const restore = () => {
       const key = location.hash.slice(1);
       const category = key.startsWith("category-") && key.slice(9);
-      if (key === "guide-topics" || key === "project-filters") return;
+      if (key.startsWith("options-") || key === "guide-topics" || key === "project-filters") return;
       setQuery("");
       setFilter(category && directory.some(d => d.category === category) ? category : "");
       setTarget(key);
@@ -120,6 +121,7 @@ export function Finder({ directory, site, cases = [], index = [] }: Props) {
       <p>{site ? introductions[site][1] :
         "Find a project across the house, compare models or go straight to a buying guide."}</p>
       <Disclosure />
+      {site && shown.length > 0 && <a className="su-to-products" href={"#options-" + shown[0].id}>Compare shopping options ↓</a>}
     </header>
     <div className="su-controls" id="project-filters" tabIndex={-1}>
       <label><Search size={21} aria-hidden="true" />
@@ -148,10 +150,17 @@ export function Finder({ directory, site, cases = [], index = [] }: Props) {
         <div className="su-links">{item.options.map(o => <BrandLink choice={o} key={o.url} position="finder" />)}</div>
       </article>)}
     </div>}
-    {shown.length > 1 && <nav className="su-jump" aria-label="Jump to project">
-      {shown.map((item, i) => <a href={"#" + item.id} key={item.id}>
+    {shown.length > 1 && <details className="su-directory" key={filter + "|" + query}>
+      <summary>Jump to a project ({shown.length}) <ChevronDown size={18} aria-hidden="true" /></summary>
+      <nav className="su-jump" aria-label="Jump to project">
+      {shown.map((item, i) => <a href={"#" + item.id} key={item.id} onClick={e => {
+          if (!e.metaKey && !e.ctrlKey && !e.altKey && !e.shiftKey) {
+            const menu = e.currentTarget.closest("details");
+            if (menu) menu.open = false;
+          }
+        }}>
         <span>{String(i + 1).padStart(2, "0")}</span>{item.title}</a>)}
-    </nav>}
+    </nav></details>}
     {shown.map(item => <Compare key={item.id} item={item} />)}
     {!!topics.length && <section className="su-topics" id="guide-topics" tabIndex={-1}>
       <h2>Buying guides by topic</h2>

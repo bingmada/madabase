@@ -1,4 +1,5 @@
 import { buyerFacingBody, buyerFacingHeading } from "@/lib/conversion-copy";
+import { ReaderDecision } from "./ReaderDecision";
 import type { Guide } from "@/lib/types";
 
 export const taskNames = {
@@ -45,6 +46,7 @@ export function TopicChecks({ guide, items }: { guide: Guide; items: Guide[] }) 
             <p className="eyebrow">{taskNames[item.familyRole!]}</p>
             <h2 id={id + "-heading"} className="mt-2 text-xl font-black leading-snug sm:text-2xl">{item.searchQuestion || item.title}</h2>
             <p className="mt-3 leading-7">{item.quickAnswer || item.dek}</p>
+            <ReaderDecision site={item.site} path={"/guides/" + item.slug} />
             {checks.length && table ? (
               <dl className="mt-5 divide-y divide-[var(--border)]">
                 {checks.map((row, i) => (

@@ -334,7 +334,7 @@
   },
   "homeoffice:guide:desktop-laminators-buying-guide": {
     "description": "Match pouch size, film thickness and heat limits. Check the exact Amazon Basics 9-inch model, cold-process alternatives and reasons to keep a simpler option.",
-    "answer": "Choose a laminator only after the document, pouch and supported process match. The recorded Amazon Basics 9-inch B09RBHPLB7 is a thermal model with 3 mil and 5 mil settings and a manual release lever; its instructions exclude cold lamination and self-adhesive pouches. Use a sleeve, suitable cold process or service when heat, size or occasional use makes a machine unnecessary. Confirm the exact selected size and current offer before buying.",
+    "answer": "Measure the entire thermal pouch. A Scotch TL901X suits supported pouches within its nine-inch opening. Use a removable sleeve for originals you cannot alter.",
     "referenceDate": "October 28, 2026",
     "batch": "BODY-02",
     "queryEvidence": "body02-gsc-exact-page-queries.json; exact page Sep28-Oct25, zero impressions/clicks and no query rows. Accuracy/intent improvement, no CTR-lift claim."

@@ -2061,7 +2061,7 @@ export const products: Product[] = [
     site: "baby",
     slug: "ergobaby-omni-breeze-carrier",
     purchaseAlternatives: [
-  "ergobaby-omni-breeze-onyx-blooms-retailer-alternative"
+  "ergobaby-omni-classic-midnight-blue-alternative"
 ],
     asin: "B0931ZY7DK",
     amazonTitle: "Ergobaby Omni Breeze Baby Carrier All Carry Positions, Onyx Black",
@@ -2133,7 +2133,7 @@ export const products: Product[] = [
   },
   {
     "heading": "Compare a separately selected Breeze color",
-    "body": "The original Onyx Black ASIN B0931ZY7DK remained unavailable on October 31. The purchase option here separately names Omni Breeze Onyx Blooms, B0BQCPHV9J, model BCZ360PONYXBLM. Its Amazon.com offer and expanded 90-day returns were observed for US ZIP 10001; selected New was not explicitly shown. The description also spells Oynx Blue, so match the color selection and model. Use Breeze instructions that match the supplied carrier and region. This is not Classic, Dream or Deluxe, and a different pattern is not a reason to replace a suitable Breeze."
+    "body": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup."
   }
 ],
     alternatives: [
@@ -2156,12 +2156,12 @@ export const products: Product[] = [
   {
     "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
     "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-    "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+    "note": "The original manual covers Breeze and Dream only. Use the matching manual for a different carrier."
   },
   {
-    "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-    "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-    "note": "October 31, 2026, US ZIP 10001: selected Onyx Blooms, BCZ360PONYXBLM, UPC191653007062, Amazon.com offer and expanded 90-day returns observed. Description also spells Oynx Blue; match selection/model rather than treating it as original Onyx Black. Selected New not explicitly displayed."
+    "name": "Ergobaby Omni Classic Mesh \u2014 Midnight Blue",
+    "url": "https://www.amazon.com/dp/B07B41952V",
+    "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
   }
 ],
     offers: [

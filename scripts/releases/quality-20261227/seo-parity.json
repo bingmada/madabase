@@ -1,0 +1,65 @@
+{
+  "total": 1062,
+  "compared": 1062,
+  "previous": 1069,
+  "changes": {},
+  "plannedRedirects": {
+    "https://pets.madabase.com/guides/open-top-self-cleaning-litter-boxes-ownership-cost-and-maintenance": "https://pets.madabase.com/guides/open-top-self-cleaning-litter-boxes-setup-and-daily-workflow",
+    "https://pets.madabase.com/guides/pet-dryers-ownership-cost-and-maintenance": "https://pets.madabase.com/guides/pet-dryers-setup-and-daily-workflow",
+    "https://pets.madabase.com/guides/pet-nail-grinders-ownership-cost-and-maintenance": "https://pets.madabase.com/guides/pet-nail-grinders-setup-and-daily-workflow",
+    "https://smarthome.madabase.com/guides/indoor-air-quality-monitors-ownership-cost-and-maintenance": "https://smarthome.madabase.com/guides/indoor-air-quality-monitors-setup-and-daily-workflow",
+    "https://smarthome.madabase.com/guides/outdoor-security-cameras-ownership-cost-and-maintenance": "https://smarthome.madabase.com/guides/outdoor-security-cameras-setup-and-daily-workflow",
+    "https://smarthome.madabase.com/guides/robot-vacuums-ownership-cost-and-maintenance": "https://smarthome.madabase.com/guides/robot-vacuums-setup-and-daily-workflow",
+    "https://smarthome.madabase.com/guides/smart-blind-motors-ownership-cost-and-maintenance": "https://smarthome.madabase.com/guides/smart-blind-motors-setup-and-daily-workflow"
+  },
+  "editedTitles": [
+    "https://baby.madabase.com/categories/feeding",
+    "https://homeoffice.madabase.com/compatibility",
+    "https://network.madabase.com/compatibility",
+    "https://pets.madabase.com/categories/feeding",
+    "https://pets.madabase.com/guides/cat-gps-trackers-setup-and-daily-workflow",
+    "https://smarthome.madabase.com/guides/smart-lever-locks-buying-guide"
+  ],
+  "editedDescriptions": [
+    "https://homeoffice.madabase.com/compatibility",
+    "https://network.madabase.com/compatibility",
+    "https://pets.madabase.com/guides/cat-gps-trackers-setup-and-daily-workflow",
+    "https://smarthome.madabase.com/guides/diy-smart-alarm-kits-buying-guide"
+  ],
+  "editedH1": [
+    "https://pets.madabase.com/guides/cat-gps-trackers-setup-and-daily-workflow",
+    "https://smarthome.madabase.com/guides/smart-lever-locks-buying-guide"
+  ],
+  "structuredDataTypesRemoved": 0,
+  "canonicalChanges": 0,
+  "robotsChanges": 0,
+  "modelPathChecks": 128,
+  "rotatedLinksWithRemainingInboundPaths": [
+    [
+      "https://homeoffice.madabase.com/",
+      [
+        "https://homeoffice.madabase.com/guides/macbook-dual-monitor-dock-chip-compatibility-guide",
+        "https://homeoffice.madabase.com/guides/office-paper-shredders-vs-alternatives",
+        "https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide"
+      ]
+    ],
+    [
+      "https://pets.madabase.com/",
+      [
+        "https://pets.madabase.com/guides/pet-carrier-backpacks-buying-guide"
+      ]
+    ],
+    [
+      "https://pets.madabase.com/search",
+      [
+        "https://pets.madabase.com/guides/cat-gps-trackers-setup-and-daily-workflow"
+      ]
+    ],
+    [
+      "https://smarthome.madabase.com/",
+      [
+        "https://smarthome.madabase.com/guides/robot-vacuums-buying-guide"
+      ]
+    ]
+  ]
+}

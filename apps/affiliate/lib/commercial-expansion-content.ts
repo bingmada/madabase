@@ -180,7 +180,7 @@ export const commercialExpansionProducts: Product[] = [
   },
   {
     purchaseAlternatives: [
-  "ergobaby-omni-breeze-onyx-blooms-retailer-alternative"
+  "ergobaby-omni-classic-midnight-blue-alternative"
 ],
     site: "baby",
     slug: "babybjorn-carrier-mini-3d-mesh",
@@ -231,7 +231,7 @@ export const commercialExpansionProducts: Product[] = [
   },
   {
     "heading": "Compare a different format for a longer carrying plan",
-    "body": "Omni Breeze Onyx Blooms is a separate structured option if a waist belt or later hip/back mode has a real job. It is not the smaller front-only Mini and does not resolve Mini’s 24/25 lb discrepancy. Check Breeze’s own size, development and fit requirements; a longer listed range does not prove a comfortable fit or justify replacing a suitable carrier."
+    "body": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup."
   }
 ],
     sources: [
@@ -248,12 +248,12 @@ export const commercialExpansionProducts: Product[] = [
   {
     "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
     "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-    "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+    "note": "The original manual covers Breeze and Dream only. Use the matching manual for a different carrier."
   },
   {
-    "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-    "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-    "note": "October 31, 2026, US ZIP 10001: selected Onyx Blooms, BCZ360PONYXBLM, UPC191653007062, Amazon.com offer and expanded 90-day returns observed. Description also spells Oynx Blue; match selection/model rather than treating it as original Onyx Black. Selected New not explicitly displayed."
+    "name": "Ergobaby Omni Classic Mesh \u2014 Midnight Blue",
+    "url": "https://www.amazon.com/dp/B07B41952V",
+    "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
   }
 ],
     compareSlugs: ["babybjorn-carrier-harmony", "ergobaby-omni-breeze-carrier"],
@@ -262,7 +262,7 @@ export const commercialExpansionProducts: Product[] = [
   },
   {
     purchaseAlternatives: [
-  "ergobaby-omni-breeze-onyx-blooms-retailer-alternative"
+  "ergobaby-omni-classic-midnight-blue-alternative"
 ],
     site: "baby",
     slug: "momcozy-purehug-baby-carrier",
@@ -340,7 +340,7 @@ export const commercialExpansionProducts: Product[] = [
   },
   {
     "heading": "An independent option with a documented position plan",
-    "body": "Compare Omni Breeze Onyx Blooms when its own structured-carrier setup and price suit the household. Its inward starting checks and later modes come from Breeze instructions, not PureHug’s 7 lb headline or a new Momcozy back-carry bullet. This is not a like-for-like budget substitute, a PureHug repair or proof that either carrier will fit the wearer."
+    "body": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup."
   }
 ],
     sources: [
@@ -367,12 +367,12 @@ export const commercialExpansionProducts: Product[] = [
   {
     "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
     "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-    "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+    "note": "The original manual covers Breeze and Dream only. Use the matching manual for a different carrier."
   },
   {
-    "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-    "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-    "note": "October 31, 2026, US ZIP 10001: selected Onyx Blooms, BCZ360PONYXBLM, UPC191653007062, Amazon.com offer and expanded 90-day returns observed. Description also spells Oynx Blue; match selection/model rather than treating it as original Onyx Black. Selected New not explicitly displayed."
+    "name": "Ergobaby Omni Classic Mesh \u2014 Midnight Blue",
+    "url": "https://www.amazon.com/dp/B07B41952V",
+    "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
   }
 ],
     compareSlugs: ["ergobaby-omni-breeze-carrier", "babybjorn-carrier-harmony"],

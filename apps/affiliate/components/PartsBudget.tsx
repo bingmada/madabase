@@ -1,4 +1,5 @@
 "use client";
+import { ResearchLink } from "@/components/ResearchLink";
 import { useEffect, useState } from "react";
 import { costSummary, type PlanPart } from "@/lib/upgrade-parts";
 import { evidenceSources } from "@/lib/compatibility-data";
@@ -22,7 +23,7 @@ export function PartsBudget({ parts, allowComponents = false, onWorksheetChange 
       <thead><tr><th>Required item</th><th>Identity / assembly check</th><th>Reuse / delivered cost</th></tr></thead>
       <tbody>{parts.map((part,index) => <tr key={part.id}>
         <th scope="row">{part.name}<p>{part.quantity}</p></th>
-        <td>{part.check}{part.reference ? <p><strong>{part.reference}</strong></p> : null}{evidenceSources([part.source]).map((source) => <p key={source.id}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a> — {source.locator}</p>)}</td>
+        <td>{part.check}{part.reference ? <p><strong>{part.reference}</strong></p> : null}{evidenceSources([part.source]).map((source) => <p key={source.id}><ResearchLink href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</ResearchLink> — {source.locator}</p>)}</td>
         <td><label><input type="checkbox" checked={lines[index].owned} disabled={part.purchaseCount === 0} onChange={(event) => update(index,{owned:event.target.checked})} /> Already have / no purchase needed: {part.name}</label><label>Delivered line cost: {part.name}<input type="number" min="0" step="0.01" value={lines[index].cost} disabled={lines[index].owned} onChange={(event) => update(index,{cost:event.target.value})} /></label></td>
       </tr>)}</tbody>
     </table></div>

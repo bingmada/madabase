@@ -44,36 +44,12 @@
       "familyName": "Active sitting stools",
       "category": "ergonomics",
       "alternative": "a conventional task chair plus movement breaks",
-      "asin": "B0FVHHWC4F",
-      "title": "UPLIFT Engage CHR474, Graphite",
+      "asin": "B0FVGMPD2G",
+      "title": "UPLIFT Engage Stool, Cobalt Blue",
       "brand": "UPLIFT DESK",
-      "detailUrl": "https://www.amazon.com/dp/B0FVHHWC4F",
-      "verifiedAt": "2026-11-01T06:48:21.922Z",
-      "searchRank": null,
-      "sponsoredSearchResult": false,
-      "relevanceScore": 15.38,
-      "validation": {
-        "directStatus": 200,
-        "asinMatched": true,
-        "unavailable": false,
-        "verificationChannel": "Visible selected Amazon US variant and offer; New York 10001",
-        "observationFile": "continuous-merchant29/retail-raw.json",
-        "suitability": "Conditional; see exact guide for fit, operational and documentation limits",
-        "issues": [
-          "Original Tervo currently unavailable",
-          "Retail long-use wording conflicts with manufacturer short-period guidance",
-          "No measured health, comfort or productivity benefit."
-        ]
-      },
-      "previousSelection": {
-        "asin": "B0GY5QT89Z",
-        "title": "Tervo Model W - Wobble Stool - Ergonomic Standing Desk Chair - Sit Active | Height adjustable sit to stand balance chair for adults. Ergonomic tilting standing desk stool for office active sitting",
-        "detailUrl": "https://www.amazon.com/dp/B0GY5QT89Z",
-        "observedOn": "2026-11-01",
-        "status": "unavailable",
-        "note": "November 1, 2026: original Tervo Model W selection showed Currently unavailable; no discontinuation or support-life inference."
-      },
-      "anchorConfidence": "explicit-task-matched-alternative"
+      "detailUrl": "https://www.amazon.com/dp/B0FVGMPD2G",
+      "verifiedAt": "2026-12-27T17:36:59.104644+08:00",
+      "relevanceScore": 15.38
     },
     {
       "site": "homeoffice",

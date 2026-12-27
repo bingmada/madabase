@@ -1,0 +1,2665 @@
+{
+  "externalTraffic": false,
+  "checks": [
+    [
+      "main-375-setups",
+      0,
+      "https://www.amazon.com/dp/B0D7S8THPM?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-375-setups",
+      100,
+      "https://www.amazon.com/dp/B08QGD9HHG?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-375-setups",
+      199,
+      "https://www.amazon.com/dp/B0CNDH8RPH?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      0,
+      "https://www.amazon.com/dp/B0D7S8THPM?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      1,
+      "https://www.amazon.com/dp/B09VK668CW?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      2,
+      "https://www.amazon.com/dp/B0CF5MCTZZ?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      3,
+      "https://www.amazon.com/dp/B0DV6CDXKT?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      4,
+      "https://www.amazon.com/dp/B0CZYSGKS6?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      5,
+      "https://www.amazon.com/dp/B0DTBLB6WY?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      6,
+      "https://www.amazon.com/dp/B0CPT3K48S?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      7,
+      "https://www.amazon.com/dp/B0F2M2WC8F?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      8,
+      "https://www.amazon.com/dp/B0D6DMMY23?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      9,
+      "https://www.amazon.com/dp/B0F1DV8Q7P?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      10,
+      "https://www.amazon.com/dp/B084P3NKGD?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      11,
+      "https://www.amazon.com/dp/B08RHD97QY?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      12,
+      "https://www.amazon.com/dp/B0F8KFWDCP?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      13,
+      "https://www.amazon.com/dp/B0CWLKD9RP?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      14,
+      "https://www.amazon.com/dp/B0BXD31L4M?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      15,
+      "https://www.amazon.com/dp/B00AQM8586?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      16,
+      "https://www.amazon.com/dp/B0G26MGB4Y?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      17,
+      "https://www.amazon.com/dp/B0C8S7SF4B?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      18,
+      "https://www.amazon.com/dp/B0FT4PX7VK?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      19,
+      "https://www.amazon.com/dp/B08F2GMKQ9?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      20,
+      "https://www.amazon.com/dp/B08QGD9HHG?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      21,
+      "https://www.amazon.com/dp/B0H53ZH9DT?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      22,
+      "https://www.amazon.com/dp/B0DFWN8L7V?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      23,
+      "https://www.amazon.com/dp/B0DZSB9HYY?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      24,
+      "https://www.amazon.com/dp/B08LQP8CYD?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      25,
+      "https://www.amazon.com/dp/B09SXSN3XT?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      26,
+      "https://www.amazon.com/dp/B09G6BWM7T?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      27,
+      "https://www.amazon.com/dp/B0CLV27V79?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      28,
+      "https://www.amazon.com/dp/B0BDRK9BDV?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      29,
+      "https://www.amazon.com/dp/B0911TPSSW?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      30,
+      "https://www.amazon.com/dp/B07Y3NDMXY?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      31,
+      "https://www.amazon.com/dp/B088KSW9Z7?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      32,
+      "https://www.amazon.com/dp/B0000AZK4D?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      33,
+      "https://www.amazon.com/dp/B00MHWRYMQ?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      34,
+      "https://www.amazon.com/dp/B09968FJCW?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      35,
+      "https://www.amazon.com/dp/B09GS8LMSW?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      36,
+      "https://www.amazon.com/dp/B011DDXGVC?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      37,
+      "https://www.amazon.com/dp/B00M7MYFAU?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      38,
+      "https://www.amazon.com/dp/B086967C9X?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-375-setups",
+      39,
+      "https://www.amazon.com/dp/B09ZLBDZTV?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      0,
+      "https://www.amazon.com/dp/B0HRHTZB4S?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      1,
+      "https://www.amazon.com/dp/B0DV6G1VRY?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      2,
+      "https://www.amazon.com/dp/B0D696229L?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      3,
+      "https://www.amazon.com/dp/B0FPJ72LKQ?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      4,
+      "https://www.amazon.com/dp/B0DPL81FJM?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      5,
+      "https://www.amazon.com/dp/B0FSGH2ZRJ?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      6,
+      "https://www.amazon.com/dp/B071VT9J8F?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      7,
+      "https://www.amazon.com/dp/B0BSP7M3QJ?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      8,
+      "https://www.amazon.com/dp/B07SSF4WT7?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      9,
+      "https://www.amazon.com/dp/B0D4XL94GT?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      10,
+      "https://www.amazon.com/dp/B07W7DDSMZ?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      11,
+      "https://www.amazon.com/dp/B0CNDHQ5NT?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      12,
+      "https://www.amazon.com/dp/B0GCPJ4MBK?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      13,
+      "https://www.amazon.com/dp/B0BZJQL119?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      14,
+      "https://www.amazon.com/dp/B08MV5NRPZ?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      15,
+      "https://www.amazon.com/dp/B0D2X7ZN5B?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      16,
+      "https://www.amazon.com/dp/B099FM4W4H?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      17,
+      "https://www.amazon.com/dp/B099FL855W?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      18,
+      "https://www.amazon.com/dp/B0C799BQJ3?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      19,
+      "https://www.amazon.com/dp/B0DXXH3S2P?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      20,
+      "https://www.amazon.com/dp/B00O20OCVC?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      21,
+      "https://www.amazon.com/dp/B000QWA9F8?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      22,
+      "https://www.amazon.com/dp/B0DS6GHTNB?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      23,
+      "https://www.amazon.com/dp/B00APIN8H4?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      24,
+      "https://www.amazon.com/dp/B0G2ZPXJN8?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      25,
+      "https://www.amazon.com/dp/B014VBIEZQ?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      26,
+      "https://www.amazon.com/dp/B0BTZVYN6C?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      27,
+      "https://www.amazon.com/dp/B0CYM2QDJ3?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      28,
+      "https://www.amazon.com/dp/B093XLXGK1?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      29,
+      "https://www.amazon.com/dp/B0DK5XT2D7?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      30,
+      "https://www.amazon.com/dp/B08DFXPG64?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      31,
+      "https://www.amazon.com/dp/B0CNDHY2T4?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      32,
+      "https://www.amazon.com/dp/B0CQ69VBLY?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      33,
+      "https://www.amazon.com/dp/B0F8C53RT4?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      34,
+      "https://www.amazon.com/dp/B0G8CTGY1W?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      35,
+      "https://www.amazon.com/dp/B07XGKG1T1?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      36,
+      "https://www.amazon.com/dp/B0B8BMG9F6?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      37,
+      "https://www.amazon.com/dp/B0FPRJ2ZL7?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      38,
+      "https://www.amazon.com/dp/B0C3S52BJ9?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-375-setups",
+      39,
+      "https://www.amazon.com/dp/B0CNDH8RPH?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      0,
+      "https://www.amazon.com/dp/B09QKVMMTB?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      1,
+      "https://www.amazon.com/dp/B0CT8W9NRB?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      2,
+      "https://www.amazon.com/dp/B0CCHQ38D2?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      3,
+      "https://www.amazon.com/dp/B0F6CKH9BB?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      4,
+      "https://www.amazon.com/dp/B0G4W6R4SG?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      5,
+      "https://www.amazon.com/dp/B0DWK8318H?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      6,
+      "https://www.amazon.com/dp/B0D5QPH3T6?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      7,
+      "https://www.amazon.com/dp/B07D19YXND?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      8,
+      "https://www.amazon.com/dp/B07B7NXV4R?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      9,
+      "https://www.amazon.com/dp/B0BM8VS13P?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      10,
+      "https://www.amazon.com/dp/B0DWSK5H33?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      11,
+      "https://www.amazon.com/dp/B0BVZC9Q31?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      12,
+      "https://www.amazon.com/dp/B0CZNZGGS7?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      13,
+      "https://www.amazon.com/dp/B0BW4VYHLH?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      14,
+      "https://www.amazon.com/dp/B0DPX6H1FY?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      15,
+      "https://www.amazon.com/dp/B0F6CJF9M9?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      16,
+      "https://www.amazon.com/dp/B0DN63SFWL?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      17,
+      "https://www.amazon.com/dp/B0DND9LFDG?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      18,
+      "https://www.amazon.com/dp/B0BHWS3VTZ?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      19,
+      "https://www.amazon.com/dp/B08GM64R84?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      20,
+      "https://www.amazon.com/dp/B09QBR7XJD?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      21,
+      "https://www.amazon.com/dp/B0DLN46519?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      22,
+      "https://www.amazon.com/dp/B0DQSJN72G?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      23,
+      "https://www.amazon.com/dp/B0CR1B8T8H?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      24,
+      "https://www.amazon.com/dp/B0BRQ5ZGKZ?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      25,
+      "https://www.amazon.com/dp/B0CJFHQZ7Y?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      26,
+      "https://www.amazon.com/dp/B0DCJB43TH?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      27,
+      "https://www.amazon.com/dp/B0FNMBRJ54?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      28,
+      "https://www.amazon.com/dp/B08HQ2N235?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      29,
+      "https://www.amazon.com/dp/B092MQF456?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      30,
+      "https://www.amazon.com/dp/B0HGFQDBRX?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      31,
+      "https://www.amazon.com/dp/B08V57NDJQ?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      32,
+      "https://www.amazon.com/dp/B0B9TTCVS8?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      33,
+      "https://www.amazon.com/dp/B0B9ZTZRBX?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      34,
+      "https://www.amazon.com/dp/B0B75T6CTH?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      35,
+      "https://www.amazon.com/dp/B09J2CP8YS?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      36,
+      "https://www.amazon.com/dp/B0FKMH755Y?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      37,
+      "https://www.amazon.com/dp/B0GK1LBCM2?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      38,
+      "https://www.amazon.com/dp/B0DSJGGHDF?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-375-setups",
+      39,
+      "https://www.amazon.com/dp/B08W1ZW47N?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      0,
+      "https://www.amazon.com/dp/B0C1KXS5D5?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      1,
+      "https://www.amazon.com/dp/B0CS8D3KF2?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      2,
+      "https://www.amazon.com/dp/B0C59LKXGS?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      3,
+      "https://www.amazon.com/dp/B0CNTVXW48?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      4,
+      "https://www.amazon.com/dp/B00JX3Q28Y?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      5,
+      "https://www.amazon.com/dp/B00RM5OF70?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      6,
+      "https://www.amazon.com/dp/B0B6QCZB3R?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      7,
+      "https://www.amazon.com/dp/B0FVBHC3PQ?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      8,
+      "https://www.amazon.com/dp/B08NXV94QM?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      9,
+      "https://www.amazon.com/dp/B0BQJWKBMF?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      10,
+      "https://www.amazon.com/dp/B07N48N5GR?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      11,
+      "https://www.amazon.com/dp/B01E80N2E8?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      12,
+      "https://www.amazon.com/dp/B0B5W5NKKN?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      13,
+      "https://www.amazon.com/dp/B0BPZYYMDC?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      14,
+      "https://www.amazon.com/dp/B00NMXY2MO?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      15,
+      "https://www.amazon.com/dp/B0DHJHMHFS?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      16,
+      "https://www.amazon.com/dp/B0CS513KPP?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      17,
+      "https://www.amazon.com/dp/B07JLCJF96?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      18,
+      "https://www.amazon.com/dp/B0DCLKQPXX?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      19,
+      "https://www.amazon.com/dp/B09T383F3Z?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      20,
+      "https://www.amazon.com/dp/B0779K9DG2?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      21,
+      "https://www.amazon.com/dp/B0BQ1CQ3YR?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      22,
+      "https://www.amazon.com/dp/B09DTFQMXC?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      23,
+      "https://www.amazon.com/dp/B0H8QXP9F5?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      24,
+      "https://www.amazon.com/dp/B0D6Y2KBF5?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      25,
+      "https://www.amazon.com/dp/B0F9YFY3BF?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      26,
+      "https://www.amazon.com/dp/B0GS5RKL8N?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      27,
+      "https://www.amazon.com/dp/B0D6B7M9CH?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      28,
+      "https://www.amazon.com/dp/B0CR16KS3F?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      29,
+      "https://www.amazon.com/dp/B0D14L7VZ6?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      30,
+      "https://www.amazon.com/dp/B0BPNTCVHS?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      31,
+      "https://www.amazon.com/dp/B0CYH24QZG?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      32,
+      "https://www.amazon.com/dp/B09MYW2ZX5?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      33,
+      "https://www.amazon.com/dp/B0C2Z75PT8?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      34,
+      "https://www.amazon.com/dp/B0BSVNJVWH?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      35,
+      "https://www.amazon.com/dp/B0C4ZPBNNV?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      36,
+      "https://www.amazon.com/dp/B0D79Q4PDL?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      37,
+      "https://www.amazon.com/dp/B006Z0Q2SI?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      38,
+      "https://www.amazon.com/dp/B0DX6KR79L?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-375-setups",
+      39,
+      "https://www.amazon.com/dp/B075NMVGP7?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      0,
+      "https://www.amazon.com/dp/B0D6FMD45L?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      1,
+      "https://www.amazon.com/dp/B09VGDGR4B?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      2,
+      "https://www.amazon.com/dp/B0H9WYN1RC?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      3,
+      "https://www.amazon.com/dp/B0D6RRQR9L?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      4,
+      "https://www.amazon.com/dp/B0F93ZBTZB?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      5,
+      "https://www.amazon.com/dp/B0H25ZHWZ7?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      6,
+      "https://www.amazon.com/dp/B0D12NQBC8?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      7,
+      "https://www.amazon.com/dp/B0FDKQGRCK?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      8,
+      "https://www.amazon.com/dp/B0CGWS73FK?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      9,
+      "https://www.amazon.com/dp/B0FC2PXZL9?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      10,
+      "https://www.amazon.com/dp/B0CLB4GFL9?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      11,
+      "https://www.amazon.com/dp/B0CLB5XRWH?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      12,
+      "https://www.amazon.com/dp/B0C7D1318X?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      13,
+      "https://www.amazon.com/dp/B0CLB51FYT?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      14,
+      "https://www.amazon.com/dp/B0C1RH2K82?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      15,
+      "https://www.amazon.com/dp/B0BLQ919T6?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      16,
+      "https://www.amazon.com/dp/B01F38Q87M?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      17,
+      "https://www.amazon.com/dp/B0D7XQ6YZ4?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      18,
+      "https://www.amazon.com/dp/B082FQLQVK?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      19,
+      "https://www.amazon.com/dp/B0DCFMTQ48?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      20,
+      "https://www.amazon.com/dp/B0CLB5XD94?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      21,
+      "https://www.amazon.com/dp/B0F649NVJL?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      22,
+      "https://www.amazon.com/dp/B08H882MSC?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      23,
+      "https://www.amazon.com/dp/B0D8R3TXZ9?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      24,
+      "https://www.amazon.com/dp/B09VJ1JPRT?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      25,
+      "https://www.amazon.com/dp/B0CVJR7GDX?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      26,
+      "https://www.amazon.com/dp/B0DDQX3YV8?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      27,
+      "https://www.amazon.com/dp/B004A7X25O?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      28,
+      "https://www.amazon.com/dp/B0BK1CCW81?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      29,
+      "https://www.amazon.com/dp/B0CKVW5ZNX?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      30,
+      "https://www.amazon.com/dp/B0GX1RMYWR?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      31,
+      "https://www.amazon.com/dp/B0B5ZGGWBQ?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      32,
+      "https://www.amazon.com/dp/B0006N9I68?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      33,
+      "https://www.amazon.com/dp/B0002DHV16?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      34,
+      "https://www.amazon.com/dp/B004A7X24K?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      35,
+      "https://www.amazon.com/dp/B0070S62U2?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      36,
+      "https://www.amazon.com/dp/B0991536TH?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      37,
+      "https://www.amazon.com/dp/B01DOP5S9K?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      38,
+      "https://www.amazon.com/dp/B0DFYLFFG1?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-375-setups",
+      39,
+      "https://www.amazon.com/dp/B0DFYJ29XG?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      0,
+      "https://www.amazon.com/dp/B0D7S8THPM?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      1,
+      "https://www.amazon.com/dp/B09VK668CW?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      2,
+      "https://www.amazon.com/dp/B09QKVMMTB?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      3,
+      "https://www.amazon.com/dp/B0CT8W9NRB?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      4,
+      "https://www.amazon.com/dp/B0C1KXS5D5?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      5,
+      "https://www.amazon.com/dp/B0CS8D3KF2?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      6,
+      "https://www.amazon.com/dp/B0D6FMD45L?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      7,
+      "https://www.amazon.com/dp/B09VGDGR4B?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      8,
+      "https://www.amazon.com/dp/B0HRHTZB4S?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      9,
+      "https://www.amazon.com/dp/B0DV6G1VRY?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      10,
+      "https://www.amazon.com/dp/B0CF5MCTZZ?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      11,
+      "https://www.amazon.com/dp/B0DV6CDXKT?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      12,
+      "https://www.amazon.com/dp/B0CCHQ38D2?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      13,
+      "https://www.amazon.com/dp/B0F6CKH9BB?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      14,
+      "https://www.amazon.com/dp/B0C59LKXGS?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      15,
+      "https://www.amazon.com/dp/B0CNTVXW48?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      16,
+      "https://www.amazon.com/dp/B0H9WYN1RC?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      17,
+      "https://www.amazon.com/dp/B0D6RRQR9L?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      18,
+      "https://www.amazon.com/dp/B0D696229L?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      19,
+      "https://www.amazon.com/dp/B0FPJ72LKQ?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      20,
+      "https://www.amazon.com/dp/B0CZYSGKS6?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      21,
+      "https://www.amazon.com/dp/B0DTBLB6WY?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      22,
+      "https://www.amazon.com/dp/B0G4W6R4SG?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      23,
+      "https://www.amazon.com/dp/B0DWK8318H?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      24,
+      "https://www.amazon.com/dp/B00JX3Q28Y?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      25,
+      "https://www.amazon.com/dp/B00RM5OF70?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      26,
+      "https://www.amazon.com/dp/B0F93ZBTZB?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      27,
+      "https://www.amazon.com/dp/B0H25ZHWZ7?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      28,
+      "https://www.amazon.com/dp/B0DPL81FJM?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      29,
+      "https://www.amazon.com/dp/B0FSGH2ZRJ?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      30,
+      "https://www.amazon.com/dp/B0CPT3K48S?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      31,
+      "https://www.amazon.com/dp/B0F2M2WC8F?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      32,
+      "https://www.amazon.com/dp/B0D5QPH3T6?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      33,
+      "https://www.amazon.com/dp/B07D19YXND?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      34,
+      "https://www.amazon.com/dp/B0B6QCZB3R?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      35,
+      "https://www.amazon.com/dp/B0FVBHC3PQ?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      36,
+      "https://www.amazon.com/dp/B0D12NQBC8?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      37,
+      "https://www.amazon.com/dp/B0FDKQGRCK?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      38,
+      "https://www.amazon.com/dp/B071VT9J8F?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      39,
+      "https://www.amazon.com/dp/B0BSP7M3QJ?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      40,
+      "https://www.amazon.com/dp/B0D6DMMY23?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      41,
+      "https://www.amazon.com/dp/B0F1DV8Q7P?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      42,
+      "https://www.amazon.com/dp/B07B7NXV4R?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      43,
+      "https://www.amazon.com/dp/B0BM8VS13P?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      44,
+      "https://www.amazon.com/dp/B08NXV94QM?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      45,
+      "https://www.amazon.com/dp/B0BQJWKBMF?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      46,
+      "https://www.amazon.com/dp/B0CGWS73FK?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      47,
+      "https://www.amazon.com/dp/B0FC2PXZL9?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      48,
+      "https://www.amazon.com/dp/B07SSF4WT7?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      49,
+      "https://www.amazon.com/dp/B0D4XL94GT?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      50,
+      "https://www.amazon.com/dp/B084P3NKGD?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      51,
+      "https://www.amazon.com/dp/B08RHD97QY?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      52,
+      "https://www.amazon.com/dp/B0DWSK5H33?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      53,
+      "https://www.amazon.com/dp/B0BVZC9Q31?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      54,
+      "https://www.amazon.com/dp/B07N48N5GR?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      55,
+      "https://www.amazon.com/dp/B01E80N2E8?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      56,
+      "https://www.amazon.com/dp/B0CLB4GFL9?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      57,
+      "https://www.amazon.com/dp/B0CLB5XRWH?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      58,
+      "https://www.amazon.com/dp/B07W7DDSMZ?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      59,
+      "https://www.amazon.com/dp/B0CNDHQ5NT?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      60,
+      "https://www.amazon.com/dp/B0F8KFWDCP?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      61,
+      "https://www.amazon.com/dp/B0CWLKD9RP?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      62,
+      "https://www.amazon.com/dp/B0CZNZGGS7?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      63,
+      "https://www.amazon.com/dp/B0BW4VYHLH?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      64,
+      "https://www.amazon.com/dp/B0B5W5NKKN?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      65,
+      "https://www.amazon.com/dp/B0BPZYYMDC?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      66,
+      "https://www.amazon.com/dp/B0C7D1318X?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      67,
+      "https://www.amazon.com/dp/B0CLB51FYT?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      68,
+      "https://www.amazon.com/dp/B0GCPJ4MBK?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      69,
+      "https://www.amazon.com/dp/B0BZJQL119?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      70,
+      "https://www.amazon.com/dp/B0BXD31L4M?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      71,
+      "https://www.amazon.com/dp/B00AQM8586?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      72,
+      "https://www.amazon.com/dp/B0DPX6H1FY?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      73,
+      "https://www.amazon.com/dp/B0F6CJF9M9?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      74,
+      "https://www.amazon.com/dp/B00NMXY2MO?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      75,
+      "https://www.amazon.com/dp/B0DHJHMHFS?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      76,
+      "https://www.amazon.com/dp/B0C1RH2K82?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      77,
+      "https://www.amazon.com/dp/B0BLQ919T6?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      78,
+      "https://www.amazon.com/dp/B08MV5NRPZ?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      79,
+      "https://www.amazon.com/dp/B0D2X7ZN5B?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      80,
+      "https://www.amazon.com/dp/B0G26MGB4Y?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      81,
+      "https://www.amazon.com/dp/B0C8S7SF4B?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      82,
+      "https://www.amazon.com/dp/B0DN63SFWL?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      83,
+      "https://www.amazon.com/dp/B0DND9LFDG?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      84,
+      "https://www.amazon.com/dp/B0CS513KPP?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      85,
+      "https://www.amazon.com/dp/B07JLCJF96?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      86,
+      "https://www.amazon.com/dp/B01F38Q87M?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      87,
+      "https://www.amazon.com/dp/B0D7XQ6YZ4?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      88,
+      "https://www.amazon.com/dp/B099FM4W4H?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      89,
+      "https://www.amazon.com/dp/B099FL855W?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      90,
+      "https://www.amazon.com/dp/B0FT4PX7VK?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      91,
+      "https://www.amazon.com/dp/B08F2GMKQ9?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      92,
+      "https://www.amazon.com/dp/B0BHWS3VTZ?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      93,
+      "https://www.amazon.com/dp/B08GM64R84?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      94,
+      "https://www.amazon.com/dp/B0DCLKQPXX?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      95,
+      "https://www.amazon.com/dp/B09T383F3Z?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      96,
+      "https://www.amazon.com/dp/B082FQLQVK?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      97,
+      "https://www.amazon.com/dp/B0DCFMTQ48?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      98,
+      "https://www.amazon.com/dp/B0C799BQJ3?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      99,
+      "https://www.amazon.com/dp/B0DXXH3S2P?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      100,
+      "https://www.amazon.com/dp/B08QGD9HHG?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      101,
+      "https://www.amazon.com/dp/B0H53ZH9DT?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      102,
+      "https://www.amazon.com/dp/B09QBR7XJD?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      103,
+      "https://www.amazon.com/dp/B0DLN46519?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      104,
+      "https://www.amazon.com/dp/B0779K9DG2?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      105,
+      "https://www.amazon.com/dp/B0BQ1CQ3YR?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      106,
+      "https://www.amazon.com/dp/B0CLB5XD94?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      107,
+      "https://www.amazon.com/dp/B0F649NVJL?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      108,
+      "https://www.amazon.com/dp/B00O20OCVC?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      109,
+      "https://www.amazon.com/dp/B000QWA9F8?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      110,
+      "https://www.amazon.com/dp/B0DFWN8L7V?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      111,
+      "https://www.amazon.com/dp/B0DZSB9HYY?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      112,
+      "https://www.amazon.com/dp/B0DQSJN72G?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      113,
+      "https://www.amazon.com/dp/B0CR1B8T8H?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      114,
+      "https://www.amazon.com/dp/B09DTFQMXC?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      115,
+      "https://www.amazon.com/dp/B0H8QXP9F5?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      116,
+      "https://www.amazon.com/dp/B08H882MSC?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      117,
+      "https://www.amazon.com/dp/B0D8R3TXZ9?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      118,
+      "https://www.amazon.com/dp/B0DS6GHTNB?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      119,
+      "https://www.amazon.com/dp/B00APIN8H4?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      120,
+      "https://www.amazon.com/dp/B08LQP8CYD?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      121,
+      "https://www.amazon.com/dp/B09SXSN3XT?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      122,
+      "https://www.amazon.com/dp/B0BRQ5ZGKZ?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      123,
+      "https://www.amazon.com/dp/B0CJFHQZ7Y?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      124,
+      "https://www.amazon.com/dp/B0D6Y2KBF5?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      125,
+      "https://www.amazon.com/dp/B0F9YFY3BF?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      126,
+      "https://www.amazon.com/dp/B09VJ1JPRT?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      127,
+      "https://www.amazon.com/dp/B0CVJR7GDX?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      128,
+      "https://www.amazon.com/dp/B0G2ZPXJN8?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      129,
+      "https://www.amazon.com/dp/B014VBIEZQ?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      130,
+      "https://www.amazon.com/dp/B09G6BWM7T?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      131,
+      "https://www.amazon.com/dp/B0CLV27V79?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      132,
+      "https://www.amazon.com/dp/B0DCJB43TH?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      133,
+      "https://www.amazon.com/dp/B0FNMBRJ54?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      134,
+      "https://www.amazon.com/dp/B0GS5RKL8N?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      135,
+      "https://www.amazon.com/dp/B0D6B7M9CH?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      136,
+      "https://www.amazon.com/dp/B0DDQX3YV8?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      137,
+      "https://www.amazon.com/dp/B004A7X25O?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      138,
+      "https://www.amazon.com/dp/B0BTZVYN6C?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      139,
+      "https://www.amazon.com/dp/B0CYM2QDJ3?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      140,
+      "https://www.amazon.com/dp/B0BDRK9BDV?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      141,
+      "https://www.amazon.com/dp/B0911TPSSW?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      142,
+      "https://www.amazon.com/dp/B08HQ2N235?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      143,
+      "https://www.amazon.com/dp/B092MQF456?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      144,
+      "https://www.amazon.com/dp/B0CR16KS3F?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      145,
+      "https://www.amazon.com/dp/B0D14L7VZ6?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      146,
+      "https://www.amazon.com/dp/B0BK1CCW81?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      147,
+      "https://www.amazon.com/dp/B0CKVW5ZNX?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      148,
+      "https://www.amazon.com/dp/B093XLXGK1?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      149,
+      "https://www.amazon.com/dp/B0DK5XT2D7?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      150,
+      "https://www.amazon.com/dp/B07Y3NDMXY?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      151,
+      "https://www.amazon.com/dp/B088KSW9Z7?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      152,
+      "https://www.amazon.com/dp/B0HGFQDBRX?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      153,
+      "https://www.amazon.com/dp/B08V57NDJQ?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      154,
+      "https://www.amazon.com/dp/B0BPNTCVHS?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      155,
+      "https://www.amazon.com/dp/B0CYH24QZG?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      156,
+      "https://www.amazon.com/dp/B0GX1RMYWR?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      157,
+      "https://www.amazon.com/dp/B0B5ZGGWBQ?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      158,
+      "https://www.amazon.com/dp/B08DFXPG64?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      159,
+      "https://www.amazon.com/dp/B0CNDHY2T4?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      160,
+      "https://www.amazon.com/dp/B0000AZK4D?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      161,
+      "https://www.amazon.com/dp/B00MHWRYMQ?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      162,
+      "https://www.amazon.com/dp/B0B9TTCVS8?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      163,
+      "https://www.amazon.com/dp/B0B9ZTZRBX?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      164,
+      "https://www.amazon.com/dp/B09MYW2ZX5?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      165,
+      "https://www.amazon.com/dp/B0C2Z75PT8?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      166,
+      "https://www.amazon.com/dp/B0006N9I68?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      167,
+      "https://www.amazon.com/dp/B0002DHV16?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      168,
+      "https://www.amazon.com/dp/B0CQ69VBLY?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      169,
+      "https://www.amazon.com/dp/B0F8C53RT4?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      170,
+      "https://www.amazon.com/dp/B09968FJCW?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      171,
+      "https://www.amazon.com/dp/B09GS8LMSW?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      172,
+      "https://www.amazon.com/dp/B0B75T6CTH?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      173,
+      "https://www.amazon.com/dp/B09J2CP8YS?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      174,
+      "https://www.amazon.com/dp/B0BSVNJVWH?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      175,
+      "https://www.amazon.com/dp/B0C4ZPBNNV?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      176,
+      "https://www.amazon.com/dp/B004A7X24K?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      177,
+      "https://www.amazon.com/dp/B0070S62U2?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      178,
+      "https://www.amazon.com/dp/B0G8CTGY1W?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      179,
+      "https://www.amazon.com/dp/B07XGKG1T1?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      180,
+      "https://www.amazon.com/dp/B011DDXGVC?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      181,
+      "https://www.amazon.com/dp/B00M7MYFAU?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      182,
+      "https://www.amazon.com/dp/B0FKMH755Y?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      183,
+      "https://www.amazon.com/dp/B0GK1LBCM2?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      184,
+      "https://www.amazon.com/dp/B0D79Q4PDL?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      185,
+      "https://www.amazon.com/dp/B006Z0Q2SI?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      186,
+      "https://www.amazon.com/dp/B0991536TH?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      187,
+      "https://www.amazon.com/dp/B01DOP5S9K?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      188,
+      "https://www.amazon.com/dp/B0B8BMG9F6?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      189,
+      "https://www.amazon.com/dp/B0FPRJ2ZL7?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      190,
+      "https://www.amazon.com/dp/B086967C9X?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      191,
+      "https://www.amazon.com/dp/B09ZLBDZTV?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      192,
+      "https://www.amazon.com/dp/B0DSJGGHDF?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      193,
+      "https://www.amazon.com/dp/B08W1ZW47N?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      194,
+      "https://www.amazon.com/dp/B0DX6KR79L?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      195,
+      "https://www.amazon.com/dp/B075NMVGP7?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      196,
+      "https://www.amazon.com/dp/B0DFYLFFG1?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      197,
+      "https://www.amazon.com/dp/B0DFYJ29XG?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      198,
+      "https://www.amazon.com/dp/B0C3S52BJ9?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "main-1440-setups",
+      199,
+      "https://www.amazon.com/dp/B0CNDH8RPH?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-1440-setups",
+      0,
+      "https://www.amazon.com/dp/B0D7S8THPM?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-1440-setups",
+      20,
+      "https://www.amazon.com/dp/B08QGD9HHG?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "network-1440-setups",
+      39,
+      "https://www.amazon.com/dp/B09ZLBDZTV?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-1440-setups",
+      0,
+      "https://www.amazon.com/dp/B0HRHTZB4S?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-1440-setups",
+      20,
+      "https://www.amazon.com/dp/B00O20OCVC?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "baby-1440-setups",
+      39,
+      "https://www.amazon.com/dp/B0CNDH8RPH?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-1440-setups",
+      0,
+      "https://www.amazon.com/dp/B09QKVMMTB?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-1440-setups",
+      20,
+      "https://www.amazon.com/dp/B09QBR7XJD?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "smarthome-1440-setups",
+      39,
+      "https://www.amazon.com/dp/B08W1ZW47N?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-1440-setups",
+      0,
+      "https://www.amazon.com/dp/B0C1KXS5D5?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-1440-setups",
+      20,
+      "https://www.amazon.com/dp/B0779K9DG2?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "homeoffice-1440-setups",
+      39,
+      "https://www.amazon.com/dp/B075NMVGP7?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-1440-setups",
+      0,
+      "https://www.amazon.com/dp/B0D6FMD45L?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-1440-setups",
+      20,
+      "https://www.amazon.com/dp/B0CLB5XD94?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ],
+    [
+      "pet-1440-setups",
+      39,
+      "https://www.amazon.com/dp/B0DFYJ29XG?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+    ]
+  ],
+  "rooms": [
+    {
+      "site": "main",
+      "width": 375,
+      "i": 0,
+      "href": "https://network.madabase.com/reviews/tp-link-deco-be63-wifi-7-mesh",
+      "landed": "https://network.madabase.com/reviews/tp-link-deco-be63-wifi-7-mesh",
+      "dests": [
+        "https://www.amazon.com/dp/B0CN8QLS4K?tag=madabasenet-20",
+        "https://www.amazon.com/dp/B0CN8QLS4K?tag=madabasenet-20"
+      ],
+      "match": true
+    },
+    {
+      "site": "main",
+      "width": 375,
+      "i": 1,
+      "href": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+      "landed": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+      "dests": [
+        "https://www.amazon.com/dp/B0FRS6T6HL?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0FRS6T6HL?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "main",
+      "width": 375,
+      "i": 2,
+      "href": "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+      "landed": "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+      "dests": [
+        "https://www.amazon.com/dp/B0DQ19YC9H?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0DQ19YC9H?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "main",
+      "width": 375,
+      "i": 3,
+      "href": "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+      "landed": "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+      "dests": [
+        "https://www.amazon.com/dp/B0CN79NZ8J?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0CN79NZ8J?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "main",
+      "width": 375,
+      "i": 4,
+      "href": "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder",
+      "landed": "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder",
+      "dests": [
+        "https://www.amazon.com/dp/B0BYD73PHN?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0BYD73PHN?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "network",
+      "width": 375,
+      "i": 0,
+      "href": "https://network.madabase.com/reviews/tp-link-deco-be63-wifi-7-mesh",
+      "cta": "https://www.amazon.com/dp/B0CN8QLS4K?tag=madabasenet-20",
+      "side": "https://network.madabase.com/reviews/tp-link-deco-be63-wifi-7-mesh",
+      "landed": "https://network.madabase.com/reviews/tp-link-deco-be63-wifi-7-mesh",
+      "dests": [
+        "https://www.amazon.com/dp/B0CN8QLS4K?tag=madabasenet-20",
+        "https://www.amazon.com/dp/B0CN8QLS4K?tag=madabasenet-20"
+      ],
+      "match": true
+    },
+    {
+      "site": "network",
+      "width": 375,
+      "i": 1,
+      "href": "https://network.madabase.com/reviews/tp-link-tl-sg105-m2-2-5g-switch",
+      "cta": "https://www.amazon.com/dp/B08ZHGT2ZP?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://network.madabase.com/reviews/tp-link-tl-sg105-m2-2-5g-switch",
+      "landed": "https://network.madabase.com/reviews/tp-link-tl-sg105-m2-2-5g-switch",
+      "dests": [
+        "https://www.amazon.com/dp/B08ZHGT2ZP?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B08ZHGT2ZP?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "network",
+      "width": 375,
+      "i": 2,
+      "href": "https://network.madabase.com/reviews/apc-be600m1-router-ups",
+      "cta": "https://www.amazon.com/dp/B01FWAZEIU?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://network.madabase.com/reviews/apc-be600m1-router-ups",
+      "landed": "https://network.madabase.com/reviews/apc-be600m1-router-ups",
+      "dests": [
+        "https://www.amazon.com/dp/B01FWAZEIU?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B01FWAZEIU?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "baby",
+      "width": 375,
+      "i": 0,
+      "href": "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+      "cta": "https://www.amazon.com/dp/B0CN79NZ8J?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+      "landed": "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+      "dests": [
+        "https://www.amazon.com/dp/B0CN79NZ8J?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0CN79NZ8J?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "baby",
+      "width": 375,
+      "i": 1,
+      "href": "https://baby.madabase.com/reviews/baby-tula-lite-carrier",
+      "cta": "https://www.amazon.com/dp/B08KYLR6WG?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://baby.madabase.com/reviews/baby-tula-lite-carrier",
+      "landed": "https://baby.madabase.com/reviews/baby-tula-lite-carrier",
+      "dests": [
+        "https://www.amazon.com/dp/B08KYLR6WG?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B08KYLR6WG?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "baby",
+      "width": 375,
+      "i": 2,
+      "href": "https://baby.madabase.com/reviews/boon-lawn-bottle-drying-rack",
+      "cta": "https://www.amazon.com/dp/B004OR1DTC?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://baby.madabase.com/reviews/boon-lawn-bottle-drying-rack",
+      "landed": "https://baby.madabase.com/reviews/boon-lawn-bottle-drying-rack",
+      "dests": [
+        "https://www.amazon.com/dp/B004OR1DTC?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B004OR1DTC?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "smarthome",
+      "width": 375,
+      "i": 0,
+      "href": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+      "cta": "https://www.amazon.com/dp/B0FRS6T6HL?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+      "landed": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+      "dests": [
+        "https://www.amazon.com/dp/B0FRS6T6HL?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0FRS6T6HL?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "smarthome",
+      "width": 375,
+      "i": 1,
+      "href": "https://smarthome.madabase.com/reviews/ring-battery-doorbell-plus-2nd-gen",
+      "cta": "https://www.amazon.com/dp/B0H2FZR33K?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://smarthome.madabase.com/reviews/ring-battery-doorbell-plus-2nd-gen",
+      "landed": "https://smarthome.madabase.com/reviews/ring-battery-doorbell-plus-2nd-gen",
+      "dests": [
+        "https://www.amazon.com/dp/B0H2FZR33K?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0H2FZR33K?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "smarthome",
+      "width": 375,
+      "i": 2,
+      "href": "https://smarthome.madabase.com/reviews/ecobee-smart-thermostat-premium",
+      "cta": "https://www.amazon.com/dp/B0B1X7G9J2?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://smarthome.madabase.com/reviews/ecobee-smart-thermostat-premium",
+      "landed": "https://smarthome.madabase.com/reviews/ecobee-smart-thermostat-premium",
+      "dests": [
+        "https://www.amazon.com/dp/B0B1X7G9J2?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0B1X7G9J2?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "smarthome",
+      "width": 375,
+      "i": 3,
+      "href": "https://smarthome.madabase.com/reviews/aqara-hub-m3",
+      "cta": "https://www.amazon.com/dp/B0CWLHSKYC?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://smarthome.madabase.com/reviews/aqara-hub-m3",
+      "landed": "https://smarthome.madabase.com/reviews/aqara-hub-m3",
+      "dests": [
+        "https://www.amazon.com/dp/B0CWLHSKYC?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0CWLHSKYC?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "homeoffice",
+      "width": 375,
+      "i": 0,
+      "href": "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+      "cta": "https://www.amazon.com/dp/B0DQ19YC9H?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+      "landed": "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+      "dests": [
+        "https://www.amazon.com/dp/B0DQ19YC9H?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0DQ19YC9H?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "homeoffice",
+      "width": 375,
+      "i": 1,
+      "href": "https://homeoffice.madabase.com/reviews/hon-ignition-2-0-chair",
+      "cta": "https://www.amazon.com/dp/B06Y3PGPR2?tag=madabaseoffice-20",
+      "side": "https://homeoffice.madabase.com/reviews/hon-ignition-2-0-chair",
+      "landed": "https://homeoffice.madabase.com/reviews/hon-ignition-2-0-chair",
+      "dests": [
+        "https://www.amazon.com/dp/B06Y3PGPR2?tag=madabaseoffice-20",
+        "https://www.amazon.com/dp/B06Y3PGPR2?tag=madabaseoffice-20"
+      ],
+      "match": true
+    },
+    {
+      "site": "homeoffice",
+      "width": 375,
+      "i": 2,
+      "href": "https://homeoffice.madabase.com/reviews/plugable-tbt4-ud5-thunderbolt-dock",
+      "cta": "https://www.amazon.com/dp/B0CNTTVVN6?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://homeoffice.madabase.com/reviews/plugable-tbt4-ud5-thunderbolt-dock",
+      "landed": "https://homeoffice.madabase.com/reviews/plugable-tbt4-ud5-thunderbolt-dock",
+      "dests": [
+        "https://www.amazon.com/dp/B0CNTTVVN6?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0CNTTVVN6?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "pet",
+      "width": 375,
+      "i": 0,
+      "href": "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder",
+      "cta": "https://www.amazon.com/dp/B0BYD73PHN?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder",
+      "landed": "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder",
+      "dests": [
+        "https://www.amazon.com/dp/B0BYD73PHN?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0BYD73PHN?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "pet",
+      "width": 375,
+      "i": 1,
+      "href": "https://pets.madabase.com/reviews/catit-flower-cat-water-fountain",
+      "cta": "https://www.amazon.com/dp/B0146QXOB0?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://pets.madabase.com/reviews/catit-flower-cat-water-fountain",
+      "landed": "https://pets.madabase.com/reviews/catit-flower-cat-water-fountain",
+      "dests": [
+        "https://www.amazon.com/dp/B0146QXOB0?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0146QXOB0?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "pet",
+      "width": 375,
+      "i": 2,
+      "href": "https://pets.madabase.com/reviews/petfusion-ultimate-dog-bed",
+      "cta": "https://www.amazon.com/dp/B017J9KPGS?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://pets.madabase.com/reviews/petfusion-ultimate-dog-bed",
+      "landed": "https://pets.madabase.com/reviews/petfusion-ultimate-dog-bed",
+      "dests": [
+        "https://www.amazon.com/dp/B017J9KPGS?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B017J9KPGS?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "main",
+      "width": 1440,
+      "i": 0,
+      "href": "https://network.madabase.com/reviews/tp-link-deco-be63-wifi-7-mesh",
+      "landed": "https://network.madabase.com/reviews/tp-link-deco-be63-wifi-7-mesh",
+      "dests": [
+        "https://www.amazon.com/dp/B0CN8QLS4K?tag=madabasenet-20",
+        "https://www.amazon.com/dp/B0CN8QLS4K?tag=madabasenet-20"
+      ],
+      "match": true
+    },
+    {
+      "site": "main",
+      "width": 1440,
+      "i": 1,
+      "href": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+      "landed": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+      "dests": [
+        "https://www.amazon.com/dp/B0FRS6T6HL?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0FRS6T6HL?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "main",
+      "width": 1440,
+      "i": 2,
+      "href": "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+      "landed": "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+      "dests": [
+        "https://www.amazon.com/dp/B0DQ19YC9H?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0DQ19YC9H?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "main",
+      "width": 1440,
+      "i": 3,
+      "href": "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+      "landed": "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+      "dests": [
+        "https://www.amazon.com/dp/B0CN79NZ8J?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0CN79NZ8J?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "main",
+      "width": 1440,
+      "i": 4,
+      "href": "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder",
+      "landed": "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder",
+      "dests": [
+        "https://www.amazon.com/dp/B0BYD73PHN?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0BYD73PHN?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "network",
+      "width": 1440,
+      "i": 0,
+      "href": "https://network.madabase.com/reviews/tp-link-deco-be63-wifi-7-mesh",
+      "cta": "https://www.amazon.com/dp/B0CN8QLS4K?tag=madabasenet-20",
+      "side": "https://network.madabase.com/reviews/tp-link-deco-be63-wifi-7-mesh",
+      "landed": "https://network.madabase.com/reviews/tp-link-deco-be63-wifi-7-mesh",
+      "dests": [
+        "https://www.amazon.com/dp/B0CN8QLS4K?tag=madabasenet-20",
+        "https://www.amazon.com/dp/B0CN8QLS4K?tag=madabasenet-20"
+      ],
+      "match": true
+    },
+    {
+      "site": "network",
+      "width": 1440,
+      "i": 1,
+      "href": "https://network.madabase.com/reviews/tp-link-tl-sg105-m2-2-5g-switch",
+      "cta": "https://www.amazon.com/dp/B08ZHGT2ZP?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://network.madabase.com/reviews/tp-link-tl-sg105-m2-2-5g-switch",
+      "landed": "https://network.madabase.com/reviews/tp-link-tl-sg105-m2-2-5g-switch",
+      "dests": [
+        "https://www.amazon.com/dp/B08ZHGT2ZP?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B08ZHGT2ZP?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "network",
+      "width": 1440,
+      "i": 2,
+      "href": "https://network.madabase.com/reviews/apc-be600m1-router-ups",
+      "cta": "https://www.amazon.com/dp/B01FWAZEIU?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://network.madabase.com/reviews/apc-be600m1-router-ups",
+      "landed": "https://network.madabase.com/reviews/apc-be600m1-router-ups",
+      "dests": [
+        "https://www.amazon.com/dp/B01FWAZEIU?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B01FWAZEIU?tag=madabasenet-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "baby",
+      "width": 1440,
+      "i": 0,
+      "href": "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+      "cta": "https://www.amazon.com/dp/B0CN79NZ8J?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+      "landed": "https://baby.madabase.com/reviews/baby-jogger-city-tour-2-stroller",
+      "dests": [
+        "https://www.amazon.com/dp/B0CN79NZ8J?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0CN79NZ8J?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "baby",
+      "width": 1440,
+      "i": 1,
+      "href": "https://baby.madabase.com/reviews/baby-tula-lite-carrier",
+      "cta": "https://www.amazon.com/dp/B08KYLR6WG?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://baby.madabase.com/reviews/baby-tula-lite-carrier",
+      "landed": "https://baby.madabase.com/reviews/baby-tula-lite-carrier",
+      "dests": [
+        "https://www.amazon.com/dp/B08KYLR6WG?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B08KYLR6WG?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "baby",
+      "width": 1440,
+      "i": 2,
+      "href": "https://baby.madabase.com/reviews/boon-lawn-bottle-drying-rack",
+      "cta": "https://www.amazon.com/dp/B004OR1DTC?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://baby.madabase.com/reviews/boon-lawn-bottle-drying-rack",
+      "landed": "https://baby.madabase.com/reviews/boon-lawn-bottle-drying-rack",
+      "dests": [
+        "https://www.amazon.com/dp/B004OR1DTC?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B004OR1DTC?tag=madabasebaby-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "smarthome",
+      "width": 1440,
+      "i": 0,
+      "href": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+      "cta": "https://www.amazon.com/dp/B0FRS6T6HL?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+      "landed": "https://smarthome.madabase.com/reviews/aqara-smart-lock-u400",
+      "dests": [
+        "https://www.amazon.com/dp/B0FRS6T6HL?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0FRS6T6HL?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "smarthome",
+      "width": 1440,
+      "i": 1,
+      "href": "https://smarthome.madabase.com/reviews/ring-battery-doorbell-plus-2nd-gen",
+      "cta": "https://www.amazon.com/dp/B0H2FZR33K?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://smarthome.madabase.com/reviews/ring-battery-doorbell-plus-2nd-gen",
+      "landed": "https://smarthome.madabase.com/reviews/ring-battery-doorbell-plus-2nd-gen",
+      "dests": [
+        "https://www.amazon.com/dp/B0H2FZR33K?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0H2FZR33K?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "smarthome",
+      "width": 1440,
+      "i": 2,
+      "href": "https://smarthome.madabase.com/reviews/ecobee-smart-thermostat-premium",
+      "cta": "https://www.amazon.com/dp/B0B1X7G9J2?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://smarthome.madabase.com/reviews/ecobee-smart-thermostat-premium",
+      "landed": "https://smarthome.madabase.com/reviews/ecobee-smart-thermostat-premium",
+      "dests": [
+        "https://www.amazon.com/dp/B0B1X7G9J2?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0B1X7G9J2?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "smarthome",
+      "width": 1440,
+      "i": 3,
+      "href": "https://smarthome.madabase.com/reviews/aqara-hub-m3",
+      "cta": "https://www.amazon.com/dp/B0CWLHSKYC?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://smarthome.madabase.com/reviews/aqara-hub-m3",
+      "landed": "https://smarthome.madabase.com/reviews/aqara-hub-m3",
+      "dests": [
+        "https://www.amazon.com/dp/B0CWLHSKYC?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0CWLHSKYC?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "homeoffice",
+      "width": 1440,
+      "i": 0,
+      "href": "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+      "cta": "https://www.amazon.com/dp/B0DQ19YC9H?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+      "landed": "https://homeoffice.madabase.com/reviews/huanuo-titanlift-heavy-duty-monitor-arm",
+      "dests": [
+        "https://www.amazon.com/dp/B0DQ19YC9H?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0DQ19YC9H?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "homeoffice",
+      "width": 1440,
+      "i": 1,
+      "href": "https://homeoffice.madabase.com/reviews/hon-ignition-2-0-chair",
+      "cta": "https://www.amazon.com/dp/B06Y3PGPR2?tag=madabaseoffice-20",
+      "side": "https://homeoffice.madabase.com/reviews/hon-ignition-2-0-chair",
+      "landed": "https://homeoffice.madabase.com/reviews/hon-ignition-2-0-chair",
+      "dests": [
+        "https://www.amazon.com/dp/B06Y3PGPR2?tag=madabaseoffice-20",
+        "https://www.amazon.com/dp/B06Y3PGPR2?tag=madabaseoffice-20"
+      ],
+      "match": true
+    },
+    {
+      "site": "homeoffice",
+      "width": 1440,
+      "i": 2,
+      "href": "https://homeoffice.madabase.com/reviews/plugable-tbt4-ud5-thunderbolt-dock",
+      "cta": "https://www.amazon.com/dp/B0CNTTVVN6?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://homeoffice.madabase.com/reviews/plugable-tbt4-ud5-thunderbolt-dock",
+      "landed": "https://homeoffice.madabase.com/reviews/plugable-tbt4-ud5-thunderbolt-dock",
+      "dests": [
+        "https://www.amazon.com/dp/B0CNTTVVN6?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0CNTTVVN6?tag=madabaseoffice-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "pet",
+      "width": 1440,
+      "i": 0,
+      "href": "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder",
+      "cta": "https://www.amazon.com/dp/B0BYD73PHN?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder",
+      "landed": "https://pets.madabase.com/reviews/petlibro-granary-automatic-cat-feeder",
+      "dests": [
+        "https://www.amazon.com/dp/B0BYD73PHN?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0BYD73PHN?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "pet",
+      "width": 1440,
+      "i": 1,
+      "href": "https://pets.madabase.com/reviews/catit-flower-cat-water-fountain",
+      "cta": "https://www.amazon.com/dp/B0146QXOB0?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://pets.madabase.com/reviews/catit-flower-cat-water-fountain",
+      "landed": "https://pets.madabase.com/reviews/catit-flower-cat-water-fountain",
+      "dests": [
+        "https://www.amazon.com/dp/B0146QXOB0?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B0146QXOB0?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    },
+    {
+      "site": "pet",
+      "width": 1440,
+      "i": 2,
+      "href": "https://pets.madabase.com/reviews/petfusion-ultimate-dog-bed",
+      "cta": "https://www.amazon.com/dp/B017J9KPGS?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+      "side": "https://pets.madabase.com/reviews/petfusion-ultimate-dog-bed",
+      "landed": "https://pets.madabase.com/reviews/petfusion-ultimate-dog-bed",
+      "dests": [
+        "https://www.amazon.com/dp/B017J9KPGS?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
+        "https://www.amazon.com/dp/B017J9KPGS?tag=madabasepets-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl"
+      ],
+      "match": true
+    }
+  ]
+}

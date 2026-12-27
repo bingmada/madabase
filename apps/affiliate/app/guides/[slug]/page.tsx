@@ -1,6 +1,8 @@
+import { ResearchLink } from "@/components/ResearchLink";
 import { GuideEntry } from "../../../../shared/setups/Entry";
+import { ReaderDecision } from "@/components/ReaderDecision";
 import { PracticalCheck } from "@/components/PracticalCheck";
-import { editTopic, includedGuides } from "@/lib/topic-guides";
+import { editTopic, includedGuides, readerDecision, taskComparison, topicDestination } from "@/lib/topic-guides";
 import { TopicChecks, TopicJump } from "@/components/TopicChecks";
 import { FieldNotes } from "@/components/FieldNotes";
 import { BuyingNote } from "@/components/BuyingNote";
@@ -23,7 +25,6 @@ import { taskGuidePaths } from "@/lib/task-guide-paths";
 import { GuideMerchant21Routes } from "@/components/GuideMerchant21Routes";
 import { GuideMerchant22Routes } from "@/components/GuideMerchant22Routes";
 import { FitWorksheet } from "@/components/FitWorksheet";
-import { ListingIdentityNote } from "@/components/ListingIdentityNote";
 import { fitWorksheetForGuide } from "@/lib/fit-worksheet";
 import { isBlockedAmazonSource } from "@/lib/amazon-offer-blocks";
 import { UpgradePartsReference } from "@/components/UpgradePartsReference";
@@ -187,10 +188,26 @@ function guideAdvice(siteKey: SiteKey, category: string) {
   };
 }
 
-function GuideDecisionTable({ table }: { table: Guide["comparisonTable"] }) {
+function GuideDecisionTable({ table, scenario }: { table: Guide["comparisonTable"]; scenario?: ReturnType<typeof taskComparison> }) {
+  if (!scenario) return <ModelTable table={table} />;
+  return <section id="guide-comparison" className="mt-8 scroll-mt-24">
+    <h2 className="text-xl font-bold">{scenario.title}</h2>
+    <dl className="mt-3 divide-y rounded-lg border bg-white px-4">
+      {scenario.rows.map(row => <div key={row.label} className="grid gap-2 py-4 leading-6 sm:grid-cols-[9rem_1fr]">
+        <dt className="font-semibold">{row.label}</dt>
+        <dd><p>{row.values.join(" ")}</p></dd>
+      </div>)}
+    </dl>
+    {table && <details className="mt-3"><summary className="cursor-pointer py-2 font-bold">{table.title}</summary>
+      <ModelTable table={table} embedded />
+    </details>}
+  </section>;
+}
+
+function ModelTable({ table, embedded }: { table: Guide["comparisonTable"]; embedded?: boolean }) {
   if (!table) return null;
   return (
-          <section className="mt-8" id="guide-comparison">
+          <section className="mt-8" id={embedded ? undefined : "guide-comparison"}>
             <p className="eyebrow">Side-by-side checks</p>
             <h2 className="mt-3 text-2xl font-bold">{table.title}</h2>
             <p className="mt-3 text-xs text-[var(--muted)] sm:hidden">Swipe across the table to compare all options.</p>
@@ -283,7 +300,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             <h2>Sources and scope</h2>
             <p>US specification review by the <Link href="/about">{site.name} editorial desk</Link> · Updated {guide.updatedAt}. These checks use published documentation. We have not tested your equipment or verified current retail availability.</p>
             <ul>
-              {guide.sources?.map(s => <li key={s.url}><a href={s.url}>{s.name}</a> · {s.note}</li>)}
+              {guide.sources?.map(s => <li key={s.url}><ResearchLink href={s.url}>{s.name}</ResearchLink> · {s.note}</li>)}
               {deco && <li>TP-Link US port specifications {Object.keys(ports).map(m => <a key={m} className="inline-block mx-2" href={`https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-${m.toLowerCase()}/`}>{m}</a>)}</li>}
             </ul>
           </section>
@@ -292,6 +309,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       </main>
     );
   }
+  const scenario = taskComparison(site.key, path);
+  const decisionNote = readerDecision(site.key, path);
   const integrated = includedGuides(guide, siblings);
   const tailoredGuide = Boolean(guide.decisionLayout || focusedSearchAnswer(site.key, "guide", slug));
   const setupModule = setupModuleForGuide(site.key, guide.slug);
@@ -313,9 +332,13 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const primaryFamilyGuide = familyGuides.find(isFamilyDiscoveryHub);
   const explicitRelatedGuides = (guide.relatedGuides ?? [])
     .filter((guideSlug) => guideSlug !== guide.slug)
-    .map((guideSlug) => findGuide(site.key, guideSlug))
+    .map((guideSlug) => {
+      const item = findGuide(site.key, guideSlug);
+      const target = item && topicDestination(item);
+      return target ? findGuide(site.key, target) : item;
+    })
     .filter((item): item is NonNullable<ReturnType<typeof findGuide>> => Boolean(item))
-    .filter((item) => !isConsolidatedSupportGuide(item));
+    .filter((item) => item.slug !== guide.slug && !isConsolidatedSupportGuide(item));
   const reciprocalRelatedGuides = siteGuides(site.key)
     .filter((item) => item.slug !== guide.slug && item.relatedGuides?.includes(guide.slug));
   const relatedGuides = (guide.relatedGuidePolicy === "explicit" ? explicitRelatedGuides : [
@@ -416,13 +439,13 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <Link className="underline underline-offset-4" href="/about">Prepared by the {site.name} editorial desk</Link>
           {effectiveUpdatedAt ? <span>Updated {effectiveUpdatedAt}</span> : null}
         </div>
-        <section className="mt-8 scroll-mt-24 rounded-md border border-[var(--brand)] bg-[var(--brand-soft)] p-5" aria-labelledby="guide-quick-answer" id={!dedicatedAnswer ? "guide-section-1" : undefined}>
+        <section className="mt-8 scroll-mt-24 rounded-md border border-[var(--brand)] bg-[var(--brand-soft)] p-5" aria-labelledby="guide-quick-answer" id={!dedicatedAnswer || (decisionNote && guide.sections[0]?.body.trim() === directAnswer.trim()) ? "guide-section-1" : undefined}>
           <p className="eyebrow">Quick answer</p>
           <h2 className="mt-2 scroll-mt-24 text-xl font-bold" id="guide-quick-answer">{answerHeading}</h2>
           <p className="mt-3 leading-7 text-[var(--text)]">{directAnswer}</p>
         </section>
         <TopicJump items={integrated} />
-        <details className="guide-toc mt-6"><summary>On this page</summary><nav aria-label="Guide contents"><ul><li><a href="#guide-quick-answer">Quick answer</a></li>{guide.comparisonTable ? <li><a href="#guide-comparison">Decision table</a></li> : null}{setupModule ? <li><a href={setupModule === "xfinity" ? "#xfinity-setup-planner" : "#aqara-feature-check"}>{setupModule === "xfinity" ? "Build my setup checklist" : "Check my exact Aqara device"}</a></li> : null}{worksheetKind ? <li><a href="#fit-worksheet">Measurement worksheet</a></li> : null}{plannerTopic ? <li><a href="#compatibility-checker">Check my setup</a></li> : null}{plannerTopic === "mini-pcs" ? <li><a href="#parts-reference">Parts, quantities and exact-FRU steps</a></li> : null}{guide.sections.map((section, index) => <li key={`${index}-${section.heading}`}><a href={`#guide-section-${index + 1}`}>{buyerFacingHeading(section.heading)}</a></li>)}</ul></nav></details>
+        <details className="guide-toc mt-6"><summary>On this page</summary><nav aria-label="Guide contents"><ul><li><a href="#guide-quick-answer">Quick answer</a></li>{guide.comparisonTable || scenario ? <li><a href="#guide-comparison">Decision table</a></li> : null}{setupModule ? <li><a href={setupModule === "xfinity" ? "#xfinity-setup-planner" : "#aqara-feature-check"}>{setupModule === "xfinity" ? "Build my setup checklist" : "Check my exact Aqara device"}</a></li> : null}{worksheetKind ? <li><a href="#fit-worksheet">Measurement worksheet</a></li> : null}{plannerTopic ? <li><a href="#compatibility-checker">Check my setup</a></li> : null}{plannerTopic === "mini-pcs" ? <li><a href="#parts-reference">Parts, quantities and exact-FRU steps</a></li> : null}{guide.sections.map((section, index) => <li key={`${index}-${section.heading}`}><a href={`#guide-section-${index + 1}`}>{buyerFacingHeading(section.heading)}</a></li>)}</ul></nav></details>
         <FieldNotes site={site.key} path={"/guides/"+slug} />
         <PracticalCheck site={site.key} path={"/guides/"+slug} />
         <GuideEntry site={site.key} slug={slug} />
@@ -434,7 +457,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <UpgradePurchaseOption guide={guide.slug} />
           <div id="guide-reference-content" />
         </> : null}
-        {site.key === "network" ? <GuideDecisionTable table={guide.comparisonTable} /> : null}
+        {site.key === "network" ? <GuideDecisionTable table={guide.comparisonTable} scenario={scenario} /> : null}
         {buyingChoices.length ? (
           <section className="mt-6 grid gap-3 sm:grid-cols-3" aria-label="Choose the exact Deco model and pack">
             {buyingChoices.map((choice) => (
@@ -447,7 +470,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             ))}
           </section>
         ) : null}
-        {site.key !== "network" ? <GuideDecisionTable table={guide.comparisonTable} /> : null}
+        {site.key !== "network" ? <GuideDecisionTable table={guide.comparisonTable} scenario={scenario} /> : null}
         <DecisionWorkedExamples site={site.key} slug={slug} />
         {site.key === "network" && slug === "xfinity-gateway-bridge-mode-vs-own-router-guide" ? <EquipmentCostWorksheet /> : null}
         {site.key === "baby" && slug === "bottle-washer-vs-sterilizer-vs-dryer-guide" ? <BottleLoadWorksheet /> : null}
@@ -475,10 +498,16 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         <div id="guide-commerce-start" className="h-px" aria-hidden="true" />
         {worksheetKind ? <FitWorksheet kind={worksheetKind} /> : null}
         <article className="prose-lite mt-8">
-          {guide.sections.map((section, index) => !dedicatedAnswer && index === 0 ? null : (
+          <ReaderDecision site={site.key} path={path} />
+          {guide.sections.map((section, index) => (!dedicatedAnswer && index === 0) ||
+            (decisionNote && index === 0 && section.body.trim() === directAnswer.trim()) ? null : (
             <section className="scroll-mt-24" id={`guide-section-${index + 1}`} key={section.heading}>
-              <h2>{buyerFacingHeading(section.heading)}</h2>
-              <p>{buyerFacingBody(section.body)}</p>
+              {scenario && section.heading.startsWith("Original reference:") ? (
+                <details><summary className="cursor-pointer py-2 font-semibold">{buyerFacingHeading(section.heading)}</summary>
+                  <p>{buyerFacingBody(section.body)}</p>
+                </details>
+              ) : <><h2>{buyerFacingHeading(section.heading)}</h2>
+                <p>{buyerFacingBody(section.body)}</p></>}
             </section>
           ))}
         </article>
@@ -499,7 +528,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
                 </h2>
                 {amazonFamilyBlock ? (
                   <p className="mt-2 max-w-xl text-sm leading-5 text-[var(--muted)]">
-                    Purchase path reviewed {amazonFamilyBlock.checkedAt}: {amazonFamilyBlock.reason}
+                    {amazonFamilyBlock.reason}
                   </p>
                 ) : commerceIsAlternative && commerceProduct && !amazonFamilyOffer && !cjFamilyAffiliateOffer ? (
                   <p className="mt-2 max-w-xl text-sm leading-5 text-[var(--muted)]">
@@ -537,9 +566,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         {site.key === "homeoffice" && !["desktop-teleprompters-buying-guide", "fido-hardware-security-keys-buying-guide"].includes(guide.slug) ? <aside className="discovery-card mt-8"><h2>Continue with this decision</h2><p><Link href={discoveryTopic === "other" ? "/search" : `/search?topic=${discoveryTopic}`}>Browse the model references and comparisons</Link></p>{plannerTopic ? <p><Link href={`/compatibility/${plannerTopic}`}>Check compatibility, missing parts and sources</Link></p> : null}</aside> : null}
         {site.key !== "network" && amazonFamilyProduct && amazonFamilyIdentity && amazonFamilyOffer ? (
           <section className="mt-10 rounded-md border border-[var(--border)] bg-white p-5" aria-labelledby="amazon-family-listing" data-guide-family-purchase-reference="true">
-            <p className="eyebrow">Amazon listing reference</p>
-            <h2 className="mt-3 scroll-mt-24 text-2xl font-bold" id="amazon-family-listing">Check this exact product</h2>
-            <p className="mt-4 text-lg font-bold leading-7">{amazonFamilyProduct.title}</p>
+            <p className="eyebrow">Amazon US</p>
+            <h2 className="mt-3 scroll-mt-24 text-2xl font-bold [overflow-wrap:anywhere]" id="amazon-family-listing">{amazonFamilyProduct.title}</h2>
             <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-3">
               <div>
                 <dt className="font-bold">ASIN</dt>
@@ -550,11 +578,11 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
                 <dd className="mt-1 text-[var(--muted)]">{amazonFamilyProduct.brand}</dd>
               </div>
               <div>
-                <dt className="font-bold">Catalog identity record</dt>
+                <dt className="font-bold">Model checked</dt>
                 <dd className="mt-1 text-[var(--muted)]">{new Date(amazonFamilyProduct.verifiedAt).toLocaleDateString("en-US", { timeZone: "UTC" })}</dd>
               </div>
             </dl>
-            <ListingIdentityNote checkedAt={amazonFamilyProduct.verifiedAt} />
+
             {guide.sources?.length ? <a className="mt-2 inline-block text-sm font-semibold underline" href="#guide-sources">Read the separately dated source and offer observations</a> : null}
             <BuyingNote model={amazonFamilyProduct.title} asin={amazonFamilyProduct.asin}
               advice={buyerFacingBody(directAnswer)} page={site.domain + path} />
@@ -593,8 +621,9 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         ) : null}
         {guide.sources?.length ? (
           <section className="mt-10 scroll-mt-24 rounded-md border border-[var(--border)] bg-white p-5" id="guide-sources">
-            <p className="eyebrow">Sources and evidence</p>
-            <h2 className="mt-3 text-2xl font-bold">References used for this guide</h2>
+            <h2 className="text-xl font-bold">Sources</h2>
+            <details className="mt-3">
+              <summary className="cursor-pointer py-2 font-semibold">{guide.sources.length} references and model notes</summary>
             <ul className="mt-4 space-y-4">
               {guide.sources.map((source) => (
                 <li key={source.url + (source.note ?? "")}>
@@ -604,14 +633,15 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
                       <span className="mt-1 block text-xs font-normal text-[var(--muted)]">Retailer link paused</span>
                     </span>
                   ) : (
-                    <a className="font-bold text-[var(--brand-strong)] underline-offset-4 hover:underline" href={source.url} rel="noopener noreferrer" target="_blank">
+                    <ResearchLink className="font-bold text-[var(--brand-strong)] underline-offset-4 hover:underline" href={source.url} rel="noopener noreferrer" target="_blank">
                       {source.name}
-                    </a>
+                    </ResearchLink>
                   )}
                   {source.note ? <p className="mt-1 text-sm leading-6 text-[var(--muted)]">{source.note}</p> : null}
                 </li>
               ))}
             </ul>
+            </details>
           </section>
         ) : null}
         {guide.communityEvidence?.length ? (
@@ -636,11 +666,12 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         ) : null}
         {guide.editorialMethod?.length ? (
           <section className="mt-10 rounded-md border border-[var(--border)] bg-white p-5" aria-labelledby="editorial-method">
-            <p className="eyebrow">Research notes</p>
-            <h2 className="mt-3 scroll-mt-24 text-2xl font-bold" id="editorial-method">How we evaluated these choices</h2>
+            <details>
+            <summary className="cursor-pointer scroll-mt-24 py-2 text-base font-semibold" id="editorial-method">Research method and limits</summary>
             <ol className="mt-4 space-y-3 text-sm leading-6 text-[var(--muted)]">
               {guide.editorialMethod.map((item, index) => <li key={item}><span className="mr-2 font-bold text-[var(--text)]">{index + 1}.</span>{site.key === "network" ? networkEditorialNote(item) : item}</li>)}
             </ol>
+            </details>
           </section>
         ) : null}
         {site.key !== "network" && familyGuides.length > 1 ? (
@@ -694,7 +725,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             <Link className="panel p-5" href={`/guides/${item.slug}`} key={item.slug}>
               <p className="eyebrow">Related guide</p>
               <h2 className="mt-3 text-xl font-bold">{item.title}</h2>
-              <p className="mt-3 leading-7 text-[var(--muted)]">{item.dek}</p>
+              {!decisionNote && <p className="mt-3 leading-7 text-[var(--muted)]">{item.dek}</p>}
             </Link>
           ))}
           {(guide.relatedProducts ?? []).map((slug) => {

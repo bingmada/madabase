@@ -53,27 +53,12 @@
       "familyName": "Smart bathroom exhaust fans",
       "category": "climate",
       "alternative": "humidity-sensing wall controls with a standard fan",
-      "asin": "B0FR4J5QQ3",
-      "title": "ROJOSAN remote-control exhaust fan with Bluetooth speaker",
+      "asin": "B0FR3MRMCZ",
+      "title": "ROJOSAN remote exhaust fan with Bluetooth speaker, Pink",
       "brand": "ROJOSAN",
-      "detailUrl": "https://www.amazon.com/dp/B0FR4J5QQ3",
-      "verifiedAt": "2026-11-01T05:30:01.395Z",
-      "searchRank": 18,
-      "sponsoredSearchResult": false,
-      "relevanceScore": 9.987,
-      "validation": {
-        "directStatus": 200,
-        "asinMatched": true,
-        "unavailable": false,
-        "verificationChannel": "Visible selected Amazon US variant and offer; New York 10001",
-        "observationFile": "continuous-merchant28/retail-raw.json",
-        "suitability": "Conditional; see exact guide for fit, operational and documentation limits",
-        "issues": [
-          "Old humidity/odor-sensor claim not supported by current remote-only listing",
-          "Exact model manual, supply rating, electrical listing and wet-location permission unresolved",
-          "230 CFM / 1 sone not independently measured."
-        ]
-      }
+      "detailUrl": "https://www.amazon.com/dp/B0FR3MRMCZ",
+      "verifiedAt": "2026-12-27T17:36:59.104640+08:00",
+      "relevanceScore": 9.987
     },
     {
       "site": "smarthome",
@@ -244,26 +229,12 @@
       "familyName": "Smart lever locks",
       "category": "access",
       "alternative": "mechanical or keypad levers",
-      "asin": "B0CLG8TCTJ",
-      "title": "KUCACCI Z2 Smart Lock with lever and keypad",
+      "asin": "B0C66HKJC5",
+      "title": "KUCACCI fingerprint keypad lock with handle",
       "brand": "KUCACCI",
-      "detailUrl": "https://www.amazon.com/dp/B0CLG8TCTJ",
-      "verifiedAt": "2026-11-01T05:29:03.734Z",
-      "searchRank": 27,
-      "sponsoredSearchResult": false,
-      "relevanceScore": 13,
-      "validation": {
-        "directStatus": 200,
-        "asinMatched": true,
-        "unavailable": false,
-        "verificationChannel": "Visible selected Amazon US variant and offer; New York 10001",
-        "observationFile": "continuous-merchant28/retail-raw.json",
-        "suitability": "Conditional; see exact guide for fit, operational and documentation limits",
-        "issues": [
-          "Z2 NICE DIGI/Tuya controller conflict and deadbolt/lever field conflict",
-          "Exact door-prep manual, security rating, exterior and rated-door suitability unverified."
-        ]
-      }
+      "detailUrl": "https://www.amazon.com/dp/B0C66HKJC5",
+      "verifiedAt": "2026-12-27T17:39:08.935849+08:00",
+      "relevanceScore": 13
     },
     {
       "site": "smarthome",

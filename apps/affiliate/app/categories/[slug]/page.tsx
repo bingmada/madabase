@@ -146,7 +146,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const category = site.categories.find((item) => item.slug === slug);
   if (!category) return {};
-  return pageMetadata(site, `/categories/${slug}`, `${category.name} Buying Guides`, category.description);
+  return pageMetadata(site, `/categories/${slug}`, slug === "feeding" ? (site.key === "pet" ? "Pet Feeding Guides" : "Baby Feeding Guides") : `${category.name} Buying Guides`, category.description);
 }
 
 export default async function CategoryPage({

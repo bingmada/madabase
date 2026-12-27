@@ -1,0 +1,1541 @@
+{
+  "baby:/guides/jogging-strollers-setup-and-daily-workflow": {
+    "title": "Before switching pace",
+    "rows": [
+      {
+        "label": "Park loop",
+        "values": [
+          "Start with the walking configuration.",
+          "Look up the exact changeover steps and running restrictions before leaving home."
+        ]
+      },
+      {
+        "label": "Return trip",
+        "values": [
+          "A second adult takes over.",
+          "Show them the brake, wrist strap and approved wheel setting with the stroller empty."
+        ]
+      }
+    ]
+  },
+  "baby:/guides/jogging-strollers-safety-and-skip-guide": {
+    "title": "Three separate running checks",
+    "rows": [
+      {
+        "label": "Child",
+        "values": [
+          "The seat weight range appears to fit.",
+          "Check the manual’s running conditions and discuss readiness with the child’s clinician."
+        ]
+      },
+      {
+        "label": "Configuration",
+        "values": [
+          "A car seat clips into place.",
+          "Attachment alone gives no approval for jogging. Walk unless every applicable instruction permits the intended use."
+        ]
+      }
+    ]
+  },
+  "baby:/guides/stroller-wagons-buying-guide": {
+    "title": "A weekly trip with a wagon",
+    "rows": [
+      {
+        "label": "School gate",
+        "values": [
+          "Limited storage, frequent bus rides",
+          "Check the folded size against the storage bay and the operator’s rules."
+        ]
+      },
+      {
+        "label": "Playing field",
+        "values": [
+          "Long paved approach with gear",
+          "Compare the loaded weight with separate child and cargo limits. Plan who lifts the empty wagon."
+        ]
+      }
+    ]
+  },
+  "baby:/guides/stroller-wagons-compatibility-and-fit-guide": {
+    "title": "Where a width measurement falls short",
+    "rows": [
+      {
+        "label": "Entry",
+        "values": [
+          "A gate swings inward.",
+          "Measure what remains between the open gate and its stop."
+        ]
+      },
+      {
+        "label": "Turn",
+        "values": [
+          "A wall begins just past the gate.",
+          "Outline both axles on cardboard and sweep the corner with the handle extended."
+        ]
+      }
+    ]
+  },
+  "baby:/guides/stroller-wagons-vs-alternatives": {
+    "title": "What will occupy the floor?",
+    "rows": [
+      {
+        "label": "Two passengers",
+        "values": [
+          "Both need an approved seat and harness.",
+          "Check usable foot space and access to each buckle with the approved configuration."
+        ]
+      },
+      {
+        "label": "One passenger",
+        "values": [
+          "Cooler and folding chairs take up space.",
+          "Use designated cargo storage and check its limit before counting on a spare seat."
+        ]
+      }
+    ]
+  },
+  "baby:/guides/stroller-wagons-setup-and-daily-workflow": {
+    "title": "Loading beside a small car",
+    "rows": [
+      {
+        "label": "Before folding",
+        "values": [
+          "Remove loose items with the children safely supervised away from the wagon.",
+          "Check which approved accessories must come off first."
+        ]
+      },
+      {
+        "label": "At the trunk",
+        "values": [
+          "The folded frame fits diagonally.",
+          "Test whether one adult can lift it over the sill without using a removable handle."
+        ]
+      }
+    ]
+  },
+  "baby:/guides/stroller-wagons-ownership-cost-and-maintenance": {
+    "title": "A realistic cleaning budget",
+    "rows": [
+      {
+        "label": "Wet wheels",
+        "values": [
+          "No outdoor storage at home",
+          "Plan for a washable mat and a drying area. Check the manual before taking any wheel off."
+        ]
+      },
+      {
+        "label": "Seat fabric",
+        "values": [
+          "A spill reaches a seam",
+          "Look up the permitted cleaning method and drying time. A spare liner only helps if approved for the wagon."
+        ]
+      }
+    ]
+  },
+  "baby:/guides/stroller-wagons-safety-and-skip-guide": {
+    "title": "Two labels to read together",
+    "rows": [
+      {
+        "label": "Seat label",
+        "values": [
+          "One passenger is close to the individual limit.",
+          "Unused capacity in a second seat cannot raise that limit."
+        ]
+      },
+      {
+        "label": "Frame label",
+        "values": [
+          "Passengers fit separately.",
+          "Include permitted gear in the total and keep each compartment within its own rating."
+        ]
+      }
+    ]
+  },
+  "baby:/guides/travel-cribs-playards-setup-and-daily-workflow": {
+    "title": "Packing for a night away",
+    "rows": [
+      {
+        "label": "Host room",
+        "values": [
+          "Find a clear space away from cords and blinds.",
+          "Check the assembled footprint before packing the travel crib."
+        ]
+      },
+      {
+        "label": "At arrival",
+        "values": [
+          "Locate the correct pad and locking instructions.",
+          "If a lock will not engage or parts are missing, arrange a different approved sleep space."
+        ]
+      }
+    ]
+  },
+  "baby:/guides/travel-cribs-playards-safety-and-skip-guide": {
+    "title": "When to walk away from a used play yard",
+    "rows": [
+      {
+        "label": "Unidentified frame",
+        "values": [
+          "The label has worn away.",
+          "Skip the purchase if model, instructions and recall status cannot be confirmed."
+        ]
+      },
+      {
+        "label": "Extra padding",
+        "values": [
+          "The seller added a thick pad for comfort.",
+          "Use only the mattress supplied or specifically approved for this model. Leave extra padding out."
+        ]
+      }
+    ]
+  },
+  "homeoffice:/guides/desktop-audio-interfaces-buying-guide": {
+    "title": "Plan the first recording session",
+    "rows": [
+      {
+        "label": "Voice and guitar",
+        "values": [
+          "One microphone plus one instrument cable",
+          "Confirm both inputs work together in the modes each source requires."
+        ]
+      },
+      {
+        "label": "Stereo keyboard",
+        "values": [
+          "Left and right line outputs",
+          "Reserve two line inputs. A talk mic needs an additional live channel."
+        ]
+      }
+    ]
+  },
+  "homeoffice:/guides/desktop-audio-interfaces-compatibility-and-fit-guide": {
+    "title": "Which end needs adapting?",
+    "rows": [
+      {
+        "label": "Computer",
+        "values": [
+          "A spare USB-C socket",
+          "Check the data protocol, operating system and power requirements in the interface manual."
+        ]
+      },
+      {
+        "label": "Monitor",
+        "values": [
+          "A pair of powered speakers",
+          "Match both line outputs to the speaker inputs. A headphone splitter offers no independent monitor level."
+        ]
+      }
+    ]
+  },
+  "homeoffice:/guides/desktop-audio-interfaces-vs-alternatives": {
+    "title": "The interview that may become a podcast",
+    "rows": [
+      {
+        "label": "Shared mic",
+        "values": [
+          "One room, no separate editing",
+          "Try a short recording with both speakers at a steady distance."
+        ]
+      },
+      {
+        "label": "Separate mics",
+        "values": [
+          "One person is much louder",
+          "Choose independent preamps and confirm the software can arm separate tracks."
+        ]
+      }
+    ]
+  },
+  "homeoffice:/guides/desktop-audio-interfaces-setup-and-daily-workflow": {
+    "title": "Find the second audio path",
+    "rows": [
+      {
+        "label": "Delayed echo",
+        "values": [
+          "Your recorded file sounds clean.",
+          "Check whether live input monitoring is enabled in both hardware and software."
+        ]
+      },
+      {
+        "label": "Double recording",
+        "values": [
+          "The exported file repeats a phrase.",
+          "Inspect duplicate armed tracks and loopback routing before changing buffer size."
+        ]
+      }
+    ]
+  },
+  "homeoffice:/guides/desktop-audio-interfaces-ownership-cost-and-maintenance": {
+    "title": "What survives a laptop change?",
+    "rows": [
+      {
+        "label": "Driver",
+        "values": [
+          "New operating system",
+          "Confirm support for the exact hardware generation before paying for a dock or adapters."
+        ]
+      },
+      {
+        "label": "Cabling",
+        "values": [
+          "Different ports at the new desk",
+          "Count data cables, monitor leads and the headphone adapter separately from the interface."
+        ]
+      }
+    ]
+  },
+  "homeoffice:/guides/desktop-power-centers-compatibility-and-fit-guide": {
+    "title": "Before ordering a clamp-on power strip",
+    "rows": [
+      {
+        "label": "Edge",
+        "values": [
+          "An apron sits under the desktop.",
+          "Measure how far the lower jaw must reach before it can sit flat."
+        ]
+      },
+      {
+        "label": "Above the desk",
+        "values": [
+          "A monitor support is nearby.",
+          "Mock up the tallest charger and its cord bend next to the moving arm."
+        ]
+      }
+    ]
+  },
+  "homeoffice:/guides/desktop-power-centers-vs-alternatives": {
+    "title": "Which outlets deserve desktop space?",
+    "rows": [
+      {
+        "label": "Every morning",
+        "values": [
+          "Phone, laptop and guest chargers change regularly.",
+          "Place accessible charging where plugs can be removed without pulling the cable."
+        ]
+      },
+      {
+        "label": "Once a year",
+        "values": [
+          "Monitor and speaker plugs rarely move.",
+          "Consider a suitable fixed location that keeps the surface clear and remains accessible."
+        ]
+      }
+    ]
+  },
+  "homeoffice:/guides/desktop-power-centers-setup-and-daily-workflow": {
+    "title": "A sit-stand desk at both stops",
+    "rows": [
+      {
+        "label": "Raised",
+        "values": [
+          "The cable must reach without tension.",
+          "Check the whole moving route for snags with equipment disconnected."
+        ]
+      },
+      {
+        "label": "Lowered",
+        "values": [
+          "The spare length forms a loop.",
+          "Keep slack away from moving joints, feet and chair wheels."
+        ]
+      }
+    ]
+  },
+  "homeoffice:/guides/thinkcentre-m720q-upgrade-compatibility-guide": {
+    "title": "M720q shopping list by workload",
+    "rows": [
+      {
+        "label": "Browser slows down",
+        "values": [
+          "Check memory use under a usual workload.",
+          "Find out which socket is occupied before pricing a matched pair or one module."
+        ]
+      },
+      {
+        "label": "Media library grows",
+        "values": [
+          "A second disk would keep the boot drive intact.",
+          "Price the compatible SATA carrier and cable alongside the drive."
+        ]
+      }
+    ]
+  },
+  "homeoffice:/guides/thinkcentre-m920q-upgrade-compatibility-guide": {
+    "title": "M920q as a small router",
+    "rows": [
+      {
+        "label": "A spare test network",
+        "values": [
+          "One additional independent port is enough.",
+          "Check driver support and the rear opening before pricing a riser and adapter."
+        ]
+      },
+      {
+        "label": "Permanent gateway",
+        "values": [
+          "A failed boot would take everyone offline.",
+          "Keep the old router configured and accessible until restarts and failover have been tested."
+        ]
+      }
+    ]
+  },
+  "homeoffice:/guides/thinkcentre-m920x-upgrade-compatibility-guide": {
+    "title": "Buying a used M920x for two drives",
+    "rows": [
+      {
+        "label": "Seller photo",
+        "values": [
+          "One socket is hidden by a cover.",
+          "Request a clear photo of the actual board and both retaining points."
+        ]
+      },
+      {
+        "label": "Two installed drives",
+        "values": [
+          "The operating system shows one volume.",
+          "Confirm the individual disks in firmware and back up before altering the storage layout."
+        ]
+      }
+    ]
+  },
+  "pet:/best/best-pet-cameras-for-apartments": {
+    "title": "Where a rental changes the camera choice",
+    "rows": [
+      {
+        "label": "Hallway",
+        "values": [
+          "One fixed view catches arrivals.",
+          "Try a removable shelf placement and check the recording area with the door open."
+        ]
+      },
+      {
+        "label": "Open living area",
+        "values": [
+          "The pet moves between two beds.",
+          "A pan view helps when checking live. For missed events, look at what stays recorded when the lens turns away."
+        ]
+      }
+    ]
+  },
+  "pet:/best/furbo-360-vs-wyze-cam-pan-v3-for-pets": {
+    "title": "Which part of the visit matters?",
+    "rows": [
+      {
+        "label": "Furbo",
+        "values": [
+          "A remote treat is central to the routine.",
+          "Check activation cost and the current treat guidance before counting the dispenser as a benefit."
+        ]
+      },
+      {
+        "label": "Wyze Cam Pan",
+        "values": [
+          "The problem is following movement.",
+          "Verify recording and playback at the expected viewing angles. Plan treats separately."
+        ]
+      }
+    ]
+  },
+  "pet:/guides/air-purifier-pet-hair-dander-odor-guide": {
+    "title": "Match a cleaning task to the evidence",
+    "rows": [
+      {
+        "label": "Sofa",
+        "values": [
+          "Hair collects on fabric every evening.",
+          "Compare grooming and surface cleanup before spending on air treatment."
+        ]
+      },
+      {
+        "label": "Airborne dust",
+        "values": [
+          "Particles return after cleaning.",
+          "Check room volume and the unit’s clean air delivery at an acceptable noise setting."
+        ]
+      }
+    ]
+  },
+  "pet:/guides/air-purifier-placement-near-litter-box": {
+    "title": "Two placements beside the same litter tray",
+    "rows": [
+      {
+        "label": "Inside a cabinet",
+        "values": [
+          "The intake faces a solid side wall.",
+          "Measure required clearance and keep all airflow openings free."
+        ]
+      },
+      {
+        "label": "Across the aisle",
+        "values": [
+          "The walking route crosses the cord.",
+          "Choose an accessible outlet where the cord stays protected and the filter can slide out."
+        ]
+      }
+    ]
+  },
+  "pet:/guides/furbo-360-placement-height-and-wifi-guide": {
+    "title": "Diagnose a blank view from the hallway",
+    "rows": [
+      {
+        "label": "Live picture, missing paws",
+        "values": [
+          "The nearest floor area falls outside the frame.",
+          "Try a stable position farther back and check where a treat would land."
+        ]
+      },
+      {
+        "label": "Repeated disconnects",
+        "values": [
+          "The same device works by the router.",
+          "Test reception at the final height before buying another camera."
+        ]
+      }
+    ]
+  },
+  "pet:/guides/furbo-360-treat-size-and-jam-guide": {
+    "title": "Separate the treat from the mechanism",
+    "rows": [
+      {
+        "label": "Only one variety sticks",
+        "values": [
+          "Check dimensions, crumbling and coating against Furbo’s guidance.",
+          "Set that variety aside and clean as instructed."
+        ]
+      },
+      {
+        "label": "The approved treat also jams",
+        "values": [
+          "Stop remote dispensing.",
+          "Follow the model-specific clearing instructions and contact support if the jam recurs."
+        ]
+      }
+    ]
+  },
+  "pet:/guides/motorized-smart-pet-doors-compatibility-and-fit-guide": {
+    "title": "Three measurements for a pet door estimate",
+    "rows": [
+      {
+        "label": "Panel",
+        "values": [
+          "Thickness and internal construction",
+          "Request the exact tunnel dimensions from the door supplier before arranging a cutout."
+        ]
+      },
+      {
+        "label": "Approach",
+        "values": [
+          "Step and clear floor space on both sides",
+          "Measure from the animal’s actual standing surface. A tall sill can defeat a wide opening."
+        ]
+      }
+    ]
+  },
+  "pet:/guides/motorized-smart-pet-doors-vs-alternatives": {
+    "title": "Which direction needs selective control?",
+    "rows": [
+      {
+        "label": "Keep a visitor out",
+        "values": [
+          "Admission depends on a recognized tag.",
+          "Verify what happens when two animals approach together."
+        ]
+      },
+      {
+        "label": "Keep one pet in",
+        "values": [
+          "Exit permission matters as much as entry.",
+          "Check individual exit controls and a workable physical barrier before relying on recognition."
+        ]
+      }
+    ]
+  },
+  "pet:/guides/motorized-smart-pet-doors-setup-and-daily-workflow": {
+    "title": "Introducing the second tag",
+    "rows": [
+      {
+        "label": "First profile",
+        "values": [
+          "One animal is allowed outside.",
+          "Verify the approved test sequence and observe the latch from each side."
+        ]
+      },
+      {
+        "label": "Second profile",
+        "values": [
+          "Another animal should stay indoors.",
+          "Test exclusions under supervision with a secure secondary barrier in place."
+        ]
+      }
+    ]
+  },
+  "pet:/guides/vehicle-pet-restraints-setup-and-daily-workflow": {
+    "title": "Fitting a restraint in a second car",
+    "rows": [
+      {
+        "label": "Anchor position",
+        "values": [
+          "The buckle is recessed in the new seat.",
+          "Confirm the approved belt path and connector for the vehicle and restraint."
+        ]
+      },
+      {
+        "label": "Seat shape",
+        "values": [
+          "The cushion slopes toward the back.",
+          "Check the manufacturer’s installation conditions again before driving with the animal."
+        ]
+      }
+    ]
+  },
+  "pet:/guides/vehicle-pet-restraints-ownership-cost-and-maintenance": {
+    "title": "The purchase record worth keeping",
+    "rows": [
+      {
+        "label": "Hardware",
+        "values": [
+          "A buckle looks intact after an incident.",
+          "Follow the maker’s post-incident replacement rules before reuse. Appearance cannot establish strength."
+        ]
+      },
+      {
+        "label": "Claim",
+        "values": [
+          "The shop asks which version was installed.",
+          "Save a photo of the label, dated receipt and any required replacement documentation."
+        ]
+      }
+    ]
+  },
+  "smarthome:/best/aqara-t1-vs-yolink-bulldog-vs-moen-flo": {
+    "title": "Start with the plumbing quote",
+    "rows": [
+      {
+        "label": "Existing lever",
+        "values": [
+          "Aqara and Bulldog retrofit candidates",
+          "Check actual handle orientation, mounting span and support for the existing valve with the installer."
+        ]
+      },
+      {
+        "label": "Replace a section",
+        "values": [
+          "Moen Flo inline candidate",
+          "Include pipe changes, accessible power and the work needed to service the unit later."
+        ]
+      }
+    ]
+  },
+  "smarthome:/best/aqara-vs-govee-vs-xsense-vs-yolink-leak-sensors": {
+    "title": "What a four-brand shortlist misses",
+    "rows": [
+      {
+        "label": "Under a sink",
+        "values": [
+          "Space is tight around the trap.",
+          "Compare the probe or sensing footprint of the exact Aqara, Govee, X-Sense and YoLink kits."
+        ]
+      },
+      {
+        "label": "Remote utility room",
+        "values": [
+          "A local siren is inaudible upstairs.",
+          "Verify the gateway in each bundle and test the full alert route from that room."
+        ]
+      }
+    ]
+  },
+  "smarthome:/best/best-smart-water-shutoff-valves-retrofit-inline": {
+    "title": "When a retrofit stops saving money",
+    "rows": [
+      {
+        "label": "Handle moves freely",
+        "values": [
+          "The plumber confirms clearance for the actuator.",
+          "Ask for an installed retrofit quote with the necessary controller included."
+        ]
+      },
+      {
+        "label": "Old valve needs work",
+        "values": [
+          "The main must already be serviced.",
+          "Compare the total replacement quote with an inline system before paying twice for labor."
+        ]
+      }
+    ]
+  },
+  "smarthome:/best/best-water-leak-sensors-for-sinks-water-heaters": {
+    "title": "A sink and a heater need different coverage",
+    "rows": [
+      {
+        "label": "Cabinet",
+        "values": [
+          "The drain can drip behind a storage bin.",
+          "Choose contacts that reach the first low point without blocking the shutoff."
+        ]
+      },
+      {
+        "label": "Heater pan",
+        "values": [
+          "The accessible edge is higher than the bottom.",
+          "Consider an approved remote sensing lead and keep service access clear."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/apple-home-key-smart-lock-buying-guide": {
+    "title": "An arrival without the owner’s phone",
+    "rows": [
+      {
+        "label": "Home Key user",
+        "values": [
+          "An approved device is already in hand.",
+          "Verify exact lock, device and household permissions before replacing a working keypad."
+        ]
+      },
+      {
+        "label": "Dog walker",
+        "values": [
+          "Occasional access is the priority.",
+          "Compare expiring codes and revocation with adding another household member."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/indoor-air-quality-monitors-buying-guide": {
+    "title": "Choose an instrument from the question",
+    "rows": [
+      {
+        "label": "Meeting room",
+        "values": [
+          "Does the reading rise with attendance?",
+          "Confirm the CO₂ sensing method and look for a usable history."
+        ]
+      },
+      {
+        "label": "Kitchen",
+        "values": [
+          "How long does a cooking event last?",
+          "Choose a particulate channel with a timeline detailed enough to see the peak and decline."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/indoor-air-quality-monitors-compatibility-and-fit-guide": {
+    "title": "Check a sample export before buying",
+    "rows": [
+      {
+        "label": "Time column",
+        "values": [
+          "Local time or UTC",
+          "Check how a daylight-saving change will appear alongside other sensor records."
+        ]
+      },
+      {
+        "label": "Measurement column",
+        "values": [
+          "A score hides the underlying units.",
+          "Ask for a sample of the raw channel and interval your spreadsheet needs."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/indoor-air-quality-monitors-vs-alternatives": {
+    "title": "Two dashboards with the same green icon",
+    "rows": [
+      {
+        "label": "Single purpose",
+        "values": [
+          "You already know which pollutant to follow.",
+          "Compare logging interval, documented range and sensor upkeep first."
+        ]
+      },
+      {
+        "label": "Exploration",
+        "values": [
+          "The room changes with cooking and occupancy.",
+          "Check each measurement method separately before paying for channel count."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/indoor-air-quality-monitors-setup-and-daily-workflow": {
+    "title": "A simple log for moving the monitor",
+    "rows": [
+      {
+        "label": "First day",
+        "values": [
+          "Record time, location and events near the unit.",
+          "Leave the monitor undisturbed for its required settling period."
+        ]
+      },
+      {
+        "label": "Second day",
+        "values": [
+          "Repeat one ordinary activity in a different position.",
+          "Compare trends cautiously. Changed weather or occupancy can explain the difference."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/indoor-security-cameras-buying-guide": {
+    "title": "Match the recording to the question",
+    "rows": [
+      {
+        "label": "Is the dog resting now?",
+        "values": [
+          "Live viewing is enough.",
+          "Check connection time and how to mute audio."
+        ]
+      },
+      {
+        "label": "Who knocked over a plant?",
+        "values": [
+          "The moment has passed.",
+          "Test how far back you can scroll and whether playback needs a plan."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/indoor-security-cameras-compatibility-and-fit-guide": {
+    "title": "Where to put a camera that pans",
+    "rows": [
+      {
+        "label": "Near corner",
+        "values": [
+          "A tall cabinet blocks one side.",
+          "Trace the view from the lens, including the blind area directly below it."
+        ]
+      },
+      {
+        "label": "Across the room",
+        "values": [
+          "The scene fits but details are small.",
+          "Test whether you can distinguish the event you care about at playback size."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/indoor-security-cameras-vs-alternatives": {
+    "title": "Two ways to monitor a storeroom",
+    "rows": [
+      {
+        "label": "Entry only",
+        "values": [
+          "A door was opened after closing.",
+          "Check contact-sensor history and alerts before adding a lens."
+        ]
+      },
+      {
+        "label": "Sequence matters",
+        "values": [
+          "You need to see what happened inside.",
+          "Agree on privacy boundaries and the shortest useful recording period."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/indoor-security-cameras-setup-and-daily-workflow": {
+    "title": "A playback test for a shared home",
+    "rows": [
+      {
+        "label": "Owner",
+        "values": [
+          "Create a harmless event at a known time.",
+          "Find it by timestamp and test saving the clip."
+        ]
+      },
+      {
+        "label": "Other viewer",
+        "values": [
+          "Use their own invited account.",
+          "Check which clips and controls they can access, then revoke access once to confirm the process."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/indoor-security-cameras-ownership-cost-and-maintenance": {
+    "title": "A third camera changes the bill",
+    "rows": [
+      {
+        "label": "Plan priced per device",
+        "values": [
+          "Multiply the renewal price by all three cameras.",
+          "Check whether each needs the same retention period."
+        ]
+      },
+      {
+        "label": "Local storage",
+        "values": [
+          "Allow for cards and replacements.",
+          "Estimate usable history at the selected recording quality and verify overwrite behavior."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/outdoor-security-cameras-buying-guide": {
+    "title": "Parcel evidence at two distances",
+    "rows": [
+      {
+        "label": "Gate",
+        "values": [
+          "A visitor walks toward the house.",
+          "Check whether recording begins before the person leaves the entrance."
+        ]
+      },
+      {
+        "label": "Porch",
+        "values": [
+          "A package is set below the lens.",
+          "Look for an unobstructed view of the doormat once the door opens."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/outdoor-security-cameras-compatibility-and-fit-guide": {
+    "title": "Before drilling for an outdoor camera",
+    "rows": [
+      {
+        "label": "Cable entry",
+        "values": [
+          "A connector is wider than the cable.",
+          "Have the installer check the full protected route and appropriate weather seals."
+        ]
+      },
+      {
+        "label": "Maintenance",
+        "values": [
+          "The camera sits above a stairwell.",
+          "Plan safe access for cleaning, charging and service before choosing the mounting point."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/outdoor-security-cameras-setup-and-daily-workflow": {
+    "title": "Read the night clip in two passes",
+    "rows": [
+      {
+        "label": "First frame",
+        "values": [
+          "Headlights enter the driveway.",
+          "Check whether the subject is visible before exposure settles."
+        ]
+      },
+      {
+        "label": "Last frame",
+        "values": [
+          "A person turns toward the gate.",
+          "Look for motion blur and reflections from nearby trim before adding light."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-blind-motors-buying-guide": {
+    "title": "What movement do you need?",
+    "rows": [
+      {
+        "label": "Slatted blind",
+        "values": [
+          "Only the angle changes at breakfast.",
+          "Check for a supported tilt wand and room for a motor beside the headrail."
+        ]
+      },
+      {
+        "label": "Roller shade",
+        "values": [
+          "You want to clear a doorway.",
+          "Identify the lift mechanism and get the correct load and travel limits."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-blind-motors-compatibility-and-fit-guide": {
+    "title": "Trace the movement with the window open",
+    "rows": [
+      {
+        "label": "Sash",
+        "values": [
+          "The window tilts inward.",
+          "Measure the closest approach to the motor housing throughout its travel."
+        ]
+      },
+      {
+        "label": "Trim",
+        "values": [
+          "A recess hides the end of the rail.",
+          "Allow room to attach, remove and charge the motor without disturbing safety hardware."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-blind-motors-vs-alternatives": {
+    "title": "Two quotes for one sunny window",
+    "rows": [
+      {
+        "label": "Add-on drive",
+        "values": [
+          "The blind is in good condition.",
+          "Include the correct adapter, power and controller in the installed price."
+        ]
+      },
+      {
+        "label": "Replacement blind",
+        "values": [
+          "The existing mechanism binds.",
+          "Price a complete safe covering with measured travel and local controls."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-blind-motors-setup-and-daily-workflow": {
+    "title": "Keep a useful manual position",
+    "rows": [
+      {
+        "label": "Morning",
+        "values": [
+          "Glare crosses the monitor.",
+          "Mark the slat angle that clears the screen while still admitting light."
+        ]
+      },
+      {
+        "label": "Evening",
+        "values": [
+          "Privacy matters from outside.",
+          "Verify the view from an appropriate public vantage point before saving the scene."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-dimmer-switches-buying-guide": {
+    "title": "Two common reasons for poor dimming",
+    "rows": [
+      {
+        "label": "Low setting",
+        "values": [
+          "The lamp flickers near minimum.",
+          "Have the electrician check lamp compatibility and supported trim settings."
+        ]
+      },
+      {
+        "label": "Multiple locations",
+        "values": [
+          "One end of the hall behaves differently.",
+          "Map the existing control points before selecting a matching control kit."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-dimmer-switches-compatibility-and-fit-guide": {
+    "title": "What belongs on an electrician’s quote?",
+    "rows": [
+      {
+        "label": "Boxes",
+        "values": [
+          "Two wall locations operate one load.",
+          "Confirm the manufacturer’s required main and companion positions and box capacity."
+        ]
+      },
+      {
+        "label": "Load",
+        "values": [
+          "Several lights share a control.",
+          "Supply the exact lamp and driver models so the installer can check the supported combination."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-dimmer-switches-vs-alternatives": {
+    "title": "Pick a control surface first",
+    "rows": [
+      {
+        "label": "Guest room",
+        "values": [
+          "Anyone should dim all lamps together.",
+          "Compare an approved dimmer and compatible lamps with a clearly labeled physical control."
+        ]
+      },
+      {
+        "label": "Reading nook",
+        "values": [
+          "Two lights need different colors.",
+          "Check individual smart lamps with supported controls and their power requirements."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-dimmer-switches-setup-and-daily-workflow": {
+    "title": "Hand over a finished dimmer installation",
+    "rows": [
+      {
+        "label": "Local use",
+        "values": [
+          "Try ordinary on, off and dimming from each location.",
+          "Report inconsistent behavior to the installer before adding schedules."
+        ]
+      },
+      {
+        "label": "Automation",
+        "values": [
+          "Run one scene with the wall control already on.",
+          "Review the final brightness and what happens on the next manual press."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-irrigation-controllers-buying-guide": {
+    "title": "Outdoor taps and irrigation zones",
+    "rows": [
+      {
+        "label": "One faucet",
+        "values": [
+          "A hose serves portable planters.",
+          "Check faucet compatibility and the pressure and flow available to the timer."
+        ]
+      },
+      {
+        "label": "Existing valves",
+        "values": [
+          "Beds run on different schedules.",
+          "Count independently controlled zones and confirm the controller type."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-irrigation-controllers-compatibility-and-fit-guide": {
+    "title": "Space below the garden faucet",
+    "rows": [
+      {
+        "label": "Straight down",
+        "values": [
+          "A bucket barely fits under the spout.",
+          "Allow for the timer body, hose connector and natural bend."
+        ]
+      },
+      {
+        "label": "Against a wall",
+        "values": [
+          "The fitting sits deep in a recess.",
+          "Check hand clearance for tightening and access to the battery cover."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-irrigation-controllers-vs-alternatives": {
+    "title": "What should run during an outage?",
+    "rows": [
+      {
+        "label": "Local program",
+        "values": [
+          "A normal watering time arrives while the router is offline.",
+          "Look for documented local execution and a manual stop."
+        ]
+      },
+      {
+        "label": "Weather adjustment",
+        "values": [
+          "A forecast changes overnight.",
+          "Check what data source the controller uses and its behavior if updates fail."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-irrigation-controllers-setup-and-daily-workflow": {
+    "title": "Walk the zones with a second person",
+    "rows": [
+      {
+        "label": "At the controller",
+        "values": [
+          "Run one permitted test at a time.",
+          "Record the station number and how to stop it."
+        ]
+      },
+      {
+        "label": "At the garden bed",
+        "values": [
+          "Identify which emitters actually run.",
+          "Name the zone after the observed area and check for unintended overlap."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-light-strips-buying-guide": {
+    "title": "Measure the lighted lengths separately",
+    "rows": [
+      {
+        "label": "Two shelves",
+        "values": [
+          "An upright interrupts the run.",
+          "Check allowed cut locations and price a compatible jumper or two independently powered runs."
+        ]
+      },
+      {
+        "label": "Long cove",
+        "values": [
+          "A single light line crosses a corner.",
+          "Verify bend directions, extension limits and power requirements before buying reels."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-light-strips-compatibility-and-fit-guide": {
+    "title": "What happens to an offcut?",
+    "rows": [
+      {
+        "label": "Physical fit",
+        "values": [
+          "A short leftover fits the niche.",
+          "Check whether the maker permits a new connection at that end."
+        ]
+      },
+      {
+        "label": "Control",
+        "values": [
+          "The niche needs a separate scene.",
+          "Count compatible power and control hardware before treating the remnant as a second kit."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-light-strips-setup-and-daily-workflow": {
+    "title": "Inspect the strip from chair height",
+    "rows": [
+      {
+        "label": "Polished worktop",
+        "values": [
+          "Individual diodes reflect in the surface.",
+          "Try a different setback or an approved diffuser before fixing the channel."
+        ]
+      },
+      {
+        "label": "Cabinet lip",
+        "values": [
+          "The front edge hides the light source.",
+          "Check for a dark band at the back of the counter."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-lock-wifi-vs-matter-thread-guide": {
+    "title": "Which lock feature needs a network?",
+    "rows": [
+      {
+        "label": "At the door",
+        "values": [
+          "Unlock with a keypad or supported device.",
+          "Verify local operation and recovery instructions for the exact model."
+        ]
+      },
+      {
+        "label": "Across town",
+        "values": [
+          "Revoke a guest code while away.",
+          "Confirm the necessary hub, border router or cloud service and account privileges."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-wall-switches-buying-guide": {
+    "title": "Classify each wall control",
+    "rows": [
+      {
+        "label": "Single location",
+        "values": [
+          "One switch controls a ceiling fixture.",
+          "Write down the fixture and load type for a qualified installer."
+        ]
+      },
+      {
+        "label": "Shared control",
+        "values": [
+          "Two or more positions operate the same lights.",
+          "Identify every position and ask which companions are supported."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-wall-switches-compatibility-and-fit-guide": {
+    "title": "Information to bring to an estimate",
+    "rows": [
+      {
+        "label": "Photos",
+        "values": [
+          "Take pictures of the closed switch plates and fixture labels.",
+          "Let the installer verify conductors, box fill and load ratings."
+        ]
+      },
+      {
+        "label": "Household",
+        "values": [
+          "A wall control must still work without an app.",
+          "Describe how each person expects the switch to behave during an outage."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-wall-switches-setup-and-daily-workflow": {
+    "title": "One schedule at a time",
+    "rows": [
+      {
+        "label": "Baseline",
+        "values": [
+          "Use the installed switch locally with scenes disabled.",
+          "Record unexpected behavior before enabling the next rule."
+        ]
+      },
+      {
+        "label": "Conflict",
+        "values": [
+          "The light changes twice after sunset.",
+          "Check overlapping schedules in each connected platform and retain one owner for the rule."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-water-shutoff-valves-buying-guide": {
+    "title": "Draw the shutoff boundary",
+    "rows": [
+      {
+        "label": "Kitchen supply",
+        "values": [
+          "A localized leak affects one fixture.",
+          "Ask which branch can be isolated without interrupting unrelated service."
+        ]
+      },
+      {
+        "label": "Main supply",
+        "values": [
+          "Several rooms share the risk.",
+          "Have a plumber identify protected services and any lines that must remain supplied."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-water-shutoff-valves-compatibility-and-fit-guide": {
+    "title": "Document the entire valve area",
+    "rows": [
+      {
+        "label": "Front view",
+        "values": [
+          "Include the handle and adjacent fittings.",
+          "Add a scale reference and note nearby walls or cabinets."
+        ]
+      },
+      {
+        "label": "Side view",
+        "values": [
+          "Show the space behind the handle.",
+          "Have the installer confirm travel, attachment and manual access before ordering."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-water-shutoff-valves-vs-alternatives": {
+    "title": "Compare who acts on an alert",
+    "rows": [
+      {
+        "label": "Occupied home",
+        "values": [
+          "Someone can investigate promptly.",
+          "Check whether local alerts reach that person and the isolation point is accessible."
+        ]
+      },
+      {
+        "label": "Vacant home",
+        "values": [
+          "The nearest responder is miles away.",
+          "Discuss an appropriate automatic strategy and recovery process with a plumber."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-water-shutoff-valves-setup-and-daily-workflow": {
+    "title": "A practice run without flooding anything",
+    "rows": [
+      {
+        "label": "Notification",
+        "values": [
+          "Use the approved sensor test.",
+          "Confirm which phone receives the location and who acknowledges it."
+        ]
+      },
+      {
+        "label": "Recovery",
+        "values": [
+          "Review the installer’s approved procedure.",
+          "Assign responsibility for inspection and restoring service before enabling automation."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/smart-water-shutoff-valves-ownership-cost-and-maintenance": {
+    "title": "Two maintenance dates to record",
+    "rows": [
+      {
+        "label": "Last test",
+        "values": [
+          "Note the approved check and its outcome.",
+          "Track battery or connectivity warnings separately from mechanical service."
+        ]
+      },
+      {
+        "label": "Next visit",
+        "values": [
+          "List access needs and service contacts.",
+          "Include a change of phone, router or property manager in the handover."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/tapo-p110m-aqara-hub-m3-pairing": {
+    "title": "Two pairing records to keep apart",
+    "rows": [
+      {
+        "label": "Device code",
+        "values": [
+          "The plug has its own setup label.",
+          "Verify its exact hardware revision and use the pairing flow for that device."
+        ]
+      },
+      {
+        "label": "Hub code",
+        "values": [
+          "The platform is adding a bridge.",
+          "Check which accessories can be exposed before resetting a working plug."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/tapo-p110m-matter-vs-tapo-integration": {
+    "title": "Which integration should own the plug?",
+    "rows": [
+      {
+        "label": "Energy history",
+        "values": [
+          "The app already stores a useful baseline.",
+          "Check that the required measurements appear in the destination platform before changing routines."
+        ]
+      },
+      {
+        "label": "Control",
+        "values": [
+          "A second tile duplicates the same outlet.",
+          "Retain one automation target and test it with a harmless supported load."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/water-leak-sensor-placement-guide": {
+    "title": "Trace the water before placing a sensor",
+    "rows": [
+      {
+        "label": "Supply line",
+        "values": [
+          "A drip might follow the hose toward a low spot.",
+          "Choose a location that will encounter the water and remain accessible for tests."
+        ]
+      },
+      {
+        "label": "Drain",
+        "values": [
+          "A cabinet partition divides the floor.",
+          "Check whether a second sensing point is needed on the other side."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/whole-home-energy-monitors-buying-guide": {
+    "title": "Start with a bill you can explain",
+    "rows": [
+      {
+        "label": "Overnight demand",
+        "values": [
+          "Usage stays high after bedtime.",
+          "Check interval history and scheduled loads before deciding which circuits need monitoring."
+        ]
+      },
+      {
+        "label": "Single appliance",
+        "values": [
+          "You suspect one portable load.",
+          "A compatible rated plug-in meter may answer the question without panel work."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/whole-home-energy-monitors-compatibility-and-fit-guide": {
+    "title": "What to send the electrical contractor",
+    "rows": [
+      {
+        "label": "Service",
+        "values": [
+          "Record the utility service description and visible panel identification.",
+          "Have the contractor verify topology, ratings, space and compatible sensors."
+        ]
+      },
+      {
+        "label": "Subpanel",
+        "values": [
+          "Some loads are in a detached room.",
+          "Ask how the second feed will be measured without counting the same energy twice."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/whole-home-energy-monitors-setup-and-daily-workflow": {
+    "title": "A label can hide two loads",
+    "rows": [
+      {
+        "label": "Office circuit",
+        "values": [
+          "A printer wakes during the workday.",
+          "Compare the time of the change with the normal print schedule."
+        ]
+      },
+      {
+        "label": "Shared branch",
+        "values": [
+          "A second room changes the same trace.",
+          "Label the monitored branch accurately before attributing all energy to one device."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/whole-home-energy-monitors-ownership-cost-and-maintenance": {
+    "title": "Compare one year of monitoring costs",
+    "rows": [
+      {
+        "label": "Installation",
+        "values": [
+          "Include hardware, professional labor and required communications equipment.",
+          "Divide the installed total by twelve to see the first-year monthly burden."
+        ]
+      },
+      {
+        "label": "Data",
+        "values": [
+          "The useful report may need a paid plan.",
+          "Add fees and check how much history remains available after cancellation."
+        ]
+      }
+    ]
+  },
+  "smarthome:/guides/wifi-vs-zigbee-vs-lora-water-leak-sensor-guide": {
+    "title": "Follow one leak alert across the property",
+    "rows": [
+      {
+        "label": "Router nearby",
+        "values": [
+          "A Wi-Fi sensor can see the network at the final position.",
+          "Confirm notification delivery with the phone off the home network."
+        ]
+      },
+      {
+        "label": "Detached garage",
+        "values": [
+          "A gateway sits inside the main house.",
+          "Compare supported Zigbee or long-range radio kits at the real mounting points using their approved tests."
+        ]
+      }
+    ]
+  }
+}

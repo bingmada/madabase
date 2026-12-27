@@ -132,3 +132,30 @@
   .su-rooms { grid-template-columns: minmax(0,1fr) }
   .su-rooms .su-shortcuts>div { grid-template-columns: 32% minmax(0,1fr) }
 }
+
+.su-directory { margin: .8rem 0 }
+.su-directory summary { display:flex; align-items:center; justify-content:space-between; gap:.6rem; min-height:44px; font-size:.95rem; font-weight:700; cursor:pointer; border-block:1px solid var(--hair) }
+.su-directory summary::-webkit-details-marker { display:none }
+.su-directory[open] summary svg { transform:rotate(180deg) }
+.su-jump span { flex:0 0 2.2ch; white-space:nowrap; overflow-wrap:normal }
+.su .su-buy .su-paid { display:block; margin-top:.08rem; color:inherit; font:600 .77rem/1.35 Manrope,sans-serif; letter-spacing:normal; text-transform:none }
+.su .su-buy svg { flex-shrink:0 }
+@media (max-width: 640px) {
+  .su.su-finder header { padding-block:1rem }
+  .su.su-finder header h1 { font-size:clamp(1.8rem,7vw,2.25rem); margin:.3rem 0 }
+  .su.su-finder header p { font-size:.92rem; margin:.35rem 0 }
+  .su.su-finder .su-controls, .su.su-finder .su-case { padding:.9rem }
+  .su.su-finder .su-case { margin-block:1rem }
+  .su.su-finder .su-filter { margin-block:.65rem }
+}
+
+.su .su-to-products { display:inline-flex; align-items:center; min-height:44px; text-decoration:underline; font-weight:700 }
+.su .su-case .su-option p { margin-top:.7rem }
+.su .su-case .su-grid { scroll-margin-top:6rem }
+@media (max-width:640px) {
+  .su.su-finder { padding-block:1rem }
+  .su.su-finder>header { padding-block:.4rem }
+  .su.su-finder .su-controls .su-filter { flex-wrap:nowrap; overflow-x:auto; max-width:100%; padding:.25rem .15rem .55rem }
+  .su.su-finder .su-controls .su-filter button { flex:none; min-height:44px }
+  .su.su-finder .su-controls { min-width:0; grid-template-columns:minmax(0,1fr) }
+}

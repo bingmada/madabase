@@ -215,48 +215,48 @@
     ],
     "researchNote": "YoLink manufacturer information describes the X3 controller and Bulldog actuator; its exact Amazon kit and controller weather-rating difference remain unresolved. We have not installed or tested it. The separate Aqara T1 option uses its own indoor valve-fit, hub and power requirements."
   },
-  "smarthome:ring-alarm-five-piece-second-gen-alternative": {
-    "purchaseCheck": "Match Ring Alarm 5-Piece Kit / Device Only, B07ZDTXJ93: base station, keypad, one contact sensor, one motion detector and range extender. Count the actual openings and sensors needed. Digital notifications, app features and remote arming/disarming require a compatible paid Ring plan. Professional monitoring additionally needs the appropriate enrollment, plan and local eligibility; it is not included automatically with Device Only.",
+  "smarthome:ring-alarm-eight-piece-refurbished-alternative": {
+    "purchaseCheck": "The refurbished Ring Alarm eight-piece kit includes a base station, keypad, four contact sensors, a motion detector and a range extender. Check the condition, warranty and service costs before ordering.",
     "cons": [
-      "Digital notifications, app features and remote arming/disarming require a compatible paid Ring plan. Professional monitoring additionally needs the appropriate enrollment, plan and local eligibility; it is not included automatically with Device Only.",
-      "A five-piece starter is not equivalent coverage to the original PGST 24-piece package; keep required smoke/CO alarms separate."
+      "Digital notifications, app features and remote arming/disarming require a compatible paid Ring plan. Professional monitoring additionally needs the appropriate enrollment, plan and local eligibility; confirm enrollment separately.",
+      "Count the required contacts separately from the kit total."
     ],
     "sources": [
       {
-        "name": "Ring Alarm five-piece kit and service conditions",
-        "url": "https://ring.com/products/security-system-alarm-5",
-        "note": "Current official kit contents and paid remote-control, backup and monitoring conditions read. Fees, plan names and local availability must be checked at purchase."
+        "name": "Ring Alarm kit comparison",
+        "url": "https://ring.com/compare-alarm-kits",
+        "note": "Check coverage and service requirements separately from the hardware condition."
       },
       {
-        "name": "Ring selected Device Only kit and paid app conditions, November 2, 2026",
-        "url": "https://www.amazon.com/dp/B07ZDTXJ93",
-        "note": "US10001 selected 5-Piece Kit / Device Only and New Amazon.com offer with expanded holiday returns. Digital notifications, app features and remote arming/disarming require a compatible paid Ring plan. Professional monitoring additionally needs the appropriate enrollment, plan and local eligibility; it is not included automatically with Device Only. Confirm current plan and local terms."
+        "name": "Ring Alarm 8-piece kit — refurbished",
+        "url": "https://www.amazon.com/dp/B08PW1YFYF",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ]
   },
   "baby:babybjorn-carrier-harmony": {
     "rating": 0,
     "scores": [],
-    "summary": "Harmony 3D Mesh guidance for front buckles, position-specific limits and a newborn-instruction conflict that needs exact-version confirmation. Its exact purchase remains paused; Omni Breeze Onyx Blooms is a separately named choice with its own fit and position conditions.",
+    "summary": "Harmony 3D Mesh has front buckles and distinct limits for each position. Resolve the newborn instruction conflict for your version before use. Only the separate Omni Classic comparison is linked for purchase.",
     "updatedAt": "November 2, 2026"
   },
   "baby:babybjorn-carrier-mini-3d-mesh": {
     "rating": 0,
     "scores": [],
-    "summary": "Mini 3D Mesh guidance covering newborn minimums, front-only carrying and a current sales-page versus manual upper-limit difference. Its exact purchase remains paused; Omni Breeze Onyx Blooms is a separately named choice with its own fit and position conditions.",
+    "summary": "Mini is a front carrier. Check the newborn minimums and the upper limit in your manual because the sales page differs. The alternative shopping link is for Omni Classic Mesh.",
     "updatedAt": "November 2, 2026"
   },
   "baby:momcozy-purehug-baby-carrier": {
     "rating": 0,
     "scores": [],
-    "summary": "PureHug Black guidance covering the three-month starting condition, exact fabric/model checks and unresolved 44/45 lb and carry-mode wording in current manufacturer information. Its exact purchase remains paused; Omni Breeze Onyx Blooms is a separately named choice with its own fit and position conditions.",
+    "summary": "The PureHug Black guide covers its three-month starting condition and unresolved 44/45 lb and carry-mode wording. Check the exact fabric and model. A separate link opens Omni Classic Mesh.",
     "updatedAt": "November 2, 2026"
   },
   "baby:ergobaby-omni-breeze-carrier": {
     "rating": 0,
     "scores": [],
     "bestFor": "A structured carrying task with a documented eligible position and individual fit",
-    "summary": "An Omni Breeze Onyx Black reference with its exact purchase paused. The separately named Onyx Blooms option has its own ASIN and selection checks; no fit, cooling or comfort winner is established.",
+    "summary": "Omni Breeze Onyx Black fit and position limits. Its purchase link remains paused. The shopping option opens a different carrier, Omni Classic Mesh in Midnight Blue.",
     "specs": {
       "ASIN": "B0931ZY7DK",
       "Product type": "Structured baby carrier",
@@ -268,7 +268,7 @@
       "Material": "SoftFlex mesh",
       "Infant insert": "Not required within the listed newborn limits",
       "Common searches answered": "Ergobaby Omni Breeze review, newborn fit, weight limit, and carry positions",
-      "Link status": "Original Onyx Black B0931ZY7DK remains paused as unavailable; separately selected Onyx Blooms B0BQCPHV9J is not the original offer."
+      "Link status": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup."
     },
     "updatedAt": "November 2, 2026"
   },

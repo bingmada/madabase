@@ -3,7 +3,7 @@ import type { Product } from "./types";
 export const cjBabyProducts: Product[] = [
   {
 "purchaseAlternatives": [
-  "ergobaby-omni-breeze-onyx-blooms-retailer-alternative"
+  "ergobaby-omni-classic-midnight-blue-alternative"
 ],
 
     site: "baby",
@@ -78,7 +78,7 @@ export const cjBabyProducts: Product[] = [
   },
   {
     "heading": "A separate soft carrier rather than a rigid hip seat",
-    "body": "The named Amazon option is Omni Breeze Onyx Blooms, a different structured carrier with its own instructions. Compare it only if you do not require Hexa’s detachable rigid hip-seat format. Breeze does not provide that standalone supported seat, resolve Hexa’s 8 lb / 13.2 lb conflict or inherit Hexa’s rotary adjustment and return terms. Check the intended position and each wearer’s fit independently."
+    "body": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup."
   }
 ],
     alternatives: [
@@ -115,12 +115,12 @@ export const cjBabyProducts: Product[] = [
   {
     "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
     "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-    "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+    "note": "The original manual covers Breeze and Dream only. Use the matching manual for a different carrier."
   },
   {
-    "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-    "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-    "note": "October 31, 2026, US ZIP 10001: selected Onyx Blooms, BCZ360PONYXBLM, UPC191653007062, Amazon.com offer and expanded 90-day returns observed. Description also spells Oynx Blue; match selection/model rather than treating it as original Onyx Black. Selected New not explicitly displayed."
+    "name": "Ergobaby Omni Classic Mesh \u2014 Midnight Blue",
+    "url": "https://www.amazon.com/dp/B07B41952V",
+    "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
   }
 ],
     offers: [],

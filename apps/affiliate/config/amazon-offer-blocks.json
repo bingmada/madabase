@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-27",
   "pageUpdatedAt": "July 30, 2026",
   "blocks": [
     {
@@ -688,16 +688,6 @@
       "reason": "Original selection was currently unavailable for the observed US region. The guide explicitly names a different ASIN as an alternative; this original is not represented as restocked."
     },
     {
-      "site": "smarthome",
-      "slug": "family-robot-lawn-mowers",
-      "asin": "B0G3CBW2H8",
-      "status": "identity-drift",
-      "checkedAt": "2026-10-31",
-      "pageUpdatedAt": "October 31, 2026",
-      "observedListing": "Pro 800 / B0GSFGZ9D7",
-      "reason": "Requested original Ultra 2000 reference selected a different Pro 800 ASIN. The guide explicitly compares a separate 2000 AWD; the original is not represented as the same product or qualified."
-    },
-    {
       "site": "network",
       "slug": "family-fiber-cleaning-kits",
       "asin": "B0BLRWC713",
@@ -875,7 +865,7 @@
       "checkedAt": "2026-11-01",
       "pageUpdatedAt": "November 1, 2026",
       "observedListing": "Tervo Model W - Wobble Stool - Ergonomic Standing Desk Chair - Sit Active | Height adjustable sit to stand balance chair for adults. Ergonomic tilting standing desk stool for office active sitting",
-      "reason": "November 1, 2026: original Tervo Model W selection showed Currently unavailable; no discontinuation or support-life inference. Current different selection UPLIFT Engage CHR474, Graphite / B0FVHHWC4F is identified separately in the guide; this does not qualify the original or prove end of life."
+      "reason": "The original Tervo Model W selection was unavailable. The UPLIFT Engage in Cobalt Blue is a different stool with its own fit limits."
     },
     {
       "site": "homeoffice",
@@ -936,6 +926,22 @@
       "observedListing": "MOBY Grey Tub, 235060, UPC816523025075; Currently unavailable in US10001",
       "reason": "The exact Grey 235060 offer is currently unavailable. This does not establish discontinuation. Wave B0DJDQMHFT is a separately named four-stage tub with its own original instructions.",
       "pageUpdatedAt": "November 2, 2026"
+    }
+  ],
+  "resolved": [
+    {
+      "previous": {
+        "site": "smarthome",
+        "slug": "family-robot-lawn-mowers",
+        "asin": "B0G3CBW2H8",
+        "status": "identity-drift",
+        "checkedAt": "2026-10-31",
+        "pageUpdatedAt": "October 31, 2026",
+        "observedListing": "Pro 800 / B0GSFGZ9D7",
+        "reason": "Requested original Ultra 2000 reference selected a different Pro 800 ASIN. The guide explicitly compares a separate 2000 AWD; the original is not represented as the same product or qualified."
+      },
+      "checkedAt": "2026-12-27",
+      "reason": "US 10001. B0H2W2NS4K redirected to B0G3CBW2H8. Direct US visit also identified the half-acre LiDAX Ultra 2000 4G selection on B0G3CBW2H8. Previous Pro 800 drift did not recur. AWD specs excluded. Stop if the variant changes."
     }
   ]
 }

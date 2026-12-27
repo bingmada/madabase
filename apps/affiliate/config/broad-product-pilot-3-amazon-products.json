@@ -505,22 +505,12 @@
       "familyName": "Robot lawn mowers",
       "category": "automation",
       "alternative": "battery push mowers or scheduled lawn service",
-      "asin": "B0H2W2NS4K",
-      "title": "MOVA LiDAX Ultra 2000 AWD, 0.5-acre selection",
+      "asin": "B0G3CBW2H8",
+      "title": "MOVA LiDAX Ultra 2000 — 0.5 acre, 4G listing",
       "brand": "MOVA",
-      "detailUrl": "https://www.amazon.com/dp/B0H2W2NS4K",
-      "verifiedAt": "2026-10-31",
-      "searchRank": 2,
-      "sponsoredSearchResult": false,
-      "relevanceScore": 15.46,
-      "validation": {
-        "method": "visible US retailer page, selected variant and product details",
-        "checkedAt": "2026-10-31",
-        "asinMatched": true,
-        "unavailable": false,
-        "condition": "not explicitly exposed; recheck selected offer",
-        "evidence": "independent-merchant26/us-offer-observations.json"
-      }
+      "detailUrl": "https://www.amazon.com/dp/B0G3CBW2H8",
+      "verifiedAt": "2026-12-27T17:37:42.651122+08:00",
+      "relevanceScore": 15.46
     },
     {
       "site": "smarthome",

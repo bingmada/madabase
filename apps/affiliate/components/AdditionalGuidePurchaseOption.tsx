@@ -1,3 +1,4 @@
+import { ResearchLink } from "@/components/ResearchLink";
 import { conciseOfferNote } from "@/lib/reader-copy";
 import { findCommerceProduct } from "@/lib/commerce-paths";
 import { additionalGuidePurchaseOption } from "@/lib/additional-guide-purchase-options";
@@ -37,7 +38,7 @@ export function AdditionalGuidePurchaseOption({ site, slug, market }: {
     <p className="mt-3 text-sm leading-6 text-[var(--muted)]">{option.keep}</p>
     <details className="mt-4 text-sm leading-6"><summary>Sources and selected listing</summary>
       <ul className="mt-2 space-y-3">{product.sources?.map((source) => <li className="break-words" key={source.url}>
-        <a className="font-semibold underline" href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</a>
+        <ResearchLink className="font-semibold underline" href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</ResearchLink>
         {source.note ? <p>{source.note}</p> : null}
       </li>)}</ul>
     </details>

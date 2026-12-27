@@ -38,7 +38,7 @@ const carrierOptionLimits: Record<string, string> = {
   "babybjorn-carrier-mini-3d-mesh": "The separate Omni Breeze option is a waist-belt, multi-position carrier, not the Mini’s compact front-only format.",
   "momcozy-purehug-baby-carrier": "The separate Omni Breeze option is not a like-for-like PureHug budget or fabric choice; compare the actual carrying job and complete price.",
   "bc-babycare-hexa-effortless-carrier": "The separate Omni Breeze option does not provide Hexa’s detachable rigid hip seat or its standalone supported-seat task.",
-  "ergobaby-omni-breeze-carrier": "The purchase option is a separately selected Omni Breeze Onyx Blooms, not the paused Onyx Black listing or a different Omni model.",
+  "ergobaby-omni-breeze-carrier": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup.",
 };
 
 export function repairBabyPetProduct(product: Product): Product {

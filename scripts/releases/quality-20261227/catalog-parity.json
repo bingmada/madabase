@@ -1,0 +1,27 @@
+{
+  "allDestinationsReviewed": true,
+  "priorAsins": 656,
+  "retained": 646,
+  "replaced": 10,
+  "activeAsins": 656,
+  "setupAsins": 200,
+  "placements": 2548,
+  "byId": {
+    "madabasebaby-20": 522,
+    "madabaseoffice-20": 577,
+    "madabasenet-20": 360,
+    "madabasesmart-20": 588,
+    "madabasepets-20": 501
+  },
+  "urlsChecked": 1072,
+  "sitemapPlacements": 2539,
+  "additionalPlacements": 9,
+  "untaggedAmazonProductHrefs": 0,
+  "retiredIDsInUse": 0,
+  "articleCount": 953,
+  "previousOver50": 250,
+  "currentOver50": [],
+  "maximumSimilarity": 0.49658314350797267,
+  "automaticPurchases": false,
+  "affiliateTrafficGenerated": false
+}

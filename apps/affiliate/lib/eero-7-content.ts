@@ -21,7 +21,13 @@ export const eero7Products:Product[]=[false,true].map(premium=>({
  evidence:["Inventory the wired devices and node links","Match the required radio band to the actual clients","Check modem/ONT, switch and client rates across the complete path"],
  purchaseCheck:"This is a one-router hardware reference. Confirm the exact model, pack quantity, regional power kit, condition, seller and returns before buying. A current deliverable US offer is not verified here.",
  compareSlugs:[premium?base:pro,"tp-link-deco-be63-wifi-7-mesh"],
- editorialSections:[{heading:"Draw the wired path first",body:"Connect the internet handoff to the gateway, then place a suitable switch on its remaining LAN port when more connections are needed. Check every link rate. A Gigabit switch limits a faster client path; a faster router cannot remove that bottleneck."},{heading:"Keep an adequate existing setup",body:"Test the rooms and applications that currently fail. If placement or a supported wired node solves the problem, a whole-system replacement may add cost without solving another useful task. Compare node count and any switch cost alongside the exact retail pack."}],
+ editorialSections:premium ? [
+   {heading:"A 6 GHz client on the other side of a wall",body:"Find out whether the laptop actually supports 6 GHz. Compare a normal work session near the gateway with one in the intended room. A higher band is less useful if the device cannot join it or the link between rooms is still weak. Try a better node position before replacing every unit."},
+   {heading:"A faster WAN still leaves one LAN socket",body:"A 5GbE internet handoff takes one port. To carry that rate to more than one wired destination, compare the extra switch ports and their negotiated speeds. A 2.5GbE uplink still sets a lower limit. Check the cable, adapters and client storage before treating a slow transfer as a router problem."}
+ ] : [
+   {heading:"Where would the second node plug in?",body:"In a two-bedroom apartment with an Ethernet run to the office, place the gateway downstream of the modem or ONT. Connect the far node by cable if that run is available. If both rooms already work, keep the existing router and leave the second unit off the order."},
+   {heading:"What dual band means for an upgrade",body:"An older laptop on 5 GHz can still use the network. A workstation bought specifically for a clean 6 GHz link cannot get it from eero 7. Check the device band and the slowest wired segment separately. Paying for a faster plan will not lift a gigabit switch above its link rate."}
+ ],
  sources:[hardware(premium),topology,subscription],offers:[],
 }));
 export const eero7Roundups:Roundup[]=[{

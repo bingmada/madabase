@@ -258,7 +258,7 @@ export const verifiedAffiliateBatchProducts: Product[] = [
   {
     site: "baby",
     slug: "baby-tula-lite-carrier",
-    asin: "B09X8R4PZH",
+    asin: "B08KYLR6WG",
     seoTitle:
       "Tula Lite Carrier Guide: 12–30 lb Fit, Travel Pouch & Carry Limits",
     updatedAt,
@@ -291,7 +291,7 @@ export const verifiedAffiliateBatchProducts: Product[] = [
       "Personal fit and current regional instructions remain necessary"
     ],
     specs: {
-      "ASIN": "B09X8R4PZH",
+      "ASIN": "B08KYLR6WG",
       "Listed child range": "Front inward 12–30 lb; back 18–30 lb plus head/neck/torso control and seated readiness.",
       "Positions": "Front inward and back carry; no outward-facing carry",
       "Material": "Quick-drying ripstop nylon",
@@ -304,7 +304,7 @@ export const verifiedAffiliateBatchProducts: Product[] = [
       "Confirm the child meets weight, developmental, and knee-to-knee fit guidance before first use",
       "Use front inward carry until the current manual permits back carry",
       "Keep the airway visible and the baby's face clear of fabric in every position",
-      "Confirm ASIN B09X8R4PZH, Slate color, seller, and the current manual",
+      "Confirm ASIN B08KYLR6WG, Beyond pattern, seller, and the current manual",
     ],
     editorialSections: [
       {
@@ -359,12 +359,12 @@ export const verifiedAffiliateBatchProducts: Product[] = [
       {
         merchant: "Amazon US",
         url: "https://amzn.to/4vGnH2S",
-        label: "Check Tula Lite price on Amazon",
+        label: "Check Tula Lite Beyond on Amazon",
         priceNote:
-          "Confirm ASIN B09X8R4PZH, Slate color, seller, child fit, and current instructions.",
+          "Confirm ASIN B08KYLR6WG, Beyond pattern, seller, child fit, and current instructions.",
       },
     ],
-    "purchaseCheck": "Match Lite Slate and its supplied instructions. The reviewed guidance separates front inward 12–30 lb from back 18–30 lb plus required head/neck/torso and sitting control. It is not newborn, outward or infant-insert use.",
+    "purchaseCheck": "Match Lite Beyond and its supplied instructions. The reviewed guidance separates front inward 12–30 lb from back 18–30 lb plus required head/neck/torso and sitting control. It is not newborn, outward or infant-insert use.",
   },
   {
 "purchaseCheck": "Compare this eight-port unmanaged model only when the endpoints and cable path can use 2.5 GbE. Confirm the hardware label and included supply. The retailer’s 25 Gbps title does not replace the reviewed manufacturer’s 40 Gbps aggregate figure or measure one transfer. November 1 selected offer showed a seasonal return deadline and expanded free-return policy; verify the current policy. Keep adequate gigabit equipment.",

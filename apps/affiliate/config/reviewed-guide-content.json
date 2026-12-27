@@ -2387,31 +2387,22 @@
         "note": "Current Mac system controls; proprietary side-button mapping still requires model-specific support."
       },
       {
-        "name": "TECKNET listing B0GT194G4K",
-        "url": "https://www.amazon.com/dp/B0GT194G4K",
-        "note": "Visible title, Grey variant and the listing’s macOS side-button limitation reviewed October 22, 2026. Manufacturer model/revision remains unresolved. The US selected offer was observed separately under ZIP 10001; current terms must still be checked. Listing health claims are not adopted."
-      },
-      {
-        "name": "TECKNET rechargeable tri-mode TK-MS007",
-        "url": "https://tecknet.com/products/tecknet-ergonomic-mouse-rechargeable-2-4g-bluetooth-vertical-mice-6-dpi-adjustable",
-        "note": "Current manufacturer page distinguishes three connection modes and a rechargeable battery, and explicitly excludes macOS side buttons and programmability. The same MS007 code also appears on a different battery version; the current drivers/manuals index returned 403 and was not bypassed."
+        "name": "TECKNET rechargeable right-hand vertical mouse, Black",
+        "url": "https://www.amazon.com/dp/B0DLN1V168",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ],
     "pages": {
       "vertical-mice-buying-guide": {
         "title": "Vertical Mice: Hand Fit, Reach & Connection Choices",
         "dek": "Compare a vertical grip with your existing mouse by hand size, handedness, control reach and the work surface; the shape alone is not a comfort guarantee.",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-homeoffice-ergonomics-editorial-v2.webp",
         "imageAlt": "Original editorial scene with unbranded ergonomic keyboard, pointing, stand, and foot-support equipment",
         "searchQuestion": "Should I switch to a vertical mouse?",
         "quickAnswer": "Compare a vertical mouse when its shape suits your hand and lets the controls remain close and easy to reach. Check the keyboard and desk arrangement first. Keep a suitable existing input device if the new shape causes strain, compromises precision or has unsupported controls; an ergonomic label is not a medical treatment claim.",
         "editorialMethod": [
-          "Page-specific editorial review against the cited workstation and operating-system documentation on October 22, 2026; no measured speed, comfort or medical outcome test.",
-          "The retailer reference is the named ASIN. Documentation for another mouse is not proof of its software features, generation or current stock.",
-          "Suggested tasks are checks for the reader to perform; they are not reported as tests we completed.",
-          "October 29 manufacturer connection and control limits reviewed; no new device, software, medical or comfort test. The exact operating manual remains unresolved.",
-          "Selected US retailer identity and offer inspected November 1, 2026. Stock and returns can change; no physical product, fit or performance test was performed."
+          "The linked US selection was reviewed on December 27, 2026. Hardware descriptions come from published materials. Fit, installation and performance have not been tested in your setting."
         ],
         "communityEvidence": [
           {
@@ -2437,8 +2428,8 @@
             "body": "Check right- versus left-handed construction, shell dimensions and the reach to click, wheel and side buttons. A product photograph cannot establish those relationships for your hand. Check return conditions before a fit trial and stop using a shape that produces discomfort rather than assuming adaptation must resolve it."
           },
           {
-            "heading": "Keep connection and control claims separate",
-            "body": "The linked TECKNET B0GT194G4K is the Grey rechargeable receiver/Bluetooth reference. TECKNET’s current rechargeable TK-MS007 page documents Bluetooth 5.0, Bluetooth 3.0 and 2.4GHz modes, six DPI settings, non-programmable buttons and no macOS side-button support. Basic pointer connection does not supply those missing controls. A separate battery-powered, receiver-only TECKNET page also uses the MS007 name: match the connection and power version, not the model code alone. The applicable full operating manual remains unresolved."
+            "heading": "What the black TECKNET changes",
+            "body": "This right-handed mouse offers Bluetooth and a 2.4 GHz receiver. Decide which computer needs the receiver before counting spare USB ports. Check the charging connector and whether a cable is included. The grey model’s part number does not identify this selection."
           },
           {
             "heading": "Compare a trackball or existing mouse for a specific reason",
@@ -2492,27 +2483,23 @@
         ],
         "decisionLayout": true,
         "decisionPurchase": {
-          "asin": "B0GT194G4K",
-          "model": "TECKNET TK-MS007 rechargeable tri-mode mouse, Grey",
-          "qualifies": "Compare for a right-handed user after confirming the rechargeable BT5/BT3/2.4GHz version, receiver/host ports and a comfortable return-window trial.",
-          "stop": "The maker excludes macOS side-button support and programmable buttons. Do not use a battery-powered receiver-only MS007 manual or assume a medical benefit. Obtain exact charging/pairing instructions.",
-          "keep": "Keep a comfortable existing mouse or try a different shape/placement when a vertical body adds strain."
+          "asin": "B0DLN1V168",
+          "model": "TECKNET rechargeable right-hand vertical mouse, Black",
+          "qualifies": "The black model suits a right-handed user who needs a receiver and Bluetooth. Confirm the host ports and charging setup.",
+          "stop": "If reaching a side button shifts your grip, try a different shape before committing.",
+          "keep": "A comfortable current mouse moved closer to the keyboard can solve a reach problem."
         }
       },
       "vertical-mice-compatibility-and-fit-guide": {
         "title": "Vertical Mouse Fit: Handedness, Buttons & Desk Travel",
         "dek": "Check the actual grip and movement area as carefully as Bluetooth, receiver and operating-system compatibility.",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-homeoffice-ergonomics-editorial-v2.webp",
         "imageAlt": "Original editorial scene with unbranded ergonomic keyboard, pointing, stand, and foot-support equipment",
         "searchQuestion": "Will a vertical mouse fit my hand and computer?",
         "quickAnswer": "Confirm the correct handed version, reachable controls and enough movement space, then check your exact model’s connection and OS-specific features. An upright shell that pairs successfully can still be the wrong physical fit. Keep the result unresolved when dimensions, instructions or side-button support are unclear.",
         "editorialMethod": [
-          "Page-specific editorial review against the cited workstation and operating-system documentation on October 22, 2026; no measured speed, comfort or medical outcome test.",
-          "The retailer reference is the named ASIN. Documentation for another mouse is not proof of its software features, generation or current stock.",
-          "Suggested tasks are checks for the reader to perform; they are not reported as tests we completed.",
-          "October 29 manufacturer connection and control limits reviewed; no new device, software, medical or comfort test. The exact operating manual remains unresolved.",
-          "Selected US retailer identity and offer inspected November 1, 2026. Stock and returns can change; no physical product, fit or performance test was performed."
+          "The linked US selection was reviewed on December 27, 2026. Hardware descriptions come from published materials. Fit, installation and performance have not been tested in your setting."
         ],
         "communityEvidence": [
           {
@@ -2538,8 +2525,8 @@
             "body": "A vertical shell still travels across the desk. Check the area beside the keyboard and whether the shell or hand collides with surrounding items. Avoid placing it on a level that forces a reach away from the keyboard. A tight keyboard tray can remain the problem even after replacing the mouse."
           },
           {
-            "heading": "Verify the whole OS feature set",
-            "body": "For the rechargeable tri-mode TK-MS007 reference, TECKNET explicitly excludes macOS side-button support and says the buttons are non-programmable. If either is required, this is a failed feature fit even if the pointer pairs. Confirm the Grey ASIN’s connection and charging version before using instructions; the same MS007 name appears on a different battery-powered receiver-only mouse. Exact operating instructions remain unresolved, so do not borrow that version’s pairing or battery steps."
+            "heading": "The thumb test",
+            "body": "Rest your palm without gripping. Can your thumb reach both side controls without dragging the mouse across the desk? Check their behavior in your own operating system. The black TECKNET is shaped for the right hand."
           },
           {
             "heading": "Treat a failed physical fit as a failed fit",
@@ -2593,11 +2580,11 @@
         ],
         "decisionLayout": true,
         "decisionPurchase": {
-          "asin": "B0GT194G4K",
-          "model": "TECKNET TK-MS007 rechargeable tri-mode mouse, Grey",
-          "qualifies": "Compare for a right-handed user after confirming the rechargeable BT5/BT3/2.4GHz version, receiver/host ports and a comfortable return-window trial.",
-          "stop": "The maker excludes macOS side-button support and programmable buttons. Do not use a battery-powered receiver-only MS007 manual or assume a medical benefit. Obtain exact charging/pairing instructions.",
-          "keep": "Keep a comfortable existing mouse or try a different shape/placement when a vertical body adds strain."
+          "asin": "B0DLN1V168",
+          "model": "TECKNET rechargeable right-hand vertical mouse, Black",
+          "qualifies": "The black model suits a right-handed user who needs a receiver and Bluetooth. Confirm the host ports and charging setup.",
+          "stop": "If reaching a side button shifts your grip, try a different shape before committing.",
+          "keep": "A comfortable current mouse moved closer to the keyboard can solve a reach problem."
         }
       },
       "vertical-mice-ownership-cost-and-maintenance": {
@@ -2789,16 +2776,13 @@
       "vertical-mice-vs-alternatives": {
         "title": "Vertical Mouse vs Trackball: Grip, Movement & Control",
         "dek": "Compare a moving mouse with a stationary ball by hand fit, desk space, precision tasks and supported controls.",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-homeoffice-ergonomics-editorial-v2.webp",
         "imageAlt": "Original editorial scene with unbranded ergonomic keyboard, pointing, stand, and foot-support equipment",
         "searchQuestion": "Should I choose a vertical mouse or a trackball?",
         "quickAnswer": "A vertical mouse changes grip orientation while still moving across the desk. A trackball stays in place and shifts pointer control to a thumb or fingers. Compare the actual hand fit and work tasks; neither shape is a comfort guarantee. Keep the current device when either alternative increases discomfort or makes precise work harder.",
         "editorialMethod": [
-          "Page-specific editorial review against the cited workstation and operating-system documentation on October 22, 2026; no measured speed, comfort or medical outcome test.",
-          "The retailer reference is the named ASIN. Documentation for another mouse is not proof of its software features, generation or current stock.",
-          "Suggested tasks are checks for the reader to perform; they are not reported as tests we completed.",
-          "Selected US retailer identity and offer inspected November 1, 2026. Stock and returns can change; no physical product, fit or performance test was performed."
+          "The linked US selection was reviewed on December 27, 2026. Hardware descriptions come from published materials. Fit, installation and performance have not been tested in your setting."
         ],
         "communityEvidence": [
           {
@@ -2824,8 +2808,8 @@
             "body": "Check the actual handed version, main buttons, wheel and any side buttons. For a trackball, distinguish thumb from finger control rather than treating all balls as the same design. Test ordinary selection, dragging and scrolling in short sessions; a comfortable resting grip does not prove control during work."
           },
           {
-            "heading": "Keep OS limitations attached to the exact model",
-            "body": "The TECKNET TK-MS007 retailer listing excludes Mac side-button functions. SABLUTE’s official MAM1 Pro FAQ excludes macOS configuration software and forward/back functions, and the current F-35 retailer code has not yet been mapped conclusively to that manufacturer name. Do not choose either device for an undocumented Mac function or install a driver from an assumed alias."
+            "heading": "When the receiver makes the choice",
+            "body": "A shared computer that clears Bluetooth pairings can favor a mouse with its own USB receiver. The black TECKNET offers both connection types. In a tray too narrow for a full sweep, a stationary trackball may still be easier to position."
           },
           {
             "heading": "Include care and an easy return path",
@@ -2882,11 +2866,11 @@
         ],
         "decisionLayout": true,
         "decisionPurchase": {
-          "asin": "B0GT194G4K",
-          "model": "TECKNET TK-MS007 rechargeable tri-mode mouse, Grey",
-          "qualifies": "Compare for a right-handed user after confirming the rechargeable BT5/BT3/2.4GHz version, receiver/host ports and a comfortable return-window trial.",
-          "stop": "The maker excludes macOS side-button support and programmable buttons. Do not use a battery-powered receiver-only MS007 manual or assume a medical benefit. Obtain exact charging/pairing instructions.",
-          "keep": "Keep a comfortable existing mouse or try a different shape/placement when a vertical body adds strain."
+          "asin": "B0DLN1V168",
+          "model": "TECKNET rechargeable right-hand vertical mouse, Black",
+          "qualifies": "The black model suits a right-handed user who needs a receiver and Bluetooth. Confirm the host ports and charging setup.",
+          "stop": "If reaching a side button shifts your grip, try a different shape before committing.",
+          "keep": "A comfortable current mouse moved closer to the keyboard can solve a reach problem."
         }
       }
     }
@@ -18875,12 +18859,10 @@
         "decisionLayout": true,
         "communityEvidence": [],
         "editorialMethod": [
-          "All31 sections of the previous consolidated guide read. Exact PG108-4GUS-F identity, current US unavailability and separate manufacturer range/support reviewed October 23, 2026. Existing sibling redirects are retained.",
-          "No matching original US-F modem/operating manual, carrier approval, monitoring contract or manufacturer successor/EOL notice was established. Other PG108 packages and PG106/107 manuals are not substitutes.",
-          "No alarm armed, code changed, detector walked, SOS pressed, SIM inserted, notification sent or emergency service contacted. Any acceptance plan must use the received system and coordinated procedures where a service is active."
+          "The refurbished eight-piece selection was checked separately from the original starter kit. Confirm coverage and service eligibility with Ring."
         ],
         "relatedGuides": [],
-        "updatedAt": "October 23, 2026",
+        "updatedAt": "December 27, 2026",
         "curatedFamilyHub": true
       }
     }
@@ -30811,9 +30793,9 @@
   "pet:cat-gps-trackers": {
     "sources": [
       {
-        "name": "Selected Dark Blue CAT Mini US identity",
-        "url": "https://www.amazon.com/dp/B0C75D8QZ9",
-        "note": "Blue, Without Subscription selected; model and part TRCAT5DBNA. Retail title/bullet says 6.5 lb+, while current US manufacturer comparison says above 7 lb. Retail tracker-only 0.9 oz cannot be substituted for manufacturer tracker-plus-collar weight. This is CAT Mini, not CAT 6 Mini."
+        "name": "Tractive cat GPS tracker — Dark Blue, six months of service included",
+        "url": "https://www.amazon.com/dp/B0FN6VND6J",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       },
       {
         "name": "Current US CAT Mini and CAT 6 Mini comparison",
@@ -30853,18 +30835,18 @@
     ],
     "pages": {
       "cat-gps-trackers-setup-and-daily-workflow": {
-        "title": "Cat GPS Tracker Guide: CAT Mini, Fit & Coverage",
-        "dek": "Match the older CAT Mini, its breakaway collar and paid service before relying on the map.",
-        "searchQuestion": "Does Tractive CAT Mini need a subscription and cellular coverage?",
-        "quickAnswer": "Yes. The selected Dark Blue Tractive CAT Mini TRCAT5DBNA needs its own subscription and supported cellular coverage as well as a GPS fix to send remote positions. It does not physically contain a cat or guarantee recovery. Check collar suitability first: the retailer says 6.5 lb+, but the current US manufacturer page says above 7 lb. CAT 6 Mini is a different newer model.",
+        "title": "Tractive Cat GPS Setup: Collar Fit, Coverage and Renewal",
+        "dek": "Check the model on the box, the collar release and when the six-month service period starts before fitting the tracker.",
+        "searchQuestion": "What does a six-month Tractive cat tracker bundle cover?",
+        "quickAnswer": "The linked dark blue Tractive package includes six months of service. Confirm how to redeem it and what renewal will cost. A charged tracker also needs supported cellular coverage to report a remote position. Verify the hardware on the box before following the CAT Mini steps below.",
         "sections": [
           {
             "heading": "Choose the job before the locator",
             "body": "Cellular GPS can help follow a pet beyond nearby Bluetooth range when its service and signals work. A Bluetooth item tag depends on a different nearby-device network; a short-range radio locator has another operating envelope. None replaces an appropriate access plan, visible ID or registered microchip details. Keep a suitable existing tracker when it meets the actual need."
           },
           {
-            "heading": "Match CAT Mini rather than the newest family headline",
-            "body": "The selected ASIN identifies TRCAT5DBNA, with separate rubber or clip mounts and a clip charger. Current CAT 6 Mini integrates the safety collar and adds resting heart and respiratory rate monitoring. Its advertised seven-day battery and different shape belong to that newer model. The older CAT Mini remains in the official comparison; no discontinuation was established."
+            "heading": "Find the model before choosing a mount",
+            "body": "The dark blue bundle is sold with a service period. The color alone does not identify the hardware. Use the model and device ID on the package to find the correct collar attachment, charger and manual. Follow the CAT Mini notes here only for a confirmed CAT Mini."
           },
           {
             "heading": "Resolve weight, neck fit and breakaway behaviour",
@@ -30875,8 +30857,8 @@
             "body": "The tracker needs GPS reception and a supported cellular network to send remote positions; the phone also needs a usable connection to see updates. Building materials and terrain can interrupt the chain. A last-known pin is not a current sighting. Nearby Bluetooth Radar can assist locally on the supported model, but it does not restore remote coverage."
           },
           {
-            "heading": "Read the full subscription charge",
-            "body": "The selected package is Without Subscription. Compare the actual local plan, amount charged now, renewal, included location history and sharing features before activation. A displayed monthly equivalent can mean a year or several years billed in advance. Each tracker needs its own plan; returning the hardware is not a substitute for checking the separate service cancellation and refund terms."
+            "heading": "Put month seven on the calendar",
+            "body": "Before selecting another plan, check whether the included six months have appeared on your account. Record the end date, next charge, billing interval and cancellation route. If activation asks for the full term immediately, resolve the bundle credit with Tractive first."
           },
           {
             "heading": "Activate and check the tracker before fitting it",
@@ -30900,52 +30882,31 @@
           }
         ],
         "comparisonTable": {
-          "title": "Decide whether this exact CAT Mini fits",
+          "title": "Three checks before taking the tracker outside",
           "columns": [
-            "What matters",
-            "Next step"
+            "What to find",
+            "If missing"
           ],
           "rows": [
             {
-              "label": "Identity",
+              "label": "Box",
               "values": [
-                "TRCAT5DBNA; older CAT Mini",
-                "Need vitals: assess another exact model"
+                "Model, charger and matching mount",
+                "Obtain the right instructions."
               ]
             },
             {
-              "label": "Cat fit",
+              "label": "Account",
               "values": [
-                "US maker above 7 lb; correct safety collar",
-                "Lower or disputed limit: resolve first"
+                "Included service and renewal date",
+                "Resolve the credit before buying another plan."
               ]
             },
             {
-              "label": "Coverage",
+              "label": "Location",
               "values": [
-                "GPS, supported cellular service and phone access",
-                "No signal means no promised live map"
-              ]
-            },
-            {
-              "label": "Plan",
-              "values": [
-                "Separate activation and full advance charge",
-                "Check renewal and service refund terms"
-              ]
-            },
-            {
-              "label": "Battery",
-              "values": [
-                "Mode and Power Saving Zones change updates",
-                "Keep a realistic charging routine"
-              ]
-            },
-            {
-              "label": "No-buy",
-              "values": [
-                "Poor wear, missing coverage or no useful benefit",
-                "Keep suitable ID and existing equipment"
+                "Fresh position and timestamp",
+                "Check reception and device status first."
               ]
             }
           ]
@@ -30953,18 +30914,16 @@
         "decisionLayout": true,
         "communityEvidence": [],
         "editorialMethod": [
-          "Model-specific selection, alternatives, exact CAT Mini identity, collar fit, service, setup, location limits and care reviewed using the sources below.",
-          "Selected US retail offer and current manufacturer model comparison checked October 24, 2026. No pet wear, collar-release force, coverage, alert timing, location accuracy or battery test performed. CAT 6 Mini is a documented newer alternative, not a silently substituted retail product.",
-          "November 1 exact Dark Blue/no-subscription New offer and expanded returns checked. The original CAT Mini setup article was refreshed; charge components, clip attachment, rubber holder and Rogz slider illustrations were viewed in the normal browser. Animation frames and supplied text were reviewed, not a physical mounting or release test."
+          "The linked US selection was reviewed on December 27, 2026. Hardware descriptions come from published materials. Fit, installation and performance have not been tested in your setting."
         ],
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "curatedFamilyHub": true,
         "decisionPurchase": {
-          "asin": "B0C75D8QZ9",
-          "model": "Tractive CAT Mini — TRCAT5DBNA, Dark Blue, without subscription",
-          "qualifies": "Consider this exact older CAT Mini only when the cat meets the current manufacturer suitability limits, the correct breakaway collar and mount fit, supported cellular coverage exists in the relevant area, and a separate plan and charging routine are acceptable. Current US manufacturer guidance says above 7 lb; resolve the lower retail threshold with Tractive rather than use it to qualify a smaller cat. Check selected Blue/no-subscription package, current seller and returns.",
-          "stop": "Pause if the cat is below or close to a disputed limit, the collar release or mount is unresolved, the unit causes rubbing or chewing, coverage is absent, or you expect heart/respiratory monitoring, containment or guaranteed recovery. Those expectations are not established by the selected CAT Mini.",
-          "keep": "Keep a suitable working tracker and identification arrangement. Skip the device when wear or network conditions are unsuitable; maintain registered microchip details, visible identification where appropriate and a safe household access plan. A Bluetooth tag is a different limited locator, not an automatic fix for poor cellular coverage."
+          "asin": "B0FN6VND6J",
+          "model": "Tractive cat GPS tracker — Dark Blue, six months of service included",
+          "qualifies": "Consider the dark blue six-month package after confirming the model, breakaway collar fit and service coverage.",
+          "stop": "Pause if the activation terms, pet suitability or renewal amount are unclear.",
+          "keep": "If you only need identification, keep current registration and contact details up to date."
         },
         "relatedGuides": [
           "airtag-pet-collar-holders-setup-and-daily-workflow",
@@ -47643,12 +47602,12 @@
       {
         "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
         "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-        "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+        "note": "This manual covers Breeze and Dream. Classic has its own instructions."
       },
       {
-        "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-        "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-        "note": "October 31, 2026, US ZIP 10001: selected Onyx Blooms, BCZ360PONYXBLM, UPC191653007062, Amazon.com offer and expanded 90-day returns observed. Description also spells Oynx Blue; match selection/model rather than treating it as original Onyx Black. Selected New not explicitly displayed."
+        "name": "Ergobaby Omni Classic Mesh — Midnight Blue",
+        "url": "https://www.amazon.com/dp/B07B41952V",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ],
     "pages": {
@@ -47680,7 +47639,7 @@
           },
           {
             "heading": "A separately named buying option",
-            "body": "For a new purchase, the named option is Omni Breeze Onyx Blooms B0BQCPHV9J, not the unavailable Onyx Black reference. Use the original Breeze position checks above only with matching supplied instructions; color and an overall weight range do not approve a later mode. Keep a suitable carrier already owned."
+            "body": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup."
           }
         ],
         "comparisonTable": {
@@ -47747,12 +47706,12 @@
       {
         "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
         "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-        "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+        "note": "This manual covers Breeze and Dream. Classic has its own instructions."
       },
       {
-        "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-        "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-        "note": "October 31, 2026, US ZIP 10001: selected Onyx Blooms, BCZ360PONYXBLM, UPC191653007062, Amazon.com offer and expanded 90-day returns observed. Description also spells Oynx Blue; match selection/model rather than treating it as original Onyx Black. Selected New not explicitly displayed."
+        "name": "Ergobaby Omni Classic Mesh — Midnight Blue",
+        "url": "https://www.amazon.com/dp/B07B41952V",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ],
     "pages": {
@@ -47786,7 +47745,7 @@
           },
           {
             "heading": "A separately named buying option",
-            "body": "The named buying option is the independently selected Omni Breeze Onyx Blooms B0BQCPHV9J. Both 7 lb and 20 in are starting checks for inward carry, not proof that a newborn fits. Match the supplied regional instructions and actual seat/head support. Keep the baby’s face clear; do not buy a different pattern just to repeat a setup that already works."
+            "body": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup."
           }
         ],
         "decisionLayout": true,
@@ -47816,12 +47775,12 @@
       {
         "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
         "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-        "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+        "note": "This manual covers Breeze and Dream. Classic has its own instructions."
       },
       {
-        "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-        "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-        "note": "October 31, 2026, US ZIP 10001: selected Onyx Blooms, BCZ360PONYXBLM, UPC191653007062, Amazon.com offer and expanded 90-day returns observed. Description also spells Oynx Blue; match selection/model rather than treating it as original Onyx Black. Selected New not explicitly displayed."
+        "name": "Ergobaby Omni Classic Mesh — Midnight Blue",
+        "url": "https://www.amazon.com/dp/B07B41952V",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ],
     "pages": {
@@ -47847,7 +47806,7 @@
           },
           {
             "heading": "A separately named buying option",
-            "body": "You do not need another carrier to follow a readable care label on a serviceable Breeze. If damage or an unresolved care issue makes replacement necessary, compare the separately named Onyx Blooms B0BQCPHV9J only after its own fit and supplied-instruction checks. Its listing does not establish washing rules for the carrier you already own."
+            "body": "A readable care label on a serviceable carrier may settle this question. If a replacement is needed, the linked Classic has its own fabric and washing instructions."
           }
         ],
         "decisionLayout": true,
@@ -47877,12 +47836,12 @@
       {
         "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
         "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-        "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+        "note": "This manual covers Breeze and Dream. Classic has its own instructions."
       },
       {
-        "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-        "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-        "note": "October 31, 2026, US ZIP 10001: selected Onyx Blooms, BCZ360PONYXBLM, UPC191653007062, Amazon.com offer and expanded 90-day returns observed. Description also spells Oynx Blue; match selection/model rather than treating it as original Onyx Black. Selected New not explicitly displayed."
+        "name": "Ergobaby Omni Classic Mesh — Midnight Blue",
+        "url": "https://www.amazon.com/dp/B07B41952V",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ],
     "pages": {
@@ -47908,7 +47867,7 @@
           },
           {
             "heading": "A separately named buying option",
-            "body": "Harmony’s conflicting newborn instructions remain unresolved. The purchase option names a different carrier: Omni Breeze Onyx Blooms B0BQCPHV9J. Its inward minimums are 7 lb and 20 in plus the full Breeze fit/setup checks. Those instructions do not resolve or apply to Harmony. Choose only after the baby and each wearer fit the actual carrier."
+            "body": "Harmony’s conflicting newborn instructions remain unresolved. The original offer remains paused. The separate comparison is Omni Classic Mesh in Midnight Blue."
           }
         ],
         "updatedAt": "October 31, 2026",
@@ -47953,12 +47912,12 @@
       {
         "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
         "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-        "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+        "note": "This manual covers Breeze and Dream. Classic has its own instructions."
       },
       {
-        "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-        "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-        "note": "October 31, 2026, US ZIP 10001: selected Onyx Blooms, BCZ360PONYXBLM, UPC191653007062, Amazon.com offer and expanded 90-day returns observed. Description also spells Oynx Blue; match selection/model rather than treating it as original Onyx Black. Selected New not explicitly displayed."
+        "name": "Ergobaby Omni Classic Mesh — Midnight Blue",
+        "url": "https://www.amazon.com/dp/B07B41952V",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ],
     "pages": {
@@ -47992,7 +47951,7 @@
           },
           {
             "heading": "A separately named buying option",
-            "body": "If another structured carrier is needed, compare the named Omni Breeze Onyx Blooms B0BQCPHV9J with its own position and caregiver-fit requirements. Its mesh is not a measured cooling guarantee or a promise of a cooler baby in heat. Keep breaks, clothing, supervision and an alternative travel plan separate from the buying decision."
+            "body": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup."
           }
         ],
         "decisionLayout": true,
@@ -48031,12 +47990,12 @@
       {
         "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
         "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-        "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+        "note": "This manual covers Breeze and Dream. Classic has its own instructions."
       },
       {
-        "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-        "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-        "note": "October 31, 2026, US ZIP 10001: selected Onyx Blooms, BCZ360PONYXBLM, UPC191653007062, Amazon.com offer and expanded 90-day returns observed. Description also spells Oynx Blue; match selection/model rather than treating it as original Onyx Black. Selected New not explicitly displayed."
+        "name": "Ergobaby Omni Classic Mesh — Midnight Blue",
+        "url": "https://www.amazon.com/dp/B07B41952V",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ],
     "pages": {
@@ -48062,7 +48021,7 @@
           },
           {
             "heading": "A separately named buying option",
-            "body": "Omni Breeze Onyx Blooms B0BQCPHV9J is one separate all-stage option to compare. The inward starting checks are 7 lb and 20 in plus actual fit; outward, hip and back carry need their own conditions. It is a different format from Mini, PureHug or Harmony. Additional modes have value only when the household actually needs and can correctly use them."
+            "body": "Changing to Omni Classic does not establish readiness for a different carry position. Check the Classic instructions and the child’s actual fit first."
           }
         ],
         "updatedAt": "October 31, 2026",
@@ -48087,12 +48046,12 @@
       {
         "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
         "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-        "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+        "note": "This manual covers Breeze and Dream. Classic has its own instructions."
       },
       {
-        "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-        "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-        "note": "October 31, 2026, US ZIP 10001: selected Onyx Blooms, BCZ360PONYXBLM, UPC191653007062, Amazon.com offer and expanded 90-day returns observed. Description also spells Oynx Blue; match selection/model rather than treating it as original Onyx Black. Selected New not explicitly displayed."
+        "name": "Ergobaby Omni Classic Mesh — Midnight Blue",
+        "url": "https://www.amazon.com/dp/B07B41952V",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ],
     "pages": {
@@ -48118,7 +48077,7 @@
           },
           {
             "heading": "A separately named buying option",
-            "body": "The named Onyx Blooms B0BQCPHV9J is an independent Breeze variant to compare, not permission to face a baby outward. Apply every outward size, development, chin-clearance and no-sleep condition above with matching supplied instructions. Keep inward carry or another suitable arrangement when readiness is not established."
+            "body": "Changing to Omni Classic does not establish readiness for a different carry position. Check the Classic instructions and the child’s actual fit first."
           }
         ],
         "decisionLayout": true,
@@ -48190,12 +48149,12 @@
       {
         "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
         "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-        "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+        "note": "This manual covers Breeze and Dream. Classic has its own instructions."
       },
       {
-        "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-        "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-        "note": "October 31, 2026, US ZIP 10001: selected Onyx Blooms, BCZ360PONYXBLM, UPC191653007062, Amazon.com offer and expanded 90-day returns observed. Description also spells Oynx Blue; match selection/model rather than treating it as original Onyx Black. Selected New not explicitly displayed."
+        "name": "Ergobaby Omni Classic Mesh — Midnight Blue",
+        "url": "https://www.amazon.com/dp/B07B41952V",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ],
     "pages": {
@@ -48225,7 +48184,7 @@
           },
           {
             "heading": "A separately named buying option",
-            "body": "The current purchase option specifically names Omni Breeze Onyx Blooms B0BQCPHV9J. Its separate color/model identity does not restore the original black offer or clear Harmony’s newborn-document conflict. Choose a position from the actual carrier’s own instructions; do not transfer either model’s age or weight thresholds to the other."
+            "body": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup."
           }
         ],
         "image": "/images/affiliate/baby-carrier-realistic.webp",
@@ -49540,78 +49499,72 @@
   "smarthome:independent-merchant26-robot-lawn-mowers": {
     "sources": [
       {
-        "url": "https://us.mova.tech/products/mova-lidax-ultra-2000-awd-robotic-lawn-mower",
-        "name": "MOVA US LiDAX Ultra 2000 AWD product specifications"
-      },
-      {
         "url": "https://us.mova.tech/pages/user-manuals",
         "name": "MOVA US manual library"
       },
       {
-        "url": "https://www.amazon.com/dp/B0H2W2NS4K",
+        "url": "https://www.amazon.com/dp/B0G3CBW2H8",
         "name": "Amazon selected model and offer"
+      },
+      {
+        "name": "MOVA LiDAX Ultra series",
+        "url": "https://www.mova.tech/products/lidax-ultra-series-robotic-lawn-mower",
+        "note": "Check regional specifications and whether a connectivity module is included."
       }
     ],
     "pages": {
       "robot-lawn-mowers-buying-guide": {
         "title": "Robot Lawn Mower Buying Guide: Boundary, Slope, Obstacles, and Recovery",
         "dek": "Choose a robotic mower by mowable area, boundary system, slope, passages, edge geometry, obstacle detection, weather, charging location, theft controls, and service support.",
-        "quickAnswer": "Choose a robot mower from measured mowable area, separated zones, slopes, boundaries and a safe operating routine. The former Ultra 2000 Amazon reference now selects a different Pro 800 model. A separately identified LiDAX Ultra 2000 AWD is an option to compare for a suitable 0.5-acre task; it has different hardware and service terms. Its exact regional installation instructions still need confirmation, and no mower here has been tested on your property.",
+        "quickAnswer": "Two lawns of the same area can require different machines. Measure the connected grass, narrowest passage, steepest section and route to the dock. The linked LiDAX Ultra 2000 is the half-acre 4G listing. Do not assume an AWD drivetrain or apply a different model’s slope limits.",
         "sections": [
           {
             "heading": "Measure mowable ground rather than lot size",
             "body": "Subtract house, driveway, beds, patios, dense tree islands, and inaccessible strips, then divide the remaining turf into connected zones. Record the narrowest route between them. A mower rated for half an acre may still be unsuitable when it must be carried through gates or cannot cross the hardscape connecting two smaller lawns."
           },
           {
-            "heading": "Match navigation to the property",
-            "body": "Boundary wire is laborious but establishes a physical signal. RTK depends on satellite and base-station geometry. Vision depends on lighting and recognizable scenes. LiDAR depends on range and occlusion. Ask how the exact system maps, stores, and recovers its position near walls, mature trees, covered passages, and changing seasonal vegetation. For the named AWD alternative, verify navigation and connectivity for that model instead of transferring the old Ultra 2000 specifications. The manufacturer advertises three years of 4G service for the AWD version; check renewal costs and usable service before treating connectivity as permanent."
+            "heading": "Walk the narrowest route",
+            "body": "A side gate between the front and back lawn can turn one mowing job into two. Measure the clear route with the gate open and check the model manual for passage and boundary requirements. Decide how the mower would reach the second area if the gate stays shut."
           },
           {
-            "heading": "Survey slopes and edge transitions",
-            "body": "Measure sustained grades and abrupt transitions separately, especially when wet. Inspect roots, holes, soft soil, curbs, gravel, retaining edges, ponds, and road boundaries. Maximum-slope numbers do not prove traction or braking at every approach. Leave conservative no-go margins around water, traffic, drop-offs, play areas, and objects that can trap the chassis. MOVA publishes a maximum 80% slope for the AWD model. That specification is not an approval for every wet slope, ditch, border or drop-off. It is not a measurement from our site and should not be used as your installation clearance."
+            "heading": "Mark the slope that ends at a drop",
+            "body": "Compare the steepest stretch and the flatter space needed for turning with the supplied manual. Keep the mower away from unsafe edges and exclude terrain outside its documented operating limits. AWD figures do not apply to this selection."
           },
           {
             "heading": "Build a supervised safety routine",
             "body": "Plan how people and pets will be kept out of the working area, how operation is stopped, and how the mower is made safe for inspection, recovery and blade maintenance. Resolve those procedures from the instructions for the exact purchased model before use. A lift sensor, obstacle-recognition claim or app alert is not proof that a child, pet or object can safely share the mowing area. Use a supervised alternative while the operating plan is unresolved."
           },
           {
-            "heading": "Price recovery and service, not just autonomy",
-            "body": "Confirm blade and battery supply, cleaning access, winter storage, warranty service, shipping procedure, anti-theft behavior, and whether mapping or remote features require a subscription. Practice finding and carrying a stuck mower and restarting after an outage. A slightly less automated model with local service can be cheaper than a sophisticated machine that sits disabled during peak growth. The US manual library linked the same PDF for the 2000 AWD and 3000 AWD during this check, but that PDF identifies the 3000 AWD. We therefore do not use its setup diagrams as 2000 AWD instructions. Confirm the exact document and service path with MOVA before purchase."
+            "heading": "Separate mowing from mobile service",
+            "body": "The selected listing mentions 4G. Check the included module, coverage, activation and future fees with the seller. Include blades and access to service in the running cost, even if you skip remote features."
           }
         ],
         "comparisonTable": {
-          "title": "Original reference and different AWD option",
+          "title": "Survey the property first",
           "columns": [
-            "Required detail",
-            "Decision"
+            "Measure",
+            "What can rule it out"
           ],
           "rows": [
             {
-              "label": "Original reference",
+              "label": "Grass",
               "values": [
-                "B0G3CBW2H8 selected Pro 800 during the US check",
-                "The original Ultra 2000 purchase identity is held; no claim that it has been discontinued."
+                "Connected mowing area",
+                "Isolated sections with no route"
               ]
             },
             {
-              "label": "Different option",
+              "label": "Edges",
               "values": [
-                "LiDAX Ultra 2000 AWD, B0H2W2NS4K, 0.5-acre selection",
-                "Match the actual mowing area, passages and selected model; do not assume the old machine’s limits."
+                "Passages and turning space",
+                "Unprotected drops or water"
               ]
             },
             {
-              "label": "Site limits",
+              "label": "Service",
               "values": [
-                "MOVA advertises 80% maximum slope and AWD-specific service terms",
-                "Manufacturer claims are not a property survey or hands-on verification."
-              ]
-            },
-            {
-              "label": "Instructions and order",
-              "values": [
-                "Exact 2000 AWD installation instructions still need confirmation",
-                "Observed returns may charge shipping; do not assume the old listing’s return terms."
+                "Dock location and reception",
+                "Missing module or unsupported region"
               ]
             }
           ]
@@ -49626,19 +49579,17 @@
         "communityEvidence": [],
         "image": "/images/affiliate/broad3-smarthome-robot-lawn-mowers.webp",
         "imageAlt": "Editorial yard map with a robot lawn mower, charging dock, narrow passage, tree roots, slope markers, play area, and virtual boundary zones",
-        "updatedAt": "October 31, 2026",
+        "updatedAt": "December 27, 2026",
         "decisionLayout": true,
         "editorialMethod": [
-          "Manufacturer instructions and dated US retailer observations; no hands-on product test.",
-          "Suggested fit and acceptance checks are instructions for the reader, not measurements performed by this site.",
-          "Seller, selected condition, delivery and return terms must be confirmed for the actual order."
+          "The linked US selection was reviewed on December 27, 2026. Hardware descriptions come from published materials. Fit, installation and performance have not been tested in your setting."
         ],
         "decisionPurchase": {
-          "asin": "B0H2W2NS4K",
-          "model": "MOVA LiDAX Ultra 2000 AWD, 0.5-acre selection",
-          "qualifies": "This is a different comparison option: LiDAX Ultra 2000 AWD, listed for 0.5 acre. Compare it only after measuring connected mowable areas, access and hazards. Verify that checkout still selects the 2000 AWD model and obtain its exact regional operating and installation instructions.",
-          "stop": "Do not order from the old Ultra 2000 reference expecting the same machine: that URL selected Pro 800 during our check. Do not transfer the old mower’s slope, subscription or setup details to AWD. If the exact 2000 AWD instructions or your site requirements remain unresolved, postpone installation and purchase. The observed MOVA offer had 30-day returns with return shipping potentially charged.",
-          "keep": "Keep an existing mower or a supervised mowing service when it already covers the property and avoids unresolved navigation, safety or recovery work."
+          "asin": "B0G3CBW2H8",
+          "model": "MOVA LiDAX Ultra 2000 — 0.5 acre, 4G listing",
+          "qualifies": "Check the half-acre selection and included connectivity hardware against your property.",
+          "stop": "Check the selection again. Leave the page if it shows Pro 800, AWD, another area rating or different connectivity hardware. Verify slope, passage and edge limits in the exact manual.",
+          "keep": "Hand trimming or a conventional mower may still be needed for isolated sections."
         }
       }
     }
@@ -57875,18 +57826,18 @@
         "note": "Different Broan model: context for humidity-triggered operation and timed shutoff only. Do not use its wiring or installation limits for ROJOSAN."
       },
       {
-        "name": "Amazon: ROJOSAN remote-control exhaust fan with Bluetooth speaker",
-        "url": "https://www.amazon.com/dp/B0FR4J5QQ3",
-        "note": "November 1, 2026: exact selected item and active offer observed for US / New York 10001; sold by GZAUS, fulfilled by Amazon. Expanded conditional 30-day return summary read. Recheck selected condition, contents, seller and live terms; no received-unit inspection."
+        "name": "ROJOSAN remote exhaust fan with Bluetooth speaker, Pink",
+        "url": "https://www.amazon.com/dp/B0FR3MRMCZ",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ],
     "pages": {
       "smart-bathroom-exhaust-fans-buying-guide": {
         "title": "ROJOSAN Remote Fan vs Humidity-Sensing Bathroom Ventilation",
-        "dek": "The current ROJOSAN listing says Remote Control Only; choose it for confirmed fan, light and audio needs, with installation reviewed separately.",
-        "quickAnswer": "The current ROJOSAN link describes a remote-operated fan, light and Bluetooth speaker, and explicitly says Remote Control Only. Humidity or odor sensing is not established for this selection despite the old catalog title. Choose a documented humidity-sensing fan or compatible control when automatic moisture response is the actual job; consider this ROJOSAN only after its exact manual and installation fit are confirmed.",
+        "dek": "The pink ROJOSAN pairs remote fan controls with a light and speaker. Compare the control you actually need before opening the ceiling.",
+        "quickAnswer": "The linked pink ROJOSAN is the remote and Bluetooth speaker version. For a bathroom that stays damp because nobody runs the fan long enough, investigate ventilation and automatic control first. A speaker will not solve that problem.",
         "searchQuestion": "How do I choose smart bathroom exhaust fans, and when is humidity-sensing wall controls with a standard fan the better solution?",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "decisionLayout": true,
         "curatedFamilyHub": true,
         "relatedGuidePolicy": "explicit",
@@ -57896,59 +57847,58 @@
         ],
         "sections": [
           {
-            "heading": "Do not buy audio as a moisture sensor",
-            "body": "The selected listing advertises 230 CFM and 1 sone, adjustable white light, RGB effects and Bluetooth audio. These are retailer claims, not measured airflow or noise. Its present feature text describes remote control rather than humidity sensing. Neither Bluetooth nor an exhaust-fan title proves automatic moisture response, app control or Matter support."
+            "heading": "What happens after the shower?",
+            "body": "If the fan works but gets switched off immediately, ask about a compatible timer. If moisture persists even after a long run, have the exhaust route checked before choosing new controls."
           },
           {
             "heading": "Ask the installer about the actual housing",
             "body": "The seller lists an 11.22-by-11.22-inch opening and 3.15-inch duct. Verify those against the supplied model instructions and the real ceiling, duct route and electrical circuit. Do not rely on the grille footprint or adapt wiring from another maker’s manual. Exact supply ratings, electrical listing and permitted wet-location installation were not established here; have a qualified installer confirm them before ordering or installation."
           },
           {
-            "heading": "Keep the simpler control option",
-            "body": "If an existing fan and duct already work adequately, a compatible timer or humidity control may avoid housing replacement. Broan’s separate humidity-sensing instructions explain what a real sensor and timed shutoff do; those capabilities do not belong to this ROJOSAN by association. For a remote/audio replacement, check manual fan access, battery or remote recovery and cleaning access as part of the plan."
+            "heading": "Which remote belongs in the bathroom?",
+            "body": "The pink fan selection includes a light and Bluetooth audio. Confirm the control layout and replacement remote availability. If humidity sensing is essential, require it in the manual for the exact unit."
           }
         ],
         "comparisonTable": {
-          "title": "Choose for the actual installation and task",
+          "title": "Choose the control by the problem",
           "columns": [
-            "Selected detail",
-            "Decision"
+            "Symptom",
+            "Next step"
           ],
           "rows": [
             {
-              "label": "Current ROJOSAN",
+              "label": "Timer",
               "values": [
-                "Remote fan, light and Bluetooth audio",
-                "No automatic humidity or odor sensing established."
+                "Fan stops too soon",
+                "Check compatible controls."
               ]
             },
             {
-              "label": "Automatic moisture response",
+              "label": "Ventilation",
               "values": [
-                "Needs its own documented sensor and adjustment behavior",
-                "Choose that function explicitly rather than assuming it from Bluetooth."
+                "Moisture persists",
+                "Inspect airflow and duct routing."
               ]
             },
             {
-              "label": "Installation",
+              "label": "Audio",
               "values": [
-                "Retail opening and duct figures need manual confirmation",
-                "Electrical, location and duct fit are pre-order installer checks."
+                "You want a ceiling speaker",
+                "Check the pink selection and remote."
               ]
             }
           ]
         },
         "decisionPurchase": {
-          "asin": "B0FR4J5QQ3",
-          "model": "ROJOSAN remote-control exhaust fan with Bluetooth speaker",
+          "asin": "B0FR3MRMCZ",
+          "model": "ROJOSAN remote exhaust fan with Bluetooth speaker, Pink",
           "qualifies": "Remote fan, light and audio are the intended functions, and an installer confirms the exact manual, electrical requirements, housing, duct and permitted location.",
           "stop": "Do not buy if automatic humidity sensing is required or the exact electrical and installation requirements remain unresolved.",
           "keep": "Keep the existing adequate fan and consider a compatible timer or humidity control when housing replacement adds no useful benefit."
         },
         "communityEvidence": [],
         "editorialMethod": [
-          "Exact retail selection and active offer reviewed November 1, 2026, for US / New York 10001. Selected condition and current seller terms must still be checked before checkout.",
-          "The sources distinguish exact-product information from general guidance and other models. No physical installation, output, accuracy, sealing, security or durability test was performed."
+          "The linked US selection was reviewed on December 27, 2026. Hardware descriptions come from published materials. Fit, installation and performance have not been tested in your setting."
         ],
         "governance": {
           "decision": "rewrite",
@@ -58533,18 +58483,18 @@
         "note": "Different manufacturer and lock: category context only. Schlage dimensions, certification, security and software do not apply to KUCACCI."
       },
       {
-        "name": "Amazon: KUCACCI Z2 Smart Lock with lever and keypad",
-        "url": "https://www.amazon.com/dp/B0CLG8TCTJ",
-        "note": "November 1, 2026: exact selected item and active offer observed for US / New York 10001; sold by Xuda-Tec, fulfilled by Amazon. Expanded conditional 30-day return summary read. Recheck selected condition, contents, seller and live terms; no received-unit inspection."
+        "name": "KUCACCI fingerprint keypad lock with handle",
+        "url": "https://www.amazon.com/dp/B0C66HKJC5",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ],
     "pages": {
       "smart-lever-locks-buying-guide": {
-        "title": "Smart Lever vs Deadbolt: KUCACCI Z2 Fit and App Limits",
-        "dek": "The KUCACCI Z2 link has conflicting app and lock-type fields; confirm door preparation, recovery and the exact app before choosing it.",
-        "quickAnswer": "A smart lever is useful only when its actual latch, door preparation and access method fit the door’s job. The selected KUCACCI Z2 listing names NICE DIGI in its feature text but Tuya in a controller field, while calling the lever a deadbolt in another field. Resolve those conflicts before relying on app or remote access, and do not treat the lever as equivalent to an existing exterior deadbolt.",
+        "title": "Smart Lever or Deadbolt? KUCACCI Handle Fit and App Checks",
+        "dek": "Map the latch, existing deadbolt and recovery key before comparing fingerprint handles. Confirm which app and gateway the chosen lock uses.",
+        "quickAnswer": "A keypad handle can change how you open a latch. If you still lock a separate deadbolt every time you leave, changing the lever alone will not give you keyless entry. Check the complete door routine before ordering.",
         "searchQuestion": "Should you install a smart lever lock or a smart deadbolt?",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "decisionLayout": true,
         "curatedFamilyHub": true,
         "relatedGuidePolicy": "explicit",
@@ -58559,12 +58509,12 @@
         ],
         "sections": [
           {
-            "heading": "Identify what secures the door",
-            "body": "Record whether a separate deadbolt, the lever latch or both provide the current locking function. Match backset, door thickness, bore, handing and strike alignment to the supplied Z2 installation guide. The retailer’s broad replacement language does not prove that one lever replaces every knob, lever or deadbolt, or preserves a rated door assembly."
+            "heading": "Try one complete arrival",
+            "body": "With the door open and a working key available, trace the controls used to secure the door. Which one releases the latch? Which one throws a bolt? Have a qualified installer confirm the existing preparation and required hardware before changing a rated or exterior door."
           },
           {
-            "heading": "Reconcile the app and gateway",
-            "body": "The current item-details table identifies Z2 Smart Lock and UPC 709226965765. Feature text refers to NICE DIGI and says remote unlocking and voice use require a Wi-Fi gateway; another field says Tuya. Confirm the actual unit, app and compatible gateway with the supplier before purchase. Do not select a manual for a different NICE DIGI model solely because the app name is similar."
+            "heading": "Get the app name in writing",
+            "body": "The selected KUCACCI listing describes fingerprint and keypad access. Request the precise model and its manual from the supplier. Check whether remote access requires a separately purchased gateway and how access can be recovered without a phone."
           },
           {
             "heading": "Preserve access and the required door rating",
@@ -58572,46 +58522,45 @@
           }
         ],
         "comparisonTable": {
-          "title": "Choose for the actual installation and task",
+          "title": "Questions for the installer",
           "columns": [
-            "Selected detail",
+            "Evidence",
             "Decision"
           ],
           "rows": [
             {
-              "label": "Door function",
+              "label": "Door",
               "values": [
-                "Lever latch and any separate deadbolt",
-                "Do not downgrade required locking, fire or egress functions."
+                "Bore, backset, thickness and handing",
+                "Match the supplied template."
               ]
             },
             {
-              "label": "Selected identity",
+              "label": "Access",
               "values": [
-                "Z2 Smart Lock; UPC 709226965765",
-                "Match the actual unit and installation guide."
+                "Recovery key and battery procedure",
+                "Keep a usable backup."
               ]
             },
             {
-              "label": "Remote access",
+              "label": "Remote use",
               "values": [
-                "NICE DIGI text versus Tuya field; gateway needed",
-                "Resolve app and gateway identity before relying on it."
+                "App and gateway compatibility",
+                "Budget for the confirmed components only."
               ]
             }
           ]
         },
         "decisionPurchase": {
-          "asin": "B0CLG8TCTJ",
-          "model": "KUCACCI Z2 Smart Lock with lever and keypad",
-          "qualifies": "The supplier resolves the exact Z2 manual and app, door preparation fits, mechanical recovery works, and no unverified exterior or rated-door requirement is being assumed.",
-          "stop": "Do not buy if the app or installation identity remains conflicting, recovery is unclear, or a required security, fire or egress rating is unverified.",
-          "keep": "Keep the existing appropriate mechanical lever and deadbolt when electronic convenience does not justify the unresolved dependencies."
+          "asin": "B0C66HKJC5",
+          "model": "KUCACCI fingerprint keypad lock with handle",
+          "qualifies": "Check the handle dimensions, door preparation, manual, app and a reliable recovery method.",
+          "stop": "Do not assume a security rating, exterior approval, emergency exit suitability or deadbolt function.",
+          "keep": "Keep the existing compliant hardware if only occasional guest access is needed."
         },
         "communityEvidence": [],
         "editorialMethod": [
-          "Exact retail selection and active offer reviewed November 1, 2026, for US / New York 10001. Selected condition and current seller terms must still be checked before checkout.",
-          "The sources distinguish exact-product information from general guidance and other models. No physical installation, output, accuracy, sealing, security or durability test was performed."
+          "The linked US selection was reviewed on December 27, 2026. Hardware descriptions come from published materials. Fit, installation and performance have not been tested in your setting."
         ],
         "governance": {
           "decision": "rewrite",
@@ -64060,23 +64009,23 @@
         "note": "General chair fit, back support and supported-feet context; not certification of this stool."
       },
       {
-        "name": "Amazon: UPLIFT Engage CHR474, Graphite",
-        "url": "https://www.amazon.com/dp/B0FVHHWC4F",
-        "note": "November 1, 2026: exact selected item and active offer observed for US / New York 10001; sold by UPLIFT Desk, shipped by UPLIFT Desk. Expanded conditional 30-day return summary read. Recheck selected condition, contents, seller and live terms; no received-unit inspection."
+        "name": "UPLIFT Engage Stool, Cobalt Blue",
+        "url": "https://www.amazon.com/dp/B0FVGMPD2G",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       },
       {
-        "name": "Historical original listing (purchase paused)",
-        "url": "https://www.amazon.com/dp/B0GY5QT89Z",
-        "note": "November 1, 2026: original Tervo Model W selection showed Currently unavailable; no discontinuation or support-life inference. The named current selection is a separately identified variant or different product; no silent feature transfer."
+        "name": "UPLIFT Engage colors and sizing",
+        "url": "https://www.upliftdesk.com/engage-stool/",
+        "note": "Confirm the Cobalt Blue selection and dimensions."
       }
     ],
     "pages": {
       "active-sitting-stools-buying-guide": {
         "title": "UPLIFT Engage Stool vs Task Chair: Short Sessions and Desk Fit",
         "dek": "The separately selected Engage CHR474 is for short active-sitting sessions; its manufacturer recommends lumbar-supported seating for longer periods.",
-        "quickAnswer": "The Tervo Model W listing is currently unavailable. The separately named UPLIFT Engage CHR474 Graphite is a conditional option for short sessions at a suitable desk, with a 21.8–31.4-inch adjustment range and 250 lb listed capacity. UPLIFT recommends an ergonomic chair with lumbar support for longer sitting, so keep a conventional task chair and movement breaks as the main all-day arrangement.",
+        "quickAnswer": "Compare the Cobalt Blue Engage for short tasks at an adjustable desk. Set the work surface to the height you actually use and check foot support at that setting. Keep a supportive task chair available for longer stretches.",
         "searchQuestion": "How do I choose active sitting stools, and when is a conventional task chair plus movement breaks the better solution?",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "decisionLayout": true,
         "curatedFamilyHub": true,
         "relatedGuidePolicy": "explicit",
@@ -64097,7 +64046,7 @@
           },
           {
             "heading": "Use the actual stool safely",
-            "body": "Follow the CHR474 assembly and adjustment instructions, check the hardware and use an appropriate stable floor. Never stand on the stool. Confirm the supplied Graphite model and current seller terms; UPLIFT Desk ships this observed offer directly rather than Amazon fulfillment. Tervo’s unavailable listing and dimensions do not establish anything about this different stool’s fit or support life."
+            "body": "Follow the CHR474 assembly and adjustment instructions, check the hardware and use an appropriate stable floor. Never stand on the stool. Check the label on the Cobalt Blue stool against the instructions before assembling it."
           }
         ],
         "comparisonTable": {
@@ -64131,16 +64080,15 @@
           ]
         },
         "decisionPurchase": {
-          "asin": "B0FVHHWC4F",
-          "model": "UPLIFT Engage CHR474, Graphite",
+          "asin": "B0FVGMPD2G",
+          "model": "UPLIFT Engage Stool, Cobalt Blue",
           "qualifies": "A short-session stool suits the task, your weight and desk fit the exact CHR474 limits, and a supported task chair remains available for longer sitting.",
           "stop": "Do not buy if an all-day chair replacement, therapeutic benefit or unsupported desk height is the reason for buying.",
           "keep": "Keep a conventional adjustable task chair with suitable support and regular movement breaks when it already fits the workday."
         },
         "communityEvidence": [],
         "editorialMethod": [
-          "Exact retail selection and active offer reviewed November 1, 2026, for US / New York 10001. Selected condition and current seller terms must still be checked before checkout.",
-          "The sources distinguish exact-product information from general guidance and other models. No physical installation, output, accuracy, sealing, security or durability test was performed."
+          "The linked US selection was reviewed on December 27, 2026. Hardware descriptions come from published materials. Fit, installation and performance have not been tested in your setting."
         ],
         "governance": {
           "decision": "rewrite",
@@ -68523,11 +68471,6 @@
   "homeoffice:desktop-laminators:merchant14:4b3039a1": {
     "sources": [
       {
-        "name": "Amazon Basics B09RBHPLB7 / B09RBHV2D1 instruction manual",
-        "url": "https://m.media-amazon.com/images/I/C1dIY0xRiAL.pdf",
-        "note": "Cover and complete English pages 2–7 visually reviewed: exact ASIN mapping, 3/5 mil settings, separate paper limits, no cold lamination, release lever, exit clearance and US 120 V supply. The 12-inch VL303 is separate from the 9-inch VL203."
-      },
-      {
         "name": "Fellowes: Choosing a laminating machine",
         "url": "https://www.fellowes.com/us/en/resources/creativity/pg/choosing-a-laminator",
         "note": "Choose entry width, frequency and supported film thickness; cold operation requires a machine that explicitly supports it. General selection principles do not add features to the Amazon Basics model."
@@ -68538,25 +68481,28 @@
         "note": "Pouch size, flexibility, rigidity and finish are separate choices. A thicker pouch is not automatically compatible with the selected machine or document."
       },
       {
-        "name": "November 1 selected US offer: Amazon Basics 9-inch VL203 thermal laminator",
-        "url": "https://www.amazon.com/dp/B09RBHPLB7",
-        "note": "The selected 9-inch ASIN B09RBHPLB7 still shows an active Buy New Amazon.com offer on November 1. A free holiday-return label through January 31, 2027 was observed, but expanded eligibility and exceptions were not established in this refresh. The accepted original manual mapping B09RBHPLB7=VL203 and its 120V, pouch/paper and rear-clearance conditions remain separate evidence. No new heat, jam, seal or received-unit test was performed; 12-inch VL303 is a different size, not a silent replacement."
+        "name": "Scotch TL901X 9-inch thermal laminator",
+        "url": "https://www.amazon.com/dp/B0010JEJPC",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
+      },
+      {
+        "name": "Scotch TL901X thermal laminator",
+        "url": "https://www.scotchbrand.com/3M/en_CA/p/d/v100964058/",
+        "note": "Model reference. Check the instructions and pouch limits for the supplied US version."
       }
     ],
     "pages": {
       "desktop-laminators-buying-guide": {
         "title": "Desktop Laminators: Pouch Size, Thickness and Heat Limits",
-        "dek": "Match document width, film thickness and heat limits before buying a desktop laminator. Check the exact 9-inch Amazon Basics model against cold pouches, sleeves and print services.",
+        "dek": "Measure the outer edge of the pouch and check the document’s heat limits before choosing a nine-inch thermal laminator.",
         "category": "desks",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-homeoffice-desks-editorial-v2.webp",
         "imageAlt": "Original editorial scene with an unbranded standing desk, power, mat, and cable-management equipment",
         "searchQuestion": "Which desktop laminator fits the documents and pouches you actually use?",
-        "quickAnswer": "Choose a laminator only after the document, pouch and supported process match. The recorded Amazon Basics 9-inch B09RBHPLB7 is a thermal model with 3 mil and 5 mil settings and a manual release lever; its instructions exclude cold lamination and self-adhesive pouches. Use a sleeve, suitable cold process or service when heat, size or occasional use makes a machine unnecessary. Confirm the exact selected size and current offer before buying.",
+        "quickAnswer": "For a stack of replaceable classroom cards, compare the Scotch TL901X with the price of outsourcing the batch. A nine-inch opening has to clear the entire pouch. Use a sleeve for an irreplaceable original or anything that must stay unaltered.",
         "editorialMethod": [
-          "Use the cover and complete English instructions of the Amazon Basics manual that explicitly lists ASIN B09RBHPLB7. No warm-up, seal quality, speed, temperature or durability measurement was performed.",
-          "Observe the selected US 9-inch listing, seller/shipper and expanded returns separately from the 12-inch sibling. Use material and placement conditions beside the exact purchase step.",
-          "November 1 merchant update: current selected identity/offer or separately named option checked. Existing full primary/body reviews retain their original scope and dates; no new received-unit, physical-use or blanket recall clearance."
+          "The linked US selection was reviewed on December 27, 2026. Hardware descriptions come from published materials. Fit, installation and performance have not been tested in your setting."
         ],
         "communityEvidence": [],
         "governance": {
@@ -68567,28 +68513,24 @@
         },
         "sections": [
           {
-            "heading": "Current selected US offer and remaining checks",
-            "body": "The selected 9-inch ASIN B09RBHPLB7 still shows an active Buy New Amazon.com offer on November 1. A free holiday-return label through January 31, 2027 was observed, but expanded eligibility and exceptions were not established in this refresh. The accepted original manual mapping B09RBHPLB7=VL203 and its 120V, pouch/paper and rear-clearance conditions remain separate evidence. No new heat, jam, seal or received-unit test was performed; 12-inch VL303 is a different size, not a silent replacement."
+            "heading": "A letter-size sheet leaves little room",
+            "body": "An 8½-inch-wide sheet leaves just half an inch across a nine-inch opening before you add the pouch borders. Measure the sealed pouch edge to edge. If it barely clears the guides, test a copy first and check for skew."
           },
           {
             "heading": "Start with the finished document and its replaceability",
             "body": "Measure the document and the complete pouch, including its sealed border, against the machine's entry width. Decide whether the result should remain flexible, resist frequent handling or simply sit inside a reusable protective sleeve. Keep irreplaceable originals out of an unproven heat-and-adhesive process. Use a replaceable copy to establish the finish first; a machine is unnecessary when a sleeve already provides the protection needed."
           },
           {
-            "heading": "Match film and paper as one supported combination",
-            "body": "Read the pouch label and machine instructions together. The Amazon Basics manual gives different paper-weight limits for its 3 mil and 5 mil settings; the thicker-film setting is not a blanket instruction for thicker card. Film thickness and document thickness are different limits. Fellowes also distinguishes flexibility, rigidity and finish when selecting pouches. Do not stack films or substitute a setting from another laminator because its labels look similar."
+            "heading": "Match the pouch to the machine",
+            "body": "Read the film rating on the box and compare it to the supplied TL901X instructions. Account for the paper inside as well. A thicker card can change what feeds smoothly even if you keep using the same film."
           },
           {
-            "heading": "Keep thermal, cold and self-adhesive routes separate",
-            "body": "The exact Amazon Basics instructions exclude cold lamination and self-adhesive pouches. A cold-capable competitor's mode does not apply to this machine. For an item unsuitable for heat, check a compatible cold process or use a non-adhesive sleeve; cold adhesive also needs to suit the surface. For occasional, oversize or specialist jobs, obtain a print-service quote that states the material, process and finished size."
+            "heading": "When heat rules out the machine",
+            "body": "Keep heat-sensitive receipts out of the thermal path. Make a copy if permitted, or use a sleeve. A self-adhesive sheet has its own application method. Follow the sheet instructions."
           },
           {
             "heading": "Plan the whole batch and the space behind it",
             "body": "Allow for warm-up, straight feeding, handling, cooling and storage when estimating a batch. The linked manual calls for at least 20 inches of clear output space and a stable heat-resistant surface. Find the release control and read the recovery procedure before feeding; the documented release is not powered reverse. A household-use machine should not be selected for repeated heavy batches solely from a quick-warm-up headline. Check its supplied instructions and the intended volume."
-          },
-          {
-            "heading": "Distinguish the 9-inch ASIN from the 12-inch sibling",
-            "body": "The manual identifies B09RBHPLB7 as VL203 and the separate B09RBHV2D1 as VL303, with US 120 V AC 60 Hz supply requirements. The US offer observed on October 28, 2026 selected 9-Inch; 12-Inch was a different option. Compare a wider model only when the complete pouch cannot fit the smaller entry. The second size is not evidence that the 9-inch model is discontinued or that its electrical or material limits have changed."
           },
           {
             "heading": "Test a replaceable sample and keep a simpler fallback",
@@ -68596,43 +68538,31 @@
           }
         ],
         "comparisonTable": {
-          "title": "Choose the protection process first",
+          "title": "Three batches for the same desk",
           "columns": [
-            "Thermal pouch machine",
-            "Compatible cold process",
-            "Sleeve or print service"
+            "Constraint",
+            "Practical route"
           ],
           "rows": [
             {
-              "label": "Useful job",
+              "label": "Class labels",
               "values": [
-                "Repeated replaceable documents with a supported thermal pouch",
-                "Material that needs a documented heat-free process",
-                "Occasional protection, valuable originals or sizes outside the machine"
+                "Several small, replaceable copies",
+                "Test one thermal pouch first."
               ]
             },
             {
-              "label": "Fit evidence",
+              "label": "Certificate",
               "values": [
-                "Entry width plus pouch border; supported film and paper combination",
-                "Exact cold-machine or hand-applied pouch instructions and surface suitability",
-                "Sleeve dimensions or the service's agreed material and finished size"
+                "Original must stay unaltered",
+                "Use a removable sleeve."
               ]
             },
             {
-              "label": "Amazon Basics 9-inch boundary",
+              "label": "Posters",
               "values": [
-                "B09RBHPLB7 has 3/5 mil settings; check the matching paper limits",
-                "Its manual excludes cold lamination and self-adhesive pouches",
-                "An alternative route; these features are not transferred to the machine"
-              ]
-            },
-            {
-              "label": "Keep or pause",
-              "values": [
-                "Keep a working supported machine; pause when the document, supply or output space does not fit",
-                "Pause when the adhesive or original's suitability is unresolved",
-                "Keep the simpler route when it gives the needed protection"
+                "Full pouch wider than the machine",
+                "Request a wide-format quote."
               ]
             }
           ]
@@ -68643,11 +68573,11 @@
         "familySlug": "desktop-laminators",
         "familyRole": "buying",
         "decisionPurchase": {
-          "asin": "B09RBHPLB7",
-          "model": "Amazon Basics 9-inch thermal laminator",
-          "qualifies": "Consider the selected 9-inch B09RBHPLB7 for repeat household document work when the complete pouch fits, its 3/5 mil film-and-paper combination is supported and the US 120 V supply and output clearance match the manual.",
-          "stop": "Choose another process for cold or self-adhesive pouches, irreplaceable originals, an oversized pouch or an unresolved material limit. The 12-inch option is a different ASIN; no powered reverse or measured batch capacity is claimed.",
-          "keep": "Keep a working laminator or protective sleeve when it already meets the job. Recheck selected size, seller, delivery and returns at Amazon before ordering."
+          "asin": "B0010JEJPC",
+          "model": "Scotch TL901X 9-inch thermal laminator",
+          "qualifies": "Repeated small jobs and supported thermal pouches can make the TL901X worthwhile.",
+          "stop": "Skip it if the full pouch exceeds the opening or the original must remain unaltered.",
+          "keep": "Ask a print shop to price occasional oversized jobs."
         },
         "relatedGuidePolicy": "explicit",
         "curatedFamilyHub": true,
@@ -90074,28 +90004,28 @@
         "note": "Use genuine software, maintained security settings and distinct credentials; enable two-factor authentication where actually offered. General guidance does not establish features on this selected alarm."
       },
       {
-        "name": "Ring Alarm five-piece kit and service conditions",
-        "url": "https://ring.com/products/security-system-alarm-5",
-        "note": "Ring Alarm 5-piece kit contents and paid remote-control, backup and monitoring conditions. Confirm the current plan, local availability and any permits before buying service."
+        "name": "Ring Alarm kit comparison",
+        "url": "https://ring.com/compare-alarm-kits",
+        "note": "Check coverage and service requirements separately from the hardware condition."
       },
       {
-        "name": "Ring selected Device Only kit and paid app conditions, November 2, 2026",
-        "url": "https://www.amazon.com/dp/B07ZDTXJ93",
-        "note": "US10001 selected 5-Piece Kit / Device Only and New Amazon.com offer with expanded holiday returns. Digital notifications, app features and remote arming/disarming require a compatible paid Ring plan. Professional monitoring additionally needs the appropriate enrollment, plan and local eligibility; it is not included automatically with Device Only. Confirm current plan and local terms."
+        "name": "Ring Alarm 8-piece kit — refurbished",
+        "url": "https://www.amazon.com/dp/B08PW1YFYF",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ],
     "pages": {
       "diy-smart-alarm-kits-buying-guide": {
-        "dek": "Count useful openings and full service cost before choosing a Ring 5-piece starter; the PGST 24-piece reference is separate.",
-        "quickAnswer": "Compare Ring’s 5-Piece Kit / Device Only when one contact and one motion detector are a useful beginning, then count the extra sensors and service cost. Digital notifications, app features and remote arming/disarming require a compatible paid Ring plan. Professional monitoring additionally needs the appropriate enrollment, plan and local eligibility; it is not included automatically with Device Only.",
+        "dek": "Count useful openings and full service cost before choosing a refurbished Ring eight-piece kit; the PGST 24-piece reference is separate.",
+        "quickAnswer": "First count every opening. The refurbished eight-piece Ring kit covers four contacts and includes a motion detector. Price any additional sensors and confirm the service needed for app controls and monitoring before buying.",
         "sections": [
           {
             "heading": "Start with the openings the Ring kit actually covers",
-            "body": "The Ring Alarm 5-piece 2nd Gen Device Only selection contains one base station, keypad, contact sensor, motion detector and range extender. One contact sensor does not cover every door and window. Count the actual openings and useful motion paths, then price any additional supported sensors before treating the starter price as a whole-home system."
+            "body": "The refurbished Ring Alarm eight-piece kit includes a base station, keypad, four contact sensors, a motion detector and a range extender. Check the condition, warranty and service costs before ordering. List the openings that matter before adding more sensors."
           },
           {
             "heading": "Choose the response and service separately",
-            "body": "Local keypad control is separate from connected app service. Digital notifications, app features and remote arming/disarming require a compatible paid Ring plan. Professional monitoring additionally needs the appropriate enrollment, plan and local eligibility; it is not included automatically with Device Only. Confirm current service, region, network/power and permit requirements. If a response service is active, use its approved coordinated test process. Required smoke/CO alarms remain separate."
+            "body": "Local keypad control is separate from connected app service. Digital notifications, app features and remote arming/disarming require a compatible paid Ring plan. Professional monitoring additionally needs the appropriate enrollment, plan and local eligibility; confirm enrollment separately. Confirm current service, region, network/power and permit requirements. If a response service is active, use its approved coordinated test process. Required smoke/CO alarms remain separate."
           },
           {
             "heading": "Original reference: PGST PG108-4GUS-F",
@@ -90110,9 +90040,9 @@
           ],
           "rows": [
             {
-              "label": "Ring 5-piece 2nd Gen",
+              "label": "Refurbished Ring 8-piece kit",
               "values": [
-                "B07ZDTXJ93; Device Only; base, keypad, one contact, one motion, extender",
+                "B08PW1YFYF, refurbished kit with four contact sensors",
                 "Add only the supported sensors needed for actual openings and paths."
               ]
             },
@@ -90120,7 +90050,7 @@
               "label": "Response",
               "values": [
                 "Local keypad control differs from app features, digital notifications and remote arming/disarming",
-                "Digital notifications, app features and remote arming/disarming require a compatible paid Ring plan. Professional monitoring additionally needs the appropriate enrollment, plan and local eligibility; it is not included automatically with Device Only."
+                "Digital notifications, app features and remote arming/disarming require a compatible paid Ring plan. Professional monitoring additionally needs the appropriate enrollment, plan and local eligibility; confirm enrollment separately."
               ]
             },
             {
@@ -90141,10 +90071,9 @@
         },
         "searchQuestion": "What makes a DIY alarm kit a complete useful security system?",
         "title": "DIY Smart Alarm Kits: Coverage, Backup & Who Responds",
-        "updatedAt": "November 2, 2026",
+        "updatedAt": "December 27, 2026",
         "editorialMethod": [
-          "Available manufacturer specifications and model-specific documentation limits inform this comparison. Confirm the exact selected model, supplied regional instructions and current seller terms before purchase.",
-          "We have not installed or tested these products. Separate models retain their own electrical, mechanical, network, recording and maintenance requirements."
+          "The refurbished eight-piece selection was checked separately from the original starter kit. Confirm coverage and service eligibility with Ring."
         ],
         "decisionLayout": true,
         "communityEvidence": [],

@@ -1,3 +1,4 @@
+import { ResearchLink } from "@/components/ResearchLink";
 import { evidenceSources } from "@/lib/compatibility-data";
 import { miniPcProfiles } from "@/lib/tiny-models";
 
@@ -16,7 +17,7 @@ export function TinyModelDetails() {
         <dt><strong>Machine types in the linked manual</strong></dt><dd>{model.machineTypes.join(", ")}. An unlisted type needs its own documentation; it is not automatically incompatible.</dd></dl>
       <p>{model.extra}</p>
       <p className="evidence-note">Not established here: actual fitted FRUs, seller assembly, thermals, noise, sustained performance, OS/driver suitability or long-term stability.</p>
-      <ul>{evidenceSources([model.id,`${model.id}-hmm`,...(model.id.includes("gen3") ? ["tiny-gen3-types"] : [])]).map((source) => <li key={source.id}><a href={source.url}>{source.title}</a> — {source.locator}</li>)}</ul>
+      <ul>{evidenceSources([model.id,`${model.id}-hmm`,...(model.id.includes("gen3") ? ["tiny-gen3-types"] : [])]).map((source) => <li key={source.id}><ResearchLink href={source.url}>{source.title}</ResearchLink> — {source.locator}</li>)}</ul>
     </article>)}</div>
   </section>;
 }

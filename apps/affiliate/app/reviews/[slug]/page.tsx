@@ -1,3 +1,4 @@
+import { ResearchLink } from "@/components/ResearchLink";
 import { articleRevision } from "@/lib/topic-guides";
 import { PracticalCheck } from "@/components/PracticalCheck";
 import { FieldNotes } from "@/components/FieldNotes";
@@ -521,7 +522,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                   <ul>
                     {product.sources.map((source) => (
                       <li key={source.url}>
-                        <a href={source.url} rel="noopener noreferrer" target="_blank">{source.name}</a>
+                        <ResearchLink href={source.url} rel="noopener noreferrer" target="_blank">{source.name}</ResearchLink>
                         {source.note ? ` — ${source.note}` : ""}
                       </li>
                     ))}

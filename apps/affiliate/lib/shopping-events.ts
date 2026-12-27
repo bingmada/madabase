@@ -5,6 +5,7 @@ import {
   eventRelease,
   type ShoppingEventType,
 } from "../../../shared/shopping-events";
+import { setups } from "../../shared/setups/catalog";
 import type { ShoppingChoice } from "../../shared/shopping";
 
 import { decoPath, tapoPath, xfinityPath, plugs } from "./decision-tools";
@@ -92,7 +93,13 @@ export function validateShoppingEvent(
   const productSlug = field("productSlug", 180);
   const scoped =
     site === "main" ? choices : choices.filter((c) => c.site === site);
-  if (type.startsWith("decision_") || position === "tapo-choice") {
+  if (type === "affiliate_click") {
+    const allowed = path === "/" ? ["setup-entry", "setup-finder"] :
+      path === "/setups" ? ["setup-finder"] : path === "/search" ? ["setup-search"] : [];
+    if (site !== "main" || b.merchant !== "" || !allowed.includes(position) ||
+      !setups.some(r => r.options.some(o => "setup-" + o.asin.toLowerCase() === productSlug))) return;
+  } else if (path === "/setups") return;
+  else if (type.startsWith("decision_") || position === "tapo-choice") {
     const fields = [
       "eventType",
       "sessionId",
@@ -178,7 +185,7 @@ export function validateShoppingEvent(
     source,
     campaign,
     productSlug,
-    merchant: "",
+    merchant: type === "affiliate_click" ? "Amazon US" : "",
     position,
   };
 }

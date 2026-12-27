@@ -4,7 +4,7 @@
     "dek": "Compare fit workflow, mesh, carry positions, listed weight range, lumbar support, and which differences matter before trying either carrier.",
     "category": "travel",
     "intent": "Choose between two premium breathable structured baby carriers without pretending specifications can replace a fit test.",
-    "intro": "Compare Harmony’s front-access fastening with Breeze’s documented hip-carry option and separate position ranges. Resolve Harmony’s inconsistent newborn warning before treating it as a newborn choice. Neither an overall weight ceiling nor mesh establishes a fit, cooler use or a permitted later position. Keep a suitable existing carrier when neither difference has a job. Compare the separately selected Omni Breeze Onyx Blooms below when its own fit and fastening suit the carrying task.",
+    "intro": "Compare Harmony’s front-access fastening with Breeze’s documented hip-carry option and separate position ranges. Resolve Harmony’s inconsistent newborn warning before treating it as a newborn choice. Neither an overall weight ceiling nor mesh establishes a fit, cooler use or a permitted later position. Keep a suitable existing carrier when neither difference has a job.",
     "comparisonTable": {
       "title": "Differences that change the carry routine",
       "columns": [
@@ -111,8 +111,8 @@
         "body": "Harmony’s linked US manual has a 7 lb chart but an 8 lb warning and differing leg-strap conditions. Ask for the matching instructions; do not select the lower statement. Harmony back carry starts at 12 months, while Breeze has its own weight and developmental conditions. A child eligible for one carrier’s position is not automatically eligible for the other."
       },
       {
-        "heading": "Separate option: Omni Breeze Onyx Blooms",
-        "body": "Harmony’s newborn/leg-strap documentation conflict and the original Onyx Black Breeze offer remain unresolved. Compare the separately named Onyx Blooms for a structured carrier with Breeze’s own position plan; it has different fastening from Harmony. It is not Harmony, a front-buckle equivalent or the original Onyx Black selection. Select Onyx Blooms B0BQCPHV9J / BCZ360PONYXBLM, not Classic, Dream or Deluxe. The reviewed Breeze instructions require both 7 lb and 20 in before inward setup, plus correct seat, head support and actual fit; outward, hip and back have separate readiness and limits. Match the supplied regional instructions and read the selected seller’s return conditions before a fit trial. Keep a suitable current carrier if no unmet job remains."
+        "heading": "Another carrier to compare: Omni Classic Mesh",
+        "body": "Harmony’s newborn/leg-strap documentation conflict and the original Onyx Black Breeze offer remain unresolved. The original offer remains paused. The separate comparison is Omni Classic Mesh in Midnight Blue."
       }
     ],
     "sources": [
@@ -134,20 +134,20 @@
       {
         "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
         "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-        "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+        "note": "This manual covers Breeze and Dream. Classic has its own instructions."
       },
       {
-        "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-        "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-        "note": "November 2, 2026, US ZIP10001: selected Onyx Blooms, model/part BCZ360PONYXBLM and UPC191653007062 matched. The selected offer was sold and shipped by Amazon.com. Expanded holiday returns covered eligible November1–December31 purchases through January31,2027 with at least one free option. Condition and supplied regional instructions still need confirmation; this is not an individual fit guarantee."
+        "name": "Ergobaby Omni Classic Mesh — Midnight Blue",
+        "url": "https://www.amazon.com/dp/B07B41952V",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ],
-    "quickAnswer": "Harmony offers a front-buckle workflow; Breeze adds hip carry. Harmony’s newborn minimum/leg-strap conflict requires exact-version clarification, and its back position begins at 12 months in the reviewed manual. Choose only from a documented eligible position and individual fit. For a new purchase, compare the separately named Omni Breeze Onyx Blooms only if its own position and wearer checks fit the task.",
+    "quickAnswer": "Harmony offers a front-buckle workflow; Breeze adds hip carry. The original offer remains paused. The separate comparison is Omni Classic Mesh in Midnight Blue.",
     "updatedAt": "November 2, 2026",
     "purchaseAlternatives": [
-      "ergobaby-omni-breeze-onyx-blooms-retailer-alternative"
+      "ergobaby-omni-classic-midnight-blue-alternative"
     ],
-    "purchaseCheck": "Different option: Onyx Blooms B0BQCPHV9J, model BCZ360PONYXBLM. Meet both 7 lb / 20 in inward minimums and all fit checks; later modes need their own readiness. Match supplied instructions, condition, seller and returns."
+    "purchaseCheck": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup."
   },
   "baby:dr-browns-vs-baby-brezza-sterilizer-dryer": {
     "seoTitle": "Dr. Brown's vs Baby Brezza Sterilizer Dryer: Capacity & Fit",
@@ -769,12 +769,12 @@
   },
   "baby:babybjorn-mini-vs-ergobaby-omni-breeze": {
     "updatedAt": "November 2, 2026",
-    "intro": "Mini provides front inward and eligible outward use; Breeze adds separately conditioned hip and back positions. Compare the loading sequence, child requirements and wearer’s adjustments before treating more features as an advantage. Mini’s current US page lists 24 lb maximum while the linked manual lists 25 lb, so the exact supplied version must control. Neither model is a measured comfort or heat winner here. Compare the separately selected Omni Breeze Onyx Blooms below when its own fit and fastening suit the carrying task.",
-    "quickAnswer": "Choose from the position the baby can actually use now. Mini has no back carry and an unresolved page/manual upper-limit difference; Breeze has more documented positions with their own size and developmental conditions. Keep an existing suitable carrier or pause if the version and fit are unknown. For a new purchase, compare the separately named Omni Breeze Onyx Blooms only if its own position and wearer checks fit the task.",
+    "intro": "Mini provides front inward and eligible outward use; Breeze adds separately conditioned hip and back positions. Compare the loading sequence, child requirements and wearer’s adjustments before treating more features as an advantage. Mini’s current US page lists 24 lb maximum while the linked manual lists 25 lb, so the exact supplied version must control. Neither model is a measured comfort or heat winner here.",
+    "quickAnswer": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup.",
     "purchaseAlternatives": [
-      "ergobaby-omni-breeze-onyx-blooms-retailer-alternative"
+      "ergobaby-omni-classic-midnight-blue-alternative"
     ],
-    "purchaseCheck": "Different option: Onyx Blooms B0BQCPHV9J, model BCZ360PONYXBLM. Meet both 7 lb / 20 in inward minimums and all fit checks; later modes need their own readiness. Match supplied instructions, condition, seller and returns.",
+    "purchaseCheck": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup.",
     "sections": [
       {
         "heading": "Use exact position conditions",
@@ -785,8 +785,8 @@
         "body": "Keep a correctly fitting existing carrier until a documented limit or needed position requires change. Current Classic and Deluxe are separate from Breeze, and an unavailable exact Breeze offer is not permission to substitute either silently. Check the exact fabric, regional manual, live price and opened-item return eligibility before committing."
       },
       {
-        "heading": "Separate option: Omni Breeze Onyx Blooms",
-        "body": "Mini’s exact page/manual range conflict and the original Onyx Black Breeze offer remain unresolved. Compare the separately named Onyx Blooms only when a waist belt or a later hip/back mode addresses a real carrying need. It is not Mini’s compact front-only format or the original Onyx Black selection. Select Onyx Blooms B0BQCPHV9J / BCZ360PONYXBLM, not Classic, Dream or Deluxe. The reviewed Breeze instructions require both 7 lb and 20 in before inward setup, plus correct seat, head support and actual fit; outward, hip and back have separate readiness and limits. Match the supplied regional instructions and read the selected seller’s return conditions before a fit trial. Keep a suitable current carrier if no unmet job remains."
+        "heading": "Another carrier to compare: Omni Classic Mesh",
+        "body": "Mini’s exact page/manual range conflict and the original Onyx Black Breeze offer remain unresolved. The original offer remains paused. The separate comparison is Omni Classic Mesh in Midnight Blue."
       }
     ],
     "comparisonTable": {
@@ -826,23 +826,23 @@
       {
         "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
         "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-        "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+        "note": "This manual covers Breeze and Dream. Classic has its own instructions."
       },
       {
-        "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-        "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-        "note": "November 2, 2026, US ZIP10001: selected Onyx Blooms, model/part BCZ360PONYXBLM and UPC191653007062 matched. The selected offer was sold and shipped by Amazon.com. Expanded holiday returns covered eligible November1–December31 purchases through January31,2027 with at least one free option. Condition and supplied regional instructions still need confirmation; this is not an individual fit guarantee."
+        "name": "Ergobaby Omni Classic Mesh — Midnight Blue",
+        "url": "https://www.amazon.com/dp/B07B41952V",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ]
   },
   "baby:babybjorn-mini-vs-harmony": {
     "updatedAt": "November 2, 2026",
-    "intro": "Compare the actual front-loading sequence and eligible positions. Mini has front inward and eligible outward use but no back carry; Harmony adds later back use and waist support. Neither design establishes a faster routine or more comfortable fit. Before deciding, resolve Mini’s differing upper limit and Harmony’s inconsistent newborn/leg-strap guidance for the exact version. Compare the separately selected Omni Breeze Onyx Blooms below when its own fit and fastening suit the carrying task.",
-    "quickAnswer": "Mini has no back carry; Harmony’s reviewed manual starts back carry at 12 months. For a newborn, exact instruction differences matter before features: Mini’s current page and manual have different maximums, while Harmony’s linked manual has inconsistent minimum and leg-strap statements. Keep or wait when the correct version or fit remains unknown. For a new purchase, compare the separately named Omni Breeze Onyx Blooms only if its own position and wearer checks fit the task.",
+    "intro": "Compare the actual front-loading sequence and eligible positions. Mini has front inward and eligible outward use but no back carry; Harmony adds later back use and waist support. Neither design establishes a faster routine or more comfortable fit. Before deciding, resolve Mini’s differing upper limit and Harmony’s inconsistent newborn/leg-strap guidance for the exact version.",
+    "quickAnswer": "Mini has no back carry; Harmony’s reviewed manual starts back carry at 12 months. The original offer remains paused. The separate comparison is Omni Classic Mesh in Midnight Blue.",
     "purchaseAlternatives": [
-      "ergobaby-omni-breeze-onyx-blooms-retailer-alternative"
+      "ergobaby-omni-classic-midnight-blue-alternative"
     ],
-    "purchaseCheck": "Different option: Onyx Blooms B0BQCPHV9J, model BCZ360PONYXBLM. Meet both 7 lb / 20 in inward minimums and all fit checks; later modes need their own readiness. Match supplied instructions, condition, seller and returns.",
+    "purchaseCheck": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup.",
     "sections": [
       {
         "heading": "Read the limits as a set",
@@ -853,8 +853,8 @@
         "body": "Both front-outward modes require suitable head/neck development; Harmony’s reviewed outward maximum is 26 lb. Harmony back use starts at 12 months. Compare the adult’s actual adjustments and ability to recheck the child rather than treating a waist belt, mesh fabric or longer advertised range as a measured comfort result. Read opened-item return terms before relying on a fit trial."
       },
       {
-        "heading": "Separate option: Omni Breeze Onyx Blooms",
-        "body": "The Mini and Harmony exact purchases remain paused for their separate documentation conflicts. Omni Breeze Onyx Blooms is a third, separately named option for a structured carrier and its own position-specific fit plan. It is neither BabyBjörn model and does not offer the same front-buckle workflow or establish a comfort winner. Select Onyx Blooms B0BQCPHV9J / BCZ360PONYXBLM, not Classic, Dream or Deluxe. The reviewed Breeze instructions require both 7 lb and 20 in before inward setup, plus correct seat, head support and actual fit; outward, hip and back have separate readiness and limits. Match the supplied regional instructions and read the selected seller’s return conditions before a fit trial. Keep a suitable current carrier if no unmet job remains."
+        "heading": "Another carrier to compare: Omni Classic Mesh",
+        "body": "Changing to Omni Classic does not establish readiness for a different carry position. Check the Classic instructions and the child’s actual fit first."
       }
     ],
     "comparisonTable": {
@@ -894,23 +894,23 @@
       {
         "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
         "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-        "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+        "note": "This manual covers Breeze and Dream. Classic has its own instructions."
       },
       {
-        "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-        "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-        "note": "November 2, 2026, US ZIP10001: selected Onyx Blooms, model/part BCZ360PONYXBLM and UPC191653007062 matched. The selected offer was sold and shipped by Amazon.com. Expanded holiday returns covered eligible November1–December31 purchases through January31,2027 with at least one free option. Condition and supplied regional instructions still need confirmation; this is not an individual fit guarantee."
+        "name": "Ergobaby Omni Classic Mesh — Midnight Blue",
+        "url": "https://www.amazon.com/dp/B07B41952V",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ]
   },
   "baby:momcozy-purehug-vs-ergobaby-omni-breeze": {
     "updatedAt": "November 2, 2026",
-    "intro": "Breeze documents inward, eligible outward, hip and back positions. PureHug Black’s current page lists a three-month floor, differing 44/45 lb upper limits and a back-carry claim without matching original back instructions established in this review. Do not choose it for newborn use or infer a permitted back setup from marketing. Current price, fabric and caregiver fit require their own exact-selection checks. Compare the separately selected Omni Breeze Onyx Blooms below when its own fit and fastening suit the carrying task.",
-    "quickAnswer": "Compare Breeze only for a documented position and fit. Pause PureHug’s exact purchase until the Black variant’s limit and original mode instructions are resolved. A low price or mesh label does not settle those questions; keeping a suitable existing carrier is a valid outcome. For a new purchase, compare the separately named Omni Breeze Onyx Blooms only if its own position and wearer checks fit the task.",
+    "intro": "Breeze documents inward, eligible outward, hip and back positions. PureHug Black’s current page lists a three-month floor, differing 44/45 lb upper limits and a back-carry claim without matching original back instructions established in this review. Do not choose it for newborn use or infer a permitted back setup from marketing. Current price, fabric and caregiver fit require their own exact-selection checks.",
+    "quickAnswer": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup.",
     "purchaseAlternatives": [
-      "ergobaby-omni-breeze-onyx-blooms-retailer-alternative"
+      "ergobaby-omni-classic-midnight-blue-alternative"
     ],
-    "purchaseCheck": "Different option: Onyx Blooms B0BQCPHV9J, model BCZ360PONYXBLM. Meet both 7 lb / 20 in inward minimums and all fit checks; later modes need their own readiness. Match supplied instructions, condition, seller and returns.",
+    "purchaseCheck": "The shop link opens Omni Classic Mesh in Midnight Blue. Breeze fit instructions apply only to Breeze. Use the Classic manual for the child’s size, supported position and setup.",
     "sections": [
       {
         "heading": "Resolve PureHug’s model and carry-mode instructions",
@@ -921,8 +921,8 @@
         "body": "Breeze’s original manual supplies its own position chart and setup; current Deluxe and Classic pages do not replace it. Its historical Onyx Black exact offer remains paused until fresh conditions are confirmed. Compare the actual child and caregiver fit, and read opened-item returns before any trial; neither price tier nor a larger feature list guarantees a better routine."
       },
       {
-        "heading": "Separate option: Omni Breeze Onyx Blooms",
-        "body": "PureHug Black’s model/mode and 44/45 lb documentation conflict and the original Onyx Black Breeze offer remain unresolved. Compare the separately named Onyx Blooms when its structured setup, current price and documented position plan suit the household. It is not an equivalent budget or fabric selection, and Breeze’s newborn or later-mode instructions never apply to PureHug. Select Onyx Blooms B0BQCPHV9J / BCZ360PONYXBLM, not Classic, Dream or Deluxe. The reviewed Breeze instructions require both 7 lb and 20 in before inward setup, plus correct seat, head support and actual fit; outward, hip and back have separate readiness and limits. Match the supplied regional instructions and read the selected seller’s return conditions before a fit trial. Keep a suitable current carrier if no unmet job remains."
+        "heading": "Another carrier to compare: Omni Classic Mesh",
+        "body": "PureHug Black’s model/mode and 44/45 lb documentation conflict and the original Onyx Black Breeze offer remain unresolved. The original offer remains paused. The separate comparison is Omni Classic Mesh in Midnight Blue."
       }
     ],
     "comparisonTable": {
@@ -967,12 +967,12 @@
       {
         "name": "Ergobaby Omni Breeze and Omni Dream original instructions",
         "url": "https://m.media-amazon.com/images/I/C1hZwZsKKuL.pdf",
-        "note": "Manufacturer-authored joint manual IM-OMNIBRZ+DRM_ROW_210315_V1: complete English and all diagrams on two physical spreads previously read. Linked from the original Onyx Black listing; model-family guidance, not proof of the supplied regional instructions for every Onyx Blooms unit."
+        "note": "This manual covers Breeze and Dream. Classic has its own instructions."
       },
       {
-        "name": "Amazon Omni Breeze Onyx Blooms B0BQCPHV9J",
-        "url": "https://www.amazon.com/dp/B0BQCPHV9J",
-        "note": "November 2, 2026, US ZIP10001: selected Onyx Blooms, model/part BCZ360PONYXBLM and UPC191653007062 matched. The selected offer was sold and shipped by Amazon.com. Expanded holiday returns covered eligible November1–December31 purchases through January31,2027 with at least one free option. Condition and supplied regional instructions still need confirmation; this is not an individual fit guarantee."
+        "name": "Ergobaby Omni Classic Mesh — Midnight Blue",
+        "url": "https://www.amazon.com/dp/B07B41952V",
+        "note": "US selection reviewed December 27, 2026. Check the variant, condition, seller and terms again at purchase."
       }
     ]
   },
