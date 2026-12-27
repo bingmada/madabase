@@ -1,6 +1,7 @@
 """Check local standalone servers by production host header, without merchant or index requests."""
 import collections
 import http.client
+from html import escape
 import json
 from pathlib import Path
 import sys
@@ -56,8 +57,8 @@ for host in hosts:
         code, guide = get(host, row["guide"])
         assert code == 200 and 'href="/setups#' + row["id"] + '"' in guide, row["guide"]
         for choice in row["options"]:
-            link = 'href="' + choice["url"] + '"'
+            link = 'href="' + escape(choice["url"]) + '"'
             assert all(link in doc for doc in (guide, html)), (host, row["id"], choice["name"])
-            assert choice["url"] in home, (host, row["id"], "home finder")
+            assert choice["asin"] in home, (host, row["id"], "home finder")
     print(host, len(urls), "entries")
 print("Local setup checks passed through", config["through"])

@@ -9,7 +9,7 @@ export async function generateMetadata() {
   const site = await getCurrentSite();
   const title = publication(site.key).title;
   return pageMetadata(site, "/setups", title + " setup finder and buying guides",
-    "Compare two approaches to each " + title.toLowerCase() + " project. Check fit, reasons to wait and model details before visiting manufacturers.");
+    "Work through everyday " + title.toLowerCase() + " questions with layout examples, model details, practical fit checks and links to Amazon US.");
 }
 
 export default async function Page() {

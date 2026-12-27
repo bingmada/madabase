@@ -8,6 +8,6 @@ export const metadata = pageMetadata("Home setup finder and buying guide directo
 export default function Page() {
   if (!setups.length) notFound();
   const index = setups.map(({ id, site, title, category, guide, options }) =>
-    ({ id, site, title, category, guide, models: options.map(o => o.name) }));
+    ({ id, site, title, category, guide, options: options.map(({ name, url, asin }) => ({ name, url, asin })) }));
   return <Finder index={index} directory={topics} />;
 }

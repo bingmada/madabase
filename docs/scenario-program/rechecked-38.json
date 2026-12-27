@@ -1,0 +1,455 @@
+[
+  {
+    "url": "https://shop.meross.com/products/matter-smart-plug-mss115-us",
+    "at": "2026-12-27T01:21:01.618977+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://shop.meross.com/products/matter-smart-plug-mss115-us",
+    "canonical": "https://shop.meross.com/products/matter-smart-plug-mss115-us",
+    "name": "Meross Matter Smart Wi-Fi Plug Mini, MSS115 (US/CA Version), 2 Pack – Meross Official Store",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://shop.meross.com/products/matter-smart-plug-mss315-us",
+    "at": "2026-12-27T01:21:01.619203+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://shop.meross.com/products/matter-smart-plug-mss315-us",
+    "canonical": "https://shop.meross.com/products/matter-smart-plug-mss315-us",
+    "name": "Meross Matter Smart Plug with Energy Monitor, MSS315, 4-Pack(US Versio – Meross Official Store",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://www.wyze.com/products/wyze-duo-cam-doorbell",
+    "at": "2026-12-27T01:21:01.619275+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.wyze.com/products/wyze-duo-cam-doorbell",
+    "canonical": "https://www.wyze.com/products/wyze-duo-cam-doorbell",
+    "name": "Dual, Battery-Powered Doorbell Camera | Wyze",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://www.wyze.com/products/wyze-battery-video-doorbell",
+    "at": "2026-12-27T01:21:01.619343+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.wyze.com/products/wyze-battery-video-doorbell",
+    "canonical": "https://www.wyze.com/products/wyze-battery-video-doorbell",
+    "name": "Wyze Battery Video Doorbell | 1536p HD+, Wire-Free, Smart",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://www.westpaw.com/products/toppl-treat-toy",
+    "at": "2026-12-27T01:21:04.194139+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.westpaw.com/products/toppl-treat-toy",
+    "canonical": "https://www.westpaw.com/products/toppl-treat-toy",
+    "name": "Toppl® Treat Toy | Viral Puzzle Enrichment Treat Dispenser | West Paw Toppl",
+    "availability": []
+  },
+  {
+    "url": "https://mushie.com/products/diaper-caddy",
+    "at": "2026-12-27T01:21:04.204571+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://mushie.com/products/diaper-caddy",
+    "canonical": "https://mushie.com/products/diaper-caddy",
+    "name": "Diaper Caddy – Mushie",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://www.bumkins.com/products/the-outfit-organizer-essential-5-piece-set-charcoal-check",
+    "at": "2026-12-27T01:21:04.387839+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.bumkins.com/products/the-outfit-organizer-essential-5-piece-set-charcoal-check",
+    "canonical": "https://www.bumkins.com/products/the-outfit-organizer-essential-5-piece-set-charcoal-check",
+    "name": "Grey Checkered Waterproof Packing Cubes + Travel Bag Set | Bumkins",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://mushie.com/products/extra-soft-muslin-changing-pad-cover",
+    "at": "2026-12-27T01:21:04.753772+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://mushie.com/products/extra-soft-muslin-changing-pad-cover",
+    "canonical": "https://mushie.com/products/extra-soft-muslin-changing-pad-cover",
+    "name": "Mushie Extra Soft Muslin Changing Pad Cover",
+    "availability": [
+      "InStock",
+      "OutOfStock"
+    ]
+  },
+  {
+    "url": "https://mushie.com/products/changing-pad-liner-3-pack",
+    "at": "2026-12-27T01:21:06.721222+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://mushie.com/products/changing-pad-liner-3-pack",
+    "canonical": "https://mushie.com/products/changing-pad-liner-3-pack",
+    "name": "Changing Pad Liners – Mushie",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://shop.meross.com/products/outdoor-wifi-outlet-with-2-outlets",
+    "at": "2026-12-27T01:21:06.744334+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://shop.meross.com/products/outdoor-wifi-outlet-with-2-outlets",
+    "canonical": "https://shop.meross.com/products/outdoor-wifi-outlet-with-2-outlets",
+    "name": "Meross Outdoor Smart Plug with 2 Grounded Outlets(US/CA Version) – Meross Official Store",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://shop.meross.com/products/smart-outdoor-dimmer-plug",
+    "at": "2026-12-27T01:21:06.767910+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://shop.meross.com/products/smart-outdoor-dimmer-plug",
+    "canonical": "https://shop.meross.com/products/smart-outdoor-dimmer-plug",
+    "name": "Meross Smart Outdoor Dimmer Plug, MPD100HK (US/CA Version) – Meross Official Store",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://shop.meross.com/products/smart-led-strip-lights-32-8ft",
+    "at": "2026-12-27T01:21:06.854568+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://shop.meross.com/products/smart-led-strip-lights-32-8ft",
+    "canonical": "https://shop.meross.com/products/smart-led-strip-lights-32-8ft",
+    "name": "Smart 32.8ft LED Strip Lights Works with Apple HomeKit – Meross Official Store",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://www.petkit.com/products/cat-litter-ramp",
+    "at": "2026-12-27T01:21:08.577421+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.petkit.com/products/cat-litter-ramp",
+    "canonical": "https://www.petkit.com/products/cat-litter-ramp",
+    "name": "Cat Litter Ramp for PETKIT Automatic Litter Boxes | Trap Litter & Solid Step Support",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://www.petkit.com/products/petkit-pura-max-fence",
+    "at": "2026-12-27T01:21:08.714878+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.petkit.com/products/petkit-pura-max-fence",
+    "canonical": "https://www.petkit.com/products/petkit-pura-max-fence",
+    "name": "PETKIT PuraMax Fence, PuraMax 2 replacement parts",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://www.bumkins.com/products/clear-travel-bag-3-pack-shells",
+    "at": "2026-12-27T01:21:08.746370+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.bumkins.com/products/clear-travel-bag-3-pack-shells",
+    "canonical": "https://www.bumkins.com/products/clear-travel-bag-3-pack-shells",
+    "name": "Clear Travel Bag 3 Pack: Shells – Bumkins",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://mushie.com/products/silicone-place-mat",
+    "at": "2026-12-27T01:21:08.996387+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://mushie.com/products/silicone-place-mat",
+    "canonical": "https://mushie.com/products/silicone-place-mat",
+    "name": "Mushie Baby Silicone Placemat",
+    "availability": [
+      "InStock",
+      "OutOfStock"
+    ]
+  },
+  {
+    "url": "https://mushie.com/products/splat-mat",
+    "at": "2026-12-27T01:21:10.786745+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://mushie.com/products/splat-mat",
+    "canonical": "https://mushie.com/products/splat-mat",
+    "name": "Splat Mat – Mushie",
+    "availability": [
+      "InStock",
+      "OutOfStock"
+    ]
+  },
+  {
+    "url": "https://www.wyze.com/products/wyze-cam-floodlight-pro",
+    "at": "2026-12-27T01:21:10.951404+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.wyze.com/products/wyze-cam-floodlight-pro",
+    "canonical": "https://www.wyze.com/products/wyze-cam-floodlight-pro",
+    "name": "Wyze Cam Floodlight Pro | Floodlight Camera Powered by AI",
+    "availability": [
+      "InStock",
+      "OutOfStock"
+    ]
+  },
+  {
+    "url": "https://www.wyze.com/products/wyze-battery-cam-pro",
+    "at": "2026-12-27T01:21:10.996888+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.wyze.com/products/wyze-battery-cam-pro",
+    "canonical": "https://www.wyze.com/products/wyze-battery-cam-pro",
+    "name": "Wyze Battery Cam Pro | 2.5K Wireless Outdoor Cam, Works w/Solar Panel",
+    "availability": [
+      "InStock",
+      "OutOfStock"
+    ]
+  },
+  {
+    "url": "https://www.wyze.com/products/wyze-cam-og",
+    "at": "2026-12-27T01:21:11.496435+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.wyze.com/products/wyze-cam-og",
+    "canonical": "https://www.wyze.com/products/wyze-cam-og",
+    "name": "Wyze Cam OG | 120° FOV Plug-in Security Cam with Spotlight",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://catdancer.com/product/cat-dancer/",
+    "at": "2026-12-27T01:21:13.386655+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://catdancer.com/product/cat-dancer/",
+    "canonical": "https://catdancer.com/product/cat-dancer/",
+    "name": "Cat Dancer - Cat Dancer Products",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://catdancer.com/product/cat-charmer/",
+    "at": "2026-12-27T01:21:13.654543+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://catdancer.com/product/cat-charmer/",
+    "canonical": "https://catdancer.com/product/cat-charmer/",
+    "name": "Cat Charmer - Cat Dancer Products",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://www.westpaw.com/products/bumi-tug-toy",
+    "at": "2026-12-27T01:21:14.162675+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.westpaw.com/products/bumi-tug-toy",
+    "canonical": "https://www.westpaw.com/products/bumi-tug-toy",
+    "name": "Bumi® Tug Toy | Tug of War Dog Toy | West Paw",
+    "availability": []
+  },
+  {
+    "url": "https://www.westpaw.com/products/jive-dog-ball",
+    "at": "2026-12-27T01:21:15.293215+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.westpaw.com/products/jive-dog-ball",
+    "canonical": "https://www.westpaw.com/products/jive-dog-ball",
+    "name": "Jive® Dog Ball | Durable Dog Ball | West Paw",
+    "availability": []
+  },
+  {
+    "url": "https://mushie.com/products/baby-food-freezer-tray",
+    "at": "2026-12-27T01:21:15.412935+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://mushie.com/products/baby-food-freezer-tray",
+    "canonical": "https://mushie.com/products/baby-food-freezer-tray",
+    "name": "Baby Food Freezer Tray – Mushie",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://mushie.com/products/silicone-baby-food-containers-3-pack",
+    "at": "2026-12-27T01:21:16.279583+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://mushie.com/products/silicone-baby-food-containers-3-pack",
+    "canonical": "https://mushie.com/products/silicone-baby-food-containers-3-pack",
+    "name": "Silicone Baby Food Containers – Mushie",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://mushie.com/products/silicone-puree-pouch-2-pack-blush",
+    "at": "2026-12-27T01:21:17.437631+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://mushie.com/products/silicone-puree-pouch-2-pack-blush",
+    "canonical": "https://mushie.com/products/silicone-puree-pouch-2-pack-blush",
+    "name": "Silicone Puree Pouch – Mushie",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://www.bumkins.com/products/reusable-snack-bag-4-pack-coastal",
+    "at": "2026-12-27T01:21:17.555576+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.bumkins.com/products/reusable-snack-bag-4-pack-coastal",
+    "canonical": "https://www.bumkins.com/products/reusable-snack-bag-4-pack-coastal",
+    "name": "Reusable Snack Bag 4 Pack: Coastal – Bumkins",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://us.switch-bot.com/products/switchbot-air-purifier",
+    "at": "2026-12-27T01:21:17.562126+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://us.switch-bot.com/products/switchbot-air-purifier",
+    "canonical": "https://us.switch-bot.com/products/switchbot-air-purifier",
+    "name": "SwitchBot Air Purifier | 93% Pet Hair Removal & HEPA Filtration | SwitchBot US",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://us.switch-bot.com/products/switchbot-evaporative-humidifier",
+    "at": "2026-12-27T01:21:18.126219+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://us.switch-bot.com/products/switchbot-evaporative-humidifier",
+    "canonical": "https://us.switch-bot.com/products/switchbot-evaporative-humidifier",
+    "name": "SwitchBot Evaporative Humidifier | SwitchBot US",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://www.wyze.com/products/wyze-bulb-color",
+    "at": "2026-12-27T01:21:19.565162+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.wyze.com/products/wyze-bulb-color",
+    "canonical": "https://www.wyze.com/products/wyze-bulb-color",
+    "name": "Wyze Color Bulbs | LED, Wifi & Dimmable Smart Light Bulbs",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://www.westpaw.com/products/seaflex-dog-bowl",
+    "at": "2026-12-27T01:21:19.680702+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.westpaw.com/products/seaflex-dog-bowl",
+    "canonical": "https://www.westpaw.com/products/seaflex-dog-bowl",
+    "name": "Seaflex Dog Bowl for Food or Water | Plastic Dog Bowl | West Paw",
+    "availability": []
+  },
+  {
+    "url": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
+    "at": "2026-12-27T01:21:20.428861+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
+    "canonical": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
+    "name": "PUROBOT MAX PRO 2 Self Cleaning Litter Box | AI Health Monitoring, OdorVoid™ Defense System & 17-Day Hands-Free – PETKIT",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://www.petkit.com/products/purobot-ultra",
+    "at": "2026-12-27T01:21:20.462138+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://www.petkit.com/products/purobot-ultra",
+    "canonical": "https://www.petkit.com/products/purobot-ultra",
+    "name": "Purobot Ultra Automatic Litter Box with AI Camera & Auto Waste Packing – PETKIT",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://mushie.com/products/hooded-towel",
+    "at": "2026-12-27T01:21:21.944527+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://mushie.com/products/hooded-towel",
+    "canonical": "https://mushie.com/products/hooded-towel",
+    "name": "Mushie Baby Hooded Towel",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://mushie.com/products/bear-poncho-towel",
+    "at": "2026-12-27T01:21:22.482534+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://mushie.com/products/bear-poncho-towel",
+    "canonical": "https://mushie.com/products/bear-poncho-towel",
+    "name": "Bear Poncho Towel – Mushie",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://mushie.com/products/bath-boats-original",
+    "at": "2026-12-27T01:21:22.783061+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://mushie.com/products/bath-boats-original",
+    "canonical": "https://mushie.com/products/bath-boats-original",
+    "name": "Bath Boats – Mushie",
+    "availability": [
+      "InStock"
+    ]
+  },
+  {
+    "url": "https://mushie.com/products/mold-free-bath-play-set-4-pack",
+    "at": "2026-12-27T01:21:22.996085+00:00",
+    "ok": true,
+    "status": "200",
+    "final": "https://mushie.com/products/mold-free-bath-play-set-4-pack",
+    "canonical": "https://mushie.com/products/mold-free-bath-play-set-4-pack",
+    "name": "Mold Free Bath Play Set – Mushie",
+    "availability": [
+      "InStock"
+    ]
+  }
+]

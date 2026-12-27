@@ -1,12 +1,13 @@
 import { rooms } from "../studio-rooms";
 
 export type Topic = { site: string; category: string; guide: string; title: string };
-export type Choice = { name: string; maker: string; condition: string; url: string; verified: string; detail: string };
+export type Choice = { name: string; maker: string; condition: string; url: string; asin: string; verified: string; detail: string };
 export type Ref = { id: string; site: string; title: string };
 export type Setup = Topic & Ref & {
   check: string; skip: string; options: Choice[]; guideTitle: string; source?: string; next?: Ref;
+  safety?: string; route?: string[]; question?: string;
 };
-export type Overview = Topic & Ref & { models: string[] };
+export type Overview = Topic & Ref & { options: Pick<Choice, "name" | "url" | "asin">[] };
 export function publication(site: string) {
   return rooms.find(room => room.id === site)!;
 }
@@ -27,7 +28,7 @@ export function matchSetup(row: Setup, q: string) {
   return matches(row, q, [row.guideTitle, row.check, row.skip, ...row.options.flatMap(o => [o.maker, o.name, o.condition, o.detail])]);
 }
 
-export type ExtraModel = Ref & Pick<Choice, "url" | "name" | "condition" | "maker">;
+export type ExtraModel = Ref & Pick<Choice, "url" | "name" | "condition" | "maker" | "asin">;
 export function matchModel(x: ExtraModel, query: string) {
   return matches({ ...x, guide: "", category: "" }, query, [x.name, x.condition, x.maker]);
 }

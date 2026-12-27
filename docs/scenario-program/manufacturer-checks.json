@@ -1,0 +1,1826 @@
+{
+  "https://store.ui.com/us/en/products/u7-outdoor": {
+    "at": "2026-12-27T01:22:11.002630+00:00",
+    "status": "200",
+    "name": "Access Point U7 Outdoor",
+    "canonical": "https://store.ui.com/us/en/products/u7-outdoor",
+    "final": "https://store.ui.com/us/en/products/u7-outdoor",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/u6-mesh": {
+    "at": "2026-12-27T01:22:11.272240+00:00",
+    "status": "200",
+    "name": "Access Point U6 Mesh",
+    "canonical": "https://store.ui.com/us/en/products/u6-mesh",
+    "final": "https://store.ui.com/us/en/products/u6-mesh",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/usw-lite-8-poe": {
+    "at": "2026-12-27T01:22:11.363351+00:00",
+    "status": "200",
+    "name": "Switch Lite 8 PoE",
+    "canonical": "https://store.ui.com/us/en/products/usw-lite-8-poe",
+    "final": "https://store.ui.com/us/en/products/usw-lite-8-poe",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/usw-flex-2-5g-8-poe": {
+    "at": "2026-12-27T01:22:13.256306+00:00",
+    "status": "200",
+    "name": "Switch Flex 2.5G PoE",
+    "canonical": "https://store.ui.com/us/en/products/usw-flex-2-5g-8-poe",
+    "final": "https://store.ui.com/us/en/products/usw-flex-2-5g-8-poe",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://us.aqara.com/products/motion-sensor-p1": {
+    "at": "2026-12-27T01:22:13.802456+00:00",
+    "status": "200",
+    "name": "Motion Sensor P1",
+    "canonical": "https://us.aqara.com/products/motion-sensor-p1",
+    "final": "https://us.aqara.com/products/motion-sensor-p1",
+    "availability": []
+  },
+  "https://us.aqara.com/products/motion-and-light-sensor-p2": {
+    "at": "2026-12-27T01:22:14.037588+00:00",
+    "status": "200",
+    "name": "Motion and Light Sensor P2",
+    "canonical": "https://us.aqara.com/products/motion-and-light-sensor-p2",
+    "final": "https://us.aqara.com/products/motion-and-light-sensor-p2",
+    "availability": []
+  },
+  "https://us.aqara.com/products/camera-e1": {
+    "at": "2026-12-27T01:22:15.983416+00:00",
+    "status": "200",
+    "name": "Camera E1",
+    "canonical": "https://us.aqara.com/products/camera-e1",
+    "final": "https://us.aqara.com/products/camera-e1",
+    "availability": []
+  },
+  "https://us.aqara.com/products/camera-g100": {
+    "at": "2026-12-27T01:22:16.335130+00:00",
+    "status": "200",
+    "name": "Camera G100",
+    "canonical": "https://us.aqara.com/products/camera-g100",
+    "final": "https://us.aqara.com/products/camera-g100",
+    "availability": []
+  },
+  "https://plugable.com/products/usbc-msth2": {
+    "at": "2026-12-27T01:22:16.795141+00:00",
+    "status": "200",
+    "name": "Plugable USB-C Dual 4K HDMI MST Display Adapter",
+    "canonical": "https://plugable.com/products/usbc-msth2",
+    "final": "https://plugable.com/products/usbc-msth2",
+    "availability": []
+  },
+  "https://plugable.com/products/usbc-6950-hdmi": {
+    "at": "2026-12-27T01:22:18.534680+00:00",
+    "status": "200",
+    "name": "Plugable USB Type-C Dual 4K HDMI and Gigabit Ethernet Adapter",
+    "canonical": "https://plugable.com/products/usbc-6950-hdmi",
+    "final": "https://plugable.com/products/usbc-6950-hdmi",
+    "availability": []
+  },
+  "https://www.twelvesouth.com/products/bookarc-flex": {
+    "at": "2026-12-27T01:22:18.930583+00:00",
+    "status": "200",
+    "name": "BookArc Flex",
+    "canonical": "https://www.twelvesouth.com/products/bookarc-flex",
+    "final": "https://www.twelvesouth.com/products/bookarc-flex",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://plugable.com/products/pt-standx": {
+    "at": "2026-12-27T01:22:19.980811+00:00",
+    "status": "200",
+    "name": "Plugable Portable Foldable iPad Tablet and Laptop Stand - TAA Compliant",
+    "canonical": "https://plugable.com/products/pt-standx",
+    "final": "https://plugable.com/products/pt-standx",
+    "availability": []
+  },
+  "https://petlibro.com/products/polar-wet-food-pet-feeder": {
+    "at": "2026-12-27T01:22:21.932549+00:00",
+    "status": "200",
+    "name": "Polar Smart Wet Food Feeder",
+    "canonical": "https://petlibro.com/products/polar-wet-food-pet-feeder",
+    "final": "https://petlibro.com/products/polar-wet-food-pet-feeder",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://petlibro.com/products/granary-wifi-dual-food-tray": {
+    "at": "2026-12-27T01:22:21.963258+00:00",
+    "status": "200",
+    "name": "Granary Smart Feeder Dual Bowl",
+    "canonical": "https://petlibro.com/products/granary-wifi-dual-food-tray",
+    "final": "https://petlibro.com/products/granary-wifi-dual-food-tray",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://petlibro.com/products/dockstream-battery-operated-water-fountain": {
+    "at": "2026-12-27T01:22:23.569450+00:00",
+    "status": "200",
+    "name": "Dockstream Cordless Fountain",
+    "canonical": "https://petlibro.com/products/dockstream-battery-operated-water-fountain",
+    "final": "https://petlibro.com/products/dockstream-battery-operated-water-fountain",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://petlibro.com/products/dockstream-rfid-smart-fountain": {
+    "at": "2026-12-27T01:22:25.277923+00:00",
+    "status": "200",
+    "name": "Dockstream RFID Smart Fountain",
+    "canonical": "https://petlibro.com/products/dockstream-rfid-smart-fountain",
+    "final": "https://petlibro.com/products/dockstream-rfid-smart-fountain",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://babybrezza.com/products/prowash-360": {
+    "at": "2026-12-27T01:22:25.342907+00:00",
+    "status": "200",
+    "name": "ProWash360™ Bottle Washer, Sterilizer and Dryer",
+    "canonical": "https://babybrezza.com/products/prowash-360",
+    "final": "https://babybrezza.com/products/prowash-360",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://babybrezza.com/products/breast-pump-rack-for-bottle-washer-pro": {
+    "at": "2026-12-27T01:22:26.496123+00:00",
+    "status": "200",
+    "name": "Breast Pump Rack For Bottle Washer Pro",
+    "canonical": "https://babybrezza.com/products/breast-pump-rack-for-bottle-washer-pro",
+    "final": "https://babybrezza.com/products/breast-pump-rack-for-bottle-washer-pro",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://mushie.com/products/silicone-baby-bottle-brush": {
+    "at": "2026-12-27T01:22:29.698403+00:00",
+    "status": "200",
+    "name": "Silicone Baby Bottle Brush",
+    "canonical": "https://mushie.com/products/silicone-baby-bottle-brush",
+    "final": "https://mushie.com/products/silicone-baby-bottle-brush",
+    "availability": [
+      "InStock",
+      "OutOfStock"
+    ]
+  },
+  "https://babybrezza.com/products/superquick-sterilizer-dryer": {
+    "at": "2026-12-27T01:22:29.123988+00:00",
+    "status": "200",
+    "name": "SuperQuick™ Baby Bottle Sterilizer and Dryer - Sterilizes &amp; Dries in just 10 Minutes",
+    "canonical": "https://babybrezza.com/products/superquick-sterilizer-dryer",
+    "final": "https://babybrezza.com/products/superquick-sterilizer-dryer",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://plugable.com/products/usbc-e2500pd": {
+    "at": "2026-12-27T01:22:28.843971+00:00",
+    "status": "200",
+    "name": "Plugable USB-C to 2.5 Gbps Ethernet Adapter with 100W USB-C Charging",
+    "canonical": "https://plugable.com/products/usbc-e2500pd",
+    "final": "https://plugable.com/products/usbc-e2500pd",
+    "availability": []
+  },
+  "https://plugable.com/products/usbc-e5000": {
+    "at": "2026-12-27T01:22:31.670158+00:00",
+    "status": "200",
+    "name": "Plugable USB-C to 5GbE Ethernet Adapter",
+    "canonical": "https://plugable.com/products/usbc-e5000",
+    "final": "https://plugable.com/products/usbc-e5000",
+    "availability": []
+  },
+  "https://store.ui.com/us/en/products/usw-flex-2-5g-5": {
+    "at": "2026-12-27T01:22:31.702279+00:00",
+    "status": "200",
+    "name": "Switch Flex Mini 2.5G",
+    "canonical": "https://store.ui.com/us/en/products/usw-flex-2-5g-5",
+    "final": "https://store.ui.com/us/en/products/usw-flex-2-5g-5",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/usw-flex-2-5g-8": {
+    "at": "2026-12-27T01:22:31.957749+00:00",
+    "status": "200",
+    "name": "Switch Flex 2.5G",
+    "canonical": "https://store.ui.com/us/en/products/usw-flex-2-5g-8",
+    "final": "https://store.ui.com/us/en/products/usw-flex-2-5g-8",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://us.aqara.com/products/hub-e1": {
+    "at": "2026-12-27T01:22:34.436405+00:00",
+    "status": "200",
+    "name": "Hub E1",
+    "canonical": "https://us.aqara.com/products/hub-e1",
+    "final": "https://us.aqara.com/products/hub-e1",
+    "availability": []
+  },
+  "https://us.aqara.com/products/hub-m100": {
+    "at": "2026-12-27T01:22:35.233159+00:00",
+    "status": "200",
+    "name": "Hub M100",
+    "canonical": "https://us.aqara.com/products/hub-m100",
+    "final": "https://us.aqara.com/products/hub-m100",
+    "availability": []
+  },
+  "https://us.aqara.com/products/presence-sensor-fp1e": {
+    "at": "2026-12-27T01:22:34.683964+00:00",
+    "status": "200",
+    "name": "Presence Sensor FP1E",
+    "canonical": "https://us.aqara.com/products/presence-sensor-fp1e",
+    "final": "https://us.aqara.com/products/presence-sensor-fp1e",
+    "availability": []
+  },
+  "https://us.aqara.com/products/wireless-mini-switch": {
+    "at": "2026-12-27T01:22:37.161062+00:00",
+    "status": "200",
+    "name": "Wireless Mini Switch",
+    "canonical": "https://us.aqara.com/products/wireless-mini-switch",
+    "final": "https://us.aqara.com/products/wireless-mini-switch",
+    "availability": []
+  },
+  "https://plugable.com/products/usb3-switch2": {
+    "at": "2026-12-27T01:22:37.149369+00:00",
+    "status": "200",
+    "name": "Plugable USB 3.0 Sharing Switch",
+    "canonical": "https://plugable.com/products/usb3-switch2",
+    "final": "https://plugable.com/products/usb3-switch2",
+    "availability": []
+  },
+  "https://plugable.com/products/usb3-hub7bc": {
+    "at": "2026-12-27T01:22:37.640994+00:00",
+    "status": "200",
+    "name": "USB 3.0 7-Port Charging Hub with 60W Power Adapter",
+    "canonical": "https://plugable.com/products/usb3-hub7bc",
+    "final": "https://plugable.com/products/usb3-hub7bc",
+    "availability": []
+  },
+  "https://www.twelvesouth.com/products/hoverbar-duo": {
+    "at": "2026-12-27T01:22:40.226844+00:00",
+    "status": "200",
+    "name": "Hoverbar Duo - Black",
+    "canonical": "https://www.twelvesouth.com/products/hoverbar-duo",
+    "final": "https://www.twelvesouth.com/products/hoverbar-duo",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.twelvesouth.com/products/curve-mini-dune": {
+    "at": "2026-12-27T01:22:39.731093+00:00",
+    "status": "200",
+    "name": "Curve Mini",
+    "canonical": "https://www.twelvesouth.com/products/curve-mini-dune",
+    "final": "https://www.twelvesouth.com/products/curve-mini-dune",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://petlibro.com/products/scout-smart-camera": {
+    "at": "2026-12-27T01:22:49.897009+00:00",
+    "status": "200",
+    "name": "Scout Smart Camera",
+    "canonical": "https://petlibro.com/products/scout-smart-camera",
+    "final": "https://petlibro.com/products/scout-smart-camera",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://petlibro.com/products/granary-2-vision-smart-feeder": {
+    "at": "2026-12-27T01:22:42.664982+00:00",
+    "status": "200",
+    "name": "Granary 2 Vision Smart Feeder",
+    "canonical": "https://petlibro.com/products/granary-2-vision-smart-feeder",
+    "final": "https://petlibro.com/products/granary-2-vision-smart-feeder",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://petlibro.com/products/petlibro-automatic-pet-water-fountain-3l-stainless-steel": {
+    "at": "2026-12-27T01:22:43.342896+00:00",
+    "status": "200",
+    "name": "Stainless Steel Fountain",
+    "canonical": "https://petlibro.com/products/petlibro-automatic-pet-water-fountain-3l-stainless-steel",
+    "final": "https://petlibro.com/products/petlibro-automatic-pet-water-fountain-3l-stainless-steel",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://petlibro.com/products/dockstream-2-smart-fountain": {
+    "at": "2026-12-27T01:22:46.103282+00:00",
+    "status": "200",
+    "name": "Dockstream 2 Smart Fountain",
+    "canonical": "https://petlibro.com/products/dockstream-2-smart-fountain",
+    "final": "https://petlibro.com/products/dockstream-2-smart-fountain",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://babybrezza.com/products/portable-travel-bottle-warmer": {
+    "at": "2026-12-27T01:22:46.706775+00:00",
+    "status": "200",
+    "name": "Superfast® Portable Bottle Warmer - Rechargeable Travel Warmer for Formula and Breastmilk",
+    "canonical": "https://babybrezza.com/products/portable-travel-bottle-warmer",
+    "final": "https://babybrezza.com/products/portable-travel-bottle-warmer",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://babybrezza.com/products/airswirl-bottle-warmer": {
+    "at": "2026-12-27T01:22:49.081740+00:00",
+    "status": "200",
+    "name": "AirSwirl® Bottle Warmer - Waterless Warmer for Formula and Breastmilk",
+    "canonical": "https://babybrezza.com/products/airswirl-bottle-warmer",
+    "final": "https://babybrezza.com/products/airswirl-bottle-warmer",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://ezpzfun.com/products/mini-mat": {
+    "at": "2026-12-27T01:22:50.493195+00:00",
+    "status": "200",
+    "name": "Mini Mat",
+    "canonical": "https://ezpzfun.com/products/mini-mat",
+    "final": "https://ezpzfun.com/products/mini-mat",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://mushie.com/products/silicone-suction-plate": {
+    "at": "2026-12-27T01:22:51.678043+00:00",
+    "status": "200",
+    "name": "Silicone Suction Plate",
+    "canonical": "https://mushie.com/products/silicone-suction-plate",
+    "final": "https://mushie.com/products/silicone-suction-plate",
+    "availability": [
+      "InStock",
+      "OutOfStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/u7-pro-wall": {
+    "at": "2026-12-27T01:22:52.167446+00:00",
+    "status": "200",
+    "name": "Access Point U7 Pro Wall",
+    "canonical": "https://store.ui.com/us/en/products/u7-pro-wall",
+    "final": "https://store.ui.com/us/en/products/u7-pro-wall",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/u7-lite": {
+    "at": "2026-12-27T01:22:52.836872+00:00",
+    "status": "200",
+    "name": "Access Point U7 Lite",
+    "canonical": "https://store.ui.com/us/en/products/u7-lite",
+    "final": "https://store.ui.com/us/en/products/u7-lite",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/ubb": {
+    "at": "2026-12-27T01:22:55.832760+00:00",
+    "status": "200",
+    "name": "Building-to-Building Bridge",
+    "canonical": "https://store.ui.com/us/en/products/ubb",
+    "final": "https://store.ui.com/us/en/products/ubb",
+    "availability": []
+  },
+  "https://store.ui.com/us/en/products/udb": {
+    "at": "2026-12-27T01:22:54.655826+00:00",
+    "status": "200",
+    "name": "UniFi Device Bridge",
+    "canonical": "https://store.ui.com/us/en/products/udb",
+    "final": "https://store.ui.com/us/en/products/udb",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://us.switch-bot.com/products/switchbot-bot": {
+    "at": "2026-12-27T01:22:55.719482+00:00",
+    "status": "200",
+    "name": "SwitchBot Bot",
+    "canonical": "https://us.switch-bot.com/products/switchbot-bot",
+    "final": "https://us.switch-bot.com/products/switchbot-bot",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://us.switch-bot.com/products/switchbot-hub-2": {
+    "at": "2026-12-27T01:22:59.401933+00:00",
+    "status": "200",
+    "name": "SwitchBot Hub 2",
+    "canonical": "https://us.switch-bot.com/products/switchbot-hub-2",
+    "final": "https://us.switch-bot.com/products/switchbot-hub-2",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://us.aqara.com/products/climate-sensor-w100": {
+    "at": "2026-12-27T01:22:58.349929+00:00",
+    "status": "200",
+    "name": "Climate Sensor W100",
+    "canonical": "https://us.aqara.com/products/climate-sensor-w100",
+    "final": "https://us.aqara.com/products/climate-sensor-w100",
+    "availability": []
+  },
+  "https://us.switch-bot.com/products/switchbot-indoor-outdoor-thermo-hygrometer": {
+    "at": "2026-12-27T01:22:58.735853+00:00",
+    "status": "200",
+    "name": "SwitchBot Indoor/Outdoor Thermo-Hygrometer",
+    "canonical": "https://us.switch-bot.com/products/switchbot-indoor-outdoor-thermo-hygrometer",
+    "final": "https://us.switch-bot.com/products/switchbot-indoor-outdoor-thermo-hygrometer",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://plugable.com/products/usbc-7in1e": {
+    "at": "2026-12-27T01:23:01.048613+00:00",
+    "status": "200",
+    "name": "Plugable USB-C 7-in-1 Hub with Ethernet",
+    "canonical": "https://plugable.com/products/usbc-7in1e",
+    "final": "https://plugable.com/products/usbc-7in1e",
+    "availability": []
+  },
+  "https://plugable.com/products/tbt4-udz": {
+    "at": "2026-12-27T01:23:01.765431+00:00",
+    "status": "200",
+    "name": "Plugable Thunderbolt™ 4 16-in-1 Docking Station for MacBook Air/Pro",
+    "canonical": "https://plugable.com/products/tbt4-udz",
+    "final": "https://plugable.com/products/tbt4-udz",
+    "availability": []
+  },
+  "https://plugable.com/products/usbc-nvme": {
+    "at": "2026-12-27T01:23:02.011364+00:00",
+    "status": "200",
+    "name": "Plugable USB 3.1 Gen 2 Tool-free NVMe Enclosure",
+    "canonical": "https://plugable.com/products/usbc-nvme",
+    "final": "https://plugable.com/products/usbc-nvme",
+    "availability": []
+  },
+  "https://plugable.com/products/usbc-sata-v": {
+    "at": "2026-12-27T01:23:03.743035+00:00",
+    "status": "200",
+    "name": "Plugable USB 3.1 Gen 2 SATA Vertical Hard Drive Dock",
+    "canonical": "https://plugable.com/products/usbc-sata-v",
+    "final": "https://plugable.com/products/usbc-sata-v",
+    "availability": []
+  },
+  "https://petlibro.com/products/cove-pet-placemat": {
+    "at": "2026-12-27T01:23:05.613576+00:00",
+    "status": "200",
+    "name": "Cove Placemat",
+    "canonical": "https://petlibro.com/products/cove-pet-placemat",
+    "final": "https://petlibro.com/products/cove-pet-placemat",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://petlibro.com/products/dockstream-2-splash-shield": {
+    "at": "2026-12-27T01:23:05.909617+00:00",
+    "status": "200",
+    "name": "Dockstream 2 Splash Shield",
+    "canonical": "https://petlibro.com/products/dockstream-2-splash-shield",
+    "final": "https://petlibro.com/products/dockstream-2-splash-shield",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://ruffwear.com/products/dog-harness-flagline": {
+    "at": "2026-12-27T01:23:06.606218+00:00",
+    "status": "200",
+    "name": "Flagline™ Dog Harness with Handle",
+    "canonical": "https://ruffwear.com/products/dog-harness-flagline",
+    "final": "https://ruffwear.com/products/dog-harness-flagline",
+    "availability": []
+  },
+  "https://ruffwear.com/products/hi-and-light-dog-harness": {
+    "at": "2026-12-27T01:23:07.609284+00:00",
+    "status": "200",
+    "name": "Hi & Light™ Lightweight Dog Harness",
+    "canonical": "https://ruffwear.com/products/hi-and-light-dog-harness",
+    "final": "https://ruffwear.com/products/hi-and-light-dog-harness",
+    "availability": []
+  },
+  "https://ezpzfun.com/products/tiny-cup": {
+    "at": "2026-12-27T01:23:10.216036+00:00",
+    "status": "200",
+    "name": "Baby-Led™ Tiny Cup",
+    "canonical": "https://ezpzfun.com/products/tiny-cup",
+    "final": "https://ezpzfun.com/products/tiny-cup",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://mushie.com/products/silicone-training-cup-straw": {
+    "at": "2026-12-27T01:23:08.910660+00:00",
+    "status": "200",
+    "name": "Silicone Training Cup + Straw",
+    "canonical": "https://mushie.com/products/silicone-training-cup-straw",
+    "final": "https://mushie.com/products/silicone-training-cup-straw",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://mushie.com/products/silicone-baby-bib": {
+    "at": "2026-12-27T01:23:10.440372+00:00",
+    "status": "200",
+    "name": "Silicone Baby Bib",
+    "canonical": "https://mushie.com/products/silicone-baby-bib",
+    "final": "https://mushie.com/products/silicone-baby-bib",
+    "availability": [
+      "InStock",
+      "OutOfStock"
+    ]
+  },
+  "https://mushie.com/products/long-sleeve-bib": {
+    "at": "2026-12-27T01:23:10.814930+00:00",
+    "status": "200",
+    "name": "Long Sleeve Bib",
+    "canonical": "https://mushie.com/products/long-sleeve-bib",
+    "final": "https://mushie.com/products/long-sleeve-bib",
+    "availability": [
+      "InStock",
+      "OutOfStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/ux7": {
+    "at": "2026-12-27T01:23:12.735573+00:00",
+    "status": "200",
+    "name": "UniFi Express 7",
+    "canonical": "https://store.ui.com/us/en/products/ux7",
+    "final": "https://store.ui.com/us/en/products/ux7",
+    "availability": []
+  },
+  "https://store.ui.com/us/en/products/ucg-ultra": {
+    "at": "2026-12-27T01:23:12.858281+00:00",
+    "status": "200",
+    "name": "Cloud Gateway Ultra",
+    "canonical": "https://store.ui.com/us/en/products/ucg-ultra",
+    "final": "https://store.ui.com/us/en/products/ucg-ultra",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://plugable.com/products/usb-wifiax": {
+    "at": "2026-12-27T01:23:12.840366+00:00",
+    "status": "200",
+    "name": "Plugable USB 3.0 Wi-Fi 6 AX1800 Wireless Adapter",
+    "canonical": "https://plugable.com/products/usb-wifiax",
+    "final": "https://plugable.com/products/usb-wifiax",
+    "availability": []
+  },
+  "https://plugable.com/products/usb3-e1000": {
+    "at": "2026-12-27T01:23:14.593860+00:00",
+    "status": "200",
+    "name": "Plugable USB 3.0 Gigabit Ethernet Adapter",
+    "canonical": "https://plugable.com/products/usb3-e1000",
+    "final": "https://plugable.com/products/usb3-e1000",
+    "availability": []
+  },
+  "https://us.aqara.com/products/smart-lock-u50": {
+    "at": "2026-12-27T01:23:14.823399+00:00",
+    "status": "200",
+    "name": "Smart Lock U50",
+    "canonical": "https://us.aqara.com/products/smart-lock-u50",
+    "final": "https://us.aqara.com/products/smart-lock-u50",
+    "availability": []
+  },
+  "https://us.aqara.com/products/smart-lock-u300": {
+    "at": "2026-12-27T01:23:14.659705+00:00",
+    "status": "200",
+    "name": "Smart Lock U300",
+    "canonical": "https://us.aqara.com/products/smart-lock-u300",
+    "final": "https://us.aqara.com/products/smart-lock-u300",
+    "availability": []
+  },
+  "https://us.aqara.com/products/camera-hub-g5-pro": {
+    "at": "2026-12-27T01:23:16.651419+00:00",
+    "status": "200",
+    "name": "Camera Hub G5 Pro",
+    "canonical": "https://us.aqara.com/products/camera-hub-g5-pro",
+    "final": "https://us.aqara.com/products/camera-hub-g5-pro",
+    "availability": []
+  },
+  "https://us.aqara.com/products/video-doorbell-g410": {
+    "at": "2026-12-27T01:23:16.761742+00:00",
+    "status": "200",
+    "name": "Doorbell Camera Hub G410",
+    "canonical": "https://us.aqara.com/products/video-doorbell-g410",
+    "final": "https://us.aqara.com/products/video-doorbell-g410",
+    "availability": []
+  },
+  "https://plugable.com/products/usbc-vameter3": {
+    "at": "2026-12-27T01:23:16.537316+00:00",
+    "status": "200",
+    "name": "Plugable USB-C Voltage & Amperage Meter for High Power Devices (240W EPR)",
+    "canonical": "https://plugable.com/products/usbc-vameter3",
+    "final": "https://plugable.com/products/usbc-vameter3",
+    "availability": []
+  },
+  "https://plugable.com/products/tbt4-240w-1m": {
+    "at": "2026-12-27T01:23:18.594628+00:00",
+    "status": "200",
+    "name": "Plugable Thunderbolt 4 240W EPR Cable (3.3ft/1m)",
+    "canonical": "https://plugable.com/products/tbt4-240w-1m",
+    "final": "https://plugable.com/products/tbt4-240w-1m",
+    "availability": []
+  },
+  "https://plugable.com/products/usb-audio": {
+    "at": "2026-12-27T01:23:18.672687+00:00",
+    "status": "200",
+    "name": "Plugable USB Audio Adapter",
+    "canonical": "https://plugable.com/products/usb-audio",
+    "final": "https://plugable.com/products/usb-audio",
+    "availability": []
+  },
+  "https://plugable.com/products/usb-bt5": {
+    "at": "2026-12-27T01:23:18.825318+00:00",
+    "status": "200",
+    "name": "Plugable USB Bluetooth 5.0 Adapter for PC Compatible with Windows",
+    "canonical": "https://plugable.com/products/usb-bt5",
+    "final": "https://plugable.com/products/usb-bt5",
+    "availability": []
+  },
+  "https://ruffwear.com/products/roamer-bungee-dog-leash": {
+    "at": "2026-12-27T01:23:20.580875+00:00",
+    "status": "200",
+    "name": "Roamer™ Bungee Dog Leash",
+    "canonical": "https://ruffwear.com/products/roamer-bungee-dog-leash",
+    "final": "https://ruffwear.com/products/roamer-bungee-dog-leash",
+    "availability": []
+  },
+  "https://ruffwear.com/products/switchbak-dog-leash": {
+    "at": "2026-12-27T01:23:20.541047+00:00",
+    "status": "200",
+    "name": "Switchbak™ Multi-Function Dog Leash",
+    "canonical": "https://ruffwear.com/products/switchbak-dog-leash",
+    "final": "https://ruffwear.com/products/switchbak-dog-leash",
+    "availability": []
+  },
+  "https://ruffwear.com/products/quencher-packable-dog-bowl": {
+    "at": "2026-12-27T01:23:20.613454+00:00",
+    "status": "200",
+    "name": "Quencher™ Packable Dog Bowl",
+    "canonical": "https://ruffwear.com/products/quencher-packable-dog-bowl",
+    "final": "https://ruffwear.com/products/quencher-packable-dog-bowl",
+    "availability": []
+  },
+  "https://ruffwear.com/products/trail-runner-bowl": {
+    "at": "2026-12-27T01:23:22.433190+00:00",
+    "status": "200",
+    "name": "Trail Runner™ Ultralight Dog Bowl",
+    "canonical": "https://ruffwear.com/products/trail-runner-bowl",
+    "final": "https://ruffwear.com/products/trail-runner-bowl",
+    "availability": []
+  },
+  "https://mushie.com/products/snack-cup": {
+    "at": "2026-12-27T01:23:22.557682+00:00",
+    "status": "200",
+    "name": "Snack Cup",
+    "canonical": "https://mushie.com/products/snack-cup",
+    "final": "https://mushie.com/products/snack-cup",
+    "availability": [
+      "InStock",
+      "OutOfStock"
+    ]
+  },
+  "https://mushie.com/products/lunchbox": {
+    "at": "2026-12-27T01:23:22.395807+00:00",
+    "status": "200",
+    "name": "Lunchbox",
+    "canonical": "https://mushie.com/products/lunchbox",
+    "final": "https://mushie.com/products/lunchbox",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://mushie.com/products/silicone-feeding-spoons-2-pack": {
+    "at": "2026-12-27T01:23:24.481981+00:00",
+    "status": "200",
+    "name": "Silicone Feeding Spoons",
+    "canonical": "https://mushie.com/products/silicone-feeding-spoons-2-pack",
+    "final": "https://mushie.com/products/silicone-feeding-spoons-2-pack",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://hellomockingbird.com/products/early-eaters-dishware-set": {
+    "at": "2026-12-27T01:31:11.110401+00:00",
+    "status": "200",
+    "name": "Early Eaters Dishware Set",
+    "canonical": "https://hellomockingbird.com/products/early-eaters-dishware-set",
+    "final": "https://hellomockingbird.com/products/early-eaters-dishware-set",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/unas-2": {
+    "at": "2026-12-27T01:23:25.303699+00:00",
+    "status": "200",
+    "name": "UNAS 2",
+    "canonical": "https://store.ui.com/us/en/products/unas-2",
+    "final": "https://store.ui.com/us/en/products/unas-2",
+    "availability": []
+  },
+  "https://store.ui.com/us/en/products/unas-pro": {
+    "at": "2026-12-27T01:23:27.231278+00:00",
+    "status": "200",
+    "name": "UNAS Pro",
+    "canonical": "https://store.ui.com/us/en/products/unas-pro",
+    "final": "https://store.ui.com/us/en/products/unas-pro",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/unvr-instant": {
+    "at": "2026-12-27T01:23:27.626208+00:00",
+    "status": "200",
+    "name": "Network Video Recorder Instant",
+    "canonical": "https://store.ui.com/us/en/products/unvr-instant",
+    "final": "https://store.ui.com/us/en/category/physical-security-nvr/collections/unvr-instant/products/unvr-instant",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/unvr": {
+    "at": "2026-12-27T01:23:27.739015+00:00",
+    "status": "200",
+    "name": "Network Video Recorder",
+    "canonical": "https://store.ui.com/us/en/products/unvr",
+    "final": "https://store.ui.com/us/en/products/unvr",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://us.aqara.com/products/led-bulb-t2-e26": {
+    "at": "2026-12-27T01:23:29.227794+00:00",
+    "status": "200",
+    "name": "LED Bulb T2 - E26",
+    "canonical": "https://us.aqara.com/products/led-bulb-t2-e26",
+    "final": "https://us.aqara.com/products/led-bulb-t2-e26",
+    "availability": []
+  },
+  "https://us.aqara.com/products/led-bulb-t2-gu10": {
+    "at": "2026-12-27T01:23:29.593173+00:00",
+    "status": "200",
+    "name": "LED Bulb T2 - GU10",
+    "canonical": "https://us.aqara.com/products/led-bulb-t2-gu10",
+    "final": "https://us.aqara.com/products/led-bulb-t2-gu10",
+    "availability": []
+  },
+  "https://us.aqara.com/products/cube-t1-pro": {
+    "at": "2026-12-27T01:23:29.639062+00:00",
+    "status": "200",
+    "name": "Cube T1 Pro",
+    "canonical": "https://us.aqara.com/products/cube-t1-pro",
+    "final": "https://us.aqara.com/products/cube-t1-pro",
+    "availability": []
+  },
+  "https://us.switch-bot.com/products/switchbot-remote": {
+    "at": "2026-12-27T01:23:31.268135+00:00",
+    "status": "200",
+    "name": "SwitchBot Remote",
+    "canonical": "https://us.switch-bot.com/products/switchbot-remote",
+    "final": "https://us.switch-bot.com/products/switchbot-remote",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://plugable.com/products/usbc-hdmi8k": {
+    "at": "2026-12-27T01:23:31.685359+00:00",
+    "status": "200",
+    "name": "Plugable HDMI 2.1 USB-C to HDMI Adapter, Supports 4K 144Hz or 8K 60Hz",
+    "canonical": "https://plugable.com/products/usbc-hdmi8k",
+    "final": "https://plugable.com/products/usbc-hdmi8k",
+    "availability": []
+  },
+  "https://plugable.com/products/usbc-cap60": {
+    "at": "2026-12-27T01:23:31.715360+00:00",
+    "status": "200",
+    "name": "Plugable Performance NIX USB 3.0/USB-C HDMI Streaming and Capture Card",
+    "canonical": "https://plugable.com/products/usbc-cap60",
+    "final": "https://plugable.com/products/usbc-cap60",
+    "availability": []
+  },
+  "https://www.twelvesouth.com/products/plugbug-find-my-120w": {
+    "at": "2026-12-27T01:23:33.643956+00:00",
+    "status": "200",
+    "name": "Plugbug Find My 120W",
+    "canonical": "https://www.twelvesouth.com/products/plugbug-find-my-120w",
+    "final": "https://www.twelvesouth.com/products/plugbug-find-my-120w",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.twelvesouth.com/products/cablestay": {
+    "at": "2026-12-27T01:23:34.787886+00:00",
+    "status": "200",
+    "name": "CableStay",
+    "canonical": "https://www.twelvesouth.com/products/cablestay",
+    "final": "https://www.twelvesouth.com/products/cablestay",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://ruffwear.com/products/quinzee-winter-dog-jacket": {
+    "at": "2026-12-27T01:23:33.992337+00:00",
+    "status": "200",
+    "name": "Quinzee™ Insulated Vest",
+    "canonical": "https://ruffwear.com/products/quinzee-winter-dog-jacket",
+    "final": "https://ruffwear.com/products/quinzee-winter-dog-jacket",
+    "availability": []
+  },
+  "https://ruffwear.com/products/vert-waterproof-insulated-dog-jacket": {
+    "at": "2026-12-27T01:23:35.634895+00:00",
+    "status": "200",
+    "name": "Vert™ Waterproof Insulated Vest",
+    "canonical": "https://ruffwear.com/products/vert-waterproof-insulated-dog-jacket",
+    "final": "https://ruffwear.com/products/vert-waterproof-insulated-dog-jacket",
+    "availability": []
+  },
+  "https://ruffwear.com/products/highlands-camping-dog-pad": {
+    "at": "2026-12-27T01:23:35.897013+00:00",
+    "status": "200",
+    "name": "Highlands™ Dog Pad",
+    "canonical": "https://ruffwear.com/products/highlands-camping-dog-pad",
+    "final": "https://ruffwear.com/products/highlands-camping-dog-pad",
+    "availability": []
+  },
+  "https://ruffwear.com/products/basecamp-bed": {
+    "at": "2026-12-27T01:23:36.766118+00:00",
+    "status": "200",
+    "name": "Basecamp™ Foldable Dog Bed",
+    "canonical": "https://ruffwear.com/products/basecamp-bed",
+    "final": "https://ruffwear.com/products/basecamp-bed",
+    "availability": []
+  },
+  "https://frida.com/products/grow-with-me-bathtub": {
+    "at": "2026-12-27T01:23:38.189084+00:00",
+    "status": "200",
+    "name": "4-in-1 Grow-With-Me Bath Tub",
+    "canonical": "https://frida.com/products/grow-with-me-bathtub",
+    "final": "https://frida.com/products/grow-with-me-bathtub",
+    "availability": []
+  },
+  "https://frida.com/products/soft-sink-baby-bath": {
+    "at": "2026-12-27T01:31:11.155289+00:00",
+    "status": "200",
+    "name": "Soft Sink Baby Bath",
+    "canonical": "https://frida.com/products/soft-sink-baby-bath",
+    "final": "https://frida.com/products/soft-sink-baby-bath",
+    "availability": []
+  },
+  "https://mushie.com/products/bath-rinse-cup": {
+    "at": "2026-12-27T01:23:38.809447+00:00",
+    "status": "200",
+    "name": "Bath Rinse Cup",
+    "canonical": "https://mushie.com/products/bath-rinse-cup",
+    "final": "https://mushie.com/products/bath-rinse-cup",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://frida.com/products/bath-sprayer": {
+    "at": "2026-12-27T01:23:40.172697+00:00",
+    "status": "200",
+    "name": "Control the Flow™ Bath Sprayer",
+    "canonical": "https://frida.com/products/bath-sprayer",
+    "final": "https://frida.com/products/bath-sprayer",
+    "availability": []
+  },
+  "https://store.ui.com/us/en/products/usw-aggregation": {
+    "at": "2026-12-27T01:23:41.299247+00:00",
+    "status": "200",
+    "name": "Switch Aggregation",
+    "canonical": "https://store.ui.com/us/en/products/usw-aggregation",
+    "final": "https://store.ui.com/us/en/products/usw-aggregation",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/usw-pro-xg-8-poe": {
+    "at": "2026-12-27T01:23:42.651349+00:00",
+    "status": "200",
+    "name": "Switch Pro XG 8 PoE",
+    "canonical": "https://store.ui.com/us/en/products/usw-pro-xg-8-poe",
+    "final": "https://store.ui.com/us/en/products/usw-pro-xg-8-poe",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/ucg-max": {
+    "at": "2026-12-27T01:31:14.477772+00:00",
+    "status": "200",
+    "name": "Cloud Gateway Max",
+    "canonical": "https://store.ui.com/us/en/products/ucg-max",
+    "final": "https://store.ui.com/us/en/category/cloud-gateways-compact/collections/cloud-gateway-max/products/ucg-max",
+    "availability": [
+      "OutOfStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/ucg-fiber": {
+    "at": "2026-12-27T01:23:45.477956+00:00",
+    "status": "200",
+    "name": "Cloud Gateway Fiber",
+    "canonical": "https://store.ui.com/us/en/products/ucg-fiber",
+    "final": "https://store.ui.com/us/en/category/cloud-gateways-compact/collections/cloud-gateway-fiber/products/ucg-fiber",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://us.switch-bot.com/products/switchbot-meter-plus": {
+    "at": "2026-12-27T01:23:50.812191+00:00",
+    "status": "200",
+    "name": "SwitchBot Meter Plus",
+    "canonical": "https://us.switch-bot.com/products/switchbot-meter-plus",
+    "final": "https://us.switch-bot.com/products/switchbot-meter-plus",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://us.switch-bot.com/products/switchbot-meter-pro-co2-monitor": {
+    "at": "2026-12-27T01:23:50.526716+00:00",
+    "status": "200",
+    "name": "SwitchBot Meter Pro (CO2 Monitor)",
+    "canonical": "https://us.switch-bot.com/products/switchbot-meter-pro-co2-monitor",
+    "final": "https://us.switch-bot.com/products/switchbot-meter-pro-co2-monitor",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://us.switch-bot.com/products/switchbot-universal-remote": {
+    "at": "2026-12-27T01:23:52.743778+00:00",
+    "status": "200",
+    "name": "SwitchBot Universal Remote",
+    "canonical": "https://us.switch-bot.com/products/switchbot-universal-remote",
+    "final": "https://us.switch-bot.com/products/switchbot-universal-remote",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://us.switch-bot.com/products/switchbot-hub-mini-matter-enabled": {
+    "at": "2026-12-27T01:23:52.799641+00:00",
+    "status": "200",
+    "name": "SwitchBot Hub Mini Matter Enabled",
+    "canonical": "https://us.switch-bot.com/products/switchbot-hub-mini-matter-enabled",
+    "final": "https://us.switch-bot.com/products/switchbot-hub-mini-matter-enabled",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://plugable.com/products/ud-ultc4k": {
+    "at": "2026-12-27T01:23:54.996303+00:00",
+    "status": "200",
+    "name": "Plugable USB-C Triple 4K Monitor Docking Station with 100W Laptop Charging",
+    "canonical": "https://plugable.com/products/ud-ultc4k",
+    "final": "https://plugable.com/products/ud-ultc4k",
+    "availability": []
+  },
+  "https://plugable.com/products/usbc-11in1e": {
+    "at": "2026-12-27T01:23:54.662536+00:00",
+    "status": "200",
+    "name": "Plugable 11-in-1 USB-C Hub 100W Pass-through, Dual Monitor 4K 60Hz HDMI",
+    "canonical": "https://plugable.com/products/usbc-11in1e",
+    "final": "https://plugable.com/products/usbc-11in1e",
+    "availability": []
+  },
+  "https://plugable.com/products/tbt4-hub3c": {
+    "at": "2026-12-27T01:23:56.487040+00:00",
+    "status": "200",
+    "name": "Plugable Thunderbolt 4 and USB4 Hub",
+    "canonical": "https://plugable.com/products/tbt4-hub3c",
+    "final": "https://plugable.com/products/tbt4-hub3c",
+    "availability": []
+  },
+  "https://plugable.com/products/usbc-2port": {
+    "at": "2026-12-27T01:23:56.889818+00:00",
+    "status": "200",
+    "name": "Plugable 2-Port USB Hub, USB-C to Dual USB-A 2.0",
+    "canonical": "https://plugable.com/products/usbc-2port",
+    "final": "https://plugable.com/products/usbc-2port",
+    "availability": []
+  },
+  "https://ruffwear.com/products/front-range-day-pack": {
+    "at": "2026-12-27T01:23:58.384729+00:00",
+    "status": "200",
+    "name": "Front Range® Day Pack",
+    "canonical": "https://ruffwear.com/products/front-range-day-pack",
+    "final": "https://ruffwear.com/products/front-range-day-pack",
+    "availability": []
+  },
+  "https://ruffwear.com/products/home-trail-hip-pack": {
+    "at": "2026-12-27T01:23:59.238606+00:00",
+    "status": "200",
+    "name": "Home Trail™ Hip Pack",
+    "canonical": "https://ruffwear.com/products/home-trail-hip-pack",
+    "final": "https://ruffwear.com/products/home-trail-hip-pack",
+    "availability": []
+  },
+  "https://ruffwear.com/products/polar-trex-winter-dog-boots-p15302": {
+    "at": "2026-12-27T01:24:00.371413+00:00",
+    "status": "200",
+    "name": "Polar Trex™ Winter Dog Boots",
+    "canonical": "https://ruffwear.com/products/polar-trex-winter-dog-boots-p15302",
+    "final": "https://ruffwear.com/products/polar-trex-winter-dog-boots-p15302",
+    "availability": []
+  },
+  "https://ruffwear.com/products/dog-socks-barkn-boot-liners": {
+    "at": "2026-12-27T01:24:03.046228+00:00",
+    "status": "200",
+    "name": "Bark’n Boot™ Dog Socks",
+    "canonical": "https://ruffwear.com/products/dog-socks-barkn-boot-liners",
+    "final": "https://ruffwear.com/products/dog-socks-barkn-boot-liners",
+    "availability": []
+  },
+  "https://hellomockingbird.com/products/mockingbird-travel-stroller": {
+    "at": "2026-12-27T01:31:13.824978+00:00",
+    "status": "200",
+    "name": "Mockingbird Travel Stroller",
+    "canonical": "https://hellomockingbird.com/products/mockingbird-travel-stroller",
+    "final": "https://hellomockingbird.com/products/mockingbird-travel-stroller",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://hellomockingbird.com/products/travel-bag": {
+    "at": "2026-12-27T01:31:16.378265+00:00",
+    "status": "200",
+    "name": "Travel Bag",
+    "canonical": "https://hellomockingbird.com/products/travel-bag",
+    "final": "https://hellomockingbird.com/products/travel-bag",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://hellomockingbird.com/products/stroller-cup-holder": {
+    "at": "2026-12-27T01:31:16.901843+00:00",
+    "status": "200",
+    "name": "Cup Holder",
+    "canonical": "https://hellomockingbird.com/products/stroller-cup-holder",
+    "final": "https://hellomockingbird.com/products/stroller-cup-holder",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://hellomockingbird.com/products/new-stroller-parent-organizer": {
+    "at": "2026-12-27T01:31:18.862362+00:00",
+    "status": "200",
+    "name": "Parent Organizer",
+    "canonical": "https://hellomockingbird.com/products/new-stroller-parent-organizer",
+    "final": "https://hellomockingbird.com/products/new-stroller-parent-organizer",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/u-poe-plus": {
+    "at": "2026-12-27T01:24:04.092896+00:00",
+    "status": "200",
+    "name": "UniFi PoE+ Adapter (30W)",
+    "canonical": "https://store.ui.com/us/en/products/u-poe-plus",
+    "final": "https://store.ui.com/us/en/category/accessories-poe-power/collections/pro-store-poe-and-power-adapters/products/u-poe-plus",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/u-poe-plus-plus": {
+    "at": "2026-12-27T01:24:05.044941+00:00",
+    "status": "200",
+    "name": "UniFi PoE++ Adapter (60W)",
+    "canonical": "https://store.ui.com/us/en/products/u-poe-plus-plus",
+    "final": "https://store.ui.com/us/en/category/accessories-poe-power/collections/pro-store-poe-and-power-adapters/products/u-poe-plus-plus",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.truecable.com/products/cat6-punch-down-keystone-jack-unshielded": {
+    "at": "2026-12-27T01:24:08.023219+00:00",
+    "status": "200",
+    "name": "Cat6 Punch Down Keystone Jack｜Unshielded",
+    "canonical": "https://www.truecable.com/products/cat6-punch-down-keystone-jack-unshielded",
+    "final": "https://www.truecable.com/products/cat6-punch-down-keystone-jack-unshielded",
+    "availability": []
+  },
+  "https://www.truecable.com/products/cat6-toolless-keystone-jack-unshielded": {
+    "at": "2026-12-27T01:24:06.155750+00:00",
+    "status": "200",
+    "name": "Cat6 Toolless Keystone Jack｜Unshielded",
+    "canonical": "https://www.truecable.com/products/cat6-toolless-keystone-jack-unshielded",
+    "final": "https://www.truecable.com/products/cat6-toolless-keystone-jack-unshielded",
+    "availability": []
+  },
+  "https://shop.meross.com/products/matter-smart-plug-mss115-us": {
+    "at": "2026-12-27T01:24:06.853472+00:00",
+    "status": "200",
+    "name": "Meross Matter Smart Wi-Fi Plug Mini, MSS115 (US/CA Version), 2 Pack – Meross Official Store",
+    "canonical": "https://shop.meross.com/products/matter-smart-plug-mss115-us",
+    "final": "https://shop.meross.com/products/matter-smart-plug-mss115-us",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://shop.meross.com/products/matter-smart-plug-mss315-us": {
+    "at": "2026-12-27T01:24:07.928181+00:00",
+    "status": "200",
+    "name": "Meross Matter Smart Plug with Energy Monitor, MSS315, 4-Pack(US Versio – Meross Official Store",
+    "canonical": "https://shop.meross.com/products/matter-smart-plug-mss315-us",
+    "final": "https://shop.meross.com/products/matter-smart-plug-mss315-us",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.wyze.com/products/wyze-duo-cam-doorbell": {
+    "at": "2026-12-27T01:24:09.526039+00:00",
+    "status": "200",
+    "name": "Dual, Battery-Powered Doorbell Camera | Wyze",
+    "canonical": "https://www.wyze.com/products/wyze-duo-cam-doorbell",
+    "final": "https://www.wyze.com/products/wyze-duo-cam-doorbell",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.wyze.com/products/wyze-battery-video-doorbell": {
+    "at": "2026-12-27T01:24:10.293902+00:00",
+    "status": "200",
+    "name": "Wyze Battery Video Doorbell | 1536p HD+, Wire-Free, Smart",
+    "canonical": "https://www.wyze.com/products/wyze-battery-video-doorbell",
+    "final": "https://www.wyze.com/products/wyze-battery-video-doorbell",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.keychron.com/products/keychron-b1-pro-ultra-slim-wireless-keyboard": {
+    "at": "2026-12-27T01:24:11.465239+00:00",
+    "status": "200",
+    "name": "Keychron B1 Pro Ultra-Slim Wireless Keyboard",
+    "canonical": "https://www.keychron.com/products/keychron-b1-pro-ultra-slim-wireless-keyboard",
+    "final": "https://www.keychron.com/products/keychron-b1-pro-ultra-slim-wireless-keyboard",
+    "availability": []
+  },
+  "https://www.keychron.com/products/keychron-k3-max-qmk-via-wireless-custom-mechanical-keyboard": {
+    "at": "2026-12-27T01:24:12.566506+00:00",
+    "status": "200",
+    "name": "Keychron K3 Max QMK/VIA Wireless Custom Mechanical Keyboard",
+    "canonical": "https://www.keychron.com/products/keychron-k3-max-qmk-via-wireless-custom-mechanical-keyboard",
+    "final": "https://www.keychron.com/products/keychron-k3-max-qmk-via-wireless-custom-mechanical-keyboard",
+    "availability": []
+  },
+  "https://www.keychron.com/products/keychron-m5-wireless-ergonomic-mouse": {
+    "at": "2026-12-27T01:24:13.108059+00:00",
+    "status": "200",
+    "name": "Keychron M5 Wireless Ergonomic Mouse",
+    "canonical": "https://www.keychron.com/products/keychron-m5-wireless-ergonomic-mouse",
+    "final": "https://www.keychron.com/products/keychron-m5-wireless-ergonomic-mouse",
+    "availability": []
+  },
+  "https://www.keychron.com/products/keychron-m6-wireless-mouse": {
+    "at": "2026-12-27T01:24:15.290546+00:00",
+    "status": "200",
+    "name": "Keychron M6 Wireless Mouse",
+    "canonical": "https://www.keychron.com/products/keychron-m6-wireless-mouse",
+    "final": "https://www.keychron.com/products/keychron-m6-wireless-mouse",
+    "availability": []
+  },
+  "https://www.westpaw.com/products/toppl-treat-toy": {
+    "at": "2026-12-27T01:24:14.783770+00:00",
+    "status": "200",
+    "name": "Toppl® Treat Toy | Viral Puzzle Enrichment Treat Dispenser | West Paw Toppl",
+    "canonical": "https://www.westpaw.com/products/toppl-treat-toy",
+    "final": "https://www.westpaw.com/products/toppl-treat-toy",
+    "availability": []
+  },
+  "https://www.westpaw.com/products/feast-mat": {
+    "at": "2026-12-27T01:24:15.730698+00:00",
+    "status": "200",
+    "name": "Bubbles Feast Mat",
+    "canonical": "https://www.westpaw.com/products/feast-mat",
+    "final": "https://www.westpaw.com/products/feast-mat",
+    "availability": []
+  },
+  "https://www.westpaw.com/products/rumbl-treat-toy": {
+    "at": "2026-12-27T01:24:17.145035+00:00",
+    "status": "200",
+    "name": "Rumbl",
+    "canonical": "https://www.westpaw.com/products/rumbl-treat-toy",
+    "final": "https://www.westpaw.com/products/rumbl-treat-toy",
+    "availability": []
+  },
+  "https://www.westpaw.com/products/tux-treat-toy": {
+    "at": "2026-12-27T01:24:17.211208+00:00",
+    "status": "200",
+    "name": "Tux",
+    "canonical": "https://www.westpaw.com/products/tux-treat-toy",
+    "final": "https://www.westpaw.com/products/tux-treat-toy",
+    "availability": []
+  },
+  "https://mushie.com/products/diaper-caddy": {
+    "at": "2026-12-27T01:24:17.645787+00:00",
+    "status": "200",
+    "name": "Diaper Caddy – Mushie",
+    "canonical": "https://mushie.com/products/diaper-caddy",
+    "final": "https://mushie.com/products/diaper-caddy",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.bumkins.com/products/the-outfit-organizer-essential-5-piece-set-charcoal-check": {
+    "at": "2026-12-27T01:24:19.082054+00:00",
+    "status": "200",
+    "name": "Grey Checkered Waterproof Packing Cubes + Travel Bag Set | Bumkins",
+    "canonical": "https://www.bumkins.com/products/the-outfit-organizer-essential-5-piece-set-charcoal-check",
+    "final": "https://www.bumkins.com/products/the-outfit-organizer-essential-5-piece-set-charcoal-check",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://mushie.com/products/extra-soft-muslin-changing-pad-cover": {
+    "at": "2026-12-27T01:24:19.033334+00:00",
+    "status": "200",
+    "name": "Mushie Extra Soft Muslin Changing Pad Cover",
+    "canonical": "https://mushie.com/products/extra-soft-muslin-changing-pad-cover",
+    "final": "https://mushie.com/products/extra-soft-muslin-changing-pad-cover",
+    "availability": [
+      "InStock",
+      "OutOfStock"
+    ]
+  },
+  "https://mushie.com/products/changing-pad-liner-3-pack": {
+    "at": "2026-12-27T01:24:19.624570+00:00",
+    "status": "200",
+    "name": "Changing Pad Liners – Mushie",
+    "canonical": "https://mushie.com/products/changing-pad-liner-3-pack",
+    "final": "https://mushie.com/products/changing-pad-liner-3-pack",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.truecable.com/products/cat6a-keystone-jack-coupler-unshielded": {
+    "at": "2026-12-27T01:24:21.057156+00:00",
+    "status": "200",
+    "name": "Cat6A Keystone Jack Coupler｜Unshielded",
+    "canonical": "https://www.truecable.com/products/cat6a-keystone-jack-coupler-unshielded",
+    "final": "https://www.truecable.com/products/cat6a-keystone-jack-coupler-unshielded",
+    "availability": []
+  },
+  "https://www.truecable.com/products/cat6a-inline-jack-coupler-unshielded": {
+    "at": "2026-12-27T01:24:21.098236+00:00",
+    "status": "200",
+    "name": "Cat6A Inline Coupler｜Unshielded",
+    "canonical": "https://www.truecable.com/products/cat6a-inline-jack-coupler-unshielded",
+    "final": "https://www.truecable.com/products/cat6a-inline-jack-coupler-unshielded",
+    "availability": []
+  },
+  "https://www.truecable.com/products/cat6-6a-rj45-pass-through-connectors-unshielded": {
+    "at": "2026-12-27T01:24:21.625131+00:00",
+    "status": "200",
+    "name": "Cat6/6A Pass Through RJ45 Connectors｜Unshielded",
+    "canonical": "https://www.truecable.com/products/cat6-6a-rj45-pass-through-connectors-unshielded",
+    "final": "https://www.truecable.com/products/cat6-6a-rj45-pass-through-connectors-unshielded",
+    "availability": []
+  },
+  "https://www.truecable.com/products/cat6-6a-standard-rj45-connectors-unshielded": {
+    "at": "2026-12-27T01:24:22.976629+00:00",
+    "status": "200",
+    "name": "Cat6/6A Standard RJ45 Connectors｜Unshielded",
+    "canonical": "https://www.truecable.com/products/cat6-6a-standard-rj45-connectors-unshielded",
+    "final": "https://www.truecable.com/products/cat6-6a-standard-rj45-connectors-unshielded",
+    "availability": []
+  },
+  "https://shop.meross.com/products/outdoor-wifi-outlet-with-2-outlets": {
+    "at": "2026-12-27T01:24:22.800016+00:00",
+    "status": "200",
+    "name": "Meross Outdoor Smart Plug with 2 Grounded Outlets(US/CA Version) – Meross Official Store",
+    "canonical": "https://shop.meross.com/products/outdoor-wifi-outlet-with-2-outlets",
+    "final": "https://shop.meross.com/products/outdoor-wifi-outlet-with-2-outlets",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://shop.meross.com/products/smart-outdoor-dimmer-plug": {
+    "at": "2026-12-27T01:24:23.399946+00:00",
+    "status": "200",
+    "name": "Meross Smart Outdoor Dimmer Plug, MPD100HK (US/CA Version) – Meross Official Store",
+    "canonical": "https://shop.meross.com/products/smart-outdoor-dimmer-plug",
+    "final": "https://shop.meross.com/products/smart-outdoor-dimmer-plug",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://us.aqara.com/products/led-strip-t2": {
+    "at": "2026-12-27T01:24:24.966327+00:00",
+    "status": "200",
+    "name": "LED Strip T2",
+    "canonical": "https://us.aqara.com/products/led-strip-t2",
+    "final": "https://us.aqara.com/products/led-strip-t2",
+    "availability": []
+  },
+  "https://shop.meross.com/products/smart-led-strip-lights-32-8ft": {
+    "at": "2026-12-27T01:24:24.817327+00:00",
+    "status": "200",
+    "name": "Smart 32.8ft LED Strip Lights Works with Apple HomeKit – Meross Official Store",
+    "canonical": "https://shop.meross.com/products/smart-led-strip-lights-32-8ft",
+    "final": "https://shop.meross.com/products/smart-led-strip-lights-32-8ft",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.keychron.com/products/keychron-v1-max-qmk-via-wireless-custom-mechanical-keyboard": {
+    "at": "2026-12-27T01:24:26.105161+00:00",
+    "status": "200",
+    "name": "Keychron V1 Max QMK/VIA Wireless Custom Mechanical Keyboard",
+    "canonical": "https://www.keychron.com/products/keychron-v1-max-qmk-via-wireless-custom-mechanical-keyboard",
+    "final": "https://www.keychron.com/products/keychron-v1-max-qmk-via-wireless-custom-mechanical-keyboard",
+    "availability": []
+  },
+  "https://www.keychron.com/products/keychron-v6-max-qmk-via-wireless-custom-mechanical-keyboard": {
+    "at": "2026-12-27T01:31:19.944020+00:00",
+    "status": "200",
+    "name": "Keychron V6 Max QMK/VIA Wireless Custom Mechanical Keyboard",
+    "canonical": "https://www.keychron.com/products/keychron-v6-max-qmk-via-wireless-custom-mechanical-keyboard",
+    "final": "https://www.keychron.com/products/keychron-v6-max-qmk-via-wireless-custom-mechanical-keyboard",
+    "availability": []
+  },
+  "https://www.keychron.com/products/keychron-q0-qmk-custom-number-pad": {
+    "at": "2026-12-27T01:31:21.882481+00:00",
+    "status": "200",
+    "name": "Keychron Q0 QMK Custom Number Pad",
+    "canonical": "https://www.keychron.com/products/keychron-q0-qmk-custom-number-pad",
+    "final": "https://www.keychron.com/products/keychron-q0-qmk-custom-number-pad",
+    "availability": []
+  },
+  "https://www.keychron.com/products/keychron-q0-max-qmk-custom-number-pad": {
+    "at": "2026-12-27T01:31:23.058516+00:00",
+    "status": "200",
+    "name": "Keychron Q0 Max QMK Wireless Custom Number Pad",
+    "canonical": "https://www.keychron.com/products/keychron-q0-max-qmk-custom-number-pad",
+    "final": "https://www.keychron.com/products/keychron-q0-max-qmk-custom-number-pad",
+    "availability": []
+  },
+  "https://www.petkit.com/products/cat-litter-ramp": {
+    "at": "2026-12-27T01:31:24.421453+00:00",
+    "status": "200",
+    "name": "Cat Litter Ramp for PETKIT Automatic Litter Boxes | Trap Litter & Solid Step Support",
+    "canonical": "https://www.petkit.com/products/cat-litter-ramp",
+    "final": "https://www.petkit.com/products/cat-litter-ramp",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.petkit.com/products/petkit-pura-max-fence": {
+    "at": "2026-12-27T01:31:25.510568+00:00",
+    "status": "200",
+    "name": "PETKIT PuraMax Fence, PuraMax 2 replacement parts",
+    "canonical": "https://www.petkit.com/products/petkit-pura-max-fence",
+    "final": "https://www.petkit.com/products/petkit-pura-max-fence",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://petlibro.com/products/granary-2-smart-feeder": {
+    "at": "2026-12-27T01:31:27.875923+00:00",
+    "status": "200",
+    "name": "Granary 2 Smart Feeder",
+    "canonical": "https://petlibro.com/products/granary-2-smart-feeder",
+    "final": "https://petlibro.com/products/granary-2-smart-feeder",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://petlibro.com/products/petlibro-granary-automatic-pet-feeder-with-camera": {
+    "at": "2026-12-27T01:31:28.957194+00:00",
+    "status": "200",
+    "name": "Granary Smart Camera Feeder",
+    "canonical": "https://petlibro.com/products/petlibro-granary-automatic-pet-feeder-with-camera",
+    "final": "https://petlibro.com/products/petlibro-granary-automatic-pet-feeder-with-camera",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.bumkins.com/products/clear-travel-bag-3-pack-shells": {
+    "at": "2026-12-27T01:31:30.303181+00:00",
+    "status": "200",
+    "name": "Clear Travel Bag 3 Pack: Shells – Bumkins",
+    "canonical": "https://www.bumkins.com/products/clear-travel-bag-3-pack-shells",
+    "final": "https://www.bumkins.com/products/clear-travel-bag-3-pack-shells",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.bumkins.com/products/wet-bag-wet-dry-bag-set-palm-daze": {
+    "at": "2026-12-27T01:31:31.315234+00:00",
+    "status": "200",
+    "name": "Wet Bag + Wet/Dry Bag Set: Palm Daze",
+    "canonical": "https://www.bumkins.com/products/wet-bag-wet-dry-bag-set-palm-daze",
+    "final": "https://www.bumkins.com/products/wet-bag-wet-dry-bag-set-palm-daze",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://mushie.com/products/silicone-place-mat": {
+    "at": "2026-12-27T01:31:32.826162+00:00",
+    "status": "200",
+    "name": "Mushie Baby Silicone Placemat",
+    "canonical": "https://mushie.com/products/silicone-place-mat",
+    "final": "https://mushie.com/products/silicone-place-mat",
+    "availability": [
+      "InStock",
+      "OutOfStock"
+    ]
+  },
+  "https://mushie.com/products/splat-mat": {
+    "at": "2026-12-27T01:31:33.668963+00:00",
+    "status": "200",
+    "name": "Splat Mat – Mushie",
+    "canonical": "https://mushie.com/products/splat-mat",
+    "final": "https://mushie.com/products/splat-mat",
+    "availability": [
+      "InStock",
+      "OutOfStock"
+    ]
+  },
+  "https://www.truecable.com/products/110-impact-tool": {
+    "at": "2026-12-27T01:31:35.162226+00:00",
+    "status": "200",
+    "name": "110 Impact Tool",
+    "canonical": "https://www.truecable.com/products/110-impact-tool",
+    "final": "https://www.truecable.com/products/110-impact-tool",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.truecable.com/products/handheld-termination-aid": {
+    "at": "2026-12-27T01:31:36.044715+00:00",
+    "status": "200",
+    "name": "Keystone Jack Punch Down Stand",
+    "canonical": "https://www.truecable.com/products/handheld-termination-aid",
+    "final": "https://www.truecable.com/products/handheld-termination-aid",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.truecable.com/products/rg6-compression-f-connectors": {
+    "at": "2026-12-27T01:31:38.571236+00:00",
+    "status": "200",
+    "name": "RG6 Compression F Connectors",
+    "canonical": "https://www.truecable.com/products/rg6-compression-f-connectors",
+    "final": "https://www.truecable.com/products/rg6-compression-f-connectors",
+    "availability": []
+  },
+  "https://www.truecable.com/products/rg6-coaxial-compression-tool": {
+    "at": "2026-12-27T01:31:38.534073+00:00",
+    "status": "200",
+    "name": "RG6 F Connector Compression Tool",
+    "canonical": "https://www.truecable.com/products/rg6-coaxial-compression-tool",
+    "final": "https://www.truecable.com/products/rg6-coaxial-compression-tool",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.wyze.com/products/wyze-cam-floodlight-pro": {
+    "at": "2026-12-27T01:31:41.345801+00:00",
+    "status": "200",
+    "name": "Wyze Cam Floodlight Pro | Floodlight Camera Powered by AI",
+    "canonical": "https://www.wyze.com/products/wyze-cam-floodlight-pro",
+    "final": "https://www.wyze.com/products/wyze-cam-floodlight-pro",
+    "availability": [
+      "InStock",
+      "OutOfStock"
+    ]
+  },
+  "https://www.wyze.com/products/wyze-battery-cam-pro": {
+    "at": "2026-12-27T01:31:41.645375+00:00",
+    "status": "200",
+    "name": "Wyze Battery Cam Pro | 2.5K Wireless Outdoor Cam, Works w/Solar Panel",
+    "canonical": "https://www.wyze.com/products/wyze-battery-cam-pro",
+    "final": "https://www.wyze.com/products/wyze-battery-cam-pro",
+    "availability": [
+      "InStock",
+      "OutOfStock"
+    ]
+  },
+  "https://www.wyze.com/products/wyze-cam-og": {
+    "at": "2026-12-27T01:31:44.878465+00:00",
+    "status": "200",
+    "name": "Wyze Cam OG | 120° FOV Plug-in Security Cam with Spotlight",
+    "canonical": "https://www.wyze.com/products/wyze-cam-og",
+    "final": "https://www.wyze.com/products/wyze-cam-og",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://us.aqara.com/products/camera-hub-g3": {
+    "at": "2026-12-27T01:31:44.125983+00:00",
+    "status": "200",
+    "name": "Camera Hub G3",
+    "canonical": "https://us.aqara.com/products/camera-hub-g3",
+    "final": "https://us.aqara.com/products/camera-hub-g3",
+    "availability": []
+  },
+  "https://www.keychron.com/products/keychron-m3-wireless-mouse": {
+    "at": "2026-12-27T01:31:47.408736+00:00",
+    "status": "200",
+    "name": "Keychron M3 Wireless Mouse",
+    "canonical": "https://www.keychron.com/products/keychron-m3-wireless-mouse",
+    "final": "https://www.keychron.com/products/keychron-m3-wireless-mouse",
+    "availability": []
+  },
+  "https://www.keychron.com/products/keychron-m3-mini-wireless-mouse": {
+    "at": "2026-12-27T01:31:48.126461+00:00",
+    "status": "200",
+    "name": "Keychron M3 Mini Wireless Mouse",
+    "canonical": "https://www.keychron.com/products/keychron-m3-mini-wireless-mouse",
+    "final": "https://www.keychron.com/products/keychron-m3-mini-wireless-mouse",
+    "availability": []
+  },
+  "https://www.twelvesouth.com/products/backpack-for-imac-studio-display": {
+    "at": "2026-12-27T01:31:50.543921+00:00",
+    "status": "200",
+    "name": "BackPack for iMac & Studio Display",
+    "canonical": "https://www.twelvesouth.com/products/backpack-for-imac-studio-display",
+    "final": "https://www.twelvesouth.com/products/backpack-for-imac-studio-display",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.keychron.com/products/keychron-desk-mat": {
+    "at": "2026-12-27T01:31:52.673435+00:00",
+    "status": "200",
+    "name": "Keychron Desk Mat",
+    "canonical": "https://www.keychron.com/products/keychron-desk-mat",
+    "final": "https://www.keychron.com/products/keychron-desk-mat",
+    "availability": []
+  },
+  "https://catdancer.com/product/cat-dancer/": {
+    "at": "2026-12-27T01:31:52.796650+00:00",
+    "status": "200",
+    "name": "Cat Dancer - Cat Dancer Products",
+    "canonical": "https://catdancer.com/product/cat-dancer/",
+    "final": "https://catdancer.com/product/cat-dancer/",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://catdancer.com/product/cat-charmer/": {
+    "at": "2026-12-27T01:31:55.010077+00:00",
+    "status": "200",
+    "name": "Cat Charmer - Cat Dancer Products",
+    "canonical": "https://catdancer.com/product/cat-charmer/",
+    "final": "https://catdancer.com/product/cat-charmer/",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.westpaw.com/products/bumi-tug-toy": {
+    "at": "2026-12-27T01:31:56.339239+00:00",
+    "status": "200",
+    "name": "Bumi® Tug Toy | Tug of War Dog Toy | West Paw",
+    "canonical": "https://www.westpaw.com/products/bumi-tug-toy",
+    "final": "https://www.westpaw.com/products/bumi-tug-toy",
+    "availability": []
+  },
+  "https://www.westpaw.com/products/jive-dog-ball": {
+    "at": "2026-12-27T01:31:57.467731+00:00",
+    "status": "200",
+    "name": "Jive® Dog Ball | Durable Dog Ball | West Paw",
+    "canonical": "https://www.westpaw.com/products/jive-dog-ball",
+    "final": "https://www.westpaw.com/products/jive-dog-ball",
+    "availability": []
+  },
+  "https://mushie.com/products/baby-food-freezer-tray": {
+    "at": "2026-12-27T01:31:58.779152+00:00",
+    "status": "200",
+    "name": "Baby Food Freezer Tray – Mushie",
+    "canonical": "https://mushie.com/products/baby-food-freezer-tray",
+    "final": "https://mushie.com/products/baby-food-freezer-tray",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://mushie.com/products/silicone-baby-food-containers-3-pack": {
+    "at": "2026-12-27T01:31:59.670664+00:00",
+    "status": "200",
+    "name": "Silicone Baby Food Containers – Mushie",
+    "canonical": "https://mushie.com/products/silicone-baby-food-containers-3-pack",
+    "final": "https://mushie.com/products/silicone-baby-food-containers-3-pack",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://mushie.com/products/silicone-puree-pouch-2-pack-blush": {
+    "at": "2026-12-27T01:32:01.118888+00:00",
+    "status": "200",
+    "name": "Silicone Puree Pouch – Mushie",
+    "canonical": "https://mushie.com/products/silicone-puree-pouch-2-pack-blush",
+    "final": "https://mushie.com/products/silicone-puree-pouch-2-pack-blush",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.bumkins.com/products/reusable-snack-bag-4-pack-coastal": {
+    "at": "2026-12-27T01:32:02.036385+00:00",
+    "status": "200",
+    "name": "Reusable Snack Bag 4 Pack: Coastal – Bumkins",
+    "canonical": "https://www.bumkins.com/products/reusable-snack-bag-4-pack-coastal",
+    "final": "https://www.bumkins.com/products/reusable-snack-bag-4-pack-coastal",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://plugable.com/products/usbc-e1000": {
+    "at": "2026-12-27T01:32:03.609088+00:00",
+    "status": "200",
+    "name": "Plugable USB-C Gigabit Ethernet Adapter",
+    "canonical": "https://plugable.com/products/usbc-e1000",
+    "final": "https://plugable.com/products/usbc-e1000",
+    "availability": []
+  },
+  "https://plugable.com/products/usb3-hub3me": {
+    "at": "2026-12-27T01:32:04.362160+00:00",
+    "status": "200",
+    "name": "Plugable USB 3.0 3-Port Bus Powered Hub with Gigabit Ethernet",
+    "canonical": "https://plugable.com/products/usb3-hub3me",
+    "final": "https://plugable.com/products/usb3-hub3me",
+    "availability": []
+  },
+  "https://store.ui.com/us/en/products/udm-pro": {
+    "at": "2026-12-27T01:32:07.424363+00:00",
+    "status": "200",
+    "name": "Dream Machine Pro",
+    "canonical": "https://store.ui.com/us/en/products/udm-pro",
+    "final": "https://store.ui.com/us/en/products/udm-pro",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://store.ui.com/us/en/products/udm-se": {
+    "at": "2026-12-27T01:32:07.392221+00:00",
+    "status": "200",
+    "name": "Dream Machine Special Edition",
+    "canonical": "https://store.ui.com/us/en/products/udm-se",
+    "final": "https://store.ui.com/us/en/products/udm-se",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://us.switch-bot.com/products/switchbot-air-purifier": {
+    "at": "2026-12-27T01:32:09.932175+00:00",
+    "status": "200",
+    "name": "SwitchBot Air Purifier | 93% Pet Hair Removal & HEPA Filtration | SwitchBot US",
+    "canonical": "https://us.switch-bot.com/products/switchbot-air-purifier",
+    "final": "https://us.switch-bot.com/products/switchbot-air-purifier",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://us.switch-bot.com/products/switchbot-evaporative-humidifier": {
+    "at": "2026-12-27T01:32:09.994043+00:00",
+    "status": "200",
+    "name": "SwitchBot Evaporative Humidifier | SwitchBot US",
+    "canonical": "https://us.switch-bot.com/products/switchbot-evaporative-humidifier",
+    "final": "https://us.switch-bot.com/products/switchbot-evaporative-humidifier",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://us.switch-bot.com/products/switchbot-plug-mini-homekit-enabled": {
+    "at": "2026-12-27T01:32:12.549720+00:00",
+    "status": "200",
+    "name": "SwitchBot Plug Mini (HomeKit Enabled)",
+    "canonical": "https://us.switch-bot.com/products/switchbot-plug-mini-homekit-enabled",
+    "final": "https://us.switch-bot.com/products/switchbot-plug-mini-homekit-enabled",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.wyze.com/products/wyze-bulb-color": {
+    "at": "2026-12-27T01:32:12.624797+00:00",
+    "status": "200",
+    "name": "Wyze Color Bulbs | LED, Wifi & Dimmable Smart Light Bulbs",
+    "canonical": "https://www.wyze.com/products/wyze-bulb-color",
+    "final": "https://www.wyze.com/products/wyze-bulb-color",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://plugable.com/products/usb3-tran": {
+    "at": "2026-12-27T01:32:14.902314+00:00",
+    "status": "200",
+    "name": "Plugable USB 3.0 Windows SuperSpeed Transfer Cable",
+    "canonical": "https://plugable.com/products/usb3-tran",
+    "final": "https://plugable.com/products/usb3-tran",
+    "availability": []
+  },
+  "https://plugable.com/products/usb2-switch2": {
+    "at": "2026-12-27T01:32:14.871466+00:00",
+    "status": "200",
+    "name": "Plugable USB 2.0 Sharing Switch",
+    "canonical": "https://plugable.com/products/usb2-switch2",
+    "final": "https://plugable.com/products/usb2-switch2",
+    "availability": []
+  },
+  "https://plugable.com/products/usb3-hub10c2": {
+    "at": "2026-12-27T01:32:17.889486+00:00",
+    "status": "200",
+    "name": "Plugable USB 3.0 10-Port Hub with 50W Power Adapter",
+    "canonical": "https://plugable.com/products/usb3-hub10c2",
+    "final": "https://plugable.com/products/usb3-hub10c2",
+    "availability": []
+  },
+  "https://plugable.com/products/usb3-hub7c": {
+    "at": "2026-12-27T01:32:17.085749+00:00",
+    "status": "200",
+    "name": "USB 3.0 7-Port Hub with 2 BC 1.2 Charging Ports and 36W Power Adapter",
+    "canonical": "https://plugable.com/products/usb3-hub7c",
+    "final": "https://plugable.com/products/usb3-hub7c",
+    "availability": []
+  },
+  "https://ruffwear.com/products/great-basin-bowl": {
+    "at": "2026-12-27T01:32:19.411197+00:00",
+    "status": "200",
+    "name": "Great Basin™ Dog Bowl",
+    "canonical": "https://ruffwear.com/products/great-basin-bowl",
+    "final": "https://ruffwear.com/products/great-basin-bowl",
+    "availability": []
+  },
+  "https://www.westpaw.com/products/seaflex-dog-bowl": {
+    "at": "2026-12-27T01:32:20.324634+00:00",
+    "status": "200",
+    "name": "Seaflex Dog Bowl for Food or Water | Plastic Dog Bowl | West Paw",
+    "canonical": "https://www.westpaw.com/products/seaflex-dog-bowl",
+    "final": "https://www.westpaw.com/products/seaflex-dog-bowl",
+    "availability": []
+  },
+  "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera": {
+    "at": "2026-12-27T01:32:21.876068+00:00",
+    "status": "200",
+    "name": "PUROBOT MAX PRO 2 Self Cleaning Litter Box | AI Health Monitoring, OdorVoid™ Defense System & 17-Day Hands-Free – PETKIT",
+    "canonical": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
+    "final": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://www.petkit.com/products/purobot-ultra": {
+    "at": "2026-12-27T01:32:22.807586+00:00",
+    "status": "200",
+    "name": "Purobot Ultra Automatic Litter Box with AI Camera & Auto Waste Packing – PETKIT",
+    "canonical": "https://www.petkit.com/products/purobot-ultra",
+    "final": "https://www.petkit.com/products/purobot-ultra",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://mushie.com/products/hooded-towel": {
+    "at": "2026-12-27T01:32:24.129360+00:00",
+    "status": "200",
+    "name": "Mushie Baby Hooded Towel",
+    "canonical": "https://mushie.com/products/hooded-towel",
+    "final": "https://mushie.com/products/hooded-towel",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://mushie.com/products/bear-poncho-towel": {
+    "at": "2026-12-27T01:32:25.109435+00:00",
+    "status": "200",
+    "name": "Bear Poncho Towel – Mushie",
+    "canonical": "https://mushie.com/products/bear-poncho-towel",
+    "final": "https://mushie.com/products/bear-poncho-towel",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://mushie.com/products/bath-boats-original": {
+    "at": "2026-12-27T01:32:26.408924+00:00",
+    "status": "200",
+    "name": "Bath Boats – Mushie",
+    "canonical": "https://mushie.com/products/bath-boats-original",
+    "final": "https://mushie.com/products/bath-boats-original",
+    "availability": [
+      "InStock"
+    ]
+  },
+  "https://mushie.com/products/mold-free-bath-play-set-4-pack": {
+    "at": "2026-12-27T01:32:27.378074+00:00",
+    "status": "200",
+    "name": "Mold Free Bath Play Set – Mushie",
+    "canonical": "https://mushie.com/products/mold-free-bath-play-set-4-pack",
+    "final": "https://mushie.com/products/mold-free-bath-play-set-4-pack",
+    "availability": [
+      "InStock"
+    ]
+  }
+}

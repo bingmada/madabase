@@ -113,3 +113,22 @@
 @media(max-width:640px) {
   .su-case .su-option[data-selected=true] { order: -1 }
 }
+.su .su-disclosure { margin: .45rem 0 1rem; font-size: .89rem }
+.su-rooms .su-shortcuts,.su-projects .su-tile .su-links { display:grid; grid-template-columns:minmax(0,1fr); gap:.5rem }
+.su-rooms .su-tile { padding: 1rem }
+.su-projects .su-tile h2 { margin:.7rem 0 1rem; font-size:clamp(1.25rem,2.2vw,1.65rem) }
+.su-projects .su-links { border-top:1px solid var(--hair); padding-top:.65rem }
+.su-case { background:linear-gradient(125deg,color-mix(in srgb,var(--glow) 7%,transparent),transparent 42%),var(--panel) }
+.su-case>h3 { margin-top:1rem }
+.su-route { display:flex; flex-wrap:wrap; padding:0; list-style:none; color:var(--fg); font: 500 .94rem/1.65 Plex,monospace; gap:.6rem }
+.su-route li { padding:.35rem .5rem; background:var(--su-wash); border-radius:.55rem }
+.su-route span { padding-right:.7rem; color:var(--accent) }
+.su-calc { min-width:0; margin:1.2rem 0; border:1px solid var(--hair); border-radius:1rem; padding:1rem; background:var(--su-wash) }
+.su-calc legend { font-weight:800; padding-inline:.4rem }
+.su-calc>div { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr)); gap:1rem; max-width:46rem }
+.su-calc label { display:grid; align-content:space-between; gap:.35rem; font-size:.92rem }
+.su-calc output { display:block; margin-top:.9rem; font-weight:700; max-width:66ch }
+@media(max-width:640px) {
+  .su-rooms { grid-template-columns: minmax(0,1fr) }
+  .su-rooms .su-shortcuts>div { grid-template-columns: 32% minmax(0,1fr) }
+}

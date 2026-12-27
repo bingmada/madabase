@@ -1,74 +1,41 @@
 {
-  "recordedAt": "2026-12-27 Asia/Shanghai",
-  "scope": "Local standalone only. No production receipt or search notification.",
+  "release": "setups-20261227",
+  "scope": "Local QA of both production archives",
   "baseline": "index-20261226",
-  "addresses": 1063,
-  "through0": {
-    "files": {
-      "main-runtime.tgz": {
-        "bytes": 32623374,
-        "sha256": "ab3f58cb47e23a37bcde9b2b0a23e297c8894cded5eeea8b80b99e72d7a156a8"
-      },
-      "affiliate-runtime.tgz": {
-        "bytes": 65353753,
-        "sha256": "4607966e44d8e28e6457e136cedf7d57d078956874cb96e5a0179ff8b86607df"
-      }
+  "artifacts": {
+    "main": {
+      "buildId": "4OzewgfNE4RPOmcvLMBKv",
+      "sha256": "620d6e694c03ff4184572cd1756a968b781bdd8e73589abd60a11064ea4cc4d5",
+      "bytes": 32813106,
+      "distDir": ".next-release",
+      "archivePath": "apps/main/.release/main-runtime.tgz",
+      "archiveFiles": 5084,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
     },
-    "diff": {
-      "title": 0,
-      "h1": 0,
-      "references": 0,
-      "meta": 0,
-      "robots": 0,
-      "script": 0,
-      "merchants": 0,
-      "status": 0,
-      "pageContent": 0,
-      "lostLinks": 0,
-      "pageTypesWithMainContentChanges": {}
-    },
-    "checks": [
-      "Local setup checks passed through 0"
-    ]
+    "affiliate": {
+      "buildId": "2MVVsCR7Rs0hT4axz34iU",
+      "sha256": "96206fe3d3b49596aaf7e804902afbe4f8a5707035f91a240dcf628da77eb05b",
+      "bytes": 65449069,
+      "distDir": ".next-release",
+      "archivePath": "apps/affiliate/.release/affiliate-runtime.tgz",
+      "archiveFiles": 6368,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    }
   },
-  "through10": {
-    "files": {
-      "main-runtime.tgz": {
-        "bytes": 32777788,
-        "sha256": "b5d79460af3a977d475bd629fd044eb929aacfbd6f999242a4ba52739232fba8"
-      },
-      "affiliate-runtime.tgz": {
-        "bytes": 65435612,
-        "sha256": "5f229bc9474cc9a23d9da063da050fb6fe98703d1233b9c006125261ab795e57"
-      }
-    },
-    "diff": {
-      "title": 0,
-      "h1": 0,
-      "references": 0,
-      "meta": 0,
-      "robots": 0,
-      "script": 0,
-      "merchants": 0,
-      "status": 0,
-      "pageContent": 120,
-      "lostLinks": 0,
-      "pageTypesWithMainContentChanges": {
-        "home": 7,
-        "categories": 15,
-        "guides": 98
-      }
-    },
-    "checks": [
-      "madabase.com 14 entries",
-      "network.madabase.com 188 entries",
-      "homeoffice.madabase.com 234 entries",
-      "smarthome.madabase.com 229 entries",
-      "baby.madabase.com 227 entries",
-      "pets.madabase.com 176 entries",
-      "Local setup checks passed through 10"
-    ]
-  },
+  "priorPages": 1063,
+  "checkedPages": 1069,
+  "resources": 128,
+  "sitemaps": 6,
+  "setups": 100,
+  "priorUSAsins": 453,
+  "addedUSAsins": 200,
+  "duplicates": 0,
+  "reviewed": 200,
+  "manufacturerRechecks": 38,
+  "shoppingTests": 16,
+  "commerceTests": 60,
   "browser": {
     "visits": [
       [
@@ -122,99 +89,5 @@
     ],
     "errors": []
   },
-  "rooms": {
-    "smarthome.madabase.com": 4,
-    "network.madabase.com": 3,
-    "homeoffice.madabase.com": 3,
-    "baby.madabase.com": 3,
-    "pets.madabase.com": 3
-  },
-  "waves": [
-    {
-      "wave": 1,
-      "count": 20,
-      "http200": 20,
-      "needsLiveCheck": 0
-    },
-    {
-      "wave": 2,
-      "count": 20,
-      "http200": 20,
-      "needsLiveCheck": 0
-    },
-    {
-      "wave": 3,
-      "count": 20,
-      "http200": 20,
-      "needsLiveCheck": 0
-    },
-    {
-      "wave": 4,
-      "count": 20,
-      "http200": 20,
-      "needsLiveCheck": 0
-    },
-    {
-      "wave": 5,
-      "count": 20,
-      "http200": 20,
-      "needsLiveCheck": 0
-    },
-    {
-      "wave": 6,
-      "count": 20,
-      "http200": 20,
-      "needsLiveCheck": 0
-    },
-    {
-      "wave": 7,
-      "count": 20,
-      "http200": 11,
-      "needsLiveCheck": 9
-    },
-    {
-      "wave": 8,
-      "count": 20,
-      "http200": 12,
-      "needsLiveCheck": 8
-    },
-    {
-      "wave": 9,
-      "count": 20,
-      "http200": 9,
-      "needsLiveCheck": 11
-    },
-    {
-      "wave": 10,
-      "count": 20,
-      "http200": 10,
-      "needsLiveCheck": 10
-    }
-  ],
-  "guideTopics": 355,
-  "cases": 100,
-  "models": 200,
-  "brands": 20,
-  "commercialTests": {
-    "passed": true,
-    "models": 128,
-    "firstNineEligible": true,
-    "allFiveCategories": true,
-    "heldModelsSearchable": true,
-    "privacyValidation": true,
-    "crossHostCanonicalJoin": true,
-    "timeOrderedJoin": true,
-    "legacyReportIsolated": true
-  },
-  "shopping": {
-    "passed": true,
-    "meshModels": 9,
-    "knownTwo10GModels": 2,
-    "unknownRetailPacksExcluded": true,
-    "urlStateRoundTrip": true,
-    "maxThreeAndUnknownRejected": true,
-    "compactLibraryAllSites": true,
-    "strictEventPositions": true
-  },
-  "decisionTools": "{ wiringCases: 5184, modelChecks: 'passed', scopeAndPrivacy: 'passed' }"
+  "searchCandidates": 125
 }
