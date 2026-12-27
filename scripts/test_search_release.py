@@ -31,8 +31,21 @@ class TransportTests(unittest.TestCase):
     @patch.object(sr.subprocess, "run")
     def test_persistent_get_timeout_is_reported(self, run):
         run.return_value = sr.subprocess.CompletedProcess([], 28, b"")
-        with self.assertRaisesRegex(ValueError, "curl error 28"):
+        with self.assertRaisesRegex(sr.InterruptedRead, "curl error 28"):
             sr.request("https://madabase.com/")
+        self.assertEqual(run.call_count, 4)
+
+    @patch.object(sr.subprocess, "run")
+    def test_http_error_on_post_cannot_trigger_a_read_retry(self, run):
+        run.return_value = sr.subprocess.CompletedProcess([], 0, b"gateway unavailable\n503")
+        self.assertEqual(sr.request(sr.ENDPOINT, {"host": "madabase.com"})[0], 503)
+        self.assertEqual(run.call_count, 1)
+
+    @patch.object(sr.subprocess, "run")
+    def test_failed_public_gateway_is_a_read_failure(self, run):
+        run.return_value = sr.subprocess.CompletedProcess([], 0, b"gateway unavailable\n503")
+        with self.assertRaisesRegex(sr.InterruptedRead, "HTTP 503"):
+            sr.request("https://madabase.com/example")
         self.assertEqual(run.call_count, 4)
 
     @patch.object(sr.subprocess, "run")
@@ -203,6 +216,39 @@ class ReleaseTests(unittest.TestCase):
                 self.run_job()
         self.assertEqual(len(self.calls),1)
         self.assertEqual(sr.read(self.out/f"indexnow-{self.host}.json")["status"],"unknown")
+
+    def test_recheck_only_interrupted_url_and_verify_live_build(self):
+        a, b = self.home+"a", self.home+"b"
+        seen = []
+        def flaky(item):
+            seen.append(item)
+            if item[0] == a and seen.count(item) == 1:
+                raise sr.InterruptedRead("interrupted")
+        with patch.object(sr, "check_page", side_effect=flaky):
+            sr.check_group([a,b], "live")
+        self.assertEqual(seen.count((a,"live")), 2)
+        self.assertEqual(seen.count((b,"live")), 1)
+        self.assertEqual(seen[-1], (self.home,"live"))
+
+    def test_unavailable_or_invalid_page_keeps_batch_unsent(self):
+        sr.plan_for(self.folder, self.prod, self.qa)
+        for error, attempts in [(sr.InterruptedRead("interrupted"), 2),
+                                (ValueError("noindex"), 1)]:
+            with patch.object(sr, "check_page", side_effect=error) as check:
+                with self.assertRaisesRegex(ValueError, str(error)):
+                    sr.submit(self.folder, True)
+                self.assertEqual(check.call_count, attempts)
+                self.assertFalse(self.calls)
+                self.assertFalse((self.out/f"indexnow-{self.host}.json").exists())
+
+    def test_recovered_public_read_posts_once_across_two_runs(self):
+        sr.plan_for(self.folder, self.prod, self.qa)
+        with patch.object(sr, "check_page", side_effect=[sr.InterruptedRead("TLS"), self.home]) as check:
+            sr.submit(self.folder, True)
+            sr.submit(self.folder, True)
+        self.assertEqual(check.call_count, 2)
+        self.assertEqual(len(self.calls), 1)
+        self.assertEqual(sr.read(self.out/f"indexnow-{self.host}.json")["http"], 200)
 
     def test_one_host_preflight_failure_does_not_block_the_next(self):
         other = "https://madabase.com/"

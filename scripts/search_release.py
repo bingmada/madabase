@@ -54,6 +54,10 @@ def normalize(url):
     return "https://" + u.netloc + (u.path or "/")
 
 
+class InterruptedRead(ValueError):
+    """Only a transient failure fetching a public resource, never a submission."""
+
+
 def request(url, payload=None, *, inspect_headers=False):
     # Retry only read-only preflights. POST timeouts are recorded for reconciliation.
     if payload is not None:
@@ -82,6 +86,9 @@ def request(url, payload=None, *, inspect_headers=False):
             break
         print(urlsplit(url).netloc, "retrying interrupted GET", attempt + 1, flush=True)
         time.sleep(2 ** attempt)
+    if payload is None and transient:
+        reason = f"curl error {p.returncode}" if p.returncode else "HTTP " + p.stdout.rsplit(b"\n", 1)[-1].decode()
+        raise InterruptedRead(f"{reason} for {url}")
     require(p.returncode == 0, f"curl error {p.returncode} for {urlsplit(url).netloc}")
     body, status = p.stdout.rsplit(b"\n", 1)
     if inspect_headers:
@@ -143,6 +150,32 @@ def check_page(item):
     require(p.canonical == [url] and not p.blocked, f"Check canonical or robots for {url}")
     require(expected and expected in body, "Unexpected live build at " + url)
     return url
+
+
+def check_group(urls, expected):
+    """Revisit isolated transport failures after the rest of a batch has passed."""
+    def first_pass(item):
+        try:
+            check_page(item)
+        except InterruptedRead:
+            return item
+        return None
+
+    pending = []
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        for item in pool.map(first_pass, [(u, expected) for u in urls]):
+            if item:
+                pending.append(item)
+                if len(pending) > 8:
+                    raise InterruptedRead(f"Too many interrupted reads on {urlsplit(item[0]).netloc}")
+    if pending:
+        host = urlsplit(pending[0][0]).netloc
+        print(host, "rechecking interrupted public reads", len(pending), flush=True)
+        for item in pending:
+            check_page(item)
+        # Confirm the deployment is still current after a delayed pass.
+        if not any(u == f"https://{host}/" for u, _ in pending):
+            check_page((f"https://{host}/", expected))
 
 
 def verified_release(folder, prod=None):
@@ -222,9 +255,8 @@ def submit(folder, send=False):
         try:
             require(set(group) <= sitemap(host), "Outside live sitemap: " + host)
             key, location = key_for(host)
-            with ThreadPoolExecutor(max_workers=3) as pool:
-                expected = qa["buildIds"]["main" if host == HOSTS[0] else "affiliate"]
-                list(pool.map(check_page, [(u, expected) for u in group]))
+            expected = qa["buildIds"]["main" if host == HOSTS[0] else "affiliate"]
+            check_group(group, expected)
             print(host, len(group), "preflight passed", flush=True)
             if not send:
                 continue

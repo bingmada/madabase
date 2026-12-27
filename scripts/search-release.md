@@ -9,6 +9,12 @@
 3. 通过 `npm run release:accept -- <版本> --receipt <本次生产回执文件>` 完成验收。也可省略 --receipt，从标准输入提供 JSON。命令核对验收结果、两个构建标识和包摘要，在版本目录保存 production-receipt.json 后自动触发通知。现有回执不可覆盖。中断后可运行 `npm run search:publish -- <版本>` 恢复。脚本检查六站公网构建标识，按主机校验 sitemap 成员、canonical、索引指令和公开所有权文件，再按域名向 IndexNow 发送实际变更。记录存于该版本 search 目录。0 表示回执齐全，2 表示仍有待办，1 表示存在阻断或不确定结果。出错后仍可用 `npm run search:check -- <版本>` 查看缺口。索引通知失败应保留网站、报出未完成项。
 4. 对 summary.json 的 pending 数组逐个完成 Google 步骤，再运行 `npm run search:check -- <版本>`。回读结果 complete 为 true 且 pending 为空后才报告通知完成。保存本地证据。不要把会话、密码、账号、Cookie 或未公开网址写入仓库。
 
+### 公网页面读取中断
+
+IndexNow 提交前会逐页核对线上版本、规范网址和索引指令。单个页面在常规重试后仍有临时网络错误时，脚本先检查同批其他页面，再顺序补查中断项。检查未通过的主机不会提交。批次中断过多时停止该批次，保留其他主机的处理结果。
+
+如果需要恢复，先检查该版本的搜索回执。仅在核实当前生产版本后运行 `npm run search:publish -- <版本>`。脚本只发送没有回执文件的主机批次。已有记录的批次即使状态未知也不会重发。
+
 ## Google Search Console
 
 使用已登录的 Chrome，打开 [madabase.com 域名资源](https://search.google.com/search-console/sitemaps?resource_id=sc-domain%3Amadabase.com)。首次提交只处理明确列为 missing 的任务。执行动作前用命令领取，并检查输出的精确网址。以下命令的版本、种类和主机取自当前清单。
