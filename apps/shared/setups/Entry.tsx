@@ -1,11 +1,11 @@
 import { Baby, House, Laptop, PawPrint, Wifi } from "lucide-react";
-import { BrandLink } from "./BrandLink";
+import { BrandLink, Disclosure } from "./BrandLink";
 import { setups } from "./catalog";
 import { hrefFor, publication, type Setup } from "./model";
 import { rooms } from "../studio-rooms";
 
 const symbols = { network: Wifi, smarthome: House, homeoffice: Laptop, pet: PawPrint, baby: Baby };
-function Tile({ item, here }: { item: Setup; here?: string }) {
+function Tile({ item, here, guide }: { item: Setup; here?: string; guide?: boolean }) {
   const room = publication(item.site);
   const Icon = symbols[room.id];
   return <article className="su-tile" data-room={item.site}>
@@ -13,8 +13,8 @@ function Tile({ item, here }: { item: Setup; here?: string }) {
       <span className="su-tag"><Icon size={18} aria-hidden="true" />{room.title}<span aria-hidden="true">↗</span></span>
       <strong>{item.title}</strong>
     </a>
-    {here && <div className="su-shortcuts">{item.options.map(o =>
-      <div key={o.url}><span>{o.condition}</span><BrandLink choice={o} /></div>)}</div>}
+    <div className="su-shortcuts">{item.options.map(o =>
+      <div key={o.url}><span>{o.condition}</span><BrandLink choice={o} position={guide ? "guide" : "entry"} /></div>)}</div>
   </article>;
 }
 
@@ -28,26 +28,28 @@ export function SetupEntry({ site, category }: { site?: string; category?: strin
       <h2>{site ? "Which setup fits?" : "Choose a project"}</h2>
       <a href={category ? "/setups#category-" + category : "/setups"}>Explore {pool.length} {pool.length === 1 ? "setup" : "setups"} →</a>
     </div>
+    <Disclosure />
     <div className={site ? "su-grid" : "su-rooms"}>
       {featured.map(item => <Tile key={item.id} item={item} here={site} />)}
     </div>
-    {site && <small>Model links open the manufacturer’s page. Select a project to compare fit and limits.</small>}
   </section>;
 }
 
 export function GuideEntry({ site, slug }: { site: string; slug: string }) {
   const matching = setups.filter(s => s.site === site && s.guide === "/guides/" + slug);
   return matching.map(item => <aside key={item.id} aria-label="Related setup" className="su su-context">
-    <Tile item={item} here={site} /><p><strong>Before ordering</strong> · {item.skip}</p>
+    <Disclosure />
+    <Tile item={item} here={site} guide /><p>{item.skip}</p>
   </aside>);
 }
 
 export function SetupResults({ items, here }: { items: Setup[]; here?: string }) {
   if (!items.length) return null;
   return <section className="su su-results" aria-label="Matching setups">
+    <Disclosure />
     {items.map(item => <article key={item.id}>
       <a href={hrefFor(item, here)}>{publication(item.site).title} · <strong>{item.title}</strong> →</a>
-      <div className="su-links">{item.options.map(o => <BrandLink choice={o} key={o.url} />)}</div>
+      <div className="su-links">{item.options.map(o => <BrandLink choice={o} key={o.url} position="search" />)}</div>
     </article>)}
   </section>;
 }

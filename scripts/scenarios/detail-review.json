@@ -1,0 +1,1602 @@
+[
+  {
+    "asin": "B0D7S8THPM",
+    "site": "network",
+    "model": "UniFi U7 Outdoor",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B09VK668CW",
+    "site": "network",
+    "model": "UniFi U6 Mesh",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B09QKVMMTB",
+    "site": "smarthome",
+    "model": "Aqara Motion Sensor P1",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CT8W9NRB",
+    "site": "smarthome",
+    "model": "Aqara Motion and Light Sensor P2",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0C1KXS5D5",
+    "site": "homeoffice",
+    "model": "Plugable USBC-MSTH2",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CS8D3KF2",
+    "site": "homeoffice",
+    "model": "Plugable USBC-6950M",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0D6FMD45L",
+    "site": "pet",
+    "model": "PETLIBRO Polar Smart Wet Food Feeder",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B09VGDGR4B",
+    "site": "pet",
+    "model": "PETLIBRO Granary Smart Feeder Dual Bowl",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0HRHTZB4S",
+    "site": "baby",
+    "model": "Baby Brezza ProWash360",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DV6G1VRY",
+    "site": "baby",
+    "model": "Baby Brezza Breast Pump Rack for Bottle Washer Pro",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CF5MCTZZ",
+    "site": "network",
+    "model": "UniFi Switch Lite 8 PoE",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DV6CDXKT",
+    "site": "network",
+    "model": "UniFi Switch Flex 2.5G PoE",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CCHQ38D2",
+    "site": "smarthome",
+    "model": "Aqara Camera E1",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0F6CKH9BB",
+    "site": "smarthome",
+    "model": "Aqara Camera G100",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0C59LKXGS",
+    "site": "homeoffice",
+    "model": "Twelve South BookArc Flex",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CNTVXW48",
+    "site": "homeoffice",
+    "model": "Plugable PT-STANDX",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0H9WYN1RC",
+    "site": "pet",
+    "model": "PETLIBRO Dockstream Cordless Fountain",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0D6RRQR9L",
+    "site": "pet",
+    "model": "PETLIBRO Dockstream RFID Smart Fountain",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0D696229L",
+    "site": "baby",
+    "model": "Mushie Silicone Baby Bottle Brush",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0FPJ72LKQ",
+    "site": "baby",
+    "model": "Baby Brezza SuperQuick Sterilizer Dryer",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CZYSGKS6",
+    "site": "network",
+    "model": "Plugable USBC-E2500PD",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DTBLB6WY",
+    "site": "network",
+    "model": "Plugable USBC-E5000",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0G4W6R4SG",
+    "site": "smarthome",
+    "model": "Aqara Camera Hub G350",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DWK8318H",
+    "site": "smarthome",
+    "model": "Aqara Hub M100",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B00JX3Q28Y",
+    "site": "homeoffice",
+    "model": "Plugable USB3-SWITCH2",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B00RM5OF70",
+    "site": "homeoffice",
+    "model": "Plugable USB3-HUB7BC",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0F93ZBTZB",
+    "site": "pet",
+    "model": "PETLIBRO Scout Smart Camera",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0H25ZHWZ7",
+    "site": "pet",
+    "model": "PETLIBRO Granary 2 Vision Dual Bowl",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DPL81FJM",
+    "site": "baby",
+    "model": "Baby Brezza Superfast Portable Bottle Warmer",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0FSGH2ZRJ",
+    "site": "baby",
+    "model": "Baby Brezza AirSwirl Bottle Warmer",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CPT3K48S",
+    "site": "network",
+    "model": "UniFi Flex Mini 2.5G",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0F2M2WC8F",
+    "site": "network",
+    "model": "UniFi Switch Flex 2.5G",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0D5QPH3T6",
+    "site": "smarthome",
+    "model": "Aqara Presence Sensor FP1E",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B07D19YXND",
+    "site": "smarthome",
+    "model": "Aqara Wireless Mini Switch",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0B6QCZB3R",
+    "site": "homeoffice",
+    "model": "Twelve South HoverBar Duo",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0FVBHC3PQ",
+    "site": "homeoffice",
+    "model": "Twelve South Curve Mini (Dune)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0D12NQBC8",
+    "site": "pet",
+    "model": "PETLIBRO Stainless Steel Fountain",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0FDKQGRCK",
+    "site": "pet",
+    "model": "PETLIBRO Dockstream 2 Smart Fountain",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B071VT9J8F",
+    "site": "baby",
+    "model": "ezpz Mini Mat",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BSP7M3QJ",
+    "site": "baby",
+    "model": "Mushie Silicone Suction Plate",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0D6DMMY23",
+    "site": "network",
+    "model": "UniFi U7 Pro Wall",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0F1DV8Q7P",
+    "site": "network",
+    "model": "UniFi U7 Lite",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B07B7NXV4R",
+    "site": "smarthome",
+    "model": "SwitchBot Bot",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BM8VS13P",
+    "site": "smarthome",
+    "model": "SwitchBot Hub 2",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B08NXV94QM",
+    "site": "homeoffice",
+    "model": "Plugable USBC-7IN1E",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BQJWKBMF",
+    "site": "homeoffice",
+    "model": "Plugable TBT4-UDZ",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CGWS73FK",
+    "site": "pet",
+    "model": "PETLIBRO Cove Placemat",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0FC2PXZL9",
+    "site": "pet",
+    "model": "PETLIBRO Dockstream 2 Splash Shield",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B07SSF4WT7",
+    "site": "baby",
+    "model": "ezpz Tiny Cup",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0D4XL94GT",
+    "site": "baby",
+    "model": "Mushie Silicone Training Cup + Straw",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B084P3NKGD",
+    "site": "network",
+    "model": "UniFi Building-to-Building Bridge",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B08RHD97QY",
+    "site": "network",
+    "model": "TP-Link RE315",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DWSK5H33",
+    "site": "smarthome",
+    "model": "Aqara Climate Sensor W100",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BVZC9Q31",
+    "site": "smarthome",
+    "model": "SwitchBot Indoor/Outdoor Meter (3-pack)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B07N48N5GR",
+    "site": "homeoffice",
+    "model": "Plugable USBC-NVME",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B01E80N2E8",
+    "site": "homeoffice",
+    "model": "Plugable USBC-SATA-V",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CLB4GFL9",
+    "site": "pet",
+    "model": "Ruffwear Flagline Harness",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CLB5XRWH",
+    "site": "pet",
+    "model": "Ruffwear Hi & Light Harness",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B07W7DDSMZ",
+    "site": "baby",
+    "model": "Mushie Silicone Baby Bib",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CNDHQ5NT",
+    "site": "baby",
+    "model": "Mushie Long Sleeve Bib",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0F8KFWDCP",
+    "site": "network",
+    "model": "UniFi Express 7",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CWLKD9RP",
+    "site": "network",
+    "model": "UniFi Cloud Gateway Ultra",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CZNZGGS7",
+    "site": "smarthome",
+    "model": "Aqara Smart Lock U50",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BW4VYHLH",
+    "site": "smarthome",
+    "model": "Schlage Encode Smart WiFi Lever (Century, matte black)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0B5W5NKKN",
+    "site": "homeoffice",
+    "model": "Plugable USBC-VAMETER3",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BPZYYMDC",
+    "site": "homeoffice",
+    "model": "Plugable TBT4-240W-1M",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0C7D1318X",
+    "site": "pet",
+    "model": "Ruffwear Roamer Bungee Leash",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CLB51FYT",
+    "site": "pet",
+    "model": "Ruffwear Switchbak Leash",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0GCPJ4MBK",
+    "site": "baby",
+    "model": "Mushie Snack Cup",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BZJQL119",
+    "site": "baby",
+    "model": "Mushie Lunchbox",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BXD31L4M",
+    "site": "network",
+    "model": "Plugable USB-WIFIAX",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B00AQM8586",
+    "site": "network",
+    "model": "Plugable USB3-E1000",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DPX6H1FY",
+    "site": "smarthome",
+    "model": "Aqara Camera Hub G5 Pro (Wi-Fi)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0F6CJF9M9",
+    "site": "smarthome",
+    "model": "Aqara Doorbell Camera Hub G410",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B00NMXY2MO",
+    "site": "homeoffice",
+    "model": "Plugable USB-AUDIO",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DHJHMHFS",
+    "site": "homeoffice",
+    "model": "TP-Link UB500 Plus Bluetooth USB Adapter",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0C1RH2K82",
+    "site": "pet",
+    "model": "PetBonus Silicone Collapsible Dog Bowls (2-pack)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BLQ919T6",
+    "site": "pet",
+    "model": "Ruffwear Trail Runner Bowl",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B08MV5NRPZ",
+    "site": "baby",
+    "model": "Mushie Silicone Feeding Spoons",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0D2X7ZN5B",
+    "site": "baby",
+    "model": "PandaEar 6-Piece Feeding Set",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0G26MGB4Y",
+    "site": "network",
+    "model": "UniFi UNAS 2",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0C8S7SF4B",
+    "site": "network",
+    "model": "Synology DiskStation DS925+",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DN63SFWL",
+    "site": "smarthome",
+    "model": "Aqara LED Bulb T2 E26",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DND9LFDG",
+    "site": "smarthome",
+    "model": "Aqara LED Bulb T2 GU10",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CS513KPP",
+    "site": "homeoffice",
+    "model": "Plugable USBC-HDMI8K",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B07JLCJF96",
+    "site": "homeoffice",
+    "model": "Plugable USBC-CAP60",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B01F38Q87M",
+    "site": "pet",
+    "model": "Gooby Stretch Fleece Vest",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0D7XQ6YZ4",
+    "site": "pet",
+    "model": "Ruffwear Vert Waterproof Insulated Vest",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B099FM4W4H",
+    "site": "baby",
+    "model": "Frida Baby 4-in-1 Grow-With-Me Bath Tub",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B099FL855W",
+    "site": "baby",
+    "model": "Frida Baby Soft Sink Baby Bath",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0FT4PX7VK",
+    "site": "network",
+    "model": "UniFi Network Video Recorder Instant",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B08F2GMKQ9",
+    "site": "network",
+    "model": "UniFi Network Video Recorder",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BHWS3VTZ",
+    "site": "smarthome",
+    "model": "Aqara Cube T1 Pro",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B08GM64R84",
+    "site": "smarthome",
+    "model": "SwitchBot Remote",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DCLKQPXX",
+    "site": "homeoffice",
+    "model": "Twelve South PlugBug 120W",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B09T383F3Z",
+    "site": "homeoffice",
+    "model": "Anker Multipurpose Cord Keeper (5 clips)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B082FQLQVK",
+    "site": "pet",
+    "model": "Ruffwear Highlands Dog Pad",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DCFMTQ48",
+    "site": "pet",
+    "model": "Ruffwear Basecamp Foldable Dog Bed",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0C799BQJ3",
+    "site": "baby",
+    "model": "Mushie Bath Rinse Cup",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DXXH3S2P",
+    "site": "baby",
+    "model": "Frida Baby Control the Flow Bath Sprayer",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B08QGD9HHG",
+    "site": "network",
+    "model": "UniFi Switch Aggregation",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0H53ZH9DT",
+    "site": "network",
+    "model": "UniFi Switch Pro XG 8 PoE",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B09QBR7XJD",
+    "site": "smarthome",
+    "model": "SwitchBot Meter Plus",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DLN46519",
+    "site": "smarthome",
+    "model": "SwitchBot Meter Pro CO₂ Monitor",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0779K9DG2",
+    "site": "homeoffice",
+    "model": "Plugable UD-ULTC4K",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BQ1CQ3YR",
+    "site": "homeoffice",
+    "model": "Plugable USBC-11IN1E",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CLB5XD94",
+    "site": "pet",
+    "model": "Ruffwear Front Range Day Pack",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0F649NVJL",
+    "site": "pet",
+    "model": "Ruffwear Home Trail Hip Pack",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B00O20OCVC",
+    "site": "baby",
+    "model": "Summer 3Dlite Convenience Stroller",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B000QWA9F8",
+    "site": "baby",
+    "model": "J.L. Childress Gate Check Bag for Umbrella Strollers",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DFWN8L7V",
+    "site": "network",
+    "model": "UniFi Cloud Gateway Max (512 GB)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DZSB9HYY",
+    "site": "network",
+    "model": "UniFi Cloud Gateway Fiber",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DQSJN72G",
+    "site": "smarthome",
+    "model": "SofaBaton U2 (backlit)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CR1B8T8H",
+    "site": "smarthome",
+    "model": "SwitchBot Hub Mini Smart Remote",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B09DTFQMXC",
+    "site": "homeoffice",
+    "model": "Plugable TBT4-HUB3C",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0H8QXP9F5",
+    "site": "homeoffice",
+    "model": "Plugable USBC-2PORT",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B08H882MSC",
+    "site": "pet",
+    "model": "Ruffwear Polar Trex Boots",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0D8R3TXZ9",
+    "site": "pet",
+    "model": "Ruffwear Bark’n Boot Dog Socks",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DS6GHTNB",
+    "site": "baby",
+    "model": "UPPAbaby Stroller Cup Holder",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B00APIN8H4",
+    "site": "baby",
+    "model": "Skip Hop Grab & Go Stroller Organizer",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B08LQP8CYD",
+    "site": "network",
+    "model": "TP-Link Omada TL-POE160S",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B09SXSN3XT",
+    "site": "network",
+    "model": "TP-Link Omada TL-POE170S",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BRQ5ZGKZ",
+    "site": "smarthome",
+    "model": "Meross MSS115 US (2-pack)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CJFHQZ7Y",
+    "site": "smarthome",
+    "model": "Meross MSS315 US (4-pack)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0D6Y2KBF5",
+    "site": "homeoffice",
+    "model": "Keychron B1 Pro",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0F9YFY3BF",
+    "site": "homeoffice",
+    "model": "Keychron K3 Version 3 (RGB, Banana switches)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B09VJ1JPRT",
+    "site": "pet",
+    "model": "West Paw Toppl",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CVJR7GDX",
+    "site": "pet",
+    "model": "West Paw Bubbles Feast Mat",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0G2ZPXJN8",
+    "site": "baby",
+    "model": "Mushie Diaper Caddy",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B014VBIEZQ",
+    "site": "baby",
+    "model": "Amazon Essentials 4-Piece Packing Cubes",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B09G6BWM7T",
+    "site": "network",
+    "model": "iwillink Cat6 Keystone Jacks (25-pack)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CLV27V79",
+    "site": "network",
+    "model": "ZoeRax Cat6 Tool-Less Jacks (10-pack)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DCJB43TH",
+    "site": "smarthome",
+    "model": "Wyze Duo Cam Doorbell",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0FNMBRJ54",
+    "site": "smarthome",
+    "model": "Wyze Battery Video Doorbell",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0GS5RKL8N",
+    "site": "homeoffice",
+    "model": "Keychron M5",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0D6B7M9CH",
+    "site": "homeoffice",
+    "model": "Keychron M6",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DDQX3YV8",
+    "site": "pet",
+    "model": "West Paw Rumbl",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B004A7X25O",
+    "site": "pet",
+    "model": "West Paw Tux",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BTZVYN6C",
+    "site": "baby",
+    "model": "Mushie Muslin Changing Pad Cover",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CYM2QDJ3",
+    "site": "baby",
+    "model": "Mushie Changing Pad Liners",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BDRK9BDV",
+    "site": "network",
+    "model": "VCE Cat6 Keystone Coupler",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0911TPSSW",
+    "site": "network",
+    "model": "trueCABLE Cat6A Inline Coupler",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B08HQ2N235",
+    "site": "smarthome",
+    "model": "Meross Outdoor Smart Plug",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B092MQF456",
+    "site": "smarthome",
+    "model": "Meross MPD100HK Outdoor Dimmer",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CR16KS3F",
+    "site": "homeoffice",
+    "model": "Keychron V1 Max",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0D14L7VZ6",
+    "site": "homeoffice",
+    "model": "Keychron V6 Max",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BK1CCW81",
+    "site": "pet",
+    "model": "PETKIT Cat Litter Ramp",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CKVW5ZNX",
+    "site": "pet",
+    "model": "PETKIT Entrance Fence for PuraMax 2 and Purobot Max Pro",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B093XLXGK1",
+    "site": "baby",
+    "model": "Bumkins Clear Travel Bags",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DK5XT2D7",
+    "site": "baby",
+    "model": "Bumkins Wet Bag + Wet/Dry Bag Set",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B07Y3NDMXY",
+    "site": "network",
+    "model": "trueCABLE Cat6/6A UTP Pass Through Plugs (50-pack)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B088KSW9Z7",
+    "site": "network",
+    "model": "trueCABLE Cat6/6A Shielded Pass Through Plugs (20-pack)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0HGFQDBRX",
+    "site": "smarthome",
+    "model": "Aqara LED Strip T2",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B08V57NDJQ",
+    "site": "smarthome",
+    "model": "Meross Smart LED Strip Lights 32.8 ft",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BPNTCVHS",
+    "site": "homeoffice",
+    "model": "Keychron Q0",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CYH24QZG",
+    "site": "homeoffice",
+    "model": "Keychron Q0 Max",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0GX1RMYWR",
+    "site": "pet",
+    "model": "PETLIBRO Granary 2 Smart Feeder",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0B5ZGGWBQ",
+    "site": "pet",
+    "model": "PETLIBRO Granary Smart Camera Feeder (PLAF203)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B08DFXPG64",
+    "site": "baby",
+    "model": "Mushie Silicone Placemat",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CNDHY2T4",
+    "site": "baby",
+    "model": "Mushie Splat Mat",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0000AZK4D",
+    "site": "network",
+    "model": "TRENDnet TC-PDT Punch Down Tool",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B00MHWRYMQ",
+    "site": "network",
+    "model": "Cable Matters Keystone Jack Punch Down Stand",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0B9TTCVS8",
+    "site": "smarthome",
+    "model": "Wyze Cam Floodlight Pro",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0B9ZTZRBX",
+    "site": "smarthome",
+    "model": "Wyze Battery Cam Pro",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B09MYW2ZX5",
+    "site": "homeoffice",
+    "model": "Keychron M3",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0C2Z75PT8",
+    "site": "homeoffice",
+    "model": "Keychron M3 Mini",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0006N9I68",
+    "site": "pet",
+    "model": "Cat Dancer Original",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0002DHV16",
+    "site": "pet",
+    "model": "Cat Dancer Cat Charmer",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CQ69VBLY",
+    "site": "baby",
+    "model": "Mushie Baby Food Freezer Tray",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0F8C53RT4",
+    "site": "baby",
+    "model": "Mushie Silicone Baby Food Containers",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B09968FJCW",
+    "site": "network",
+    "model": "trueCABLE RG6 Compression F Connectors",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B09GS8LMSW",
+    "site": "network",
+    "model": "trueCABLE RG6 Compression Tool",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0B75T6CTH",
+    "site": "smarthome",
+    "model": "Wyze Cam OG",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B09J2CP8YS",
+    "site": "smarthome",
+    "model": "Aqara Camera Hub G3",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0BSVNJVWH",
+    "site": "homeoffice",
+    "model": "Twelve South BackPack for Studio Display",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0C4ZPBNNV",
+    "site": "homeoffice",
+    "model": "Keychron Desk Mat",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B004A7X24K",
+    "site": "pet",
+    "model": "West Paw Bumi",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0070S62U2",
+    "site": "pet",
+    "model": "West Paw Jive Ball",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0G8CTGY1W",
+    "site": "baby",
+    "model": "haakaa Silicone Yummy Pouch (4.5 oz)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B07XGKG1T1",
+    "site": "baby",
+    "model": "Bumkins Reusable Snack Bags",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B011DDXGVC",
+    "site": "network",
+    "model": "Plugable USBC-E1000",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B00M7MYFAU",
+    "site": "network",
+    "model": "Plugable USB3-HUB3ME",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0FKMH755Y",
+    "site": "smarthome",
+    "model": "SwitchBot Air Purifier",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0GK1LBCM2",
+    "site": "smarthome",
+    "model": "SwitchBot Evaporative Humidifier",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0D79Q4PDL",
+    "site": "homeoffice",
+    "model": "Plugable PC Transfer Cable (USB-C and USB 3.0)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B006Z0Q2SI",
+    "site": "homeoffice",
+    "model": "Plugable USB2-SWITCH2",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0991536TH",
+    "site": "pet",
+    "model": "Ruffwear Great Basin Bowl",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B01DOP5S9K",
+    "site": "pet",
+    "model": "Amazon Basics Non-Skid Stainless Steel Dog Bowls",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0B8BMG9F6",
+    "site": "baby",
+    "model": "Mushie Hooded Towel",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0FPRJ2ZL7",
+    "site": "baby",
+    "model": "Get Trend Hot Wheels Hooded Towel Poncho (ages 2–6)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B086967C9X",
+    "site": "network",
+    "model": "UniFi Dream Machine Pro",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B09ZLBDZTV",
+    "site": "network",
+    "model": "UniFi Dream Machine Special Edition",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DSJGGHDF",
+    "site": "smarthome",
+    "model": "SwitchBot Plug Mini HomeKit",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B08W1ZW47N",
+    "site": "smarthome",
+    "model": "Wyze Bulb White A19 (2-pack)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DX6KR79L",
+    "site": "homeoffice",
+    "model": "RSHTECH RSH-ST10C-6 (10 ports)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B075NMVGP7",
+    "site": "homeoffice",
+    "model": "Plugable USB3-HUB7C",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DFYLFFG1",
+    "site": "pet",
+    "model": "PETKIT Purobot Max Pro 2",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0DFYJ29XG",
+    "site": "pet",
+    "model": "PETKIT Purobot Ultra",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0C3S52BJ9",
+    "site": "baby",
+    "model": "Mushie Bath Boats",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  },
+  {
+    "asin": "B0CNDH8RPH",
+    "site": "baby",
+    "model": "Mushie Sealife Bath Toys (4-piece set)",
+    "matched": true,
+    "availabilityNotice": false,
+    "checkedOn": "2026-12-27"
+  }
+]

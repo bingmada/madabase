@@ -2,8 +2,17 @@
 import { useEffect, useState } from "react";
 import { Check, ChevronDown, Link2, Search } from "lucide-react";
 import { rooms } from "../studio-rooms";
-import { BrandLink } from "./BrandLink";
+import { ProjectTools } from "./ProjectTools";
+import { BrandLink, Disclosure } from "./BrandLink";
 import { hrefFor, matches, matchSetup, publication, topicName, type Overview, type Setup, type Topic } from "./model";
+
+const introductions: Record<string, [string, string]> = {
+  network: ["Where does the connection slow down?", "Follow the cable back to the router. Count powered ports, estimate a file transfer or size a camera archive."],
+  homeoffice: ["Make room for the work.", "Start with the ports on your laptop, the screens you need and the space your mouse actually uses."],
+  smarthome: ["Walk through the house.", "A door swings across the picture. A light goes out while you read. Pick the moment that needs fixing."],
+  pet: ["A day with your pet.", "Breakfast, a wet patch beside the fountain, a lead that’s too long at the crossing. Start with what you noticed."],
+  baby: ["Between the sink and the stroller.", "Bring the tray dimensions, the stroller model or a list of the pump parts that never quite fit."],
+};
 
 function Compare({ item }: { item: Setup }) {
   const [focus, setFocus] = useState(-1);
@@ -18,7 +27,7 @@ function Compare({ item }: { item: Setup }) {
       setShare(url);
     }
   }
-  return <article className="su-case" id={item.id} tabIndex={-1}>
+  return <article className="su-case" id={item.id} data-room={item.site} tabIndex={-1}>
     <div className="su-line">
       <span className="su-tag">{topicName(item.category)}</span>
       <button className="su-share" onClick={copy} aria-label={"Copy link to " + item.title}>
@@ -28,23 +37,22 @@ function Compare({ item }: { item: Setup }) {
     {share.startsWith("http") && <input aria-label="Copy this setup URL" readOnly onFocus={e => e.currentTarget.select()} value={share} />}
     <h2>{item.title}</h2>
     <p>{item.check}</p>
+    <ProjectTools item={item} />
+    {item.question && <h3>{item.question}</h3>}
     <div role="group" aria-label={"Choose a priority for " + item.title} className="su-filter">
-      <button aria-pressed={!focused} onClick={() => setFocus(-1)}>Compare both</button>
       {item.options.map((o, i) => <button key={o.url} aria-pressed={focus === i}
         onClick={() => setFocus(i === focus ? -1 : i)}>{o.condition}</button>)}
+      {focused && <button onClick={() => setFocus(-1)}>Clear selection</button>}
     </div>
     <div className="su-grid">
       {item.options.map((o, i) => <div className="su-option" key={o.url} data-selected={focus === i}>
-        <span className="su-tag">{focus === i ? <Check size={16} aria-label="Selected" /> : i ? "B" : "A"} · {o.condition}</span>
+        {focus === i && <span className="su-tag"><Check size={16} aria-hidden="true" />{o.condition}</span>}
         <h3>{o.name}</h3>
         <p>{o.detail}</p>
-        <BrandLink choice={o} showMaker />
+        <BrandLink choice={o} position="project" />
       </div>)}
     </div>
-    <p className="su-skip" aria-live="polite">
-      <strong>{focused ? "Check before choosing " + item.options[focus].name : "When to hold off"}</strong>
-      {item.skip}
-    </p>
+    <p className="su-skip">{item.skip}</p>
     <div className="su-notes">
       <a href="#project-filters" onClick={e => {
         e.preventDefault();
@@ -53,11 +61,11 @@ function Compare({ item }: { item: Setup }) {
         filters?.scrollIntoView({ block: "start" });
       }}>↑ Project filters</a>
       <a href={item.guide}>{item.guideTitle} →</a>
+      {item.safety && <a href={item.safety}>CPSC recall and remedy ↗</a>}
       {item.source && <a href={item.source}>{item.source.includes("cpsc.gov") ? "CPSC water safety" :
         item.source.includes("hygiene") ? "CDC cleaning guidance" : "CDC mealtime safety"} ↗</a>}
       {item.next && <a href={hrefFor(item.next, item.site)}>Related · {item.next.title} →</a>}
     </div>
-    <small>Manufacturer research · {[...new Set(item.options.map(o => o.verified))].join(" / ")}. Confirm current stock and the exact variant at the store.</small>
   </article>;
 }
 
@@ -101,16 +109,17 @@ export function Finder({ directory, site, cases = [], index = [] }: Props) {
   }
   const inScope = (item: Topic) => !filter || (site ? item.category : item.site) === filter;
   const shown = cases.filter(x => inScope(x) && matchSetup(x, query));
-  const links = index.filter(x => inScope(x) && matches(x, query, x.models));
+  const links = index.filter(x => inScope(x) && matches(x, query, x.options.map(o => o.name)));
   const topics = directory.filter(x => inScope(x) && matches(x, query));
   const count = shown.length + links.length;
   const finderTitle = site ? publication(site).title : "All five publications";
   return <main className="shell su su-finder">
     <header>
       <span className="su-tag">Setup finder · {finderTitle}</span>
-      <h1>{site ? "What needs to work?" : "Start with your space."}</h1>
-      <p>{site ? "Check what you already own. Choose a priority to highlight a fit, or compare both paths. Product links go directly to manufacturers." :
-        "Find a project across the house, compare two ways to solve it, or jump to an existing buying guide."}</p>
+      <h1>{site ? introductions[site][0] : "Start with your space."}</h1>
+      <p>{site ? introductions[site][1] :
+        "Find a project across the house, compare models or go straight to a buying guide."}</p>
+      <Disclosure />
     </header>
     <div className="su-controls" id="project-filters" tabIndex={-1}>
       <label><Search size={21} aria-hidden="true" />
@@ -134,10 +143,10 @@ export function Finder({ directory, site, cases = [], index = [] }: Props) {
     </div>
     {!count && !topics.length && <p>Try a shorter model name or remove a filter. A missing model leaves compatibility unverified.</p>}
     {!!links.length && <div className="su-projects">
-      {links.map(item => <a key={item.id} data-room={item.site} href={hrefFor(item)}>
-        <span className="su-tag">{publication(item.site).title} ↗</span><h2>{item.title}</h2>
-        <p>{item.models.join(" · ")}</p>
-      </a>)}
+      {links.map(item => <article key={item.id} className="su-tile" data-room={item.site}>
+        <a href={hrefFor(item)}><span className="su-tag">{publication(item.site).title} ↗</span><h2>{item.title}</h2></a>
+        <div className="su-links">{item.options.map(o => <BrandLink choice={o} key={o.url} position="finder" />)}</div>
+      </article>)}
     </div>}
     {shown.length > 1 && <nav className="su-jump" aria-label="Jump to project">
       {shown.map((item, i) => <a href={"#" + item.id} key={item.id}>

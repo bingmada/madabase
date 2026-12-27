@@ -1,7 +1,5 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { spawnSync } from "node:child_process";
-import { fileURLToPath } from "node:url";
 import { loadAffiliateTypescript as load } from "../../apps/affiliate/scripts/lib/load-affiliate-typescript.mjs";
 
 assert.notEqual(process.env.AFFILIATE_INCLUDE_DRAFTS, "1", "Use the published guide inventory");
@@ -9,6 +7,11 @@ const { siteGuides } = load("../../lib/content.ts");
 const { amazonFamilyProductInventory } = load("../../lib/amazon-family-products.ts");
 const root = new URL(".", import.meta.url);
 const target = new URL("../../apps/shared/setups/active.json", root);
+const { amazonAsinAffiliateUrl, isCurrentAmazonListingUrl } = load("../../lib/affiliate-tracking.ts");
+const listings = JSON.parse(fs.readFileSync(new URL("amazon-us.json", root)));
+const receipts = JSON.parse(fs.readFileSync(new URL("../../docs/scenario-program/manufacturer-checks.json", root)));
+const { blocks } = JSON.parse(fs.readFileSync(new URL("../../apps/affiliate/config/amazon-offer-blocks.json", root)));
+const denied = new Set(blocks.map(b => b.asin));
 const waves = 10;
 const sites = ["network", "smarthome", "homeoffice", "pet", "baby"];
 const makers = new Map(Object.entries({
@@ -48,30 +51,42 @@ for (const site of sites) {
     if (source) assert(/^https:\/\/www\.(cdc|cpsc)\.gov\/[\w./-]+$/.test(source), id);
     if (site === "baby" && batch < 6) assert(source, id);
     for (const o of options) {
-      const u = new URL(o.url);
-      const prefix = u.host === "store.ui.com" ? "/us/en/products/" : "/products/";
-      const productPath = u.host === "catdancer.com" ? /^\/product\/[a-z0-9-]+\/$/.test(u.pathname) :
-        u.pathname.startsWith(prefix) && /^[a-z0-9-]+$/i.test(u.pathname.slice(prefix.length));
-      assert(makers.has(u.host) && o.url === "https://" + u.host + u.pathname && productPath, o.url);
-      assert(!urls.has(o.url), "Duplicated shopping destination " + o.url);
-      urls.add(o.url);
-      assert(!o.evidence || o.evidence === "manufacturer-title");
-      assert(o.identity.trim() && o.name.trim() && o.detail.length > 50 && o.condition.trim(), id);
+      const proof = listings[o.asin];
+      assert(/^B0[A-Z0-9]{8}$/.test(o.asin) && !denied.has(o.asin), o.name);
+      assert(proof?.site === site && proof.project === id && proof.model === o.name && proof.checked === o.verified, o.name);
+      assert(proof.references.length && proof.references.every(r => new URL(r).protocol === "https:"), o.name);
+      assert(o.name.trim() && o.detail.length > 50 && o.condition.trim(), id);
       assert.equal(new Date(o.verified).toISOString().slice(0, 10), o.verified);
+      if (o.url) {
+        // Manufacturer pages identify hardware. Stock at a different retailer is independent.
+        const u = new URL(o.url);
+        const r = receipts[o.url];
+        assert(makers.has(u.host) && r?.canonical === o.url && r.name === o.identity &&
+          r.status === "200" && new URL(r.final).host === u.host, o.name);
+        o.maker = makers.get(u.host);
+      } else assert(o.maker?.trim(), o.name);
+      o.url = amazonAsinAffiliateUrl(site, o.asin);
+      assert(isCurrentAmazonListingUrl(o.url, "us", site) && new URL(o.url).pathname === "/dp/" + o.asin, o.name);
+      assert(!urls.has(o.asin), "Duplicated ASIN " + o.asin);
+      urls.add(o.asin);
     }
+    if (row.route) assert(row.route.length >= 3 && row.route.every(x => x.trim()), id);
+    if (row.safety) assert.equal(new URL(row.safety).origin, "https://www.cpsc.gov");
     drafts.push({ site, id, batch, title, check, skip, options, related, source,
+      route: row.route, question: row.question, safety: row.safety,
       guide: link(guide), guideTitle: guide.title, category: categoryOf(guide) });
   }
 }
 for (const d of drafts) if (d.related) assert(d.related !== d.id && ids.has(d.related), d.related);
+assert.equal(Object.keys(listings).length, urls.size);
 assert.equal(urls.size, sites.length * waves * 4);
 assert.equal(new Set(directory.map(x => x.site + x.guide)).size, directory.length);
 function compile(through) {
   const visible = drafts.filter(d => d.batch <= through);
   const cases = visible.map(({ batch, related, options, ...d }) => {
     const other = visible.find(row => row.id === related);
-    return { ...d, options: options.map(({ name, condition, detail, url, verified }) =>
-      ({ name, condition, detail, url, verified, maker: makers.get(new URL(url).host) })),
+    return { ...d, options: options.map(({ name, condition, detail, url, verified, maker, asin }) =>
+      ({ name, condition, detail, url, verified, maker, asin })),
       ...(other ? { next: { id: other.id, site: other.site, title: other.title } } : {}) };
   });
   return { through, cases, directory: through ? directory : [] };
@@ -101,10 +116,18 @@ if (!args.length || args.join(" ") === "--audit") {
     (args.length === 2 || (args.length === 3 && args[2] === "--preview")), "Use --through 0..10 [--preview]");
   const n = Number(args[1]);
   if (n && !args.includes("--preview")) {
-    const options = drafts.filter(d => d.batch <= n).flatMap(d => d.options);
-    const result = spawnSync("python3", [fileURLToPath(new URL("verify.py", root))],
-      { input: JSON.stringify(options), stdio: ["pipe", "inherit", "inherit"] });
-    assert.equal(result.status, 0, "Live manufacturer checks failed. Selection unchanged.");
+    assert.equal(n, waves, "All five sites must ship together. Use --preview for partial development.");
+    const checks = JSON.parse(fs.readFileSync(new URL("detail-review.json", root)));
+    const reviewed = new Map(checks.map(r => [r.asin, r]));
+    assert(checks.length === urls.size && reviewed.size === urls.size, "Missing or repeated product checks");
+    for (const [asin, entry] of Object.entries(listings)) {
+      const check = reviewed.get(asin);
+      assert(check?.matched === true && check.availabilityNotice === false &&
+        check.site === entry.site && check.model === entry.model && check.checkedOn === entry.checked,
+        "Recheck US product, option and availability for " + asin);
+      const age = Date.now() - Date.parse(entry.checked + "T00:00:00Z");
+      assert(age >= -86400000 && age <= 7 * 86400000, "Refresh listing review for " + entry.model);
+    }
   }
   const temporary = new URL("active.json." + process.pid + ".tmp", target);
   fs.writeFileSync(temporary, serialize({ ...compile(n), ...(n && args[2] ? { preview: true } : {}) }));

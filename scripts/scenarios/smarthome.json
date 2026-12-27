@@ -3,35 +3,42 @@
     "id": "door-or-room",
     "batch": 1,
     "guide": "smart-motion-sensors-buying-guide",
-    "title": "Light a hall without waking the house",
-    "check": "Walk the route once with a door open and once with it closed. Decide whether movement alone should trigger the light or the room must also be dark. Check the actual trigger list in your app.",
-    "skip": "If the light only needs to follow fixed hours, try the schedule already in the bulb or controller.",
+    "title": "Why does the hall light come on at noon?",
+    "check": "Walk the route in daylight, then at night. Look for two conditions in the app, movement and low light. Your hub may expose only one of them.",
+    "skip": "For a hall used at the same time each morning, try a weekday schedule in the bulb app first.",
     "options": [
       {
         "name": "Aqara Motion Sensor P1",
         "condition": "Existing Zigbee home",
         "detail": "A motion trigger for a compatible Aqara hub. Check detection angle and whether the available timeout suits someone walking back down the hall.",
         "url": "https://us.aqara.com/products/motion-sensor-p1",
-        "verified": "2026-12-26",
-        "identity": "Motion Sensor P1"
+        "verified": "2026-12-27",
+        "identity": "Motion Sensor P1",
+        "asin": "B09QKVMMTB"
       },
       {
         "name": "Aqara Motion and Light Sensor P2",
         "condition": "Matter over Thread",
         "detail": "Combines motion and light sensing. Confirm a Thread border router and a controller that exposes the conditions your automation needs.",
         "url": "https://us.aqara.com/products/motion-and-light-sensor-p2",
-        "verified": "2026-12-26",
-        "identity": "Motion and Light Sensor P2"
+        "verified": "2026-12-27",
+        "identity": "Motion and Light Sensor P2",
+        "asin": "B0CT8W9NRB"
       }
     ],
-    "related": "watch-meals"
+    "related": "watch-meals",
+    "route": [
+      "Motion",
+      "Light level",
+      "Hall lamp"
+    ]
   },
   {
     "id": "camera-location",
     "batch": 1,
     "guide": "indoor-security-cameras-buying-guide",
-    "title": "Check the entry from inside or outside",
-    "check": "Put a phone at the proposed position and check the frame after dark. Reflections can obscure an indoor view through glass. Keep the field of view limited to the area you need.",
+    "title": "What disappears when the front door opens?",
+    "check": "Prop a phone where the camera would go. Open the door, then look at the recording. A coat rack, the moving door or a reflection in the glass can hide the entire approach.",
     "skip": "Try changing the position of an existing camera first. Check who can see saved footage and whether the desired history requires a paid plan.",
     "options": [
       {
@@ -39,16 +46,18 @@
         "condition": "Indoors with room to pan",
         "detail": "A pan-and-tilt option for a powered indoor position. Check the turning clearance and the requirements for your chosen recording service.",
         "url": "https://us.aqara.com/products/camera-e1",
-        "verified": "2026-12-26",
-        "identity": "Camera E1"
+        "verified": "2026-12-27",
+        "identity": "Camera E1",
+        "asin": "B0CCHQ38D2"
       },
       {
         "name": "Aqara Camera G100",
         "condition": "A fixed outdoor view",
         "detail": "An IP65-rated camera for a defined viewing direction. Verify the allowed installation position, power route and protection for all connections.",
         "url": "https://us.aqara.com/products/camera-g100",
-        "verified": "2026-12-26",
-        "identity": "Camera G100"
+        "verified": "2026-12-27",
+        "identity": "Camera G100",
+        "asin": "B0F6CKH9BB"
       }
     ]
   },
@@ -56,35 +65,41 @@
     "id": "home-controller",
     "batch": 2,
     "guide": "matter-hubs-bridges-buying-guide",
-    "title": "Connect the first sensor to a new home",
-    "check": "Copy the exact network name from the sensor package. An Aqara Zigbee device needs a compatible hub. A Matter-over-Thread device needs a suitable controller and Thread border router. Inventory those roles separately.",
-    "skip": "If your existing controller already exposes the sensor and the automation you need, a second hub can complicate device ownership.",
+    "title": "Does a hallway sensor need a box of its own?",
+    "check": "Look at the devices already running in the hallway. A compatible camera can do double duty as a hub. A voice assistant on the same shelf might have no way to talk to that sensor.",
+    "skip": "Find a working automation in your current app and look up the exact sensor in its compatibility list. A second hub may just duplicate the first.",
     "options": [
       {
-        "name": "Aqara Hub E1",
-        "condition": "Small Zigbee setup",
-        "detail": "A compact USB-powered hub for supported Aqara devices. Check the approved accessory list and outlet placement before choosing this for a small room.",
-        "url": "https://us.aqara.com/products/hub-e1",
-        "verified": "2026-12-26",
-        "identity": "Hub E1"
+        "name": "Aqara Camera Hub G350",
+        "condition": "One spot for a camera and a hub",
+        "detail": "The G350 can pair supported Aqara Zigbee sensors. Picture the camera’s view from the best radio location. If that puts a lens where you want privacy, choose a separate hub.",
+        "verified": "2026-12-27",
+        "asin": "B0G4W6R4SG",
+        "maker": "Aqara"
       },
       {
         "name": "Aqara Hub M100",
-        "condition": "Add a Thread route",
-        "detail": "Includes Thread border-router functionality. Check the exact device type supported by the target platform before expecting all manufacturer features there.",
+        "condition": "Keep the camera out of the room",
+        "detail": "The compact M100 adds a Thread border router without a lens. Check the pairing list for your exact device and which controls your home app exposes.",
         "url": "https://us.aqara.com/products/hub-m100",
-        "verified": "2026-12-26",
-        "identity": "Hub M100"
+        "verified": "2026-12-27",
+        "identity": "Hub M100",
+        "asin": "B0DWK8318H"
       }
     ],
-    "related": "wired-room"
+    "related": "wired-room",
+    "route": [
+      "Sensor radio",
+      "Compatible hub or border router",
+      "Home app"
+    ]
   },
   {
     "id": "desk-occupancy",
     "batch": 2,
     "guide": "mmwave-presence-sensors-buying-guide",
-    "title": "Keep a light on while reading",
-    "check": "Sit in the chair through a normal quiet interval. Then leave the room with a fan running. The two tests separate missed presence from false triggers. Record both before changing the automation.",
+    "title": "The reading lamp switches off halfway through a chapter",
+    "check": "Sit still with a book until the usual timeout passes. If the light goes dark, decide whether to sense a quiet reader or put a control within reach.",
     "skip": "Check the existing timeout and any manual override first. A longer delay may be all a short reading break needs.",
     "options": [
       {
@@ -92,16 +107,18 @@
         "condition": "Detect a seated reader",
         "detail": "A radar presence sensor for a compatible Aqara system. Test the intended zone with moving curtains and adjacent traffic before relying on automatic switch-off.",
         "url": "https://us.aqara.com/products/presence-sensor-fp1e",
-        "verified": "2026-12-26",
-        "identity": "Presence Sensor FP1E"
+        "verified": "2026-12-27",
+        "identity": "Presence Sensor FP1E",
+        "asin": "B0D5QPH3T6"
       },
       {
         "name": "Aqara Wireless Mini Switch",
         "condition": "Let the reader decide",
         "detail": "A physical control for an Aqara Zigbee setup. Confirm that the app offers a manual hold action and put the button within reach of the chair.",
         "url": "https://us.aqara.com/products/wireless-mini-switch",
-        "verified": "2026-12-26",
-        "identity": "Wireless Mini Switch"
+        "verified": "2026-12-27",
+        "identity": "Wireless Mini Switch",
+        "asin": "B07D19YXND"
       }
     ],
     "related": "narrow-desk"
@@ -110,8 +127,8 @@
     "id": "retrofit-control",
     "batch": 3,
     "guide": "smart-ir-rf-remotes-buying-guide",
-    "title": "Operate a device that predates apps",
-    "check": "Look at how the device normally starts. Does a remote need line of sight, or do you press a physical button? Verify the exact command and how you will know the device actually responded.",
+    "title": "A motorized blind with an old remote",
+    "check": "Cover the remote’s emitter and try again. A blocked signal is a clue to look for infrared support. A wall button needs space for an actuator and a clean press.",
     "skip": "Keep the original control if the appliance requires supervision or you cannot confirm its state. Do not automate a safety control.",
     "options": [
       {
@@ -119,25 +136,28 @@
         "condition": "Press a mechanical button",
         "detail": "A moving arm presses a compatible physical switch. Check travel, mounting surface and room for manual use on a low-risk device.",
         "url": "https://us.switch-bot.com/products/switchbot-bot",
-        "verified": "2026-12-26",
-        "identity": "SwitchBot Bot"
+        "verified": "2026-12-27",
+        "identity": "SwitchBot Bot",
+        "asin": "B07B7NXV4R"
       },
       {
         "name": "SwitchBot Hub 2",
         "condition": "Send an infrared command",
         "detail": "A hub with infrared control and environmental sensors. Confirm that the original remote uses IR and that the hub has a clear path to the receiver.",
         "url": "https://us.switch-bot.com/products/switchbot-hub-2",
-        "verified": "2026-12-26",
-        "identity": "SwitchBot Hub 2"
+        "verified": "2026-12-27",
+        "identity": "SwitchBot Hub 2",
+        "asin": "B0BM8VS13P"
       }
-    ]
+    ],
+    "question": "How does the blind respond today?"
   },
   {
     "id": "room-readings",
     "batch": 3,
     "guide": "temperature-humidity-sensors-buying-guide",
-    "title": "Compare two rooms at the same time",
-    "check": "Record both rooms at the same hour with doors and windows in their normal positions. Decide if the reading needs to appear on a wall, in an app or in an automation.",
+    "title": "Is the spare room really colder?",
+    "check": "Leave both meters side by side for a while. Note any difference before moving one. Sun on a windowsill can easily make the comparison misleading.",
     "skip": "Place existing meters side by side before acting on a small difference. A poor sensor position can make two similar rooms look different.",
     "options": [
       {
@@ -145,16 +165,18 @@
         "condition": "Read it from the wall",
         "detail": "An LCD and connected control options suit a room shared by several people. Check which actions are available in the network mode you select.",
         "url": "https://us.aqara.com/products/climate-sensor-w100",
-        "verified": "2026-12-26",
-        "identity": "Climate Sensor W100"
+        "verified": "2026-12-27",
+        "identity": "Climate Sensor W100",
+        "asin": "B0DWSK5H33"
       },
       {
-        "name": "SwitchBot Indoor/Outdoor Meter",
+        "name": "SwitchBot Indoor/Outdoor Meter (3-pack)",
         "condition": "Measure a sheltered exterior spot",
-        "detail": "An IP65 thermo-hygrometer that can travel between locations. Check the permitted exposure and hub requirements for viewing readings away from home.",
+        "detail": "Use one as the indoor reference before taking another outside. Look at the three-pack quantity and any hub requirements for remote history.",
         "url": "https://us.switch-bot.com/products/switchbot-indoor-outdoor-thermo-hygrometer",
-        "verified": "2026-12-26",
-        "identity": "SwitchBot Indoor/Outdoor Thermo-Hygrometer"
+        "verified": "2026-12-27",
+        "identity": "SwitchBot Indoor/Outdoor Thermo-Hygrometer",
+        "asin": "B0BVZC9Q31"
       }
     ]
   },
@@ -162,8 +184,8 @@
     "id": "entry-method",
     "batch": 4,
     "guide": "smart-lever-locks-buying-guide",
-    "title": "Match a lock to the actual door",
-    "check": "Identify the turning handle and the bolt above it separately. Photograph both sides, count the bores and compare dimensions with the installation template. Retain a working independent entry method.",
+    "title": "A lock that fits the door you already own",
+    "check": "Photograph the edge of the open door. A spring latch under a lever and a separate deadbolt call for different replacements. Keep a note of the bore, backset and door thickness.",
     "skip": "For a rental or shared entrance, confirm permission and emergency exit requirements before changing hardware.",
     "options": [
       {
@@ -171,16 +193,17 @@
         "condition": "Replace a deadbolt",
         "detail": "A deadbolt option with Apple Home Key support. Verify door preparation, device eligibility and any additional bridge for remote functions.",
         "url": "https://us.aqara.com/products/smart-lock-u50",
-        "verified": "2026-12-26",
-        "identity": "Smart Lock U50"
+        "verified": "2026-12-27",
+        "identity": "Smart Lock U50",
+        "asin": "B0CZNZGGS7"
       },
       {
-        "name": "Aqara Smart Lock U300",
+        "name": "Schlage Encode Smart WiFi Lever (Century, matte black)",
         "condition": "Replace a lever",
-        "detail": "A connected lever for a compatible handle opening. Check handing, latch fit and the existing separate deadbolt before deciding what one unlock action will do.",
-        "url": "https://us.aqara.com/products/smart-lock-u300",
-        "verified": "2026-12-26",
-        "identity": "Smart Lock U300"
+        "detail": "A guest types a code at the handle. A separate deadbolt above it can still keep the door locked. Walk through the arrival with both locks engaged before buying a keypad for just one.",
+        "verified": "2026-12-27",
+        "asin": "B0BW4VYHLH",
+        "maker": "Schlage"
       }
     ],
     "related": "door-or-room"
@@ -189,25 +212,27 @@
     "id": "two-camera-layout",
     "batch": 4,
     "guide": "outdoor-security-cameras-buying-guide",
-    "title": "Watch a driveway and a doorway",
-    "check": "Draw the view from the wall and from the doorbell position. Mark where a package would sit and where visitors first appear. Check recording, notifications and user permissions separately.",
+    "title": "A car pulls in just as someone rings",
+    "check": "Draw the two views you want. A face at arm’s length and a car turning at the curb rarely fill the same frame. Mark where power or network cable is available.",
     "skip": "Reposition a working doorbell if it already sees both targets. A second recording subscription may be a larger cost than the hardware.",
     "options": [
       {
-        "name": "Aqara Camera Hub G5 Pro",
+        "name": "Aqara Camera Hub G5 Pro (Wi-Fi)",
         "condition": "Wide approach from a wall",
-        "detail": "An outdoor camera with hub functions. Match the Wi-Fi or PoE version to the available wiring and check the field of view at the mounting height.",
+        "detail": "The Wi-Fi version still needs power at the mount. For a PoE run, look up the separate wired edition before ordering.",
         "url": "https://us.aqara.com/products/camera-hub-g5-pro",
-        "verified": "2026-12-26",
-        "identity": "Camera Hub G5 Pro"
+        "verified": "2026-12-27",
+        "identity": "Camera Hub G5 Pro",
+        "asin": "B0DPX6H1FY"
       },
       {
         "name": "Aqara Doorbell Camera Hub G410",
         "condition": "Someone at the front door",
         "detail": "Combines a doorbell camera and hub. Check the chime location, mounting surface and power option for the exact package.",
         "url": "https://us.aqara.com/products/video-doorbell-g410",
-        "verified": "2026-12-26",
-        "identity": "Doorbell Camera Hub G410"
+        "verified": "2026-12-27",
+        "identity": "Doorbell Camera Hub G410",
+        "asin": "B0F6CJF9M9"
       }
     ]
   },
@@ -215,51 +240,56 @@
     "id": "two-light-fittings",
     "batch": 5,
     "guide": "matter-smart-bulbs-buying-guide",
-    "title": "Automate lamps without replacing fixtures",
-    "check": "Switch off the lamp and read the fixture and bulb labels. Record the base code, available space and dimmer type. Two lights in the same room may need different fittings.",
-    "skip": "If all lights must turn on together, first check whether the existing controller already schedules that group. Never force an incompatible base.",
+    "title": "Same room, two different bulb bases",
+    "check": "Compare the old bulb with the socket marking. A screw base and a short twist-lock spotlight can sit a few feet apart in the same kitchen.",
+    "skip": "One group schedule may already control the room. Keep the existing bulbs where individual control adds little, and never force a mismatched base.",
     "options": [
       {
         "name": "Aqara LED Bulb T2 E26",
         "condition": "E26 screw fitting",
         "detail": "A connected bulb for a compatible E26 fixture. Check enclosure restrictions and the available Zigbee or Thread controller before ordering a set.",
         "url": "https://us.aqara.com/products/led-bulb-t2-e26",
-        "verified": "2026-12-26",
-        "identity": "LED Bulb T2 - E26"
+        "verified": "2026-12-27",
+        "identity": "LED Bulb T2 - E26",
+        "asin": "B0DN63SFWL"
       },
       {
         "name": "Aqara LED Bulb T2 GU10",
         "condition": "GU10 spotlight",
         "detail": "A spotlight form for a matching GU10 socket. Compare physical clearance and supply rating with the fitting label, especially in a recessed fixture.",
         "url": "https://us.aqara.com/products/led-bulb-t2-gu10",
-        "verified": "2026-12-26",
-        "identity": "LED Bulb T2 - GU10"
+        "verified": "2026-12-27",
+        "identity": "LED Bulb T2 - GU10",
+        "asin": "B0DND9LFDG"
       }
-    ]
+    ],
+    "question": "What kind of base came out of the fixture?"
   },
   {
     "id": "scene-controls",
     "batch": 5,
     "guide": "smart-scene-buttons-buying-guide",
-    "title": "Give guests a control they can use",
-    "check": "Choose the two most common actions and write them on a card. Ask someone unfamiliar with the app to trigger them. A memorable action often matters more than the number of scenes.",
-    "skip": "If everyone already uses the wall switch comfortably, reserve app automations for tasks that switch cannot perform.",
+    "title": "How will a guest turn the lights down?",
+    "check": "Hand someone the control without opening the app. If the action takes explaining, leave one obvious command for everyday use and save the rest for later.",
+    "skip": "Guests tend to reach for the wall switch first. Keep it usable even when the app and the scene controller are out of reach.",
     "options": [
       {
         "name": "Aqara Cube T1 Pro",
         "condition": "Choose a scene by face",
         "detail": "Distinct faces give several named scenes a physical position. Check compatible hub support and whether your preferred app exposes the gestures.",
         "url": "https://us.aqara.com/products/cube-t1-pro",
-        "verified": "2026-12-26",
-        "identity": "Cube T1 Pro"
+        "verified": "2026-12-27",
+        "identity": "Cube T1 Pro",
+        "asin": "B0BHWS3VTZ"
       },
       {
         "name": "SwitchBot Remote",
         "condition": "A simple button press",
         "detail": "A small remote for supported SwitchBot controls. Confirm the exact device pairing and any hub requirement before expecting a whole-room scene.",
         "url": "https://us.switch-bot.com/products/switchbot-remote",
-        "verified": "2026-12-26",
-        "identity": "SwitchBot Remote"
+        "verified": "2026-12-27",
+        "identity": "SwitchBot Remote",
+        "asin": "B08GM64R84"
       }
     ],
     "related": "two-light-fittings"
@@ -268,25 +298,27 @@
     "id": "air-reading",
     "batch": 6,
     "guide": "indoor-air-quality-monitors-buying-guide",
-    "title": "Identify which room reading is missing",
-    "check": "Write down the question you want to answer. A temperature log, a CO₂ trend and a particle reading are different measurements. Read the actual sensor list before comparing dashboards.",
-    "skip": "If you need particulate data, skip both options. Neither should stand in for a required smoke or carbon monoxide alarm.",
+    "title": "The thermostat looks fine, but the room feels stuffy",
+    "check": "Write down the observation you want to make. A humidity graph cannot tell you how the carbon dioxide reading changes when the room fills up.",
+    "skip": "Neither reading tells you how much fine dust is airborne. For that question, look for a meter that measures particles.",
     "options": [
       {
         "name": "SwitchBot Meter Plus",
         "condition": "Temperature and humidity",
         "detail": "A visible display for tracking basic room conditions. Check whether remote history requires another device in your setup.",
         "url": "https://us.switch-bot.com/products/switchbot-meter-plus",
-        "verified": "2026-12-26",
-        "identity": "SwitchBot Meter Plus"
+        "verified": "2026-12-27",
+        "identity": "SwitchBot Meter Plus",
+        "asin": "B09QBR7XJD"
       },
       {
         "name": "SwitchBot Meter Pro CO₂ Monitor",
         "condition": "Include carbon dioxide",
         "detail": "Adds CO₂ readings to temperature and humidity. Confirm the CO₂ version on the package and follow the placement and calibration instructions.",
         "url": "https://us.switch-bot.com/products/switchbot-meter-pro-co2-monitor",
-        "verified": "2026-12-26",
-        "identity": "SwitchBot Meter Pro (CO2 Monitor)"
+        "verified": "2026-12-27",
+        "identity": "SwitchBot Meter Pro (CO2 Monitor)",
+        "asin": "B0DLN46519"
       }
     ],
     "related": "room-readings"
@@ -295,54 +327,61 @@
     "id": "remote-layout",
     "batch": 6,
     "guide": "smart-displays-buying-guide",
-    "title": "Replace a pile of remotes",
-    "check": "List power, volume, input selection and one app shortcut for every device. Check each command against the actual remote protocol. Keep a route back to the original controls.",
-    "skip": "If only volume and power are duplicated, try your TV’s supported control of the connected sound system first.",
+    "title": "Three remotes on the sofa, one missing every evening",
+    "check": "List the few commands you actually use. Try them from the shelf where a hub would sit. A cabinet door can interrupt the path to an infrared receiver.",
+    "skip": "Try the TV remote with the sound system’s supported control mode. Volume and power may be the only duplicated buttons.",
     "options": [
       {
-        "name": "SwitchBot Universal Remote",
+        "name": "SofaBaton U2 (backlit)",
         "condition": "Handheld control",
-        "detail": "A physical remote for supported entertainment and smart devices. Check command coverage, setup requirements and the shortcuts people use from the sofa.",
-        "url": "https://us.switch-bot.com/products/switchbot-universal-remote",
-        "verified": "2026-12-26",
-        "identity": "SwitchBot Universal Remote"
+        "detail": "If the first thing you reach for in a dark room is the input button, try the backlit U2. Check each model in the setup app, especially the soundbar and streaming box.",
+        "verified": "2026-12-27",
+        "asin": "B0DQSJN72G",
+        "maker": "SofaBaton"
       },
       {
-        "name": "SwitchBot Hub Mini Matter Enabled",
+        "name": "SwitchBot Hub Mini Smart Remote",
+        "maker": "SwitchBot",
         "condition": "App and automation control",
-        "detail": "An infrared bridge with Matter support for selected functions. Verify that the specific command appears in the target ecosystem before retiring a remote.",
-        "url": "https://us.switch-bot.com/products/switchbot-hub-mini-matter-enabled",
-        "verified": "2026-12-26",
-        "identity": "SwitchBot Hub Mini Matter Enabled"
+        "detail": "An infrared hub stays where it can see the equipment. Try volume and input switching from the app. This listing is for the Hub Mini, with no assumption of Matter support.",
+        "verified": "2026-12-27",
+        "asin": "B0CR1B8T8H"
       }
     ],
-    "related": "retrofit-control"
+    "related": "retrofit-control",
+    "route": [
+      "Button or routine",
+      "Infrared signal",
+      "Receiver"
+    ]
   },
   {
     "id": "plug-readout",
     "batch": 7,
-    "guide": "tapo-p125m-vs-p110m",
-    "title": "Choose an outlet for a lamp or a power log",
-    "check": "Decide whether you need remote on and off or a history of energy use. Check the US pack, load type and which features appear in the app you actually use.",
-    "skip": "If the lamp already follows a working timer, keep it. A Matter label alone cannot establish energy reporting in a particular controller.",
+    "guide": "whole-home-energy-monitors-buying-guide",
+    "title": "Did the lamp run overnight?",
+    "check": "A schedule shows what you asked the lamp to do. An energy log can tell you more about what drew power. Look for that reading in the app you plan to keep.",
+    "skip": "A working timer still handles a simple evening routine. For consumption history, look for a sample graph in the exact app you use.",
     "options": [
       {
-        "name": "Meross MSS115 US",
+        "name": "Meross MSS115 US (2-pack)",
         "condition": "Simple switching",
         "detail": "Match the US plug and supported load to the lamp. Check the space beside the other socket and the required controller before pairing.",
         "url": "https://shop.meross.com/products/matter-smart-plug-mss115-us",
         "verified": "2026-12-27",
         "identity": "Meross Matter Smart Wi-Fi Plug Mini, MSS115 (US/CA Version), 2 Pack – Meross Official Store",
-        "evidence": "manufacturer-title"
+        "evidence": "manufacturer-title",
+        "asin": "B0BRQ5ZGKZ"
       },
       {
-        "name": "Meross MSS315 US",
+        "name": "Meross MSS315 US (4-pack)",
         "condition": "Inspect consumption",
         "detail": "Confirm which app shows energy data, the history available and the package quantity. Compare per-outlet cost only after matching the pack.",
         "url": "https://shop.meross.com/products/matter-smart-plug-mss315-us",
         "verified": "2026-12-27",
         "identity": "Meross Matter Smart Plug with Energy Monitor, MSS315, 4-Pack(US Versio – Meross Official Store",
-        "evidence": "manufacturer-title"
+        "evidence": "manufacturer-title",
+        "asin": "B0CJFHQZ7Y"
       }
     ],
     "related": "scene-controls"
@@ -351,27 +390,29 @@
     "id": "parcel-view",
     "batch": 7,
     "guide": "video-doorbell-battery-storage-subscription-guide",
-    "title": "See packages at a recessed front door",
-    "check": "Hold a phone at the permitted mounting height. Check whether the threshold disappears below the frame or the wall blocks the approach. Consider charging access and recording fees.",
-    "skip": "If the existing camera angle is the main issue, try the correct mounting wedge before changing devices. Avoid aiming into a neighbor’s home.",
+    "title": "A doorbell that misses the package",
+    "check": "Leave an empty box against the door. Hold a phone at bell height, step back to visitor distance, and see whether the top of the box stays in frame.",
+    "skip": "A small change in angle can bring the delivery spot into view. Try the approved wedge for the existing bell before replacing the camera.",
     "options": [
       {
         "name": "Wyze Duo Cam Doorbell",
         "condition": "See the doorstep",
-        "detail": "Compare the dedicated lower view against your package drop spot. Check mounting clearance, chime support and where recordings are saved.",
+        "detail": "The second view is useful when parcels land right below the bell. Compare the doorstep and visitor frames at the actual mounting height.",
         "url": "https://www.wyze.com/products/wyze-duo-cam-doorbell",
         "verified": "2026-12-27",
         "identity": "Dual, Battery-Powered Doorbell Camera | Wyze",
-        "evidence": "manufacturer-title"
+        "evidence": "manufacturer-title",
+        "asin": "B0DCJB43TH"
       },
       {
         "name": "Wyze Battery Video Doorbell",
         "condition": "Focus on the visitor",
-        "detail": "Check the field of view against the full approach and how often the unit must come down to charge. Confirm alerts with your current plan.",
+        "detail": "Place the visitor in the middle of the frame. Look at what remains visible on the mat, then work out how often you can reach the doorbell for charging.",
         "url": "https://www.wyze.com/products/wyze-battery-video-doorbell",
         "verified": "2026-12-27",
         "identity": "Wyze Battery Video Doorbell | 1536p HD+, Wire-Free, Smart",
-        "evidence": "manufacturer-title"
+        "evidence": "manufacturer-title",
+        "asin": "B0FNMBRJ54"
       }
     ],
     "related": "porch-camera"
@@ -380,8 +421,8 @@
     "id": "outdoor-schedule",
     "batch": 8,
     "guide": "outdoor-smart-plugs-buying-guide",
-    "title": "Run patio lights on a schedule",
-    "check": "List each light string, its controller and its stated dimming support. Check the outdoor location, rated load and Wi-Fi reach before choosing any plug.",
+    "title": "Two strings of patio lights on one timer",
+    "check": "Read the labels on the lights and their power supplies. Separate hours for each string require independent control. Dimming also depends on the lights themselves.",
     "skip": "Keep the lights’ existing timer if it already handles sunset changes. Do not connect incompatible lights or motors to a dimmer.",
     "options": [
       {
@@ -391,7 +432,8 @@
         "url": "https://shop.meross.com/products/outdoor-wifi-outlet-with-2-outlets",
         "verified": "2026-12-27",
         "identity": "Meross Outdoor Smart Plug with 2 Grounded Outlets(US/CA Version) – Meross Official Store",
-        "evidence": "manufacturer-title"
+        "evidence": "manufacturer-title",
+        "asin": "B08HQ2N235"
       },
       {
         "name": "Meross MPD100HK Outdoor Dimmer",
@@ -400,7 +442,8 @@
         "url": "https://shop.meross.com/products/smart-outdoor-dimmer-plug",
         "verified": "2026-12-27",
         "identity": "Meross Smart Outdoor Dimmer Plug, MPD100HK (US/CA Version) – Meross Official Store",
-        "evidence": "manufacturer-title"
+        "evidence": "manufacturer-title",
+        "asin": "B092MQF456"
       }
     ],
     "related": "garden-signal"
@@ -409,36 +452,44 @@
     "id": "cabinet-light",
     "batch": 8,
     "guide": "smart-light-strips-buying-guide",
-    "title": "Light a shelf with a corner",
-    "check": "Run string along the hidden mounting edge and back to the outlet. Measure where the controller and power supply can sit. Note any gap between shelves.",
+    "title": "The dark corner under the kitchen cabinets",
+    "check": "Run string along the intended path, around the corner and back to the power supply. Measure the lit stretch separately from any unlit lead.",
     "skip": "Try a temporary lamp if all you need is more task light. A decorative strip may leave shadows at the front of a worktop.",
     "options": [
       {
         "name": "Aqara LED Strip T2",
         "condition": "Match an Aqara setup",
-        "detail": "Check the pairing mode, available controller and specified cut positions. Compare the supplied length with the entire route around the corner.",
+        "detail": "Choose the strip length and controller together. Locate the first permitted cut point beyond your measurement and allow a route for the lead to the outlet.",
         "url": "https://us.aqara.com/products/led-strip-t2",
-        "verified": "2026-12-26",
-        "identity": "LED Strip T2"
+        "verified": "2026-12-27",
+        "identity": "LED Strip T2",
+        "asin": "B0HGFQDBRX"
       },
       {
         "name": "Meross Smart LED Strip Lights 32.8 ft",
         "condition": "A long shelf run",
-        "detail": "Check how the supplied sections connect and the color controls available from your platform. Plan where the lead and controller can sit.",
+        "detail": "Trace both sections back to the controller before relying on the combined length. Two runs starting together may leave a long single shelf short.",
         "url": "https://shop.meross.com/products/smart-led-strip-lights-32-8ft",
         "verified": "2026-12-27",
         "identity": "Smart 32.8ft LED Strip Lights Works with Apple HomeKit – Meross Official Store",
-        "evidence": "manufacturer-title"
+        "evidence": "manufacturer-title",
+        "asin": "B08V57NDJQ"
       }
     ],
-    "related": "lamp-mood"
+    "related": "lamp-mood",
+    "route": [
+      "Outlet",
+      "Controller",
+      "First run",
+      "Corner"
+    ]
   },
   {
     "id": "porch-camera",
     "batch": 9,
     "guide": "floodlight-security-cameras-buying-guide",
-    "title": "Record a driveway with or without new lighting",
-    "check": "Check the view under existing lights after sunset. Decide whether you need broad illumination or just a camera at a different angle. Verify outdoor mounting permissions.",
+    "title": "The best view is nowhere near the porch light",
+    "check": "Stand under the existing fixture at night. If the parked car hides the gate, try a second viewpoint before committing to a combined light and camera.",
     "skip": "Keep the current light if the scene is already clear. Confirm any new fixed wiring with a qualified installer before ordering.",
     "options": [
       {
@@ -448,7 +499,8 @@
         "url": "https://www.wyze.com/products/wyze-cam-floodlight-pro",
         "verified": "2026-12-27",
         "identity": "Wyze Cam Floodlight Pro | Floodlight Camera Powered by AI",
-        "evidence": "manufacturer-title"
+        "evidence": "manufacturer-title",
+        "asin": "B0B9TTCVS8"
       },
       {
         "name": "Wyze Battery Cam Pro",
@@ -457,7 +509,8 @@
         "url": "https://www.wyze.com/products/wyze-battery-cam-pro",
         "verified": "2026-12-27",
         "identity": "Wyze Battery Cam Pro | 2.5K Wireless Outdoor Cam, Works w/Solar Panel",
-        "evidence": "manufacturer-title"
+        "evidence": "manufacturer-title",
+        "asin": "B0B9ZTZRBX"
       }
     ]
   },
@@ -465,26 +518,28 @@
     "id": "view-angle",
     "batch": 9,
     "guide": "indoor-security-cameras-buying-guide",
-    "title": "Watch a gate at the far end of a room",
-    "check": "Take one photo from the proposed mount. Mark the width of the room and the size of the detail you need at the gate. Keep private areas outside the frame.",
-    "skip": "If the gate and the approach are both visible after moving the existing mount, leave the camera count unchanged.",
+    "title": "The gate disappears when the camera turns",
+    "check": "Watch the entrance while someone crosses the room. A camera that follows the person may turn away from the one place you wanted in view.",
+    "skip": "When a single frame already covers both the gate and the path, leave the camera fixed. A mistimed turn can lose the entire event.",
     "options": [
       {
         "name": "Wyze Cam OG",
         "condition": "Keep the whole approach",
-        "detail": "Check the near corners of the frame and available power. A wide overview can leave a distant latch too small to judge.",
+        "detail": "A fixed camera keeps the same patch of floor in view. Look at the closest point a person could pass and the far end of the gate.",
         "url": "https://www.wyze.com/products/wyze-cam-og",
         "verified": "2026-12-27",
         "identity": "Wyze Cam OG | 120° FOV Plug-in Security Cam with Spotlight",
-        "evidence": "manufacturer-title"
+        "evidence": "manufacturer-title",
+        "asin": "B0B75T6CTH"
       },
       {
         "name": "Aqara Camera Hub G3",
         "condition": "Follow movement around a room",
-        "detail": "Check the pan range against both sides of the doorway and look for blind spots. A rotating view can point away from the gate at the wrong time.",
+        "detail": "Try the full pan range from the shelf. At the end of a sweep, a wall or the edge of a bookcase may take up half the picture.",
         "url": "https://us.aqara.com/products/camera-hub-g3",
-        "verified": "2026-12-26",
-        "identity": "Camera Hub G3"
+        "verified": "2026-12-27",
+        "identity": "Camera Hub G3",
+        "asin": "B09J2CP8YS"
       }
     ],
     "related": "camera-location"
@@ -493,8 +548,8 @@
     "id": "room-air",
     "batch": 10,
     "guide": "smart-air-purifiers-buying-guide",
-    "title": "Choose between filtration and adding humidity",
-    "check": "Write down the actual observation. Dust accumulating near an intake and a low reading on a reliable humidity meter call for different equipment. Measure the usable room and service clearance.",
+    "title": "Dry air or dust on the shelf?",
+    "check": "Read a humidity meter for a few days and note where dust collects. Adding moisture and moving air through a filter have different effects and different upkeep.",
     "skip": "Start with the source of dust or moisture and existing ventilation. Skip humidification when there is already condensation.",
     "options": [
       {
@@ -504,7 +559,8 @@
         "url": "https://us.switch-bot.com/products/switchbot-air-purifier",
         "verified": "2026-12-27",
         "identity": "SwitchBot Air Purifier | 93% Pet Hair Removal & HEPA Filtration | SwitchBot US",
-        "evidence": "manufacturer-title"
+        "evidence": "manufacturer-title",
+        "asin": "B0FKMH755Y"
       },
       {
         "name": "SwitchBot Evaporative Humidifier",
@@ -513,7 +569,8 @@
         "url": "https://us.switch-bot.com/products/switchbot-evaporative-humidifier",
         "verified": "2026-12-27",
         "identity": "SwitchBot Evaporative Humidifier | SwitchBot US",
-        "evidence": "manufacturer-title"
+        "evidence": "manufacturer-title",
+        "asin": "B0GK1LBCM2"
       }
     ],
     "related": "air-reading"
@@ -522,8 +579,8 @@
     "id": "lamp-mood",
     "batch": 10,
     "guide": "smart-table-lamps-buying-guide",
-    "title": "Keep a favorite bedside lamp",
-    "check": "Check the socket, shade clearance and physical switch. Write down whether the routine depends on switching an existing bulb or adding a specific color. Check app and network requirements.",
+    "title": "A favorite bedside lamp with an awkward switch",
+    "check": "Leave the lamp switched on and reconnect it. Does it light up again without a touch? That small test decides whether switching power at the outlet will work.",
     "skip": "If someone always switches the lamp off at the wall, an app schedule cannot restore power. Agree on a reachable control first.",
     "options": [
       {
@@ -531,17 +588,17 @@
         "condition": "Keep the current bulb",
         "detail": "For a compatible lamp that turns back on when power returns, verify the US plug, load rating and app support. The plug only switches power.",
         "url": "https://us.switch-bot.com/products/switchbot-plug-mini-homekit-enabled",
-        "verified": "2026-12-26",
-        "identity": "SwitchBot Plug Mini (HomeKit Enabled)"
+        "verified": "2026-12-27",
+        "identity": "SwitchBot Plug Mini (HomeKit Enabled)",
+        "asin": "B0DSJGGHDF"
       },
       {
-        "name": "Wyze Bulb Color",
-        "condition": "Color cues and scenes",
-        "detail": "Check which scenes your platform can recall and how the lamp behaves after power loss. Confirm the bulb shape fits under the shade.",
-        "url": "https://www.wyze.com/products/wyze-bulb-color",
+        "name": "Wyze Bulb White A19 (2-pack)",
+        "condition": "A softer reading light",
+        "detail": "Two 800-lumen bulbs let you adjust brightness and the warmth of white light. They do not produce colors. Check the fixture and leave the lamp switch on for app control.",
         "verified": "2026-12-27",
-        "identity": "Wyze Color Bulbs | LED, Wifi & Dimmable Smart Light Bulbs",
-        "evidence": "manufacturer-title"
+        "asin": "B08W1ZW47N",
+        "maker": "Wyze"
       }
     ]
   }

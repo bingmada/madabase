@@ -5,6 +5,7 @@ import type { AffiliateOffer, SiteKey } from "./types";
 import { activeComponentOffers, componentAffiliateOffer, activeUpgradeOffers, upgradeAffiliateOffer } from "./upgrade-offers";
 import { explicitCommerceAlternatives } from "./commerce-paths";
 import { authorizedCjOffers } from "./cj-offers";
+import { setups } from "../../shared/setups/catalog";
 
 const commerceSites: SiteKey[] = ["network", "smarthome", "homeoffice", "baby", "pet",];
 
@@ -62,6 +63,8 @@ export function publishedCommerceInventory() {
 }
 
 export function isPublishedCommerceClick(site: string, slug: string, merchant: string) {
+  if (slug.startsWith("setup-") && merchant === "Amazon US" &&
+    setups.some(row => row.site === site && row.options.some(o => "setup-" + o.asin.toLowerCase() === slug))) return true;
   return publishedCommerceInventory().some((product) =>
     product.site === site && product.slug === slug
     && product.offers.some((offer) => offer.merchant === merchant),

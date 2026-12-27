@@ -1,5 +1,6 @@
 "use client";
 import { hrefFor, matchModel, type ExtraModel } from "./setups/model";
+import { BrandLink, Disclosure } from "./setups/BrandLink";
 import { type ReactNode, useEffect, useRef, useState } from "react";
 import {SaveModel} from "./StudioHeader";
 import art from "./studio-art.json";
@@ -93,13 +94,14 @@ export function ShoppingBrowser({ extras = [], choices, title = "Find the right 
     <div className="shop-result-note"><p role="status">{results.length + extra.length} {results.length + extra.length===1?"model":"models"}{task?` · ${tasks.find(([id])=>id===task)?.[1]}`:""}</p><p>Retailer-linked models appear first. Filters use documented specifications; price tiers are not live prices or stock checks.</p></div>
     {task==="mesh"?<p className="shop-mesh-note">Count WAN, node links and wired clients separately. Port filters omit unknown configurations; a port rate is not measured throughput. <a href="https://network.madabase.com/guides/deco-be63-vs-be67-vs-be85-buying-guide">See the port-path examples →</a></p>:null}
     {!!extra.length && <details className="su su-extra" open={!!query.trim()}>
-      <summary>{extra.length} {extra.length === 1 ? "model" : "models"} by project · Manufacturer links</summary>
+      <summary>{extra.length} {extra.length === 1 ? "model" : "models"} by project · Amazon US</summary>
+      <Disclosure />
       <div className="su-projects">{extra.slice(0, extraLimit).map(x => <article key={x.url}>
         <span className="su-tag">{x.condition}</span>
-        <a className="su-buy" href={x.url} target="_blank" rel="noopener noreferrer">{x.name} ↗</a>
+        <BrandLink choice={x} position="finder" />
         <a href={hrefFor(x, initialSite)}>{x.title} →</a>
       </article>)}</div>
-      {extraLimit < extra.length && <button className="su-more" onClick={() => setExtraLimit(n => n + 12)}>Show more manufacturer options ↓</button>}
+      {extraLimit < extra.length && <button className="su-more" onClick={() => setExtraLimit(n => n + 12)}>Show more models ↓</button>}
     </details>}
     {!results.length && !extra.length?<div className="shop-empty"><h3>No documented match for these filters</h3><p>Try another task or fewer filters. A missing model does not establish incompatibility.</p><button type="button" onClick={()=>{change({task:"",requirement:"",priceBand:"",query:"",meshPack:"",meshTenGig:""});filterEvent("reset","all");}}>Clear task and model filters</button></div>:null}
     <div className="shop-grid">{results.slice(0,limit).map(choice=><article className="shop-card" key={choice.id}>

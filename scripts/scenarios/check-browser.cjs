@@ -69,8 +69,20 @@ async function run() {
         await fit("search");
         await go("/setups");
         await fit("finder");
+        const shown = await page.locator('.su a.su-buy').evaluateAll(anchors => anchors.map(a =>
+          [a.href,a.rel,a.target,a.dataset.commerceProduct,a.dataset.commerceMerchant]));
+        const expected = rows.flatMap(r => r.options.map(o => [o.url,"sponsored nofollow noopener","_blank","setup-" + o.asin.toLowerCase(),"Amazon US"]));
+        assert.deepEqual(shown.sort(),expected.sort());
+        if (site === "network") {
+          const widget = page.locator("#power-cameras");
+          await widget.getByLabel("Cameras", {exact:true}).fill("8");
+          await widget.getByText(/Both switches here fall short/).waitFor();
+          await page.locator("#laptop-nas").getByLabel(/Slowest link/).fill("0");
+          await page.locator("#laptop-nas").getByText(/Use a number within the allowed range/).waitFor();
+          await page.locator("#recorder-sizing").getByText(/About 1.21 TB/).waitFor();
+        }
         if (!site) {
-          const firstFive = await page.locator(".su-projects > a").evaluateAll(nodes => nodes.slice(0, 5).map(el => el.dataset.room));
+          const firstFive = await page.locator(".su-projects > article").evaluateAll(nodes => nodes.slice(0, 5).map(el => el.dataset.room));
           assert.equal(new Set(firstFive).size, 5);
         }
         if (!site || site === "network") await shot("finder");
@@ -87,9 +99,9 @@ async function run() {
           await go("/setups#" + row.id);
           await page.waitForFunction(id => document.activeElement.id === id, row.id);
           const buttons = box.locator(".su-filter button");
-          await buttons.nth(2).focus();
+          await buttons.nth(1).focus();
           await page.keyboard.press("Enter");
-          assert.equal(await buttons.nth(2).getAttribute("aria-pressed"), "true");
+          assert.equal(await buttons.nth(1).getAttribute("aria-pressed"), "true");
           assert.equal(await box.locator('[data-selected=true] a').getAttribute("href"), product.url);
           await fit("choose");
           if (width < 500) {
