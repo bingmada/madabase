@@ -1,0 +1,20 @@
+{
+  "revision": "1a3c83a1b46bb89e6c7f7bd94026900caa471050",
+  "host": "baby.madabase.com",
+  "urls": [
+    "https://baby.madabase.com/",
+    "https://baby.madabase.com/categories/feeding",
+    "https://baby.madabase.com/categories/gear",
+    "https://baby.madabase.com/guides/infant-bath-tubs-safety-and-skip-guide",
+    "https://baby.madabase.com/guides/table-booster-seats-buying-guide",
+    "https://baby.madabase.com/guides/table-booster-seats-compatibility-and-fit-guide",
+    "https://baby.madabase.com/guides/table-booster-seats-safety-and-skip-guide",
+    "https://baby.madabase.com/guides/table-booster-seats-setup-and-daily-workflow"
+  ],
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "status": "accepted",
+  "startedAt": "2026-12-27T13:25:25+00:00",
+  "ownershipVerified": true,
+  "http": 200,
+  "finishedAt": "2026-12-27T13:25:27+00:00"
+}

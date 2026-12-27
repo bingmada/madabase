@@ -1,0 +1,14 @@
+{
+  "revision": "1a3c83a1b46bb89e6c7f7bd94026900caa471050",
+  "host": "smarthome.madabase.com",
+  "urls": [
+    "https://smarthome.madabase.com/guides/smart-table-lamps-buying-guide",
+    "https://smarthome.madabase.com/setups"
+  ],
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "status": "accepted",
+  "startedAt": "2026-12-27T13:25:04+00:00",
+  "ownershipVerified": true,
+  "http": 200,
+  "finishedAt": "2026-12-27T13:25:06+00:00"
+}

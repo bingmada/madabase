@@ -1,0 +1,10 @@
+{
+  "revision": "1a3c83a1b46bb89e6c7f7bd94026900caa471050",
+  "url": "https://pets.madabase.com/",
+  "kind": "homepage",
+  "status": "blocked",
+  "startedAt": "2026-12-27T13:26:31+00:00",
+  "evidence": "BLOCK https://pets.madabase.com/ | GSC Quota Exceeded on the same sc-domain:madabase.com property, explicitly rejected for https://network.madabase.com/ in setups-20261227 and recorded at 2026-12-27T02:49:07+00:00. No homepage request made for this release. Recheck the latest production release after the daily quota resets and at least 24 hours after this record.",
+  "recordedAt": "2026-12-27T13:26:31+00:00",
+  "quotaResult": "not-sent"
+}

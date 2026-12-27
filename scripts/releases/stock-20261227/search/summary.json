@@ -1,0 +1,22 @@
+{
+  "revision": "1a3c83a1b46bb89e6c7f7bd94026900caa471050",
+  "complete": false,
+  "accepted": {
+    "indexnow": 22,
+    "sitemap": 4,
+    "homepage": 0
+  },
+  "submittedUrls": 22,
+  "pending": [
+    [
+      "homepage",
+      "baby.madabase.com",
+      "blocked"
+    ],
+    [
+      "homepage",
+      "pets.madabase.com",
+      "blocked"
+    ]
+  ]
+}

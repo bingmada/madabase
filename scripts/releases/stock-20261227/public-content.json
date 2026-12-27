@@ -1,0 +1,78 @@
+{
+  "checked": 1072,
+  "matchedWithoutNormalization": 1056,
+  "normalizedEmailProtection": [
+    "https://baby.madabase.com/about",
+    "https://baby.madabase.com/contact",
+    "https://baby.madabase.com/privacy",
+    "https://homeoffice.madabase.com/about",
+    "https://homeoffice.madabase.com/contact",
+    "https://homeoffice.madabase.com/privacy",
+    "https://madabase.com/contact",
+    "https://network.madabase.com/about",
+    "https://network.madabase.com/contact",
+    "https://network.madabase.com/privacy",
+    "https://pets.madabase.com/about",
+    "https://pets.madabase.com/contact",
+    "https://pets.madabase.com/privacy",
+    "https://smarthome.madabase.com/about",
+    "https://smarthome.madabase.com/contact",
+    "https://smarthome.madabase.com/privacy"
+  ],
+  "utc": "2026-12-27T13:02:06+00:00",
+  "source": "HTTPS 200 HTML responses of current public build",
+  "buildIds": {
+    "main": "tSkfIREKY_TMGRP6GsvvT",
+    "affiliate": "OsoQH9LRpSLRxmhPOcBs5"
+  },
+  "fields": [
+    "title",
+    "meta",
+    "references",
+    "script",
+    "h1",
+    "links",
+    "merchants",
+    "pageContent"
+  ],
+  "retiredAsins": [
+    "B0DQVH7FBM",
+    "B0D6RRQR9L",
+    "B08W1ZW47N",
+    "B0GQJTM9G4",
+    "B0DJDQMHFT"
+  ],
+  "homes": {
+    "https://baby.madabase.com/": {
+      "previous": "501998fd117f8ea83b9dd7310b4863eac0f2154561b9fa21e1c29d58bc67eeb6",
+      "current": "9f9abed9fc9f4b61791e3803bd35758c7b37219872b942ed79f89bf4b38c6097",
+      "public": "9f9abed9fc9f4b61791e3803bd35758c7b37219872b942ed79f89bf4b38c6097"
+    },
+    "https://homeoffice.madabase.com/": {
+      "previous": "c4e740d231fd7f75c7522b01d14ec2aef8a57943204e8be6eedf59fb88b9eaff",
+      "current": "c4e740d231fd7f75c7522b01d14ec2aef8a57943204e8be6eedf59fb88b9eaff",
+      "public": "c4e740d231fd7f75c7522b01d14ec2aef8a57943204e8be6eedf59fb88b9eaff"
+    },
+    "https://madabase.com/": {
+      "previous": "677b2387e57be116cc0bc1aa260642db7e730cff815cecd8937460233733c8ed",
+      "current": "677b2387e57be116cc0bc1aa260642db7e730cff815cecd8937460233733c8ed",
+      "public": "677b2387e57be116cc0bc1aa260642db7e730cff815cecd8937460233733c8ed"
+    },
+    "https://network.madabase.com/": {
+      "previous": "7a5da23159421bd7cbdee5a913f24b2b8d5bf32375e5cb7bf2e355e00f78a79a",
+      "current": "7a5da23159421bd7cbdee5a913f24b2b8d5bf32375e5cb7bf2e355e00f78a79a",
+      "public": "7a5da23159421bd7cbdee5a913f24b2b8d5bf32375e5cb7bf2e355e00f78a79a"
+    },
+    "https://pets.madabase.com/": {
+      "previous": "cb7aa77b941526ba13ee1ae3817fce5baf9d21d4fe41628c5cd246d939876a8c",
+      "current": "244f625de5500c4db8277676fe71a7f8b111ea7afa9f423daad5daaeec876440",
+      "public": "244f625de5500c4db8277676fe71a7f8b111ea7afa9f423daad5daaeec876440"
+    },
+    "https://smarthome.madabase.com/": {
+      "previous": "f931f6267d3ac864c122f92c02d4af7f59d90e20c27ffa94e6ed2417e5ff20bf",
+      "current": "f931f6267d3ac864c122f92c02d4af7f59d90e20c27ffa94e6ed2417e5ff20bf",
+      "public": "f931f6267d3ac864c122f92c02d4af7f59d90e20c27ffa94e6ed2417e5ff20bf"
+    }
+  },
+  "failures": []
+}

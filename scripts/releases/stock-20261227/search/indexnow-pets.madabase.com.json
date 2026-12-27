@@ -1,0 +1,23 @@
+{
+  "revision": "1a3c83a1b46bb89e6c7f7bd94026900caa471050",
+  "host": "pets.madabase.com",
+  "urls": [
+    "https://pets.madabase.com/",
+    "https://pets.madabase.com/categories/comfort",
+    "https://pets.madabase.com/categories/feeding",
+    "https://pets.madabase.com/guides/dog-exercise-pens-buying-guide",
+    "https://pets.madabase.com/guides/dog-life-jackets-buying-guide",
+    "https://pets.madabase.com/guides/pet-carrier-backpacks-buying-guide",
+    "https://pets.madabase.com/guides/pet-strollers-buying-guide",
+    "https://pets.madabase.com/guides/soft-sided-pet-carriers-buying-guide",
+    "https://pets.madabase.com/guides/vehicle-pet-restraints-buying-guide",
+    "https://pets.madabase.com/guides/wireless-pump-pet-fountains-buying-guide",
+    "https://pets.madabase.com/setups"
+  ],
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "status": "accepted",
+  "startedAt": "2026-12-27T13:26:14+00:00",
+  "ownershipVerified": true,
+  "http": 200,
+  "finishedAt": "2026-12-27T13:26:17+00:00"
+}
