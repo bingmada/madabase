@@ -49,8 +49,8 @@ const selections: GuideChoice[] = [
     ], requirements: [],
   },
   {
-    site: "baby", guideSlug: "table-booster-seats-buying-guide", asin: "B0DQVH7FBM",
-    name: "Ingenuity Deluxe Comfort — 16983-047", brand: "Ingenuity",
+    site: "baby", guideSlug: "table-booster-seats-buying-guide", asin: "B0DQVFC92P",
+    name: "Ingenuity Deluxe Comfort 16983-091 (Grey)", brand: "Ingenuity",
     task: "dining-booster", taskLabel: "Fit a dining booster to a chair", priceBand: "$",
     summary: "A chair-mounted dining booster to compare after checking the child, adult chair and restraint instructions.",
     bestFor: "A child and supporting chair that meet every condition in the supplied regional instructions",

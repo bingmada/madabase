@@ -65,25 +65,6 @@ export function repairBabyPetProduct(product: Product): Product {
   return changed(product, { purchaseCheck: `${limit} ${originalCheck}` });
 }
 
-const boosterFamily = "table-booster-seats";
-const boosterObservationHeading = "Dated US offer record — November 1, 2026";
-const boosterObservationBody = "On November 1, 2026, the selected Buy New ASIN B0DQVH7FBM identified 16983-047 / UPC 074451999091 and showed Amazon.com as seller and shipper, with expanded conditional free 90-day refund/replacement terms. This is a dated observation, not a current stock or return guarantee. The older B01M8QX6OE identity remains blocked. Match the supplied colour and manual, unaided-sitting requirements and every child, chair and strap condition before purchase or use.";
-
-function repairBoosterSources(sources: Citation[] | undefined): Citation[] | undefined {
-  if (!sources) return sources;
-  const repaired = sources.map(source => {
-    if (source.url !== "https://www.amazon.com/dp/B0DQVH7FBM") return source;
-    if (source.note?.startsWith("Current 16983-047 identity re-observed") && source.note.includes("October 23")) {
-      return { ...source, name: "Historical October 23 US retailer observation — superseded November 1", note: "Historical US ZIP 10001 observation from October 23, 2026: the 16983-047 listing had no featured offer and one new third-party offer from and fulfilled by Shopific LLC; its return terms were not established. The earlier self-sold observation was already historical at that time. This seller record was superseded by the separate November 1 observation below; neither establishes live stock. Grey 16983-091 was observed separately and was not substituted or qualified by this record." };
-    }
-    if (source.note?.startsWith("The current Buy New ASIN B0DQVH7FBM") && source.note.includes("November 1")) {
-      return { ...source, name: "Dated November 1 US offer — Ingenuity Deluxe Comfort 16983-047", note: boosterObservationBody };
-    }
-    return source;
-  });
-  return repaired.some((source, index) => source !== sources[index]) ? repaired : sources;
-}
-
 const sourceRepairs: Record<string, { old: string; replacement: Citation }> = {
   "pet-carrier-backpacks-buying-guide": {
     old: "https://catvets.com/guidelines/practice-guidelines/feline-friendly-handling-guidelines",
@@ -114,33 +95,7 @@ const sourceRepairs: Record<string, { old: string; replacement: Citation }> = {
 export function repairBabyPetGuide(guide: Guide): Guide {
   if (guide.site === "baby") {
     if (["diaper-pail-replacement-bag-annual-cost-guide", "baby-wipe-warmers-buying-guide"].includes(guide.slug)) return changed(guide, { category: "gear" });
-    if (guide.familySlug !== boosterFamily) return guide;
-
-    const sections = guide.sections.map((section) => {
-      if (section.heading === "Current selected US offer and remaining checks"
-        && section.body.includes("B0DQVH7FBM") && section.body.includes("November 1")) {
-        return { ...section, heading: boosterObservationHeading, body: boosterObservationBody };
-      }
-      if (guide.slug === "table-booster-seats-buying-guide"
-        && section.heading === "Confirm the exact unit and offer"
-        && section.body.includes("On October 23 it had no featured offer")) {
-        return {
-          ...section,
-          body: "The selected reference is single 16983-047, ASIN B0DQVH7FBM, with a Teal title and Aqua/Grey colour wording. The November 1 seller observation above supersedes the earlier October 23 offer record; neither is a live checkout quote. Confirm the selected condition, seller, delivery and return terms. Grey 16983-091 has a separate ASIN and is not established here as a successor or a substitute for this selection.",
-        };
-      }
-      if (guide.slug === "table-booster-seats-vs-alternatives"
-        && section.heading === "Keep the arrangement that already works"
-        && section.body.includes("currently has only a third-party offer")) {
-        return {
-          ...section,
-          body: "There is no need to replace an existing feeding seat solely to move closer to the table or buy a smaller-looking product. Check continued child fit, condition and permitted use. Compare a new format only when it resolves a specific problem with transfers, usable space or cleaning and all its own conditions can be met. Use the dated November 1 offer record above instead of the earlier third-party-only observation, then check actual checkout terms. A compact fold is not a reason to accept unclear sale or return conditions.",
-        };
-      }
-      return section;
-    });
-    const sources = repairBoosterSources(guide.sources);
-    return sections.some((section, index) => section !== guide.sections[index]) || sources !== guide.sources ? changed(guide, { sections, sources }) : guide;
+    return guide;
   }
 
   if (guide.site !== "pet") return guide;

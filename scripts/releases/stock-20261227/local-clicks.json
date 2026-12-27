@@ -1,0 +1,35 @@
+{
+  "externalTraffic": false,
+  "checks": [
+    {
+      "site": "network",
+      "width": 375,
+      "passed": 40
+    },
+    {
+      "site": "smarthome",
+      "width": 375,
+      "passed": 40
+    },
+    {
+      "site": "homeoffice",
+      "width": 375,
+      "passed": 40
+    },
+    {
+      "site": "main",
+      "width": 1440,
+      "passed": 200
+    },
+    {
+      "site": "baby",
+      "width": 375,
+      "passed": 40
+    },
+    {
+      "site": "pet",
+      "width": 375,
+      "passed": 40
+    }
+  ]
+}

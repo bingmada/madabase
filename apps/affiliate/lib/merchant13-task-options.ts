@@ -81,7 +81,7 @@ export const merchant13TaskOptions: Array<{ family: string; product: Product; ke
       "name": "Skip Hop MOBY Smart Sling 3-Stage Tub — Grey 235060",
       "brand": "Skip Hop",
       "category": "care",
-      "updatedAt": "November 1, 2026",
+      "updatedAt": "December 27, 2026",
       "publicationStatus": "draft",
       "sitemapExcluded": true,
       "discoveryExcluded": true,
@@ -90,52 +90,48 @@ export const merchant13TaskOptions: Array<{ family: string; product: Product; ke
       "rating": 0,
       "scores": [],
       "priceBand": "$",
-      "summary": "A separate rigid tub with a clipped sling, rather than the paused Tavlshero folding tub and floating cushion.",
-      "verdict": "Compare it only when the rigid basin fits inside your empty adult bath with the adult drain open. Keep the baby within adult reach throughout, use minimal water and check temperature. Match the supplied MOBY instructions and child stage: upper sling supports the newborn stage up to 15 lb/7 kg, lower sling is a different setup, and sling removal requires unassisted sitting. Stop at any damage or weakness.",
-      "bestFor": "A supervised bath routine with room for a rigid basin and its drying/storage needs",
+      "summary": "A rigid grey basin with two sling positions and an open basin stage for independent sitters.",
+      "verdict": "Select Moby Grey Tub with its Smart Sling. Check that the basin fits in your empty adult bathtub, the adult drain can stay open and you can keep a hand on the baby throughout the bath.",
+      "bestFor": "A caregiver who can reach the child continuously in an empty adult bathtub",
       "pros": [
-        "The selected grey model identifies 235060 and includes a publicly attached original MOBY stage-and-clip instruction sheet"
+        "The manufacturer shows separate clip positions for the first two stages."
       ],
       "cons": [
-        "Not foldable, a sink bath, a thermometer or additional drowning protection. The attached sheet is marked 235465.02 while the selected grey model is 235060; confirm supplied revision and complete stopping limits. Selected New condition and a delivery date were not explicit in the observed main offer. Confirm these conditions before buying."
+        "Skip this tub if you need to bathe in a sink or on a counter. Stop using it if the sling, clips or basin show damage or the child no longer meets a listed stage."
       ],
       "specs": {
         "ASIN": "B07FK7BG98",
-        "Selection": "MOBY Grey Tub, model/part 235060, UPC816523025075",
-        "Return check": "Free 90-day refund/replacement observed; exceptions and current eligibility apply."
+        "Selection": "Grey 235060 tub with the Smart Sling",
+        "Basin": "27.5 × 19 × 11.5 in",
+        "Return check": "Check the seller, condition, delivery date and applicable return window for the complete tub."
       },
       "evidence": [
-        "November 1, 2026, US10001: $40, sold/shipped Amazon.com, only one left displayed; selected condition and delivery date not explicit. Other colors and Wave tub are separate offers.",
-        "Complete one-page retailer-attached original MOBY instructions, warning box and all sling diagrams read. Supplied 235060 revision remains a check."
+        "The US product page links the 235060-02 manual. Use the supplied instructions for the exact model and revision.",
+        "The US listing selected the complete Grey tub with sling on December 27, 2026."
       ],
-      "purchaseCheck": "Choose Grey 235060 and match supplied stage/clip and stopping instructions before use. Use inside an empty adult tub with drain open, never in a sink, and maintain continuous adult reach. No child bathing trial was performed.",
+      "purchaseCheck": "Select Moby Grey Tub with its Smart Sling. Check that the basin fits in your empty adult bathtub, the adult drain can stay open and you can keep a hand on the baby throughout the bath.",
       "sources": [
         {
-          "name": "Original MOBY stage and sling instructions attached to the selected listing",
-          "url": "https://m.media-amazon.com/images/I/71Y3iZJQxIL.pdf",
-          "note": "Complete one physical page, 235465.02, text and all diagrams read. The warning box restricts use to an adult tub and excludes sinks; follow that stricter warning rather than the broader flat-surface sentence. Supplied grey-model revision remains to match."
+          "name": "Skip Hop MOBY Grey 235060",
+          "url": "https://www.carters.com/p/moby-smart-sling-3-stage-tub-grey/V_235060",
+          "note": "Grey basin with Smart Sling, dimensions and care. The replacement sling is sold separately."
         },
         {
-          "name": "Skip Hop current product-instruction library",
-          "url": "https://www.carters.com/cs-instructions",
-          "note": "Lists MOBY 3-Stage Tub. Its current 235060-02 original was not fully verified in this review; the selected retailer's original is separately identified."
-        },
-        {
-          "name": "Selected Grey 235060 Amazon offer",
-          "url": "https://www.amazon.com/dp/B07FK7BG98",
-          "note": "US10001 main offer and expanded free 90-day returns observed November 1, 2026. New condition and delivery date not explicit; recheck before purchase."
+          "name": "Skip Hop MOBY instructions, 235060-02",
+          "url": "https://cdn.bfldr.com/7AQFZOE0/at/2krbjsc4qnk34spwffjfc33/235060-02_Moby_3StageTub_Web_Instructions_081222.pdf?format=pdf",
+          "note": "Use the safety warnings and the diagram for the child’s current stage. The fall warning limits placement to an adult bathtub."
         }
       ],
       "offers": [
         {
           "merchant": "Amazon US",
-          "url": "https://www.amazon.com/dp/B07FK7BG98?tag=madababy-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",
-          "label": "Check MOBY Grey 235060 on Amazon",
-          "priceNote": "Grey rigid tub; not the Blue or Wave variant. Confirm condition, supplied instructions, complete child limits, delivery and returns."
+          "url": "https://www.amazon.com/dp/B07FK7BG98?tag=madabasebaby-20",
+          "label": "Check Skip Hop MOBY Grey tub on Amazon",
+          "priceNote": "Choose the full three-stage tub. A replacement sling on its own does not include the basin."
         }
       ]
     },
-    "keep": "Keep a suitable supervised bath setup when it already works. If a rigid basin, matching stage or constant adult support does not fit the routine, do not buy this to solve it."
+    "keep": "Keep a suitable bath setup if you already have one. The sling provides positioning support. It cannot protect a child from drowning."
   },
   {
     "family": "crib-mattresses",

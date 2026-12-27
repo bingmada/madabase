@@ -573,36 +573,6 @@
       "Retail field conflict": "November 2, 2026 selected listing: Model WG01D94B, Part FETEGT32, UPC 090014033187. Confirm the complete wagon and applicable supplied instructions; the canopy entry does not establish accessory-only contents or a full packing list."
     }
   },
-  "baby:skiphop-moby-grey-235060-separate-option": {
-    "updatedAt": "November 2, 2026",
-    "summary": "A historical MOBY Grey 235060 reference whose checked US offer is currently unavailable. Wave is a separate model with different stages and attachments.",
-    "verdict": "Keep a suitable documented bathing arrangement. Do not rely on an older MOBY price or return observation as an active offer, or use Wave instructions to set up MOBY.",
-    "cons": [
-      "The exact Grey 235060 offer was unavailable in the November 2 US10001 check. No restock, discontinuation or support-end conclusion follows; Wave and the Blue MOBY selection are separate identities."
-    ],
-    "specs": {
-      "ASIN": "B07FK7BG98",
-      "Selection": "MOBY Grey Tub, model/part 235060, UPC816523025075",
-      "Return check": "No current orderable Grey 235060 offer was established; the older 90-day observation is not a current return entitlement."
-    },
-    "evidence": [
-      "November 2, 2026 US10001: Grey 235060, UPC816523025075, B07FK7BG98 showed Currently unavailable.",
-      "MOBY’s own stage/clip instructions and supplied model revision need to match; Wave’s four-stage instructions do not establish MOBY setup."
-    ],
-    "purchaseCheck": "The checked MOBY Grey offer is unavailable. Do not buy a Blue variation or Wave as though it were the same selected item; independently match any future offer and supplied instructions.",
-    "sources": [
-      {
-        "name": "Original MOBY stage and sling instructions attached to the selected listing",
-        "url": "https://m.media-amazon.com/images/I/71Y3iZJQxIL.pdf",
-        "note": "Complete one physical page, 235465.02, text and all diagrams read. The warning box restricts use to an adult tub and excludes sinks; follow that stricter warning rather than the broader flat-surface sentence. Supplied grey-model revision remains to match."
-      },
-      {
-        "name": "Skip Hop current product-instruction library",
-        "url": "https://www.carters.com/cs-instructions",
-        "note": "Lists MOBY 3-Stage Tub. Its current 235060-02 original was not fully verified in this review; the selected retailer's original is separately identified."
-      }
-    ]
-  },
   "baby:chicco-lullago-anywhere-lyric-separate-option": {
     "sources": [
       {

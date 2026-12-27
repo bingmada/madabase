@@ -1,0 +1,179 @@
+{
+  "total": 1062,
+  "changes": [],
+  "approved": [
+    {
+      "url": "https://baby.madabase.com/",
+      "fields": [
+        "links",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/categories/feeding",
+      "fields": [
+        "script"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/categories/gear",
+      "fields": [
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/infant-bath-tubs-safety-and-skip-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-buying-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-compatibility-and-fit-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-safety-and-skip-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-setup-and-daily-workflow",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/categories/comfort",
+      "fields": [
+        "pageContent",
+        "script"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/categories/feeding",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-exercise-pens-buying-guide",
+      "fields": [
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-life-jackets-buying-guide",
+      "fields": [
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-carrier-backpacks-buying-guide",
+      "fields": [
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-strollers-buying-guide",
+      "fields": [
+        "h1",
+        "links",
+        "merchants",
+        "meta",
+        "pageContent",
+        "script",
+        "title"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/guides/soft-sided-pet-carriers-buying-guide",
+      "fields": [
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/guides/vehicle-pet-restraints-buying-guide",
+      "fields": [
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-buying-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-table-lamps-buying-guide",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://madabase.com/setups",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/setups",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    },
+    {
+      "url": "https://smarthome.madabase.com/setups",
+      "fields": [
+        "links",
+        "merchants",
+        "pageContent"
+      ]
+    }
+  ],
+  "canonicalChanges": 0,
+  "robotsChanges": 0,
+  "addedOrRemoved": 0
+}

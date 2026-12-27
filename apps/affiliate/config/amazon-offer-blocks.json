@@ -919,13 +919,13 @@
     },
     {
       "site": "baby",
-      "slug": "skiphop-moby-grey-235060-separate-option",
-      "asin": "B07FK7BG98",
+      "slug": "skiphop-wave-4in1-white-blue-separate-option",
+      "asin": "B0DJDQMHFT",
       "status": "unavailable",
-      "checkedAt": "2026-11-02",
-      "observedListing": "MOBY Grey Tub, 235060, UPC816523025075; Currently unavailable in US10001",
-      "reason": "The exact Grey 235060 offer is currently unavailable. This does not establish discontinuation. Wave B0DJDQMHFT is a separately named four-stage tub with its own original instructions.",
-      "pageUpdatedAt": "November 2, 2026"
+      "checkedAt": "2026-12-27",
+      "pageUpdatedAt": "December 27, 2026",
+      "observedListing": "Wave Tub was currently unavailable at US 10001.",
+      "reason": "The Grey MOBY is sold as a different three-stage bathtub with its own sling instructions."
     }
   ],
   "resolved": [
@@ -942,6 +942,20 @@
       },
       "checkedAt": "2026-12-27",
       "reason": "US 10001. B0H2W2NS4K redirected to B0G3CBW2H8. Direct US visit also identified the half-acre LiDAX Ultra 2000 4G selection on B0G3CBW2H8. Previous Pro 800 drift did not recur. AWD specs excluded. Stop if the variant changes."
+    },
+    {
+      "previous": {
+        "site": "baby",
+        "slug": "skiphop-moby-grey-235060-separate-option",
+        "asin": "B07FK7BG98",
+        "status": "unavailable",
+        "checkedAt": "2026-11-02",
+        "observedListing": "MOBY Grey Tub, 235060, UPC816523025075; Currently unavailable in US10001",
+        "reason": "The exact Grey 235060 offer is currently unavailable. This does not establish discontinuation. Wave B0DJDQMHFT is a separately named four-stage tub with its own original instructions.",
+        "pageUpdatedAt": "November 2, 2026"
+      },
+      "checkedAt": "2026-12-27",
+      "reason": "The direct US listing now selects the complete grey MOBY three-stage basin with Smart Sling. In stock with delivery to 10001 and sold by Amazon.com. Carter’s style 235060 links the matching 235060-02 instruction sheet."
     }
   ]
 }

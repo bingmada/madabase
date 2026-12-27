@@ -1,0 +1,1021 @@
+{
+  "localDate": "2026-12-27",
+  "market": "Amazon US",
+  "deliveryZip": "10001",
+  "officialProductLinksUntagged": true,
+  "addedToCart": false,
+  "orderPlaced": false,
+  "commissionTested": false,
+  "originalPublicChecks": {
+    "pages": 111,
+    "placements": 239,
+    "clickReplay": [
+      54,
+      54
+    ],
+    "trafficSentToRetailer": false
+  },
+  "items": [
+    {
+      "index": 0,
+      "original": "B097QZGRCQ",
+      "previousResult": "seller_options",
+      "name": "logitech-litra-glow",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "logitech-litra-glow",
+      "asin": "B097QZGRCQ",
+      "trackingId": "madabaseoffice-20",
+      "observation": "New offer, delivery date, Add to Cart. Vend LLC",
+      "placements": 11,
+      "pages": [
+        "https://homeoffice.madabase.com/",
+        "https://homeoffice.madabase.com/best/best-home-office-lighting-for-video-calls-in-small-rooms",
+        "https://homeoffice.madabase.com/best/logitech-litra-glow-vs-elgato-key-light-neo",
+        "https://homeoffice.madabase.com/categories/meetings",
+        "https://homeoffice.madabase.com/guides/key-light-for-glasses-glare-placement",
+        "https://homeoffice.madabase.com/guides/monitor-mounted-key-light-vs-desk-light",
+        "https://homeoffice.madabase.com/reviews/logitech-litra-glow"
+      ]
+    },
+    {
+      "index": 1,
+      "original": "B0D59KYGJ4",
+      "previousResult": "listing_only",
+      "name": "Dream On Me Owen crib — selected Matte Black Vintage Oak; match supplied Owen 6578 model",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "Dream On Me Owen crib — selected Matte Black Vintage Oak; match supplied Owen 6578 model",
+      "asin": "B0D59KYGJ4",
+      "trackingId": "madabasebaby-20",
+      "observation": "Add to cart. Amazon.com, Jan 2–5",
+      "placements": 9,
+      "pages": [
+        "https://baby.madabase.com/guides/convertible-baby-cribs-buying-guide",
+        "https://baby.madabase.com/guides/convertible-baby-cribs-compatibility-and-fit-guide",
+        "https://baby.madabase.com/guides/convertible-baby-cribs-ownership-cost-and-maintenance",
+        "https://baby.madabase.com/guides/convertible-baby-cribs-safety-and-skip-guide",
+        "https://baby.madabase.com/guides/convertible-baby-cribs-setup-and-daily-workflow",
+        "https://baby.madabase.com/guides/convertible-baby-cribs-vs-alternatives"
+      ]
+    },
+    {
+      "index": 2,
+      "original": "B0D7S8THPM",
+      "previousResult": "seller_options",
+      "name": "UniFi U7 Outdoor",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi U7 Outdoor",
+      "asin": "B0D7S8THPM",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. GreyBar",
+      "placements": 9,
+      "pages": [
+        "https://madabase.com/",
+        "https://madabase.com/setups",
+        "https://network.madabase.com/",
+        "https://network.madabase.com/categories/wifi",
+        "https://network.madabase.com/guides/outdoor-wifi-access-points-vs-alternatives",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 3,
+      "original": "B0H2FZR33K",
+      "previousResult": "listing_only",
+      "name": "Ring + Chime Plus bundle",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "Ring + Chime Plus bundle",
+      "asin": "B0H2FZR33K",
+      "trackingId": "madabasesmart-20",
+      "observation": "Add to cart. Jan 2–3",
+      "placements": 9,
+      "pages": [
+        "https://smarthome.madabase.com/",
+        "https://smarthome.madabase.com/best/eufy-e340-vs-ring-battery-doorbell-plus",
+        "https://smarthome.madabase.com/best/ring-battery-doorbell-plus-2nd-gen-vs-tapo-d210",
+        "https://smarthome.madabase.com/categories/cameras",
+        "https://smarthome.madabase.com/guides/video-doorbell-battery-storage-subscription-guide",
+        "https://smarthome.madabase.com/reviews/ring-battery-doorbell-plus-2nd-gen"
+      ]
+    },
+    {
+      "index": 4,
+      "original": "B0CQXMT3QC",
+      "previousResult": "listing_only",
+      "name": "amazon-basics-monitor-arm",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "amazon-basics-monitor-arm",
+      "asin": "B0CQXMT3QC",
+      "trackingId": "madabaseoffice-20",
+      "observation": "Add to cart. Prime same-day option",
+      "placements": 8,
+      "pages": [
+        "https://homeoffice.madabase.com/",
+        "https://homeoffice.madabase.com/best/best-monitor-arms-for-home-office",
+        "https://homeoffice.madabase.com/best/best-monitor-arms-for-walking-desks",
+        "https://homeoffice.madabase.com/categories/ergonomics",
+        "https://homeoffice.madabase.com/reviews/amazon-basics-monitor-arm"
+      ]
+    },
+    {
+      "index": 5,
+      "original": "B0GXB67GWK",
+      "previousResult": "listing_only",
+      "name": "CRUA CR340G 34-inch flat ultrawide",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "CRUA CR340G 34-inch flat ultrawide",
+      "asin": "B0GXB67GWK",
+      "trackingId": "madabaseoffice-20",
+      "observation": "Add to cart. Jan 16–28",
+      "placements": 8,
+      "pages": [
+        "https://homeoffice.madabase.com/guides/ultrawide-office-monitors-buying-guide",
+        "https://homeoffice.madabase.com/guides/ultrawide-office-monitors-compatibility-and-fit-guide",
+        "https://homeoffice.madabase.com/guides/ultrawide-office-monitors-ownership-cost-and-maintenance",
+        "https://homeoffice.madabase.com/guides/ultrawide-office-monitors-setup-and-daily-workflow",
+        "https://homeoffice.madabase.com/guides/ultrawide-office-monitors-vs-alternatives"
+      ]
+    },
+    {
+      "index": 6,
+      "original": "B007IRMTXE",
+      "previousResult": "seller_options",
+      "name": "Silver Plus Pail offers",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "Silver Plus Pail offers",
+      "asin": "B007IRMTXE",
+      "trackingId": "madabasepets-20",
+      "observation": "New offer, delivery date, Add to Cart. Sales on fleet",
+      "placements": 7,
+      "pages": [
+        "https://pets.madabase.com/",
+        "https://pets.madabase.com/best/best-pet-odor-and-litter-upgrades",
+        "https://pets.madabase.com/categories/home-care",
+        "https://pets.madabase.com/reviews/litter-genie-plus-pail"
+      ]
+    },
+    {
+      "index": 7,
+      "original": "B09MVKWBFF",
+      "previousResult": "listing_only",
+      "name": "THIRDREALITY original Zigbee motion sensor two-pack — PiWMSA2 retail package; indoor movement, supported Zigbee hub required",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "THIRDREALITY original Zigbee motion sensor two-pack — PiWMSA2 retail package; indoor movement, supported Zigbee hub required",
+      "asin": "B09MVKWBFF",
+      "trackingId": "madabasesmart-20",
+      "observation": "Add to cart. Regular Price, Third Reality, Inc., in stock",
+      "placements": 7,
+      "pages": [
+        "https://smarthome.madabase.com/guides/smart-motion-sensors-buying-guide",
+        "https://smarthome.madabase.com/guides/smart-motion-sensors-compatibility-and-fit-guide",
+        "https://smarthome.madabase.com/guides/smart-motion-sensors-ownership-cost-and-maintenance",
+        "https://smarthome.madabase.com/guides/smart-motion-sensors-vs-alternatives"
+      ]
+    },
+    {
+      "index": 8,
+      "original": "B09PLD1WL5",
+      "previousResult": "listing_only",
+      "name": "Chicco KidFit ClearTex Plus — Obsidian belt-positioning booster",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "Chicco KidFit ClearTex Plus — Obsidian belt-positioning booster",
+      "asin": "B09PLD1WL5",
+      "trackingId": "madabasebaby-20",
+      "observation": "Add to cart. Jan 28–Feb 12",
+      "placements": 7,
+      "pages": [
+        "https://baby.madabase.com/guides/belt-positioning-booster-seats-buying-guide",
+        "https://baby.madabase.com/guides/belt-positioning-booster-seats-compatibility-and-fit-guide",
+        "https://baby.madabase.com/guides/belt-positioning-booster-seats-ownership-cost-and-maintenance",
+        "https://baby.madabase.com/guides/belt-positioning-booster-seats-safety-and-skip-guide",
+        "https://baby.madabase.com/guides/belt-positioning-booster-seats-setup-and-daily-workflow"
+      ]
+    },
+    {
+      "index": 9,
+      "original": "B09VK668CW",
+      "previousResult": "seller_options",
+      "name": "UniFi U6 Mesh",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi U6 Mesh",
+      "asin": "B09VK668CW",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. Morgan Ingland LLC",
+      "placements": 7,
+      "pages": [
+        "https://madabase.com/",
+        "https://madabase.com/setups",
+        "https://network.madabase.com/",
+        "https://network.madabase.com/categories/wifi",
+        "https://network.madabase.com/guides/outdoor-wifi-access-points-vs-alternatives",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 10,
+      "original": "B0FX7FXQGB",
+      "previousResult": "listing_only",
+      "name": "Akamatis HPS v2.2 sensor-only — Home Assistant LD2410B room presence over continuous USB power; no position zones",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "Akamatis HPS v2.2 sensor-only — Home Assistant LD2410B room presence over continuous USB power; no position zones",
+      "asin": "B0FX7FXQGB",
+      "trackingId": "madabasesmart-20",
+      "observation": "Add to cart. One left, Akamatis Smart Home Devices",
+      "placements": 7,
+      "pages": [
+        "https://smarthome.madabase.com/guides/mmwave-presence-sensors-buying-guide",
+        "https://smarthome.madabase.com/guides/mmwave-presence-sensors-compatibility-and-fit-guide",
+        "https://smarthome.madabase.com/guides/mmwave-presence-sensors-setup-and-daily-workflow",
+        "https://smarthome.madabase.com/guides/mmwave-presence-sensors-vs-alternatives"
+      ]
+    },
+    {
+      "index": 11,
+      "original": "B09HJTBQJF",
+      "previousResult": "seller_options",
+      "name": "Baby Trend Expedition 2-in-1 — Liberty Midnight WG01D94B",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "Baby Trend Expedition 2-in-1 — Liberty Midnight WG01D94B",
+      "asin": "B09HJTBQJF",
+      "trackingId": "madabasebaby-20",
+      "observation": "New offer, delivery date, Add to Cart. Whole Premium Store",
+      "placements": 6,
+      "pages": [
+        "https://baby.madabase.com/guides/stroller-wagons-buying-guide",
+        "https://baby.madabase.com/guides/stroller-wagons-compatibility-and-fit-guide",
+        "https://baby.madabase.com/guides/stroller-wagons-ownership-cost-and-maintenance",
+        "https://baby.madabase.com/guides/stroller-wagons-safety-and-skip-guide",
+        "https://baby.madabase.com/guides/stroller-wagons-setup-and-daily-workflow",
+        "https://baby.madabase.com/guides/stroller-wagons-vs-alternatives"
+      ]
+    },
+    {
+      "index": 12,
+      "original": "B0BHS2JFZC",
+      "previousResult": "listing_only",
+      "name": "Linkind Matter A19 E26 800lm six-pack LS0101811266 — 2.4GHz Wi-Fi; no traditional wall dimmer or fully enclosed fixture",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "Linkind Matter A19 E26 800lm six-pack LS0101811266 — 2.4GHz Wi-Fi; no traditional wall dimmer or fully enclosed fixture",
+      "asin": "B0BHS2JFZC",
+      "trackingId": "madabasesmart-20",
+      "observation": "Add to cart. Regular Price, in stock",
+      "placements": 6,
+      "pages": [
+        "https://smarthome.madabase.com/guides/matter-smart-bulbs-buying-guide",
+        "https://smarthome.madabase.com/guides/matter-smart-bulbs-compatibility-and-fit-guide",
+        "https://smarthome.madabase.com/guides/matter-smart-bulbs-ownership-cost-and-maintenance",
+        "https://smarthome.madabase.com/guides/matter-smart-bulbs-setup-and-daily-workflow"
+      ]
+    },
+    {
+      "index": 13,
+      "original": "B0D6DMMY23",
+      "previousResult": "seller_options",
+      "name": "UniFi U7 Pro Wall",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi U7 Pro Wall",
+      "asin": "B0D6DMMY23",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. FM Infinity Supply INC",
+      "placements": 6,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/",
+        "https://network.madabase.com/categories/wifi",
+        "https://network.madabase.com/guides/indoor-wifi-access-points-vs-alternatives",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 14,
+      "original": "B0DQVH7FBM",
+      "previousResult": "temporarily_out",
+      "name": "Ingenuity Deluxe Comfort 16983-047 — Teal listing; confirm supplied color",
+      "decision": "substitute",
+      "oldAvailability": "Temporarily out of stock. The order button allows backorders without an estimated delivery date.",
+      "verifiedSelection": "Grey Ingenuity Deluxe Comfort 16983-091",
+      "asin": "B0DQVFC92P",
+      "trackingId": "madabasebaby-20",
+      "observation": "In stock, Add to cart, Buy Now, delivery. Amazon.com",
+      "placements": 6,
+      "pages": [
+        "https://baby.madabase.com/guides/table-booster-seats-buying-guide",
+        "https://baby.madabase.com/guides/table-booster-seats-compatibility-and-fit-guide",
+        "https://baby.madabase.com/guides/table-booster-seats-safety-and-skip-guide",
+        "https://baby.madabase.com/guides/table-booster-seats-setup-and-daily-workflow"
+      ]
+    },
+    {
+      "index": 15,
+      "original": "B0F7C6XJ3P",
+      "previousResult": "seller_options",
+      "name": "hatch-rest-sound-machine",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "hatch-rest-sound-machine",
+      "asin": "B0F7C6XJ3P",
+      "trackingId": "madabasebaby-20",
+      "observation": "New offer, delivery date, Add to Cart. Hatch Baby, Inc.",
+      "placements": 6,
+      "pages": [
+        "https://baby.madabase.com/",
+        "https://baby.madabase.com/best/best-baby-carriers-and-sleep-routine-upgrades",
+        "https://baby.madabase.com/categories/sleep",
+        "https://baby.madabase.com/reviews/hatch-rest-sound-machine"
+      ]
+    },
+    {
+      "index": 16,
+      "original": "B084P3NKGD",
+      "previousResult": "seller_options",
+      "name": "UniFi Building-to-Building Bridge",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi Building-to-Building Bridge",
+      "asin": "B084P3NKGD",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. KIJERO LLC",
+      "placements": 5,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/",
+        "https://network.madabase.com/categories/wifi",
+        "https://network.madabase.com/guides/point-to-point-wireless-bridges-vs-alternatives",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 17,
+      "original": "B0CPT3K48S",
+      "previousResult": "seller_options",
+      "name": "UniFi Flex Mini 2.5G",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi Flex Mini 2.5G",
+      "asin": "B0CPT3K48S",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. Nitti International LLC",
+      "placements": 5,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/",
+        "https://network.madabase.com/categories/wired",
+        "https://network.madabase.com/guides/managed-2-5gbe-switches-buying-guide",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 18,
+      "original": "B0D6RRQR9L",
+      "previousResult": "no_featured_offer",
+      "name": "PETLIBRO Dockstream RFID Smart Fountain",
+      "decision": "substitute",
+      "oldAvailability": "Currently unavailable",
+      "verifiedSelection": "PETLIBRO RFID, 3 L, two collar tags",
+      "asin": "B0G38NKGY1",
+      "trackingId": "madabasepets-20",
+      "observation": "In stock, Add to cart, Buy Now, delivery. Amazon.com",
+      "placements": 5,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://pets.madabase.com/",
+        "https://pets.madabase.com/categories/feeding",
+        "https://pets.madabase.com/guides/wireless-pump-pet-fountains-buying-guide",
+        "https://pets.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 19,
+      "original": "B0DV6CDXKT",
+      "previousResult": "seller_options",
+      "name": "UniFi Switch Flex 2.5G PoE",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi Switch Flex 2.5G PoE",
+      "asin": "B0DV6CDXKT",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. Topussd",
+      "placements": 5,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/",
+        "https://network.madabase.com/categories/wired",
+        "https://network.madabase.com/guides/multigig-poe-switches-buying-guide",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 20,
+      "original": "B0F1DV8Q7P",
+      "previousResult": "seller_options",
+      "name": "UniFi U7 Lite",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi U7 Lite",
+      "asin": "B0F1DV8Q7P",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. FM Infinity Supply INC",
+      "placements": 5,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/categories/wifi",
+        "https://network.madabase.com/guides/indoor-wifi-access-points-vs-alternatives",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 21,
+      "original": "B0F8KFWDCP",
+      "previousResult": "listing_only",
+      "name": "UniFi Express 7",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi Express 7",
+      "asin": "B0F8KFWDCP",
+      "trackingId": "madabasenet-20",
+      "observation": "Add to cart. Jan 9–12",
+      "placements": 5,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/",
+        "https://network.madabase.com/categories/wifi",
+        "https://network.madabase.com/guides/dual-wan-routers-compatibility-and-fit-guide",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 22,
+      "original": "B004A7X24K",
+      "previousResult": "listing_only",
+      "name": "West Paw Bumi",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "West Paw Bumi",
+      "asin": "B004A7X24K",
+      "trackingId": "madabasepets-20",
+      "observation": "Add to cart. In stock",
+      "placements": 4,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://pets.madabase.com/categories/comfort",
+        "https://pets.madabase.com/guides/automatic-ball-launchers-buying-guide",
+        "https://pets.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 23,
+      "original": "B08LQP8CYD",
+      "previousResult": "seller_options",
+      "name": "TP-Link Omada TL-POE160S",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "TP-Link Omada TL-POE160S",
+      "asin": "B08LQP8CYD",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. RAREWAVES-IMPORTS",
+      "placements": 4,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/categories/wired",
+        "https://network.madabase.com/guides/poe-injectors-vs-alternatives",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 24,
+      "original": "B08QGD9HHG",
+      "previousResult": "seller_options",
+      "name": "UniFi Switch Aggregation",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi Switch Aggregation",
+      "asin": "B08QGD9HHG",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. OneDealOutlet Online",
+      "placements": 4,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/categories/wired",
+        "https://network.madabase.com/guides/ten-gigabit-ethernet-switches-buying-guide",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 25,
+      "original": "B0BHWS3VTZ",
+      "previousResult": "listing_only",
+      "name": "Aqara Cube T1 Pro",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "Aqara Cube T1 Pro",
+      "asin": "B0BHWS3VTZ",
+      "trackingId": "madabasesmart-20",
+      "observation": "Add to cart. Jan 14–19",
+      "placements": 4,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://smarthome.madabase.com/categories/automation",
+        "https://smarthome.madabase.com/guides/smart-scene-buttons-buying-guide",
+        "https://smarthome.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 26,
+      "original": "B0DDQX3YV8",
+      "previousResult": "listing_only",
+      "name": "West Paw Rumbl",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "West Paw Rumbl",
+      "asin": "B0DDQX3YV8",
+      "trackingId": "madabasepets-20",
+      "observation": "Add to cart. Jan 7–15",
+      "placements": 4,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://pets.madabase.com/categories/feeding",
+        "https://pets.madabase.com/guides/interactive-puzzle-feeders-buying-guide",
+        "https://pets.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 27,
+      "original": "B0DFWN8L7V",
+      "previousResult": "seller_options",
+      "name": "UniFi Cloud Gateway Max (512 GB)",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi Cloud Gateway Max (512 GB)",
+      "asin": "B0DFWN8L7V",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. Morgan Ingland LLC",
+      "placements": 4,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/categories/wired",
+        "https://network.madabase.com/guides/hardware-firewall-appliances-buying-guide",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 28,
+      "original": "B0DQSJN72G",
+      "previousResult": "listing_only",
+      "name": "SofaBaton U2 (backlit)",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "SofaBaton U2 (backlit)",
+      "asin": "B0DQSJN72G",
+      "trackingId": "madabasesmart-20",
+      "observation": "Add to cart. Jan 2–8",
+      "placements": 4,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://smarthome.madabase.com/categories/automation",
+        "https://smarthome.madabase.com/guides/smart-displays-buying-guide",
+        "https://smarthome.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 29,
+      "original": "B0FT4PX7VK",
+      "previousResult": "seller_options",
+      "name": "UniFi Network Video Recorder Instant",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi Network Video Recorder Instant",
+      "asin": "B0FT4PX7VK",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. Morgan Ingland LLC",
+      "placements": 4,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/categories/wired",
+        "https://network.madabase.com/guides/poe-network-video-recorders-buying-guide",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 30,
+      "original": "B0G26MGB4Y",
+      "previousResult": "seller_options",
+      "name": "UniFi UNAS 2",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi UNAS 2",
+      "asin": "B0G26MGB4Y",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. Technology Galaxy",
+      "placements": 4,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/categories/wired",
+        "https://network.madabase.com/guides/network-attached-storage-vs-alternatives",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 31,
+      "original": "B004A7X25O",
+      "previousResult": "listing_only",
+      "name": "West Paw Tux",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "West Paw Tux",
+      "asin": "B004A7X25O",
+      "trackingId": "madabasepets-20",
+      "observation": "Add to cart. Jan 2",
+      "placements": 3,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://pets.madabase.com/guides/interactive-puzzle-feeders-buying-guide",
+        "https://pets.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 32,
+      "original": "B00M7MYFAU",
+      "previousResult": "seller_options",
+      "name": "Plugable USB3-HUB3ME",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "Plugable USB3-HUB3ME",
+      "asin": "B00M7MYFAU",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. First Harmonic Limited",
+      "placements": 3,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/guides/usb-c-ethernet-adapter-guide",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 33,
+      "original": "B08F2GMKQ9",
+      "previousResult": "seller_options",
+      "name": "UniFi Network Video Recorder",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi Network Video Recorder",
+      "asin": "B08F2GMKQ9",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. OneDealOutlet Online",
+      "placements": 3,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/guides/poe-network-video-recorders-buying-guide",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 34,
+      "original": "B08W1ZW47N",
+      "previousResult": "no_featured_offer",
+      "name": "Wyze Bulb White A19 (2-pack)",
+      "decision": "substitute",
+      "oldAvailability": "Currently unavailable. Secondary white two-pack B084TFWJTH also unavailable.",
+      "verifiedSelection": "Wyze Lifestyle A19 tunable white, 800 lm, 2-pack",
+      "asin": "B0CV3WHB7T",
+      "trackingId": "madabasesmart-20",
+      "observation": "In stock, Add to cart, Buy Now, delivery. WyzeLifestyle, shipped by Amazon",
+      "placements": 3,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://smarthome.madabase.com/guides/smart-table-lamps-buying-guide",
+        "https://smarthome.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 35,
+      "original": "B09ZLBDZTV",
+      "previousResult": "seller_options",
+      "name": "UniFi Dream Machine Special Edition",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi Dream Machine Special Edition",
+      "asin": "B09ZLBDZTV",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. Adorama",
+      "placements": 3,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/guides/vpn-gateways-buying-guide",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 36,
+      "original": "B0B9ZTZRBX",
+      "previousResult": "seller_options",
+      "name": "Wyze Battery Cam Pro",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "Wyze Battery Cam Pro",
+      "asin": "B0B9ZTZRBX",
+      "trackingId": "madabasesmart-20",
+      "observation": "New offer, delivery date, Add to Cart. Veeds Electronics",
+      "placements": 3,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://smarthome.madabase.com/guides/floodlight-security-cameras-buying-guide",
+        "https://smarthome.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 37,
+      "original": "B0CWLKD9RP",
+      "previousResult": "seller_options",
+      "name": "UniFi Cloud Gateway Ultra",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi Cloud Gateway Ultra",
+      "asin": "B0CWLKD9RP",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. OneDealOutlet Online",
+      "placements": 3,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/guides/dual-wan-routers-compatibility-and-fit-guide",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 38,
+      "original": "B0DZSB9HYY",
+      "previousResult": "seller_options",
+      "name": "UniFi Cloud Gateway Fiber",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi Cloud Gateway Fiber",
+      "asin": "B0DZSB9HYY",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. Morgan Ingland LLC",
+      "placements": 3,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/guides/hardware-firewall-appliances-buying-guide",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 39,
+      "original": "B0F2M2WC8F",
+      "previousResult": "seller_options",
+      "name": "UniFi Switch Flex 2.5G",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "UniFi Switch Flex 2.5G",
+      "asin": "B0F2M2WC8F",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. Topussd",
+      "placements": 3,
+      "pages": [
+        "https://madabase.com/setups",
+        "https://network.madabase.com/guides/managed-2-5gbe-switches-buying-guide",
+        "https://network.madabase.com/setups"
+      ]
+    },
+    {
+      "index": 40,
+      "original": "B0F9YFY3BF",
+      "previousResult": "listing_only",
+      "name": "Keychron K3 Version 3 (RGB, Banana switches)",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "Keychron K3 Version 3 (RGB, Banana switches)",
+      "asin": "B0F9YFY3BF",
+      "trackingId": "madabaseoffice-20",
+      "observation": "Add to cart. Jan 14–25",
+      "placements": 3,
+      "pages": [
+        "https://homeoffice.madabase.com/guides/low-profile-keyboards-vs-alternatives",
+        "https://homeoffice.madabase.com/setups",
+        "https://madabase.com/setups"
+      ]
+    },
+    {
+      "index": 41,
+      "original": "B0FH4RDV1Q",
+      "previousResult": "listing_only",
+      "name": "Okin 36×24 desk",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "Okin 36×24 desk",
+      "asin": "B0FH4RDV1Q",
+      "trackingId": "madabaseoffice-20",
+      "observation": "Add to cart. Jan 9–18",
+      "placements": 3,
+      "pages": [
+        "https://homeoffice.madabase.com/best/best-standing-desks-for-small-spaces",
+        "https://homeoffice.madabase.com/guides/standing-desk-casters-stability-guide",
+        "https://homeoffice.madabase.com/tools/desk-height-calculator"
+      ]
+    },
+    {
+      "index": 42,
+      "original": "B0009YJ4NG",
+      "previousResult": "seller_options",
+      "name": "Tetra Whisper Air Pump for Aquariums Up to 60 Gallons, Non-UL",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "Tetra Whisper Air Pump for Aquariums Up to 60 Gallons, Non-UL",
+      "asin": "B0009YJ4NG",
+      "trackingId": "madabasepets-20",
+      "observation": "New offer, delivery date, Add to Cart. Petco Supplies",
+      "placements": 2,
+      "pages": [
+        "https://pets.madabase.com/guides/aquarium-air-pumps-buying-guide"
+      ]
+    },
+    {
+      "index": 43,
+      "original": "B00O0UIPTY",
+      "previousResult": "no_featured_offer",
+      "name": "SureFeed feeder",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "SureFeed feeder",
+      "asin": "B00O0UIPTY",
+      "trackingId": "madabasepets-20",
+      "observation": "Add to cart. Amazon.com standard version, available to ship in 1–2 days",
+      "placements": 2,
+      "pages": [
+        "https://pets.madabase.com/reviews/surefeed-microchip-pet-feeder"
+      ]
+    },
+    {
+      "index": 44,
+      "original": "B071GVGVVH",
+      "previousResult": "listing_only",
+      "name": "Bond Bridge BD-1000 Smart RF Ceiling-Fan and Shade Controller",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "Bond Bridge BD-1000 Smart RF Ceiling-Fan and Shade Controller",
+      "asin": "B071GVGVVH",
+      "trackingId": "madabasesmart-20",
+      "observation": "Add to cart. Jan 2–6",
+      "placements": 2,
+      "pages": [
+        "https://smarthome.madabase.com/guides/smart-ceiling-fan-controllers-buying-guide"
+      ]
+    },
+    {
+      "index": 45,
+      "original": "B07JH4JHTC",
+      "previousResult": "listing_only",
+      "name": "Fluval 307 Performance Canister Filter for Aquariums up to 70 Gallons",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "Fluval 307 Performance Canister Filter for Aquariums up to 70 Gallons",
+      "asin": "B07JH4JHTC",
+      "trackingId": "madabasepets-20",
+      "observation": "Add to cart. One left",
+      "placements": 2,
+      "pages": [
+        "https://pets.madabase.com/guides/aquarium-canister-filters-buying-guide"
+      ]
+    },
+    {
+      "index": 46,
+      "original": "B08B5LRXGR",
+      "previousResult": "listing_only",
+      "name": "Aquapaw Pro Large Hand-Worn Dog Bath Sprayer and Scrubber with 8 ft Hose",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "Aquapaw Pro Large Hand-Worn Dog Bath Sprayer and Scrubber with 8 ft Hose",
+      "asin": "B08B5LRXGR",
+      "trackingId": "madabasepets-20",
+      "observation": "Add to cart. Jan 4–5",
+      "placements": 2,
+      "pages": [
+        "https://pets.madabase.com/guides/dog-bath-sprayers-buying-guide"
+      ]
+    },
+    {
+      "index": 47,
+      "original": "B08CCDH8P9",
+      "previousResult": "listing_only",
+      "name": "LAMPAOUS YF-P-CA-06 RGBW six-bar kit",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "LAMPAOUS YF-P-CA-06 RGBW six-bar kit",
+      "asin": "B08CCDH8P9",
+      "trackingId": "madabasesmart-20",
+      "observation": "Add to cart. Jan 3–5",
+      "placements": 2,
+      "pages": [
+        "https://smarthome.madabase.com/guides/smart-under-cabinet-lights-buying-guide"
+      ]
+    },
+    {
+      "index": 48,
+      "original": "B0DXRTZ3X4",
+      "previousResult": "listing_only",
+      "name": "Ruffwear Front Range Blue Pool harness/leash bundle",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "Ruffwear Front Range Blue Pool harness/leash bundle",
+      "asin": "B0DXRTZ3X4",
+      "trackingId": "madabasepets-20",
+      "observation": "Add to cart. Exact US ASIN in search, Blue Pool and Reef Fish harness with leash. One left, Jan 2–5 delivery.",
+      "placements": 2,
+      "pages": [
+        "https://pets.madabase.com/guides/reflective-dog-harnesses-buying-guide"
+      ]
+    },
+    {
+      "index": 49,
+      "original": "B0GQJTM9G4",
+      "previousResult": "no_featured_offer",
+      "name": "Pet Gear Green Clover complete NO-ZIP stroller — separate Boysenberry comparison",
+      "decision": "substitute",
+      "oldAvailability": "Currently unavailable",
+      "verifiedSelection": "Pet Gear Happy Trails Lite NO-ZIP, Dark Cranberry complete stroller",
+      "asin": "B0H73Q97TY",
+      "trackingId": "madabasepets-20",
+      "observation": "In stock, Add to cart, Buy Now, delivery. Amazon.com",
+      "placements": 2,
+      "pages": [
+        "https://pets.madabase.com/guides/pet-strollers-buying-guide"
+      ]
+    },
+    {
+      "index": 50,
+      "original": "B0H3PQ8Q27",
+      "previousResult": "listing_only",
+      "name": "FEELNEEDY S20-A enclosed litter box",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "FEELNEEDY S20-A enclosed litter box",
+      "asin": "B0H3PQ8Q27",
+      "trackingId": "madabasepets-20",
+      "observation": "Add to cart. Regular Price, in stock",
+      "placements": 2,
+      "pages": [
+        "https://pets.madabase.com/guides/covered-self-cleaning-litter-boxes-buying-guide"
+      ]
+    },
+    {
+      "index": 51,
+      "original": "B082B5GYFD",
+      "previousResult": "seller_options",
+      "name": "Legrand On-Q ENP3050NA 30-Inch Plastic Structured Media Enclosure with Trim Ring and Hinged Door",
+      "decision": "seller",
+      "oldAvailability": null,
+      "verifiedSelection": "Legrand On-Q ENP3050NA 30-Inch Plastic Structured Media Enclosure with Trim Ring and Hinged Door",
+      "asin": "B082B5GYFD",
+      "trackingId": "madabasenet-20",
+      "observation": "New offer, delivery date, Add to Cart. Legrand AV",
+      "placements": 1,
+      "pages": [
+        "https://network.madabase.com/guides/structured-media-enclosures-buying-guide"
+      ]
+    },
+    {
+      "index": 52,
+      "original": "B08XP8MMFG",
+      "previousResult": "listing_only",
+      "name": "goCoax MA2500D, white one-pack",
+      "decision": "direct",
+      "oldAvailability": null,
+      "verifiedSelection": "goCoax MA2500D, white one-pack",
+      "asin": "B08XP8MMFG",
+      "trackingId": "madabasenet-20",
+      "observation": "Add to cart. Exact US ASIN in search, white MA2500D. Jan 2–7 delivery.",
+      "placements": 1,
+      "pages": [
+        "https://network.madabase.com/guides/moca-network-adapters-vs-alternatives"
+      ]
+    },
+    {
+      "index": 53,
+      "original": "B0DJDQMHFT",
+      "previousResult": "no_featured_offer",
+      "name": "Skip Hop Wave 4-in-1",
+      "decision": "substitute",
+      "oldAvailability": "Currently unavailable",
+      "verifiedSelection": "Skip Hop Grey MOBY 235060 three-stage basin with Smart Sling",
+      "asin": "B07FK7BG98",
+      "trackingId": "madabasebaby-20",
+      "observation": "In stock, Add to cart, Buy Now, delivery. Amazon.com",
+      "placements": 1,
+      "pages": [
+        "https://baby.madabase.com/guides/infant-bath-tubs-safety-and-skip-guide"
+      ]
+    }
+  ]
+}

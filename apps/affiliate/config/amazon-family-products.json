@@ -302,21 +302,20 @@
       "familySlug": "table-booster-seats",
       "familyName": "Table booster seats",
       "category": "feeding",
-      "asin": "B0DQVH7FBM",
-      "title": "Ingenuity Deluxe Comfort 16983-047 — Teal listing; confirm supplied color",
+      "asin": "B0DQVFC92P",
+      "title": "Ingenuity Deluxe Comfort 16983-091 (Grey)",
       "brand": "Ingenuity",
-      "detailUrl": "https://www.amazon.com/dp/B0DQVH7FBM",
-      "verifiedAt": "2026-11-01T11:23:10.674Z",
+      "detailUrl": "https://www.amazon.com/dp/B0DQVFC92P",
+      "verifiedAt": "2026-12-27T12:22:00Z",
       "relevanceScore": 10.627,
       "validation": {
         "asinMatched": true,
-        "unavailable": false,
-        "verificationChannel": "Visible Amazon US selected identity and dated offer, New York10001",
-        "observationFile": "continuous-merchant14/retail/B0DQVH7FBM.json",
-        "suitability": "Conditional, with current seller and exact fit/operating limits in the guide",
+        "verificationChannel": "US 10001 selected Grey listing and manufacturer-linked 16983-MEEU manual",
+        "suitability": "Check the exact chair, restraints, child readiness and supplied regional instructions.",
         "issues": [
-          "The current Buy New ASIN B0DQVH7FBM again identifies 16983-047 / UPC074451999091 and is shipped and sold by Amazon.com. Expanded conditional free 90-day refund/replacement read November 1. The older B01M8QX6OE identity remains blocked; this is not its qualification. Confirm the supplied color and matching manual, unaided sitting and all child/chair/strap conditions. Current stock and returns do not clear a particular chair installation or received unit."
-        ]
+          "Grey 16983-091 is a separate variant. Confirm the selected item, condition and delivery at Amazon. No stock or return guarantee."
+        ],
+        "unavailable": false
       }
     },
     {

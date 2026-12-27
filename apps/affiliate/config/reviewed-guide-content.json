@@ -44707,15 +44707,15 @@
         "note": "Retailer reference for Pet Gear Happy Trails Lite in Boysenberry. Exact variant mapping and cabin dimensions remain unresolved, so the purchase link is paused."
       },
       {
-        "name": "Separate Green Clover complete stroller",
-        "url": "https://www.amazon.com/dp/B0GQJTM9G4",
-        "note": "November 1 US 10001: selected Buy New complete Green Clover NO-ZIP stroller, In Stock, ships/sold Amazon.com, expanded free 30-day returns. Exact part/revision and cabin fit remain unconfirmed; not the old Boysenberry ASIN."
+        "name": "Pet Gear Happy Trails Lite, Dark Cranberry",
+        "url": "https://www.amazon.com/dp/B0H73Q97TY",
+        "note": "Selected complete no-zip stroller on the US listing. Match the exact frame label and supplied manual before relying on any load or cabin dimensions."
       }
     ],
     "pages": {
       "pet-strollers-buying-guide": {
-        "dek": "Compare the complete Green Clover stroller only after its usable cabin and instructions fit the pet.",
-        "quickAnswer": "Measure the pet and route before choosing a stroller. The old Boysenberry listing is unavailable and its cabin figures remain conflicted. The separate Green Clover complete NO-ZIP stroller has a current new offer, but its exact part and supplied revision were not exposed. Compare it only if the seller can confirm usable cabin, entry and matching instructions; no old Boysenberry dimensions or load limit are transferred. Keep an adequate carrier or current stroller when it already works.",
+        "dek": "Check how your pet enters, turns and rests in the Pet Gear Happy Trails Lite before choosing the complete Dark Cranberry stroller.",
+        "quickAnswer": "Measure your pet lying down and sitting upright, then compare those measurements with the usable cabin and opening. Choose the complete Happy Trails Lite NO-ZIP stroller in Dark Cranberry only after confirming the model, load rating and instructions. A liner or pad listing supplies no frame.",
         "sections": [
           {
             "heading": "Start with the animal's body and reason for use",
@@ -44738,8 +44738,8 @@
             "body": "Remove the pet before practicing the complete fold and reopening sequence. The manual shows releasing the compartment and side flaps before folding the frame, engaging the storage latch, and keeping wheels from pressing against the frame. Check wheel attachment, locks, brakes and fabric before use. Follow its care instructions and do not lubricate brake components or swivel locks. Keep an existing suitable carrier or other veterinary-advised arrangement when the stroller adds no needed capability."
           },
           {
-            "heading": "A separate Green Clover comparison",
-            "body": "The Amazon option below is the complete Green Clover NO-ZIP stroller, B0GQJTM9G4, not the unavailable Boysenberry item or the Onyx pad-only accessory. The opened retail dimensions themselves are inconsistent, and the exact part and supplied instructions were not exposed. Obtain the usable cabin and entry measurements, supported pet load and matching current instructions before ordering for a particular pet. If those requirements cannot be confirmed, choose another documented carrier rather than assuming that the old PG8030NZ figures apply."
+            "heading": "Check what arrives in the box",
+            "body": "The Dark Cranberry selection is the complete Pet Gear Happy Trails Lite stroller. The same selector includes a pad sold on its own. Before ordering, check the frame, wheels, enclosure and tether in the selected package. Ask for the usable interior dimensions if the listing gives only the outside measurements. The dimensions of another colour or earlier frame can leave too little room to turn."
           }
         ],
         "comparisonTable": {
@@ -44794,21 +44794,20 @@
           ]
         },
         "searchQuestion": "Which pet stroller should I buy for a small dog, cat, senior pet, or mobility-limited animal?",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "editorialMethod": [
           "Reviewed the complete ten-page PG8030NZ manual, including its figures, and the current manufacturer product page.",
           "Recorded conflicting cabin dimensions and zipper/NO-ZIP descriptions without choosing the more favorable specification or assuming the Boysenberry variant is identical.",
-          "November 1: Boysenberry was unavailable. A separate Green Clover complete NO-ZIP stroller had a selected Buy New Amazon.com offer and expanded free 30-day returns. Its exact part/revision and usable cabin were not established. No old manual capacity or dimension is transferred and no fit, brake, restraint or stability test was performed.",
-          "November 1 US 10001 retailer observation is a dated listing check, not a physical test or guarantee of current price, stock, seller, delivery or returns. Recheck the selected condition and terms before ordering."
+          "We checked the complete Dark Cranberry stroller on the US listing. Its exact frame revision and interior dimensions still need confirmation. We did not test brakes, stability or pet fit."
         ],
         "decisionPurchase": {
-          "asin": "B0GQJTM9G4",
-          "model": "Pet Gear Green Clover complete NO-ZIP stroller — separate comparison",
-          "qualifies": "Compare only after the seller confirms this selected complete stroller’s usable cabin, entry, pet load and matching instructions for the measured pet and intended route. The current new offer does not resolve those fit questions.",
-          "stop": "Skip if any required cabin, load, brake, restraint or revision detail cannot be confirmed. Do not transfer the Boysenberry manual’s 25 lb limit or dimensions, or mistake a pad-only option for a stroller.",
-          "keep": "Keep a suitable carrier or current stroller when it already supports the pet and route. The unavailable Boysenberry purchase remains paused."
+          "asin": "B0H73Q97TY",
+          "model": "Pet Gear Happy Trails Lite NO-ZIP stroller (Dark Cranberry)",
+          "qualifies": "Choose the complete stroller after matching the entry, usable cabin, load rating and restraint instructions to your pet and route.",
+          "stop": "Pass if the seller can only supply outside dimensions, or if the selected package contains a pad alone.",
+          "keep": "Keep a suitable carrier if the route involves more stairs and lifting than rolling."
         },
-        "title": "Pet Strollers: Cabin Fit & Green Clover Conditions"
+        "title": "Pet Strollers: Cabin Fit, Entry and Route Checks"
       }
     }
   },
@@ -72306,9 +72305,9 @@
   "baby:table-booster-seats:merchant14:65ad3504": {
     "sources": [
       {
-        "name": "Kids2 Ingenuity Deluxe Comfort Teal, 16983-047",
-        "url": "https://www.kids2.com/products/16983-047-ingenuity-deluxe-comfort-folding-baby-booster-teal",
-        "note": "Primary 16983-047 Teal identity rechecked October 23. Linked 16983-MEEU English warnings/care and assembly/attachment/folding diagrams reviewed. Primary age metadata conflicts; actual matching regional instructions control."
+        "name": "Ingenuity Deluxe Comfort Folding Baby Booster, Grey, 16983-091",
+        "url": "https://ingenuitybaby.com/products/ingenuity-deluxe-comfort-folding-baby-booster",
+        "note": "The Grey product page links to the 16983-MEEU manual. Its age fields differ, so check the instructions supplied for your exact unit and region."
       },
       {
         "name": "Ingenuity Deluxe Comfort manual, 16983-MEEU",
@@ -72324,16 +72323,6 @@
         "name": "CPSC recall search",
         "url": "https://www.cpsc.gov/Recalls",
         "note": "Search the exact model and date/lot information before purchase or reuse; no blanket recall-free claim is made."
-      },
-      {
-        "name": "Ingenuity 16983-047 exact retailer reference",
-        "url": "https://www.amazon.com/dp/B0DQVH7FBM",
-        "note": "Current 16983-047 identity re-observed under US ZIP 10001 on October 23. No featured offer; one new third-party offer from/fulfilled by Shopific LLC. Its return terms were not established. The prior self-sold offer is historical, not current. Grey 16983-091 was separately observed but not substituted without matching its original instructions."
-      },
-      {
-        "name": "November 1 selected US offer: Ingenuity Deluxe Comfort 16983-047 — Teal listing; confirm supplied color",
-        "url": "https://www.amazon.com/dp/B0DQVH7FBM",
-        "note": "The current Buy New ASIN B0DQVH7FBM again identifies 16983-047 / UPC074451999091 and is shipped and sold by Amazon.com. Expanded conditional free 90-day refund/replacement read November 1. The older B01M8QX6OE identity remains blocked; this is not its qualification. Confirm the supplied color and matching manual, unaided sitting and all child/chair/strap conditions. Current stock and returns do not clear a particular chair installation or received unit."
       }
     ],
     "pages": {
@@ -72341,15 +72330,14 @@
         "title": "Table Booster Seats: Chair Fit, Restraints & Buying Checks",
         "dek": "Choose a dining booster by child readiness, the adult chair, two separate restraint systems and cleaning, with an Ingenuity manual as a specific example.",
         "category": "feeding",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-baby-feeding-editorial-v2.webp",
         "imageAlt": "Original editorial scene with unbranded baby feeding, cleaning, changing, and bathing equipment shown empty",
         "searchQuestion": "What should I check before buying a chair-mounted booster?",
         "quickAnswer": "Start with a child who meets the exact booster instructions and an adult chair that meets its size and construction requirements. Verify both attachment to the chair and restraint of the child; a tray does not replace either. Keep a suitable existing feeding seat when the proposed booster cannot be fitted as instructed.",
         "editorialMethod": [
-          "All six full prior booster bodies were re-read; useful model-specific October 22 work was preserved. Primary 16983-047 identity, original 16983-MEEU English warnings/care and relevant assembly, tray, chair attachment, harness and folding diagrams were rechecked on October 23,2026. No physical stability, fit or compliance test.",
-          "Numeric examples apply only to the named original manual when it matches the received unit and region. The October 23 Teal offer observation was third-party. On November 1, the selected Buy New offer was again shipped and sold by Amazon.com, with expanded conditional free 90-day refund/replacement terms observed. Recheck the exact current seller, delivery, return eligibility and exceptions before ordering. Grey 16983-091 is a separate finish candidate, not a verified successor or silent replacement.",
-          "November 1 merchant update: current selected identity/offer or separately named option checked. Existing full primary/body reviews retain their original scope and dates; no new received-unit, physical-use or blanket recall clearance."
+          "We compared the manufacturer’s Grey 16983-091 product page with its linked manual, including child limits, chair dimensions, attachment and cleaning. We did not physically test the seat.",
+          "Check the supplied regional manual and any current safety notices for the exact unit. The retailer may change the selected colour, seller or delivery options."
         ],
         "communityEvidence": [],
         "governance": {
@@ -72360,8 +72348,8 @@
         },
         "sections": [
           {
-            "heading": "Current selected US offer and remaining checks",
-            "body": "The current Buy New ASIN B0DQVH7FBM again identifies 16983-047 / UPC074451999091 and is shipped and sold by Amazon.com. Expanded conditional free 90-day refund/replacement read November 1. The older B01M8QX6OE identity remains blocked; this is not its qualification. Confirm the supplied color and matching manual, unaided sitting and all child/chair/strap conditions. Current stock and returns do not clear a particular chair installation or received unit."
+            "heading": "Would it work at both tables?",
+            "body": "A folding booster can save space in a car, but a second dining room gives you a second chair to check. Ask for a photo of the chair, including the base and seat back, before packing it. If the only spare seat is a stool or a bench, plan a different feeding arrangement."
           },
           {
             "heading": "Choose a dining booster for a particular chair",
@@ -72376,8 +72364,8 @@
             "body": "Check access to the chair-attachment straps, child harness, tray release and adjustment points. Make sure another caregiver can follow the same sequence. Look at food traps beneath the seat and the separate cleaning methods for fabric, webbing, tray and plastic. A removable tray may be convenient without making the rest of the seat easy to clean."
           },
           {
-            "heading": "Confirm the exact unit and offer",
-            "body": "The selected retail reference remains single 16983-047, ASIN B0DQVH7FBM, with a Teal title and Aqua/Grey colour wording. On October 23 it had no featured offer and only a new third-party offer from Shopific LLC; the prior Amazon.com offer is historical. Confirm current seller, delivery and return terms before considering it. Grey 16983-091 has a separate ASIN and was not established as a successor or substituted here."
+            "heading": "Check the number before checkout",
+            "body": "The grey folding booster is 16983-091. Select the complete seat and inspect the model number again if you change colours. Confirm the delivery date and return conditions for that selection. When it arrives, compare the label and included parts with the supplied instructions before assembly."
           }
         ],
         "comparisonTable": {
@@ -72430,10 +72418,10 @@
         "familyRole": "buying",
         "decisionLayout": true,
         "decisionPurchase": {
-          "asin": "B0DQVH7FBM",
-          "model": "Ingenuity Deluxe Comfort 16983-047",
-          "qualifies": "Consider this single 16983-047 dining booster only when the received original regional instructions match, the child and adult chair meet every condition, and both chair attachments and child harness can be used correctly. The November 1 selected Buy New offer was again shipped and sold by Amazon.com with expanded conditional free 90-day refund/replacement terms observed. Recheck current seller, eligibility, exceptions and delivery before ordering.",
-          "stop": "Pause if readiness, regional instructions, chair fit, product notice or current seller/return terms remain unresolved. A tray and a sale offer do not resolve those conditions. Grey 16983-091 is a separate finish requiring its own identity and instruction checks.",
+          "asin": "B0DQVFC92P",
+          "model": "Ingenuity Deluxe Comfort 16983-091 (Grey)",
+          "qualifies": "Look for the complete grey folding seat with both chair attachments and the child restraint. Confirm that the model on the box matches the instructions you checked.",
+          "stop": "Skip this booster if the child or chair falls outside the instructions, either attachment cannot be secured or the harness is incomplete. Resolve any uncertainty about the model or recall status before use.",
           "keep": "Keep a suitable existing feeding seat when this booster or its current offer does not meet your needs. No replacement is required merely because the chair-mounted format folds smaller."
         }
       },
@@ -72441,15 +72429,14 @@
         "title": "Dining Booster vs High Chair: Which Fits Your Setup?",
         "dek": "Compare a chair-mounted booster with a freestanding high chair by chair dependence, space at the table, transfers and cleaning.",
         "category": "feeding",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-baby-feeding-editorial-v2.webp",
         "imageAlt": "Original editorial scene with unbranded baby feeding, cleaning, changing, and bathing equipment shown empty",
         "searchQuestion": "Should I use a dining booster or a full high chair?",
         "quickAnswer": "A booster is worth comparing when a suitable adult chair is available and the child meets that booster’s instructions. A freestanding high chair has its own support frame and different limits. Choose from the exact product and room, rather than assuming either format is suitable for every child or automatically saves space.",
         "editorialMethod": [
-          "All six full prior booster bodies were re-read; useful model-specific October 22 work was preserved. Primary 16983-047 identity, original 16983-MEEU English warnings/care and relevant assembly, tray, chair attachment, harness and folding diagrams were rechecked on October 23,2026. No physical stability, fit or compliance test.",
-          "Numeric examples apply only to the named original manual when it matches the received unit and region. The October 23 Teal offer observation was third-party. On November 1, the selected Buy New offer was again shipped and sold by Amazon.com, with expanded conditional free 90-day refund/replacement terms observed. Recheck the exact current seller, delivery, return eligibility and exceptions before ordering. Grey 16983-091 is a separate finish candidate, not a verified successor or silent replacement.",
-          "November 1 merchant update: current selected identity/offer or separately named option checked. Existing full primary/body reviews retain their original scope and dates; no new received-unit, physical-use or blanket recall clearance."
+          "We compared the manufacturer’s Grey 16983-091 product page with its linked manual, including child limits, chair dimensions, attachment and cleaning. We did not physically test the seat.",
+          "Check the supplied regional manual and any current safety notices for the exact unit. The retailer may change the selected colour, seller or delivery options."
         ],
         "communityEvidence": [],
         "governance": {
@@ -72460,8 +72447,8 @@
         },
         "sections": [
           {
-            "heading": "Current selected US offer and remaining checks",
-            "body": "The current Buy New ASIN B0DQVH7FBM again identifies 16983-047 / UPC074451999091 and is shipped and sold by Amazon.com. Expanded conditional free 90-day refund/replacement read November 1. The older B01M8QX6OE identity remains blocked; this is not its qualification. Confirm the supplied color and matching manual, unaided sitting and all child/chair/strap conditions. Current stock and returns do not clear a particular chair installation or received unit."
+            "heading": "What the floor plan leaves out",
+            "body": "Draw the adult chair pulled out far enough to seat the child. Include the space an adult needs to fasten the harness. A compact booster offers little advantage if that leaves the chair blocking the only walkway."
           },
           {
             "heading": "Count the whole footprint",
@@ -72477,7 +72464,7 @@
           },
           {
             "heading": "Keep the arrangement that already works",
-            "body": "There is no need to replace an existing feeding seat solely to move closer to the table or buy a smaller-looking product. Check continued child fit, condition and permitted use. Compare a new format only when it resolves a specific problem with transfers, usable space or cleaning and all its own conditions can be met. Compare current offer terms too: the selected 16983-047 booster currently has only a third-party offer in our dated observation. A compact fold is not a reason to accept unclear sale or return conditions."
+            "body": "If the current feeding seat still fits the child and meets its instructions, identify what a booster would improve before buying one. A compact fold helps with transport. It does little for a kitchen where the supporting chair would still occupy the same space."
           }
         ],
         "comparisonTable": {
@@ -72530,10 +72517,10 @@
         "familyRole": "comparison",
         "decisionLayout": true,
         "decisionPurchase": {
-          "asin": "B0DQVH7FBM",
-          "model": "Ingenuity Deluxe Comfort 16983-047",
-          "qualifies": "Consider this single 16983-047 dining booster only when the received original regional instructions match, the child and adult chair meet every condition, and both chair attachments and child harness can be used correctly. The November 1 selected Buy New offer was again shipped and sold by Amazon.com with expanded conditional free 90-day refund/replacement terms observed. Recheck current seller, eligibility, exceptions and delivery before ordering.",
-          "stop": "Pause if readiness, regional instructions, chair fit, product notice or current seller/return terms remain unresolved. A tray and a sale offer do not resolve those conditions. Grey 16983-091 is a separate finish requiring its own identity and instruction checks.",
+          "asin": "B0DQVFC92P",
+          "model": "Ingenuity Deluxe Comfort 16983-091 (Grey)",
+          "qualifies": "Compare the Grey booster on your actual dining chair with a suitable high chair in its open position.",
+          "stop": "Skip this booster if the child or chair falls outside the instructions, either attachment cannot be secured or the harness is incomplete. Resolve any uncertainty about the model or recall status before use.",
           "keep": "Keep a suitable existing feeding seat when this booster or its current offer does not meet your needs. No replacement is required merely because the chair-mounted format folds smaller."
         }
       },
@@ -72541,15 +72528,14 @@
         "title": "Dining Booster Fit: Measure the Chair and Check the Child",
         "dek": "Record the adult chair, attachment routes and child requirements before choosing a booster; dimensions from one manual are an example, not universal approval.",
         "category": "feeding",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-baby-feeding-editorial-v2.webp",
         "imageAlt": "Original editorial scene with unbranded baby feeding, cleaning, changing, and bathing equipment shown empty",
         "searchQuestion": "Will this booster fit my dining chair?",
         "quickAnswer": "Fit depends on the exact booster instructions, chair construction and dimensions, working attachment routes and the child’s requirements. For example, 16983-MEEU specifies a chair seat at least 14 × 14 in and a back at least 8 in high. Meeting those dimensions alone does not approve a chair or a different booster.",
         "editorialMethod": [
-          "All six full prior booster bodies were re-read; useful model-specific October 22 work was preserved. Primary 16983-047 identity, original 16983-MEEU English warnings/care and relevant assembly, tray, chair attachment, harness and folding diagrams were rechecked on October 23,2026. No physical stability, fit or compliance test.",
-          "Numeric examples apply only to the named original manual when it matches the received unit and region. The October 23 Teal offer observation was third-party. On November 1, the selected Buy New offer was again shipped and sold by Amazon.com, with expanded conditional free 90-day refund/replacement terms observed. Recheck the exact current seller, delivery, return eligibility and exceptions before ordering. Grey 16983-091 is a separate finish candidate, not a verified successor or silent replacement.",
-          "November 1 merchant update: current selected identity/offer or separately named option checked. Existing full primary/body reviews retain their original scope and dates; no new received-unit, physical-use or blanket recall clearance."
+          "We compared the manufacturer’s Grey 16983-091 product page with its linked manual, including child limits, chair dimensions, attachment and cleaning. We did not physically test the seat.",
+          "Check the supplied regional manual and any current safety notices for the exact unit. The retailer may change the selected colour, seller or delivery options."
         ],
         "communityEvidence": [],
         "governance": {
@@ -72560,8 +72546,8 @@
         },
         "sections": [
           {
-            "heading": "Current selected US offer and remaining checks",
-            "body": "The current Buy New ASIN B0DQVH7FBM again identifies 16983-047 / UPC074451999091 and is shipped and sold by Amazon.com. Expanded conditional free 90-day refund/replacement read November 1. The older B01M8QX6OE identity remains blocked; this is not its qualification. Confirm the supplied color and matching manual, unaided sitting and all child/chair/strap conditions. Current stock and returns do not clear a particular chair installation or received unit."
+            "heading": "A wide chair can still fail",
+            "body": "A chair can measure 16 inches across the front and narrow sharply toward the back. Check the usable surface where the booster rests. If the seat is too shallow there, extra width at the front cannot make up for it."
           },
           {
             "heading": "Read the chair before measuring the booster",
@@ -72569,7 +72555,7 @@
           },
           {
             "heading": "Measure usable surfaces and fastening routes",
-            "body": "Measure usable seat width and depth, back height and the locations through which the specified straps must pass. Decorative openings and seat cushions can change the attachment path. Compare the real surfaces with the manual, rather than the chair’s outer dimensions or a seller’s statement that the booster fits most chairs. These 16983-MEEU examples must match the received regional instructions; a Grey 16983-091 listing sharing the base number does not independently verify that mapping."
+            "body": "Measure the usable seat width and depth and the height of the backrest. Locate the two attachment paths. Check for curved rails, cushions or openings that could keep either strap from fitting as the manual shows. The instructions linked for Grey 16983-091 give the measurements above. Compare them with the copy supplied with your seat."
           },
           {
             "heading": "Treat child fit as a separate gate",
@@ -72630,10 +72616,10 @@
         "familyRole": "fit",
         "decisionLayout": true,
         "decisionPurchase": {
-          "asin": "B0DQVH7FBM",
-          "model": "Ingenuity Deluxe Comfort 16983-047",
-          "qualifies": "Consider this single 16983-047 dining booster only when the received original regional instructions match, the child and adult chair meet every condition, and both chair attachments and child harness can be used correctly. The November 1 selected Buy New offer was again shipped and sold by Amazon.com with expanded conditional free 90-day refund/replacement terms observed. Recheck current seller, eligibility, exceptions and delivery before ordering.",
-          "stop": "Pause if readiness, regional instructions, chair fit, product notice or current seller/return terms remain unresolved. A tray and a sale offer do not resolve those conditions. Grey 16983-091 is a separate finish requiring its own identity and instruction checks.",
+          "asin": "B0DQVFC92P",
+          "model": "Ingenuity Deluxe Comfort 16983-091 (Grey)",
+          "qualifies": "For the Grey model, check the usable seat, back height and unobstructed path of both straps against the supplied instructions.",
+          "stop": "Skip this booster if the child or chair falls outside the instructions, either attachment cannot be secured or the harness is incomplete. Resolve any uncertainty about the model or recall status before use.",
           "keep": "Keep a suitable existing feeding seat when this booster or its current offer does not meet your needs. No replacement is required merely because the chair-mounted format folds smaller."
         }
       },
@@ -72641,15 +72627,14 @@
         "title": "Dining Booster Care: Cleaning, Straps and Replacement Parts",
         "dek": "Plan separate care for the tray, plastic, seat pad and straps, and include model-specific replacement and outgrowing costs.",
         "category": "feeding",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-baby-feeding-editorial-v2.webp",
         "imageAlt": "Original editorial scene with unbranded baby feeding, cleaning, changing, and bathing equipment shown empty",
         "searchQuestion": "What does owning a dining booster require after purchase?",
         "quickAnswer": "Plan time to remove food from the seat and chair, clean each material as instructed, and inspect and refit attachments. Budget for permitted replacement parts and a different seat when the child outgrows the limits. Do not replace a damaged load-bearing strap with an unrelated accessory.",
         "editorialMethod": [
-          "All six full prior booster bodies were re-read; useful model-specific October 22 work was preserved. Primary 16983-047 identity, original 16983-MEEU English warnings/care and relevant assembly, tray, chair attachment, harness and folding diagrams were rechecked on October 23,2026. No physical stability, fit or compliance test.",
-          "Numeric examples apply only to the named original manual when it matches the received unit and region. The October 23 Teal offer observation was third-party. On November 1, the selected Buy New offer was again shipped and sold by Amazon.com, with expanded conditional free 90-day refund/replacement terms observed. Recheck the exact current seller, delivery, return eligibility and exceptions before ordering. Grey 16983-091 is a separate finish candidate, not a verified successor or silent replacement.",
-          "November 1 merchant update: current selected identity/offer or separately named option checked. Existing full primary/body reviews retain their original scope and dates; no new received-unit, physical-use or blanket recall clearance."
+          "We compared the manufacturer’s Grey 16983-091 product page with its linked manual, including child limits, chair dimensions, attachment and cleaning. We did not physically test the seat.",
+          "Check the supplied regional manual and any current safety notices for the exact unit. The retailer may change the selected colour, seller or delivery options."
         ],
         "communityEvidence": [],
         "governance": {
@@ -72660,8 +72645,8 @@
         },
         "sections": [
           {
-            "heading": "Current selected US offer and remaining checks",
-            "body": "The current Buy New ASIN B0DQVH7FBM again identifies 16983-047 / UPC074451999091 and is shipped and sold by Amazon.com. Expanded conditional free 90-day refund/replacement read November 1. The older B01M8QX6OE identity remains blocked; this is not its qualification. Confirm the supplied color and matching manual, unaided sitting and all child/chair/strap conditions. Current stock and returns do not clear a particular chair installation or received unit."
+            "heading": "The part you need before the next meal",
+            "body": "A washable pad and a washable restraint can have different drying instructions. Check the labels before starting a wash. If a required part will still be drying at mealtime, arrange another suitable seat."
           },
           {
             "heading": "Separate cleaning methods by part",
@@ -72734,15 +72719,14 @@
         "title": "Dining Booster Setup: Attach, Restrain, Check and Clean",
         "dek": "Follow a repeatable meal routine for the supporting chair, booster attachments, child harness and post-meal cleanup.",
         "category": "feeding",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-baby-feeding-editorial-v2.webp",
         "imageAlt": "Original editorial scene with unbranded baby feeding, cleaning, changing, and bathing equipment shown empty",
         "searchQuestion": "What should I check each time I use a dining booster?",
         "quickAnswer": "Check the booster and permitted chair, fit both chair attachments, and use the child restraint exactly as instructed. Keep the child supervised and remove the child before lifting or moving the booster. Repeat attachment checks after travel, cleaning or changing chairs.",
         "editorialMethod": [
-          "All six full prior booster bodies were re-read; useful model-specific October 22 work was preserved. Primary 16983-047 identity, original 16983-MEEU English warnings/care and relevant assembly, tray, chair attachment, harness and folding diagrams were rechecked on October 23,2026. No physical stability, fit or compliance test.",
-          "Numeric examples apply only to the named original manual when it matches the received unit and region. The October 23 Teal offer observation was third-party. On November 1, the selected Buy New offer was again shipped and sold by Amazon.com, with expanded conditional free 90-day refund/replacement terms observed. Recheck the exact current seller, delivery, return eligibility and exceptions before ordering. Grey 16983-091 is a separate finish candidate, not a verified successor or silent replacement.",
-          "November 1 merchant update: current selected identity/offer or separately named option checked. Existing full primary/body reviews retain their original scope and dates; no new received-unit, physical-use or blanket recall clearance."
+          "We compared the manufacturer’s Grey 16983-091 product page with its linked manual, including child limits, chair dimensions, attachment and cleaning. We did not physically test the seat.",
+          "Check the supplied regional manual and any current safety notices for the exact unit. The retailer may change the selected colour, seller or delivery options."
         ],
         "communityEvidence": [],
         "governance": {
@@ -72753,8 +72737,8 @@
         },
         "sections": [
           {
-            "heading": "Current selected US offer and remaining checks",
-            "body": "The current Buy New ASIN B0DQVH7FBM again identifies 16983-047 / UPC074451999091 and is shipped and sold by Amazon.com. Expanded conditional free 90-day refund/replacement read November 1. The older B01M8QX6OE identity remains blocked; this is not its qualification. Confirm the supplied color and matching manual, unaided sitting and all child/chair/strap conditions. Current stock and returns do not clear a particular chair installation or received unit."
+            "heading": "The first meal after a wash",
+            "body": "Before seating the child, trace every strap from its attachment point to its buckle against the assembly drawing. Check that the straps are correctly refitted and the booster is stable. A tray that clicks into place tells you nothing about the strap routing."
           },
           {
             "heading": "Prepare the chair and meal area first",
@@ -72827,15 +72811,14 @@
         "title": "Dining Booster Stop-Use Checks: Chair, Harness and Damage",
         "dek": "Recognize incompatible chairs, incomplete restraints, unknown model history and damage before relying on a booster for a meal.",
         "category": "feeding",
-        "updatedAt": "November 1, 2026",
+        "updatedAt": "December 27, 2026",
         "image": "/images/affiliate/category-baby-feeding-editorial-v2.webp",
         "imageAlt": "Original editorial scene with unbranded baby feeding, cleaning, changing, and bathing equipment shown empty",
         "searchQuestion": "When should I skip or stop using a dining booster?",
         "quickAnswer": "Stop when the chair or child fails the exact instructions, a required attachment or restraint cannot be fitted, a part is damaged or missing, or a recall remedy remains unresolved. Keep the child out while resolving the problem. Extra padding, a tray or supervision cannot correct an incompatible support.",
         "editorialMethod": [
-          "All six full prior booster bodies were re-read; useful model-specific October 22 work was preserved. Primary 16983-047 identity, original 16983-MEEU English warnings/care and relevant assembly, tray, chair attachment, harness and folding diagrams were rechecked on October 23,2026. No physical stability, fit or compliance test.",
-          "Numeric examples apply only to the named original manual when it matches the received unit and region. The October 23 Teal offer observation was third-party. On November 1, the selected Buy New offer was again shipped and sold by Amazon.com, with expanded conditional free 90-day refund/replacement terms observed. Recheck the exact current seller, delivery, return eligibility and exceptions before ordering. Grey 16983-091 is a separate finish candidate, not a verified successor or silent replacement.",
-          "November 1 merchant update: current selected identity/offer or separately named option checked. Existing full primary/body reviews retain their original scope and dates; no new received-unit, physical-use or blanket recall clearance."
+          "We compared the manufacturer’s Grey 16983-091 product page with its linked manual, including child limits, chair dimensions, attachment and cleaning. We did not physically test the seat.",
+          "Check the supplied regional manual and any current safety notices for the exact unit. The retailer may change the selected colour, seller or delivery options."
         ],
         "communityEvidence": [],
         "governance": {
@@ -72846,8 +72829,8 @@
         },
         "sections": [
           {
-            "heading": "Current selected US offer and remaining checks",
-            "body": "The current Buy New ASIN B0DQVH7FBM again identifies 16983-047 / UPC074451999091 and is shipped and sold by Amazon.com. Expanded conditional free 90-day refund/replacement read November 1. The older B01M8QX6OE identity remains blocked; this is not its qualification. Confirm the supplied color and matching manual, unaided sitting and all child/chair/strap conditions. Current stock and returns do not clear a particular chair installation or received unit."
+            "heading": "Check where the child’s feet can reach",
+            "body": "A child who pushes against the table can tip the supporting chair. Check what the child can reach from the seated position. If you cannot keep them from pushing against the table or nearby furniture, choose a different safe meal setup."
           },
           {
             "heading": "Identify the product before borrowing or buying used",
@@ -100576,112 +100559,89 @@
         "note": "Historical release dated October 6, 2017: continuous adult supervision, arm’s reach and taking the child along if you leave. It is not evidence of current certification for a product."
       },
       {
-        "name": "Skip Hop US Wave 4-in-1 product and instructions",
-        "url": "https://www.carters.com/p/wave-4-in-1-baby-bath-tub/V_9L511910",
-        "note": "Official US style V_9L511910; White/Blue tub, sling and sit-up insert. Its own dimensions and four-stage conditions belong to Wave, not MOBY."
+        "name": "Skip Hop MOBY Grey 235060",
+        "url": "https://www.carters.com/p/moby-smart-sling-3-stage-tub-grey/V_235060",
+        "note": "Grey basin with Smart Sling, dimensions and care. The replacement sling is sold separately."
       },
       {
-        "name": "Current US maker-linked Wave original instructions",
-        "url": "https://cdn.bfldr.com/7AQFZOE0/at/grjspfq35835rrp83nfm96/9L511910-02_Wave_4-in-1_Tub_Web_Instructions_091624.pdf?format=pdf",
-        "note": "Complete one-page English original, 9L511910-02 / 9S109010-02: all warnings, care text, four stage/position drawings, sling-clip callouts, support installation, release and storage diagrams reviewed. Match supplied Wave instructions."
-      },
-      {
-        "name": "Selected Wave tub on Amazon",
-        "url": "https://www.amazon.com/dp/B0DJDQMHFT",
-        "note": "November 2, 2026 US10001: Wave ASIN B0DJDQMHFT, UPC197233062766 and tub/sling/sit-up insert observed. The selected buy box did not explicitly state New, and Item Details did not show a model number. Confirm the selection and supplied instructions."
+        "name": "Skip Hop MOBY instructions, 235060-02",
+        "url": "https://cdn.bfldr.com/7AQFZOE0/at/2krbjsc4qnk34spwffjfc33/235060-02_Moby_3StageTub_Web_Instructions_081222.pdf?format=pdf",
+        "note": "Use the safety warnings and the diagram for the child’s current stage. The fall warning limits placement to an adult bathtub."
       }
     ],
     "pages": {
       "infant-bath-tubs-safety-and-skip-guide": {
         "title": "Infant Bath Tub Safety: Child Stage, Support and When to Stop",
-        "dek": "Compare the separately named Wave 4-in-1 only after checking its child stage, attachment, adult-bath space and continuous hands-on supervision.",
-        "quickAnswer": "Choose an infant tub only when its own instructions establish the child stage, support, placement and stopping limits. The separate Skip Hop Wave 4-in-1 has two sling positions, a sit-up support and an open-basin stage; these are not MOBY’s three-stage instructions. Wave must fit inside an empty adult bathtub with the adult drain open, with an adult remaining in contact and within arm’s reach. Keep a suitable existing arrangement when it already works.",
+        "dek": "Check the space inside your bathtub, the sling position and when to stop using the Skip Hop MOBY Grey three-stage tub.",
+        "quickAnswer": "Choose a tub only if you can keep the baby within reach and maintain constant contact. For Grey MOBY 235060, use an empty adult bath with the adult drain open. Match the child to the stage diagram and remove the sling once the baby can sit independently.",
         "sections": [
           {
-            "heading": "Choose the bathing space before the features",
-            "body": "Wave is a separate tub, sling and sit-up-insert set. Check the actual basin and adult-bath fit; the US page lists 28.1 × 19 × 12.2 inches, which does not prove clearance in your bathroom. Its warning requires use inside an empty adult bathtub, with that bathtub’s drain open. Do not use a sink or elevated surface. The broader flat-and-stable wording does not remove those explicit restrictions."
+            "heading": "Try reaching the far end with the tub empty",
+            "body": "The grey MOBY basin measures 27.5 by 19 inches and stands 11.5 inches high. Set it inside the empty adult tub before filling it. Check that it sits steadily, the adult drain stays open and you can reach the baby without leaning on the rim. Rule it out if the only convenient spot is a sink, counter or raised stand."
           },
           {
-            "heading": "Match the child to Wave’s own stage",
-            "body": "Wave’s Infant Bather is listed for 0–6 months up to 15 lb/7 kg; Upright Bather for 3–9 months up to 20 lb/9 kg. Both sling stages end when the child can sit unaided. Sit-up Support requires independent sitting, stays within 25 lb/11.5 kg and ends when the child tries to stand. Open Tub requires the child to sit unassisted and stand, also within 25 lb/11.5 kg. The displayed months do not override these conditions."
+            "heading": "Check the sling before adding water",
+            "body": "Lay the supplied 235060 instructions beside the empty basin. The first drawing shows the lower clips in the upper slots. In the second drawing the end of the sling rolls under and the clips pass through the loops to the lower slots. Compare both sides with the drawing for your child. Never change the setup with the baby inside."
           },
           {
-            "heading": "Follow the Wave attachment diagrams with the child out",
-            "body": "The two sling positions use different top-clip locations: position 1 at the wide end for Infant Bather, position 2 at the narrow end for Upright Bather; the bottom clips follow their own diagram. Do not copy MOBY clip routing. Pre-assemble the sit-up support with no child in the tub: follow the hatch, base-foot and side-slot sequence, then check both clicked sides and every attachment. Use only Wave’s own approved support and parts."
+            "heading": "When the baby can sit independently",
+            "body": "The sling comes out completely for the sitter stage. A birthday alone cannot tell you that the baby is ready. If one limit has been reached but the next stage does not fit, stop and ask Skip Hop before using the tub again."
           },
           {
-            "heading": "Prepare the water and stay in contact",
-            "body": "Place supplies within reach before starting. Use as little water as possible without exceeding Wave’s MAX mark, and test the water before placing the child in it. Keep the child away from the hot-water source. The adult must remain in contact and within arm’s reach throughout; if you need to leave, take the child with you. Another child, a sling, a support or a temperature display cannot take over supervision."
+            "heading": "Set everything within one hand’s reach",
+            "body": "Put the towel, washcloth and supplies where one hand can reach them while the other stays on the baby. Use very little water, check its temperature and keep the faucet out of reach. If you have to step away, take the baby with you. Never leave another child in charge."
           },
           {
-            "heading": "Change stages, drain and dry without carrying the child in the tub",
-            "body": "Remove the child before changing or disassembling the support; never lift or carry the baby in the basin, sling or sit-up insert. For Open Tub, follow both side releases and securely close the support hatch. Rinse the tub, insert and sling after use. Wave’s sling instructions specify a cold gentle machine wash, no bleach and hang drying, with no ironing or dry cleaning. Dry all parts promptly in a ventilated place before storage."
+            "heading": "After the bath",
+            "body": "Lift the baby out first. Never move the basin with a child in it. Once the baby is safely cared for, empty and rinse the basin and sling. Dry them promptly with good airflow. If a clip loosens or the mesh starts to tear, stop using the product and contact the manufacturer."
           },
           {
-            "heading": "Stop at the actual limit and keep an adequate setup",
-            "body": "Inspect before each use and stop at wear, weakness, damage, breakage or incomplete assembly. If a child is trying to stand, the sit-up support has ended; do not move to Open Tub until its own independent-sitting-and-standing condition is met. Use a separately suitable documented bathing arrangement when no Wave stage fits. A new tub is unnecessary when the current setup already suits the child, placement and supervision routine."
-          },
-          {
-            "heading": "Keep the earlier references separate",
-            "body": "The Tavlshero pink folding-tub reference still lacks matched support and locking instructions. MOBY Grey 235060, B07FK7BG98, was unavailable in the checked US offer. Wave is a separate four-stage model with its own sling and sit-up support; it does not identify, repair or qualify either original product."
+            "heading": "Read the box before opening it",
+            "body": "Check for the Grey MOBY tub and its matching sling. A sling refill will arrive without the basin. Keep the instructions that came with your tub and check its model and date code for safety notices. Use only parts approved for that exact model."
           }
         ],
         "comparisonTable": {
-          "title": "Wave stage and stopping checks — not MOBY instructions",
+          "title": "Which MOBY diagram applies?",
           "columns": [
-            "Qualifying condition",
-            "Stop or next decision"
+            "Age and weight shown in 235060-02",
+            "What to check"
           ],
           "rows": [
             {
-              "label": "Wave Infant Bather",
+              "label": "Newborn",
               "values": [
-                "0–6 months; up to 15 lb/7 kg; matching sling setup",
-                "Stop the sling when the child can sit unaided or reaches its applicable limit"
+                "0–3 months, up to 15 lb",
+                "Use the first sling diagram with full-body support."
               ]
             },
             {
-              "label": "Wave Upright Bather",
+              "label": "Infant learning to sit",
               "values": [
-                "3–9 months; up to 20 lb/9 kg; different top-clip position",
-                "Stop the sling when the child can sit unaided or reaches its applicable limit"
+                "3–6 months, up to 20 lb",
+                "Compare the lower clips, loops and sling fold with the second diagram."
               ]
             },
             {
-              "label": "Wave Sit-up Support",
+              "label": "Independent sitter",
               "values": [
-                "Child sits unaided; up to 25 lb/11.5 kg; all attachments locked before loading",
-                "Stop when the child tries to stand; never assemble with the child in the tub"
+                "6 months and older, up to 25 lb",
+                "Remove the sling completely. Keep the baby within reach and supervised throughout."
               ]
             },
             {
-              "label": "Wave Open Tub",
+              "label": "No matching stage",
               "values": [
-                "Child can sit unassisted and stand; up to 25 lb/11.5 kg",
-                "Do not skip the developmental condition because another stage ended"
-              ]
-            },
-            {
-              "label": "Location and adult contact",
-              "values": [
-                "Empty adult bathtub, drain open; minimal water below MAX",
-                "No sink, high surface, occupied carrying or unattended bathing"
-              ]
-            },
-            {
-              "label": "Earlier references",
-              "values": [
-                "Tavlshero instructions unresolved; MOBY Grey checked offer unavailable",
-                "Wave is a different named model; keep a suitable existing setup if it works"
+                "A weight, age or developmental condition is unmet",
+                "Stop. Check the supplied instructions with the manufacturer before continuing."
               ]
             }
           ]
         },
         "searchQuestion": "What must I confirm before choosing or using an infant bath tub?",
-        "updatedAt": "November 2, 2026",
+        "updatedAt": "December 27, 2026",
         "editorialMethod": [
-          "Read the current US Skip Hop Wave product page and its directly linked complete one-page English original, including every warning and stage, attachment, release and storage diagram. Retail selection and expanded returns were checked separately for US10001 on November 2, 2026.",
-          "The original Tavlshero documentation questions and the newly unavailable MOBY Grey offer remain separate. No infant bath, received-unit, support, stability, material or water-temperature test was performed."
+          "We matched the Grey 235060 product to Skip Hop’s 235060-02 instructions. The fall warning specifies adult bathtub placement only. We did not test a child or tub.",
+          "We checked the US selection for a complete tub with Smart Sling. Always match the model and instructions supplied with your purchase."
         ],
         "decisionLayout": true,
         "communityEvidence": [],

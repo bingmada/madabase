@@ -1,0 +1,32 @@
+{
+  "placements": 2548,
+  "urlsChecked": 1072,
+  "byId": {
+    "madabasebaby-20": 522,
+    "madabasesmart-20": 588,
+    "madabaseoffice-20": 577,
+    "madabasepets-20": 501,
+    "madabasenet-20": 360
+  },
+  "asins": 656,
+  "linkParity": true,
+  "previousAsins": 656,
+  "replaced": 5,
+  "changedPlacements": 17,
+  "affectedPages": [
+    "https://baby.madabase.com/guides/infant-bath-tubs-safety-and-skip-guide",
+    "https://baby.madabase.com/guides/table-booster-seats-buying-guide",
+    "https://baby.madabase.com/guides/table-booster-seats-compatibility-and-fit-guide",
+    "https://baby.madabase.com/guides/table-booster-seats-safety-and-skip-guide",
+    "https://baby.madabase.com/guides/table-booster-seats-setup-and-daily-workflow",
+    "https://madabase.com/setups",
+    "https://pets.madabase.com/",
+    "https://pets.madabase.com/categories/feeding",
+    "https://pets.madabase.com/guides/pet-strollers-buying-guide",
+    "https://pets.madabase.com/guides/wireless-pump-pet-fountains-buying-guide",
+    "https://pets.madabase.com/setups",
+    "https://smarthome.madabase.com/guides/smart-table-lamps-buying-guide",
+    "https://smarthome.madabase.com/setups"
+  ],
+  "oldModelTextInRenderedPages": 0
+}
