@@ -1,0 +1,987 @@
+{
+  "mode": "public",
+  "checked": 53,
+  "checkedAt": "2026-12-27T15:38:46.851409+00:00",
+  "buildIds": {
+    "main": "BxsU0i66QC8e1qCXftChz",
+    "affiliate": "WzoZao4K95hDuWdLvjhof"
+  },
+  "changed": 52,
+  "homes": 6,
+  "trackedAsins": 25,
+  "trackedPlacements": 116,
+  "byTrackingId": {
+    "madabaseoffice-20": 11,
+    "madabasenet-20": 81,
+    "madabasepets-20": 9,
+    "madabasebaby-20": 12,
+    "madabasesmart-20": 3
+  },
+  "failed": [],
+  "mismatched": [],
+  "allPlacements": 591,
+  "results": [
+    {
+      "url": "https://baby.madabase.com/",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B071VT9J8F",
+        "B07SSF4WT7",
+        "B07W7DDSMZ",
+        "B089QWNQXC",
+        "B08FF4GV5C",
+        "B08KYLR6WG",
+        "B08MV5NRPZ",
+        "B0C3DHK1LL",
+        "B0CN79NZ8J",
+        "B0CN79NZ8J",
+        "B0CWLHKQNT",
+        "B0D696229L",
+        "B0D696229L",
+        "B0DPL81FJM",
+        "B0DV6G1VRY",
+        "B0FL4HPWHY",
+        "B0FPJ72LKQ",
+        "B0GCPJ4MBK",
+        "B0HRHTZB4S",
+        "B0HRHTZB4S"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/best/best-baby-carriers-and-sleep-routine-upgrades",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B08KYLR6WG",
+        "B08KYLR6WG",
+        "B08KYLR6WG",
+        "B0FL4HPWHY",
+        "B0FL4HPWHY"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/categories/sleep",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B08FF4GV5C",
+        "B0FL4HPWHY"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-buying-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B08529C6HS"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-compatibility-and-fit-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B08529C6HS"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-ownership-cost-and-maintenance",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B08529C6HS"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-safety-and-skip-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B08529C6HS"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-setup-and-daily-workflow",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B08529C6HS"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-vs-alternatives",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B08529C6HS"
+      ]
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/hatch-rest-sound-machine",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0FL4HPWHY",
+        "B0FL4HPWHY"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B00JX3Q28Y",
+        "B00NMXY2MO",
+        "B06Y3PGPR2",
+        "B07N48N5GR",
+        "B08NXV94QM",
+        "B09GK8LBWS",
+        "B0B5W5NKKN",
+        "B0B6QCZB3R",
+        "B0BKLT853Z",
+        "B0BNZ4D72B",
+        "B0BSQXDS71",
+        "B0C1KXS5D5",
+        "B0C1KXS5D5",
+        "B0C59LKXGS",
+        "B0C59LKXGS",
+        "B0CNTTVVN6",
+        "B0CNTVXW48",
+        "B0CQXMT3QC",
+        "B0CS8D3KF2",
+        "B0DK59YKRS",
+        "B0DQ19YC9H",
+        "B0DQ19YC9H"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/best/best-home-office-lighting-for-video-calls-in-small-rooms",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0BSQXDS71",
+        "B0BSQXDS71",
+        "B0BSQXDS71",
+        "B0CN7BK69P",
+        "B0CN7BK69P",
+        "B0DK59YKRS",
+        "B0DK59YKRS",
+        "B0FDBL5MVM",
+        "B0FDBL5MVM"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/best/logitech-litra-glow-vs-elgato-key-light-neo",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0BSQXDS71",
+        "B0BSQXDS71",
+        "B0CN7BK69P",
+        "B0FDBL5MVM",
+        "B0FDBL5MVM"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/categories/meetings",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B00NMXY2MO",
+        "B00NMXY2MO",
+        "B07JLCJF96",
+        "B0966YYP65",
+        "B0B6QCZB3R",
+        "B0B6QCZB3R",
+        "B0BFJ4CRKD",
+        "B0BSQXDS71",
+        "B0BWKTR73Y",
+        "B0CN7BK69P",
+        "B0CS513KPP",
+        "B0DDTH3HX8",
+        "B0DHJHMHFS",
+        "B0DHJHMHFS",
+        "B0DK59YKRS",
+        "B0FDBL5MVM",
+        "B0FVBHC3PQ",
+        "B0FVBHC3PQ"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/key-light-for-glasses-glare-placement",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0BSQXDS71"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-mounted-key-light-vs-desk-light",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0BSQXDS71"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/video-call-setup-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B07JLCJF96",
+        "B0CS513KPP"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/benq-screenbar-halo",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0DK59YKRS",
+        "B0DK59YKRS"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/elgato-key-light-neo",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0FDBL5MVM",
+        "B0FDBL5MVM"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/logitech-litra-glow",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0BSQXDS71",
+        "B0BSQXDS71"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/logitech-mx-brio-4k-webcam",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0BFJ4CRKD",
+        "B0BFJ4CRKD"
+      ]
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/lume-cube-edge-2-desk-light",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0CN7BK69P",
+        "B0CN7BK69P"
+      ]
+    },
+    {
+      "url": "https://madabase.com/",
+      "status": 200,
+      "buildId": "BxsU0i66QC8e1qCXftChz",
+      "asins": [
+        "B09QKVMMTB",
+        "B09QKVMMTB",
+        "B09VGDGR4B",
+        "B0C1KXS5D5",
+        "B0C1KXS5D5",
+        "B0C2JQ15P3",
+        "B0C59LKXGS",
+        "B0CCHQ38D2",
+        "B0CF5MCTZZ",
+        "B0CS8D3KF2",
+        "B0CT8W9NRB",
+        "B0D6FMD45L",
+        "B0D6FMD45L",
+        "B0DV6G1VRY",
+        "B0FZBL8HXK",
+        "B0FZBL8HXK",
+        "B0HRHTZB4S",
+        "B0HRHTZB4S"
+      ]
+    },
+    {
+      "url": "https://madabase.com/setups",
+      "status": 200,
+      "buildId": "BxsU0i66QC8e1qCXftChz",
+      "asins": [
+        "B0000AZK4D",
+        "B0002DHV16",
+        "B0006N9I68",
+        "B000QWA9F8",
+        "B004A7X24K",
+        "B004A7X25O",
+        "B006Z0Q2SI",
+        "B0070S62U2",
+        "B00APIN8H4",
+        "B00AQM8586",
+        "B00JX3Q28Y",
+        "B00MHWRYMQ",
+        "B00NMXY2MO",
+        "B00O20OCVC",
+        "B00RM5OF70",
+        "B011DDXGVC",
+        "B014VBIEZQ",
+        "B01DOP5S9K",
+        "B01E80N2E8",
+        "B01F38Q87M",
+        "B071VT9J8F",
+        "B075NMVGP7",
+        "B0779K9DG2",
+        "B07B7NXV4R",
+        "B07D19YXND",
+        "B07JLCJF96",
+        "B07N48N5GR",
+        "B07SSF4WT7",
+        "B07V5K6LSF",
+        "B07W7DDSMZ",
+        "B07XGKG1T1",
+        "B07Y3NDMXY",
+        "B082FQLQVK",
+        "B086967C9X",
+        "B088KSW9Z7",
+        "B08DFXPG64",
+        "B08GM64R84",
+        "B08H882MSC",
+        "B08HQ2N235",
+        "B08MV5NRPZ",
+        "B08NXV94QM",
+        "B08RHD97QY",
+        "B08V57NDJQ",
+        "B0911TPSSW",
+        "B092MQF456",
+        "B093XLXGK1",
+        "B0973T7BGL",
+        "B0991536TH",
+        "B09968FJCW",
+        "B099FL855W",
+        "B099FM4W4H",
+        "B09DTFQMXC",
+        "B09G6BWM7T",
+        "B09GS8LMSW",
+        "B09J2CP8YS",
+        "B09MYW2ZX5",
+        "B09QBR7XJD",
+        "B09QKVMMTB",
+        "B09SXSN3XT",
+        "B09T383F3Z",
+        "B09VGDGR4B",
+        "B09VJ1JPRT",
+        "B0B5W5NKKN",
+        "B0B5ZGGWBQ",
+        "B0B6QCZB3R",
+        "B0B75T6CTH",
+        "B0B8BMG9F6",
+        "B0B9TTCVS8",
+        "B0BDRK9BDV",
+        "B0BHWS3VTZ",
+        "B0BK1CCW81",
+        "B0BLQ919T6",
+        "B0BM8VS13P",
+        "B0BPNTCVHS",
+        "B0BPZYYMDC",
+        "B0BQ1CQ3YR",
+        "B0BQJWKBMF",
+        "B0BRQ5ZGKZ",
+        "B0BSP7M3QJ",
+        "B0BSVNJVWH",
+        "B0BTZVYN6C",
+        "B0BVZC9Q31",
+        "B0BW4VYHLH",
+        "B0BXD31L4M",
+        "B0BZJQL119",
+        "B0C1KXS5D5",
+        "B0C1RH2K82",
+        "B0C2JQ15P3",
+        "B0C2Z75PT8",
+        "B0C3S52BJ9",
+        "B0C4D813FP",
+        "B0C4ZPBNNV",
+        "B0C59LKXGS",
+        "B0C799BQJ3",
+        "B0C7D1318X",
+        "B0C8814GKB",
+        "B0C8S7SF4B",
+        "B0CCD9X4QT",
+        "B0CCHQ38D2",
+        "B0CF5MCTZZ",
+        "B0CGWS73FK",
+        "B0CJFHQZ7Y",
+        "B0CKVW5ZNX",
+        "B0CLB4GFL9",
+        "B0CLB51FYT",
+        "B0CLB5XD94",
+        "B0CLB5XRWH",
+        "B0CLV27V79",
+        "B0CNDH8RPH",
+        "B0CNDHQ5NT",
+        "B0CNDHY2T4",
+        "B0CNTVXW48",
+        "B0CQ69VBLY",
+        "B0CR16KS3F",
+        "B0CR1B8T8H",
+        "B0CS513KPP",
+        "B0CS8D3KF2",
+        "B0CT8W9NRB",
+        "B0CV3WHB7T",
+        "B0CVJR7GDX",
+        "B0CYH24QZG",
+        "B0CYM2QDJ3",
+        "B0CZNZGGS7",
+        "B0CZYSGKS6",
+        "B0D12NQBC8",
+        "B0D14L7VZ6",
+        "B0D2X7ZN5B",
+        "B0D4XL94GT",
+        "B0D5QPH3T6",
+        "B0D696229L",
+        "B0D6B7M9CH",
+        "B0D6FMD45L",
+        "B0D6Y2KBF5",
+        "B0D79Q4PDL",
+        "B0D7XQ6YZ4",
+        "B0D8R3TXZ9",
+        "B0DCFMTQ48",
+        "B0DCJB43TH",
+        "B0DCLKQPXX",
+        "B0DCXYXR71",
+        "B0DDQX3YV8",
+        "B0DDTH64CK",
+        "B0DDTJPG9R",
+        "B0DFYJ29XG",
+        "B0DFYLFFG1",
+        "B0DHJHMHFS",
+        "B0DK5XT2D7",
+        "B0DLN46519",
+        "B0DN63SFWL",
+        "B0DND9LFDG",
+        "B0DPL81FJM",
+        "B0DPX6H1FY",
+        "B0DQSJN72G",
+        "B0DS6GHTNB",
+        "B0DSJGGHDF",
+        "B0DTBLB6WY",
+        "B0DV6G1VRY",
+        "B0DWK8318H",
+        "B0DWSK5H33",
+        "B0DX6KR79L",
+        "B0DXXH3S2P",
+        "B0F649NVJL",
+        "B0F6CJF9M9",
+        "B0F6CKH9BB",
+        "B0F8C53RT4",
+        "B0F8KFWDCP",
+        "B0F93ZBTZB",
+        "B0F9YFY3BF",
+        "B0FB1W85FN",
+        "B0FC2PXZL9",
+        "B0FDKQGRCK",
+        "B0FKMH755Y",
+        "B0FM478KK5",
+        "B0FNMBRJ54",
+        "B0FPJ72LKQ",
+        "B0FPRJ2ZL7",
+        "B0FSGH2ZRJ",
+        "B0FTB29NZ8",
+        "B0FVBHC3PQ",
+        "B0FZBL8HXK",
+        "B0G2ZPXJN8",
+        "B0G38NKGY1",
+        "B0G4W6R4SG",
+        "B0G8CTGY1W",
+        "B0GCPJ4MBK",
+        "B0GK1LBCM2",
+        "B0GS5RKL8N",
+        "B0GX1RMYWR",
+        "B0H25ZHWZ7",
+        "B0H4P7XX8G",
+        "B0H528HJT5",
+        "B0H52DGV92",
+        "B0H53ZH9DT",
+        "B0H8QXP9F5",
+        "B0H9WYN1RC",
+        "B0HBQ5H68J",
+        "B0HBQ8HS71",
+        "B0HBQWMDWW",
+        "B0HGFQDBRX",
+        "B0HRHTZB4S"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0BPSGJN7T",
+        "B0BXD31L4M",
+        "B0C2JQ15P3",
+        "B0CCD9X4QT",
+        "B0CF5MCTZZ",
+        "B0CF5MCTZZ",
+        "B0CGJGXFCS",
+        "B0CN8QLS4K",
+        "B0CN8QLS4K",
+        "B0CZYSGKS6",
+        "B0DDTJPG9R",
+        "B0DGZZJ996",
+        "B0DVBP5L6Y",
+        "B0F8KFWDCP",
+        "B0FB1W85FN",
+        "B0FTB29NZ8",
+        "B0FZBL8HXK",
+        "B0FZBL8HXK",
+        "B0FZCJ85L3"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/categories/wifi",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B08RHD97QY",
+        "B0BPSGJN7T",
+        "B0BXD31L4M",
+        "B0C2JQ15P3",
+        "B0C2JQ15P3",
+        "B0C4W1L4B3",
+        "B0CGJGXFCS",
+        "B0CN8QLS4K",
+        "B0DGZZJ996",
+        "B0DKVDMPT9",
+        "B0DVBP5L6Y",
+        "B0F8KFWDCP",
+        "B0FB1W85FN",
+        "B0FB1W85FN",
+        "B0FM478KK5",
+        "B0FM478KK5",
+        "B0FQYQRZQX",
+        "B0FTB29NZ8",
+        "B0FZBL8HXK",
+        "B0FZBL8HXK",
+        "B0FZCJ85L3"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/categories/wired",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B00A121WN6",
+        "B00WD017GQ",
+        "B01BGV2YP0",
+        "B08DDFKXKC",
+        "B08FMSC5WZ",
+        "B08XWK4HNT",
+        "B0973T7BGL",
+        "B0BKZ4DHNL",
+        "B0BW2TLQ8S",
+        "B0C8814GKB",
+        "B0CCD9X4QT",
+        "B0CF5MCTZZ",
+        "B0CF5MCTZZ",
+        "B0CZYSGKS6",
+        "B0CZYSGKS6",
+        "B0D9W9YNWD",
+        "B0DCXYXR71",
+        "B0DDTJPG9R",
+        "B0DTBLB6WY",
+        "B0H528HJT5",
+        "B0HBQ8HS71"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/dual-wan-routers-compatibility-and-fit-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0C238XMVV",
+        "B0F8KFWDCP",
+        "B0H4P7XX8G"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/hardware-firewall-appliances-buying-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0D8CR8LHJ",
+        "B0H528HJT5",
+        "B0HBQWMDWW"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/indoor-wifi-access-points-vs-alternatives",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0B12R9CYH",
+        "B0FB1W85FN",
+        "B0FM478KK5"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/managed-2-5gbe-switches-buying-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0D6TXDMB9",
+        "B0DDTH64CK",
+        "B0DDTJPG9R"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/multigig-poe-switches-buying-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B09M1JMJS7",
+        "B0CCD9X4QT",
+        "B0CF5MCTZZ"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/network-attached-storage-vs-alternatives",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0C8814GKB",
+        "B0C8S7SF4B",
+        "B0FB7KQLR1"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/outdoor-wifi-access-points-vs-alternatives",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0C2JQ15P3",
+        "B0FQR55S6K",
+        "B0FZBL8HXK"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/poe-injectors-vs-alternatives",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B08LZZRX5N",
+        "B09SXSN3XT",
+        "B0DCXYXR71"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/poe-network-video-recorders-buying-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0GSVRTZVG",
+        "B0HBQ5H68J",
+        "B0HBQ8HS71"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/point-to-point-wireless-bridges-vs-alternatives",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B08RHD97QY",
+        "B0CX85WC61",
+        "B0FTB29NZ8"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/structured-media-enclosures-buying-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B07G3B6V65"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/ten-gigabit-ethernet-switches-buying-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0973T7BGL",
+        "B09CYNHL4S",
+        "B0H53ZH9DT"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/usb-c-ethernet-adapter-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B011DDXGVC",
+        "B07V5K6LSF"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/guides/vpn-gateways-buying-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B086967C9X",
+        "B0BPSGJN7T",
+        "B0H52DGV92"
+      ]
+    },
+    {
+      "url": "https://network.madabase.com/setups",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0000AZK4D",
+        "B00AQM8586",
+        "B00MHWRYMQ",
+        "B011DDXGVC",
+        "B07V5K6LSF",
+        "B07Y3NDMXY",
+        "B086967C9X",
+        "B088KSW9Z7",
+        "B08RHD97QY",
+        "B0911TPSSW",
+        "B0973T7BGL",
+        "B09968FJCW",
+        "B09G6BWM7T",
+        "B09GS8LMSW",
+        "B09SXSN3XT",
+        "B0BDRK9BDV",
+        "B0BXD31L4M",
+        "B0C2JQ15P3",
+        "B0C8814GKB",
+        "B0C8S7SF4B",
+        "B0CCD9X4QT",
+        "B0CF5MCTZZ",
+        "B0CLV27V79",
+        "B0CZYSGKS6",
+        "B0DCXYXR71",
+        "B0DDTH64CK",
+        "B0DDTJPG9R",
+        "B0DTBLB6WY",
+        "B0F8KFWDCP",
+        "B0FB1W85FN",
+        "B0FM478KK5",
+        "B0FTB29NZ8",
+        "B0FZBL8HXK",
+        "B0H4P7XX8G",
+        "B0H528HJT5",
+        "B0H52DGV92",
+        "B0H53ZH9DT",
+        "B0HBQ5H68J",
+        "B0HBQ8HS71",
+        "B0HBQWMDWW"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0146QXOB0",
+        "B017J9KPGS",
+        "B09VGDGR4B",
+        "B0B9TWY11Q",
+        "B0BGPF71Q6",
+        "B0BWN22T25",
+        "B0BYD73PHN",
+        "B0BYD73PHN",
+        "B0C1RH2K82",
+        "B0C2FMZMHP",
+        "B0C7D1318X",
+        "B0C95R5CBW",
+        "B0CGWS73FK",
+        "B0CLB4GFL9",
+        "B0CVHHF5MR",
+        "B0D12NQBC8",
+        "B0D6FMD45L",
+        "B0D6FMD45L",
+        "B0F93ZBTZB",
+        "B0G38NKGY1",
+        "B0H9WYN1RC",
+        "B0H9WYN1RC"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/best/best-pet-odor-and-litter-upgrades",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0BGPF71Q6",
+        "B0BGPF71Q6",
+        "B0C2FMZMHP",
+        "B0C2FMZMHP",
+        "B0C95R5CBW",
+        "B0C95R5CBW",
+        "B0CVHHF5MR",
+        "B0CVHHF5MR",
+        "B0CVHHF5MR",
+        "B0DJG1731C",
+        "B0DJG1731C",
+        "B0GS7FF1D6",
+        "B0GS7FF1D6"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/categories/home-care",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0B9TWY11Q",
+        "B0BGPF71Q6",
+        "B0BK1CCW81",
+        "B0BK1CCW81",
+        "B0BWN22T25",
+        "B0C2FMZMHP",
+        "B0C95R5CBW",
+        "B0CKVW5ZNX",
+        "B0CKVW5ZNX",
+        "B0CSKBWBF6",
+        "B0CVHHF5MR",
+        "B0DFYJ29XG",
+        "B0DFYLFFG1",
+        "B0DJG1731C",
+        "B0F93ZBTZB",
+        "B0F93ZBTZB",
+        "B0GS7FF1D6",
+        "B0H25ZHWZ7",
+        "B0H25ZHWZ7"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/guides/aquarium-air-pumps-buying-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B004PB8SNQ",
+        "B004PB8SNQ"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/guides/aquarium-canister-filters-buying-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B07JH4JHTC",
+        "B07JH4JHTC"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/guides/aquarium-heaters-buying-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B003M7P9YU",
+        "B003M7P9YU"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/guides/aquarium-led-lights-buying-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B073TDV9CN",
+        "B073TDV9CN"
+      ]
+    },
+    {
+      "url": "https://pets.madabase.com/reviews/litter-genie-plus-pail",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0CVHHF5MR",
+        "B0CVHHF5MR"
+      ]
+    },
+    {
+      "url": "https://smarthome.madabase.com/",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B01HHQZHRK",
+        "B07B7NXV4R",
+        "B09QKVMMTB",
+        "B09QKVMMTB",
+        "B0B1X7G9J2",
+        "B0BZSD2L1W",
+        "B0CCHQ38D2",
+        "B0CCHQ38D2",
+        "B0CT8W9NRB",
+        "B0CZNZGGS7",
+        "B0D5QPH3T6",
+        "B0D8M6GNP3",
+        "B0DFCMJH5L",
+        "B0DPX6H1FY",
+        "B0DWSK5H33",
+        "B0F24K2R8T",
+        "B0F6CKH9BB",
+        "B0F9987FZ4",
+        "B0FRS6T6HL",
+        "B0FRS6T6HL",
+        "B0G4W6R4SG",
+        "B0H2FZR33K"
+      ]
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/floodlight-security-cameras-buying-guide",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B0B9TTCVS8",
+        "B0C4D813FP",
+        "B0G2921742",
+        "B0G2921742"
+      ]
+    },
+    {
+      "url": "https://smarthome.madabase.com/setups",
+      "status": 200,
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "asins": [
+        "B07B7NXV4R",
+        "B07D19YXND",
+        "B08GM64R84",
+        "B08HQ2N235",
+        "B08V57NDJQ",
+        "B092MQF456",
+        "B09J2CP8YS",
+        "B09QBR7XJD",
+        "B09QKVMMTB",
+        "B0B75T6CTH",
+        "B0B9TTCVS8",
+        "B0BHWS3VTZ",
+        "B0BM8VS13P",
+        "B0BRQ5ZGKZ",
+        "B0BVZC9Q31",
+        "B0BW4VYHLH",
+        "B0C4D813FP",
+        "B0CCHQ38D2",
+        "B0CJFHQZ7Y",
+        "B0CR1B8T8H",
+        "B0CT8W9NRB",
+        "B0CV3WHB7T",
+        "B0CZNZGGS7",
+        "B0D5QPH3T6",
+        "B0DCJB43TH",
+        "B0DLN46519",
+        "B0DN63SFWL",
+        "B0DND9LFDG",
+        "B0DPX6H1FY",
+        "B0DQSJN72G",
+        "B0DSJGGHDF",
+        "B0DWK8318H",
+        "B0DWSK5H33",
+        "B0F6CJF9M9",
+        "B0F6CKH9BB",
+        "B0FKMH755Y",
+        "B0FNMBRJ54",
+        "B0G4W6R4SG",
+        "B0GK1LBCM2",
+        "B0HGFQDBRX"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "revision": "7092336fcda4b438c1f060a537e73c71322a3c4b",
+  "branch": "codex/direct-20261227",
+  "localSource": "a7bb8a994ce764753c2d57473b264616f345ec6f",
+  "priorRuntime": "1a3c83a1b46bb89e6c7f7bd94026900caa471050",
+  "activatedAt": "2026-12-27T15:36:34.155733+00:00",
+  "delivery": "Local build, Git upload, server pull, pinned digest check and activation.",
+  "remoteHeadVerified": true,
+  "serverHeadVerified": true,
+  "packageDigestsVerified": true,
+  "builds": {
+    "main": {
+      "buildId": "BxsU0i66QC8e1qCXftChz",
+      "sha256": "6f45cbc1c3c471a180bfd94dc70dad9f3cd60a4595850da9b4a4080ac84d7693",
+      "bytes": 32812073,
+      "distDir": ".next-release",
+      "archivePath": "apps/main/.release/main-runtime.tgz",
+      "archiveFiles": 5086,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    },
+    "affiliate": {
+      "buildId": "WzoZao4K95hDuWdLvjhof",
+      "sha256": "ee6b8d1ea4894cc514a0fd74bb94aa1d0eaa0295d479f00201c02d7aa9aea461",
+      "bytes": 65517086,
+      "distDir": ".next-release",
+      "archivePath": "apps/affiliate/.release/affiliate-runtime.tgz",
+      "archiveFiles": 6372,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    }
+  },
+  "origin": {
+    "status": "origin-verified",
+    "currentPointersVerified": true,
+    "active": [
+      "main",
+      "affiliate"
+    ],
+    "restarts": {
+      "main": 0,
+      "affiliate": 0
+    },
+    "activation": "inactive",
+    "recoveryTimer": "inactive",
+    "verification": {
+      "main": {
+        "criticalPages": 4,
+        "hostSitemaps": 1,
+        "buildId": "BxsU0i66QC8e1qCXftChz"
+      },
+      "affiliate": {
+        "criticalPages": 35,
+        "hostSitemaps": 5,
+        "buildId": "WzoZao4K95hDuWdLvjhof"
+      }
+    }
+  },
+  "public": {
+    "criticalPages": 39,
+    "sitemaps": 6,
+    "redirects": 96,
+    "failed": 0,
+    "matchingScriptsAndStyles": 128,
+    "qaShoppingApiChecks": 21,
+    "qaCommerceApiChecks": 60,
+    "housePins": 5,
+    "roomPins": 16,
+    "retailerLinksFollowed": false,
+    "commercePages": 1072,
+    "asins": 656,
+    "placements": 2548,
+    "stockScopePages": 53,
+    "stockAsins": 25,
+    "stockPlacements": 116,
+    "changedPlacements": 116,
+    "offlineClickReplay": 50,
+    "matchedContentPages": 1072
+  },
+  "local": {
+    "checked": 1062,
+    "setupClicks": 400,
+    "productClicks": 50,
+    "replaced": 25,
+    "unexpectedSeoChanges": 0,
+    "changedCanonicalPages": 52
+  }
+}

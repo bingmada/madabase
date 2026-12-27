@@ -1,0 +1,20 @@
+{
+  "revision": "7092336fcda4b438c1f060a537e73c71322a3c4b",
+  "host": "pets.madabase.com",
+  "urls": [
+    "https://pets.madabase.com/",
+    "https://pets.madabase.com/best/best-pet-odor-and-litter-upgrades",
+    "https://pets.madabase.com/categories/home-care",
+    "https://pets.madabase.com/guides/aquarium-air-pumps-buying-guide",
+    "https://pets.madabase.com/guides/aquarium-canister-filters-buying-guide",
+    "https://pets.madabase.com/guides/aquarium-heaters-buying-guide",
+    "https://pets.madabase.com/guides/aquarium-led-lights-buying-guide",
+    "https://pets.madabase.com/reviews/litter-genie-plus-pail"
+  ],
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "status": "accepted",
+  "startedAt": "2026-12-27T15:49:55+00:00",
+  "ownershipVerified": true,
+  "http": 200,
+  "finishedAt": "2026-12-27T15:49:58+00:00"
+}

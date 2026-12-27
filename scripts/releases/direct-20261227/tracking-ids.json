@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-27",
+  "source": "https://affiliate-program.amazon.com/home/account/tag/manage",
+  "store": "madabase-20",
+  "observed": [
+    "madabasebaby-20",
+    "madabasenet-20",
+    "madabaseoffice-20",
+    "madabasepets-20",
+    "madabasesmart-20"
+  ],
+  "activePlacements": {
+    "madabasebaby-20": 522,
+    "madabasesmart-20": 588,
+    "madabaseoffice-20": 577,
+    "madabasepets-20": 501,
+    "madabasenet-20": 360
+  },
+  "mode": "Read-only list comparison. No purchase or commission test."
+}

@@ -1,0 +1,12 @@
+{
+  "revision": "7092336fcda4b438c1f060a537e73c71322a3c4b",
+  "host": "smarthome.madabase.com",
+  "urls": [
+    "https://smarthome.madabase.com/guides/floodlight-security-cameras-buying-guide",
+    "https://smarthome.madabase.com/setups"
+  ],
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "status": "unknown",
+  "startedAt": "2026-12-27T15:47:57+00:00",
+  "ownershipVerified": true
+}

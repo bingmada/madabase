@@ -1,0 +1,12 @@
+{
+  "revision": "7092336fcda4b438c1f060a537e73c71322a3c4b",
+  "host": "smarthome.madabase.com",
+  "urls": [
+    "https://smarthome.madabase.com/guides/floodlight-security-cameras-buying-guide",
+    "https://smarthome.madabase.com/setups"
+  ],
+  "startedAt": "2026-12-27T15:47:57+00:00",
+  "observed": "2026-12-27T15:53:48.165035+00:00",
+  "result": "curl error 28 for api.indexnow.org. No HTTP response recorded. Bing Webmaster Tools, IndexNow for smarthome.madabase.com, most recent submission visible after refresh was Dec 27 2026 at 21:25 Asia/Shanghai for the previous release. The two new submissions at 23:47 were not confirmed. No retry sent.",
+  "status": "unknown"
+}

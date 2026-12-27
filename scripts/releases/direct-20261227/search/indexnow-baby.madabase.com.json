@@ -1,0 +1,22 @@
+{
+  "revision": "7092336fcda4b438c1f060a537e73c71322a3c4b",
+  "host": "baby.madabase.com",
+  "urls": [
+    "https://baby.madabase.com/",
+    "https://baby.madabase.com/best/best-baby-carriers-and-sleep-routine-upgrades",
+    "https://baby.madabase.com/categories/sleep",
+    "https://baby.madabase.com/guides/stroller-wagons-buying-guide",
+    "https://baby.madabase.com/guides/stroller-wagons-compatibility-and-fit-guide",
+    "https://baby.madabase.com/guides/stroller-wagons-ownership-cost-and-maintenance",
+    "https://baby.madabase.com/guides/stroller-wagons-safety-and-skip-guide",
+    "https://baby.madabase.com/guides/stroller-wagons-setup-and-daily-workflow",
+    "https://baby.madabase.com/guides/stroller-wagons-vs-alternatives",
+    "https://baby.madabase.com/reviews/hatch-rest-sound-machine"
+  ],
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "status": "accepted",
+  "startedAt": "2026-12-27T15:49:27+00:00",
+  "ownershipVerified": true,
+  "http": 200,
+  "finishedAt": "2026-12-27T15:49:33+00:00"
+}

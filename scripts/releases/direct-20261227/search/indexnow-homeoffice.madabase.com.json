@@ -1,0 +1,24 @@
+{
+  "revision": "7092336fcda4b438c1f060a537e73c71322a3c4b",
+  "host": "homeoffice.madabase.com",
+  "urls": [
+    "https://homeoffice.madabase.com/",
+    "https://homeoffice.madabase.com/best/best-home-office-lighting-for-video-calls-in-small-rooms",
+    "https://homeoffice.madabase.com/best/logitech-litra-glow-vs-elgato-key-light-neo",
+    "https://homeoffice.madabase.com/categories/meetings",
+    "https://homeoffice.madabase.com/guides/key-light-for-glasses-glare-placement",
+    "https://homeoffice.madabase.com/guides/monitor-mounted-key-light-vs-desk-light",
+    "https://homeoffice.madabase.com/guides/video-call-setup-guide",
+    "https://homeoffice.madabase.com/reviews/benq-screenbar-halo",
+    "https://homeoffice.madabase.com/reviews/elgato-key-light-neo",
+    "https://homeoffice.madabase.com/reviews/logitech-litra-glow",
+    "https://homeoffice.madabase.com/reviews/logitech-mx-brio-4k-webcam",
+    "https://homeoffice.madabase.com/reviews/lume-cube-edge-2-desk-light"
+  ],
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "status": "accepted",
+  "startedAt": "2026-12-27T15:48:59+00:00",
+  "ownershipVerified": true,
+  "http": 200,
+  "finishedAt": "2026-12-27T15:49:07+00:00"
+}
