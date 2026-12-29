@@ -1,5 +1,10 @@
 # Combined release for the retained publications
 
+For current Git uploads, package retention and rollback, follow the
+[runtime procedure](scripts/runtime-release.md) and the
+[search notification procedure](scripts/search-release.md).
+The October checkpoint below is historical. Never merge a runtime branch into source.
+
 The retained applications are `apps/main` and `apps/affiliate`. Affiliate serves
 Homeoffice, Baby, Network, Smarthome and Pets in one host-aware process.
 

@@ -212,7 +212,18 @@ def accept_release(folder, prod):
         require(read(path) == prod, "Cannot replace an existing production receipt")
     else:
         save(path, prod)
-    return process(folder, "publish")
+    try:
+        return process(folder, "publish")
+    finally:
+        # Acceptance is durable even when a search endpoint is unavailable.
+        # Only the new managed runtime branches participate in automatic rotation.
+        if prod.get("branch") == "runtime/" + folder.name:
+            try:
+                subprocess.run([sys.executable, str(ROOT / "scripts/runtime_release.py"),
+                                "retain", folder.name, "--apply"], check=True)
+            except (OSError, subprocess.CalledProcessError) as exc:
+                print("Runtime retention pending. Inspect npm run release:retain before retrying.",
+                      exc, file=sys.stderr)
 
 
 def earlier_gaps(paths, current):

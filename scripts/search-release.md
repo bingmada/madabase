@@ -4,6 +4,8 @@
 
 ## 每次发布
 
+运行包的上传及恢复使用[发布包保留与回滚流程](runtime-release.md)。新版本回执使用上传命令返回的 `branch`、`revision`、`localSource`，另记生产原运行目录对应的 `priorRuntime`。生产回执落盘并尝试搜索通知后，验收命令独立检查发布包保留情况。保留检查失败不改变搜索结果，按保留流程单独补做，避免重复通知。
+
 1. 每个版本使用独立的 `scripts/releases/<版本>/`。从上个版本复制脚本时不要复制生产回执或 search 目录。使用同一版 compare-pages.py 分别采集旧、新运行包的完整 HTML 快照。新版比较脚本在本地验收通过时自动产生 `search/candidates.json`。若发布采用其他验收器，用相同格式的两个快照运行 `npm run search:stage -- <版本> --before <旧快照> --after <新快照>`。仅图像或交互逻辑变动且正文未变时，可以通过重复的 `--also <完整网址>` 显式加入已核实改动的页面。核对增删数量，排除未修改的路径。此阶段不对外提交。
 2. 本地打包、Git 上传、服务器拉取后验证运行目录、回滚状态、构建标识、公网页面和 sitemap。使用 rooms-20261223 同格式的 artifact.json、public-acceptance.json 和 production-receipt.json，后者须包含当前 Git 提交、激活时间和两个包的线上验收记录。只有发布成功才继续。在常用本地工作区保存验收证据，令补漏任务可见。准备好已经核实的生产回执 JSON，激活时间须含时区，版本号、构建标识和包摘要均取自本次实际验收。
 3. 通过 `npm run release:accept -- <版本> --receipt <本次生产回执文件>` 完成验收。也可省略 --receipt，从标准输入提供 JSON。命令核对验收结果、两个构建标识和包摘要，在版本目录保存 production-receipt.json 后自动触发通知。现有回执不可覆盖。中断后可运行 `npm run search:publish -- <版本>` 恢复。脚本检查六站公网构建标识，按主机校验 sitemap 成员、canonical、索引指令和公开所有权文件，再按域名向 IndexNow 发送实际变更。记录存于该版本 search 目录。0 表示回执齐全，2 表示仍有待办，1 表示存在阻断或不确定结果。出错后仍可用 `npm run search:check -- <版本>` 查看缺口。索引通知失败应保留网站、报出未完成项。

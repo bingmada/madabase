@@ -1,0 +1,32 @@
+{
+  "fit-20261229": {
+    "installedRevision": "ea12331848faa33e84be337b4091968bf4a4d21d",
+    "source": "27ea2720a28d3df7d6b9d02f4b195aa29ef4d9e7",
+    "revision": "7934ee4a336cd83f93bc5cf3968502820d488bb3",
+    "branch": "runtime/fit-20261229"
+  },
+  "direct-20261227": {
+    "installedRevision": "7092336fcda4b438c1f060a537e73c71322a3c4b",
+    "source": "ab0ef1a0ee02ec141eb300090d74177855d3c936",
+    "revision": "cb4e7738c7ce04cb7ad96de1639f87439600bfa1",
+    "branch": "runtime/direct-20261227"
+  },
+  "stock-20261227": {
+    "installedRevision": "1a3c83a1b46bb89e6c7f7bd94026900caa471050",
+    "source": "7e3350c679e1a617268d80c0a34731589908f987",
+    "revision": "ae8611cdf940016c431cb6a4db2d865891b49a27",
+    "branch": "runtime/stock-20261227"
+  },
+  "quality-20261227": {
+    "installedRevision": "1e65dc8cf4714a8a523c2bd164dc21b93f8f31b6",
+    "source": "abec11387b94b5cece36e0924d19d75570aa9e91",
+    "revision": "09486a524910a3e71c2a79e6e5ecd5a85caf6122",
+    "branch": "runtime/quality-20261227"
+  },
+  "setups-20261227": {
+    "installedRevision": "472b9b1b8f29546c558a0b538b5c3309fa46b2f8",
+    "source": "b2a794bf48a23899c21e67e5a5fd29f251bfcc70",
+    "revision": "3763cb5c6463335853c601d109e278c175af00c8",
+    "branch": "runtime/setups-20261227"
+  }
+}
