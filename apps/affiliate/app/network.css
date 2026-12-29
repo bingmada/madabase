@@ -21,3 +21,43 @@
 @media(max-width:1000px){.network-desktop-nav{gap:17px;font-size:12px}.network-home-intro{gap:32px}.network-task-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.network-reference-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.network-desktop-nav{display:none}.network-mobile-nav{display:block}.network-header>.shell{min-height:68px}.network-logo{font-size:23px}.network-publication>.shell{font-size:9px;gap:12px}.network-home-intro{grid-template-columns:1fr;gap:28px;padding-top:42px;padding-bottom:35px}.network-home-intro h1{font-size:44px}.network-home-intro .network-dek{font-size:16px}.network-path-diagram{padding:20px}.network-task-grid{gap:12px}.network-task-card{padding:20px 17px}.network-task-card h3{font-size:20px;margin-top:20px}.network-task-card p{font-size:13px}.network-task-number{font-size:9px}.network-search-section>.shell,.network-home-band>.shell{grid-template-columns:1fr;gap:20px}.network-topic-grid,.network-next-grid,.network-directory-list,.network-model-grid,.network-check-grid{grid-template-columns:1fr}.network-topic-grid{gap:0}.network-home-section{padding-block:35px}.network-search-section{padding:32px 0}.network-method{display:block}.network-reference-grid{gap:20px}.network-reference-grid h3{font-size:18px}.network-reference-grid p{font-size:13px}.network-next{margin-top:38px}.network-article{padding-top:28px}.network-article h1{font-size:32px}.network-decision{padding:20px}.network-decision p{font-size:16px}.network-table th,.network-table td{padding:14px;min-width:160px}.network-footer-top{grid-template-columns:1fr 1fr;gap:30px}.network-footer-top>div{grid-column:1/-1}.network-directory-topic{padding:35px 0}.network-site .section{padding-top:28px}}
 @media(prefers-reduced-motion:reduce){.network-site *{scroll-behavior:auto!important;transition:none!important}}
+
+/* Keep the caption and the criterion in view while swiping between models. */
+.network-table.guide-decision-table {border-collapse: separate; border-spacing: 0}
+.network-table.guide-decision-table caption {padding: 0}
+.network-table caption span {
+  position: sticky;
+  left: 0;
+  display: block;
+  width: min(100%, 100cqw);
+  padding: 1rem;
+  overflow-wrap: anywhere;
+}
+.network-table.guide-decision-table :is(th,td) {border-color: var(--hair)}
+@media (max-width: 639px) {
+  .network-table.guide-decision-table,
+  .network-table.guide-decision-table :is(th,td) {min-width: 0}
+  .network-table.guide-decision-table :is(th,td) {padding: .8rem .65rem; line-height: 1.55}
+  .network-table.guide-decision-table th:first-child {min-width: 0}
+  .network-table-wrap.guide-decision-scroll {scroll-snap-type: x proximity}
+  .network-table thead th:not(:first-child) {scroll-snap-align: end}
+}
+
+/* Jump to a specific model or the evidence before reading the full verdict. */
+.network-article > .network-article-toc {
+  margin-block: 0 1.1rem;
+  padding-block: .25rem;
+  gap: 0 1.3rem;
+}
+.network-article-toc a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--brand-strong);
+}
+@media (max-width: 639px) {
+  .network-article > header {padding-bottom: 1rem}
+  .network-article > header > p.network-dek {font-size: 1.03rem; line-height: 1.6; margin-top: .8rem}
+  .network-article > header > p.network-article-meta {margin-top: .8rem}
+  .network-article > .network-article-toc {gap: 0 .9rem}
+}

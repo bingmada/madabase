@@ -5,9 +5,7 @@ import { additionalGuidePurchaseOption } from "@/lib/additional-guide-purchase-o
 import type { MarketKey, SiteKey } from "@/lib/types";
 import { AffiliateButton } from "./AffiliateButton";
 
-export function AdditionalGuidePurchaseOption({ site, slug, market }: {
-  site: SiteKey; slug: string; market?: MarketKey;
-}) {
+export function resolveAdditionalOption(site: SiteKey, slug: string) {
   const option = additionalGuidePurchaseOption(site, slug);
   if (!option) return null;
   const product = findCommerceProduct(site, option.productSlug);
@@ -22,7 +20,16 @@ export function AdditionalGuidePurchaseOption({ site, slug, market }: {
     || destination.pathname.match(/^\/dp\/([A-Z0-9]{10})(?:\/|$)/i)?.[1] !== option.asin) {
     throw new Error(`Unmatched explicit buying identity: ${site}:${slug}`);
   }
-  return <aside className="mt-6 min-w-0 rounded-md border border-[var(--border)] bg-white p-5"
+  return { option, product, offer };
+}
+
+export function AdditionalGuidePurchaseOption({ site, slug, market }: {
+  site: SiteKey; slug: string; market?: MarketKey;
+}) {
+  const resolved = resolveAdditionalOption(site, slug);
+  if (!resolved) return null;
+  const { option, product, offer } = resolved;
+  return <aside id="guide-other-option" className="mt-6 min-w-0 rounded-md border border-[var(--border)] bg-white p-5"
     aria-label={`Separate option: ${product.name}`} data-guide-task-alternative={product.asin}>
     <p className="eyebrow">Another option for this task</p>
     <h2 className="mt-2 text-xl font-bold">{product.name}</h2>

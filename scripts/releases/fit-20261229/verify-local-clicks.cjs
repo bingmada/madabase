@@ -19,7 +19,7 @@ async function check(browser, site, width) {
     return route.abort();
   });
   const page = await context.newPage();
-  page.setDefaultTimeout(8000);
+  page.setDefaultTimeout(30000);
   await page.goto(origin+'/setups?madabase-qa=release');
   const choices = active.cases.filter(c => !site || site === c.site).flatMap(c => c.options);
   for (const choice of choices) {

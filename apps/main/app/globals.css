@@ -1464,7 +1464,9 @@ img {
   }
 
   .page-intro h1 {
-    font-size: 42px;
+    font-size: clamp(1.8rem, 9.5vw, 42px);
+    overflow-wrap: anywhere;
+    text-wrap: balance;
   }
 
   .lede {

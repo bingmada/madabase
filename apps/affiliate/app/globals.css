@@ -204,3 +204,46 @@ select {
 .path-map svg{width:5rem;max-width:100%;margin:0 auto .6rem;display:block;color:#9bf1b8}
 .bench small{display:block;margin-top:.65rem}
 @media print{.share-plan,.bench-entry summary{display:none}.bench{break-inside:avoid}.path-map{background:white;color:black}}
+
+/* Reading shortcuts stay in flow. The sticky header is the only fixed UI here. */
+.guide-reader .guide-stops {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: 1.1rem;
+}
+.guide-reader .guide-stops a {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 44px;
+  padding: .5rem .95rem;
+  border: 1px solid var(--hair);
+  border-radius: 2rem;
+  background: var(--panel);
+  font-weight: 680;
+  font-size: .875rem;
+  color: var(--fg);
+}
+.guide-reader .guide-stops a span {color: var(--brand-strong)}
+.guide-reader .guide-stops a:is(:hover, :focus-visible) {border-color: var(--accent)}
+.guide-reader .guide-stops + section {margin-top: 1.25rem}
+.guide-reader :is(section,aside,div)[id^="guide-"]:target {
+  scroll-margin-top: calc(var(--bar) + 1rem);
+}
+.guide-reader .guide-toc a {display: inline-block; padding: .35rem 0}
+@media (max-width: 639px) {
+  body main.section.guide-reader {padding-top: 1.2rem}
+  .guide-reader .shell > h1 + p {margin-top: .85rem; font-size: 1.03rem; line-height: 1.6}
+  .guide-reader .shell > h1 + p + div {margin-top: .8rem; font-size: .8rem; row-gap: .2rem}
+  .guide-reader .guide-stops {margin-top: .85rem}
+  .guide-reader .guide-stops a {padding-inline: .7rem; font-size: .83rem}
+  .guide-reader section[aria-labelledby="guide-quick-answer"] {padding: 1rem; margin-top: 1rem}
+  .guide-reader #guide-quick-answer {font-size: 1.12rem; line-height: 1.38}
+}
+
+/* Reserve room for full filter labels and selections even on narrow devices. */
+@media (max-width: 540px) {
+  body #choose-products .shop-filters {grid-template-columns: minmax(0, 1fr)}
+  body #choose-products .shop-filters label {font-size: .83rem}
+}

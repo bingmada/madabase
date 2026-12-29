@@ -1,0 +1,136 @@
+{
+  "builds": {
+    "main": "6BokbC18m5QwDmtFexmS6",
+    "affiliate": "YWXN_IOl5MHelg0EqD2tp"
+  },
+  "traffic": "All outbound requests intercepted locally",
+  "passed": [
+    {
+      "asin": "B0HRHTZB4S",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0C1KXS5D5",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 1280
+    },
+    {
+      "asin": "B07C848GTK",
+      "url": "https://network.madabase.com/categories/wired",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0CS8D3KF2",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0DV6G1VRY",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0925826M2",
+      "url": "https://network.madabase.com/categories/wired",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0C59LKXGS",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0D696229L",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 1280
+    },
+    {
+      "asin": "B01AZA4WGW",
+      "url": "https://network.madabase.com/categories/wired",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0CNTVXW48",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0FPJ72LKQ",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 1280
+    },
+    {
+      "asin": "B004D5PFGW",
+      "url": "https://network.madabase.com/categories/wired",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0DPL81FJM",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 1280
+    },
+    {
+      "asin": "B00JX3Q28Y",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0DQTG6BBK",
+      "url": "https://network.madabase.com/categories/wired",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B071VT9J8F",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 1280
+    },
+    {
+      "asin": "B0B6QCZB3R",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 1280
+    },
+    {
+      "asin": "B07VYN98QV",
+      "url": "https://network.madabase.com/categories/wired",
+      "tag": "madabasenet-20",
+      "width": 1280
+    },
+    {
+      "asin": "B08NXV94QM",
+      "url": "https://homeoffice.madabase.com/setups",
+      "tag": "madabaseoffice-20",
+      "width": 1280
+    },
+    {
+      "asin": "B07SSF4WT7",
+      "url": "https://baby.madabase.com/setups",
+      "tag": "madabasebaby-20",
+      "width": 1280
+    },
+    {
+      "asin": "B08XK752YK",
+      "url": "https://network.madabase.com/categories/wired",
+      "tag": "madabasenet-20",
+      "width": 1280
+    }
+  ],
+  "failed": []
+}
