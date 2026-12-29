@@ -1,0 +1,15 @@
+{
+  "previousCandidate": "efefcba3b5a2f3a5a100ca7878c092a1cdba8531",
+  "previousBuilds": {
+    "main": "btbWLrxJSLmSTMKJf0YHA",
+    "affiliate": "dH3sYOIneh_Ndu9O852mp"
+  },
+  "builds": {
+    "main": "6BokbC18m5QwDmtFexmS6",
+    "affiliate": "YWXN_IOl5MHelg0EqD2tp"
+  },
+  "pages": 1072,
+  "links": 2824,
+  "allAttributesMatch": true,
+  "digest": "dd67e2f16a01cdbce91e2a8c2b0f688e9ebe7b201b31c6c9ebbf89ed1b7735f5"
+}

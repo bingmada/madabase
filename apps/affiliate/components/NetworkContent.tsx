@@ -27,7 +27,27 @@ import { NetworkContinuation,NetworkPageLead,networkEditionPath,NetworkRegionalS
 
 export function NetworkDecisionTable({table}:{table:Roundup["comparisonTable"]}){
   if(!table)return null;
-  return <div className="network-table-wrap" role="region" aria-label={table.title} tabIndex={0}><table className="network-table" style={{"--guide-value-columns":table.columns.length} as CSSProperties}><caption>{table.title}</caption><thead><tr><th scope="col">Check</th>{table.columns.map(column=><th scope="col" key={column}>{column}</th>)}</tr></thead><tbody>{table.rows.map(row=><tr key={row.label}><th scope="row">{row.label}</th>{row.values.map((value,index)=><td key={index}>{value}</td>)}</tr>)}</tbody></table></div>;
+  return (
+    <div className="network-table-wrap guide-decision-scroll" role="region" aria-label={table.title} tabIndex={0}>
+      <table className="network-table guide-decision-table" style={{ "--guide-value-columns": table.columns.length } as CSSProperties}>
+        <caption><span>{table.title}</span></caption>
+        <colgroup>
+          <col className="guide-decision-label-column" />
+          {table.columns.map(column => <col className="guide-decision-value-column" key={column} />)}
+        </colgroup>
+        <thead><tr>
+          <th scope="col">Check</th>
+          {table.columns.map(column => <th scope="col" key={column}>{column}</th>)}
+        </tr></thead>
+        <tbody>{table.rows.map(row => (
+          <tr key={row.label}>
+            <th scope="row">{row.label}</th>
+            {row.values.map((value, index) => <td key={index}>{value}</td>)}
+          </tr>
+        ))}</tbody>
+      </table>
+    </div>
+  );
 }
 
 export function NetworkSources({sources}:{sources:{name:string;url:string;note?:string}[]}) {
@@ -43,10 +63,10 @@ export function NetworkComparison({site,roundup,market}:{site:SiteConfig;roundup
     {!market?<><JsonLd data={breadcrumbSchema(site,[{name:"Home",path:"/"},{name:roundup.title,path}])}/><JsonLd data={roundupArticleSchema(site,roundup,picks)}/><JsonLd data={roundupProductListSchema(site,roundup.title,picks)}/><JsonLd data={faqPageSchema(roundup.faqs)}/></>:null}
     <NetworkPageLead path={path} market={market}/><header><p className="eyebrow">Comparison · exact models and packages</p><h1>{roundup.title}</h1><p className="network-dek">{roundup.dek}</p><p className="network-article-meta">{site.name} editorial desk · Updated {roundup.updatedAt} · Source research and documented specifications</p></header>
     {market?<NetworkRegionalScope market={market}/>:null}
+    <nav className="network-article-toc" aria-label="On this page"><a href="#roundup-comparison">Compare the differences</a><a href="#comparison-models">Check each model</a><a href="#comparison-sources">Sources</a><a href="#network-next-step">Next step</a></nav>
     <section className="network-decision" aria-labelledby="comparison-verdict" data-decision-first-comparison="true"><h2 id="comparison-verdict">The decision</h2><p>{roundup.quickAnswer??roundup.intro}</p></section>
     {!market && <ReaderDecision site="network" path={path} />}
     {!market && <PracticalCheck site="network" path={path} />}
-    <nav className="network-article-toc" aria-label="On this page"><a href="#roundup-comparison">Compare the differences</a><a href="#comparison-models">Check each model</a><a href="#comparison-sources">Sources</a><a href="#network-next-step">Next step</a></nav>
     <section className="network-article-section" id="roundup-comparison"><h2>What changes the choice?</h2><p className="evidence-note">Read the exact pack and revision beside each option. Scroll across the table when needed.</p><NetworkDecisionTable table={roundup.comparisonTable}/></section>
     {roundup.decisionGuide?.length?<section className="network-article-section network-check-grid">{roundup.decisionGuide.map(item=><div key={item.label}><h3>{item.label}</h3><p>{item.detail}</p></div>)}</section>:null}
     {roundup.sections?.length?<article className="network-article-section prose-lite">{roundup.sections.map(section=><section key={section.heading}><h2>{buyerFacingHeading(section.heading)}</h2><p>{buyerFacingBody(section.body)}</p></section>)}</article>:null}
@@ -78,11 +98,11 @@ export function NetworkReview({site,product,market,variant}:{site:SiteConfig;pro
       ) : null}
       <p className="network-dek">{variant?.dek??product.summary}</p><p className="network-article-meta">{site.name} editorial desk{product.updatedAt?` · Updated ${product.updatedAt}`:""}</p></header>
     {market?<NetworkRegionalScope market={market}/>:null}
+    <nav className="network-article-toc" aria-label="On this page"><a href="#model-fit">Fit and limits</a><a href="#model-specifications">Specifications</a><a href="#model-buying-option">{alternative ? "Alternative" : product.offers.length ? "Buying option" : "Listing status"}</a><a href="#model-sources">Sources</a><a href="#network-next-step">Next step</a></nav>
     <section className="network-decision" aria-labelledby="model-decision"><h2 id="model-decision">The decision</h2><p>{product.verdict??product.purchaseCheck}</p></section>
     {variant?<section className="network-article-section prose-lite" lang={market?.languageTag}><h2>{market?.labels.quickAnswer}</h2><p>{variant.quickAnswer}</p>{variant.sections.map(section=><section key={section.heading}><h2>{section.heading}</h2><p>{section.body}</p></section>)}</section>:null}
     {!market && <ReaderDecision site="network" path={path} />}
     {!market && <PracticalCheck site="network" path={path} />}
-    <nav className="network-article-toc" aria-label="On this page"><a href="#model-fit">Fit and limits</a><a href="#model-specifications">Specifications</a><a href="#model-buying-option">Buying option</a><a href="#model-sources">Sources</a><a href="#network-next-step">Next step</a></nav>
     <section className="network-article-section" id="model-fit"><h2>Check the whole setup.</h2><div className="network-check-grid"><div><h3>Useful fit</h3><p>{product.bestFor}</p><ul>{product.pros.map(item=><li key={item}>{item}</li>)}</ul></div><div><h3>Limits to keep visible</h3><ul>{product.cons.map(item=><li key={item}>{item}</li>)}</ul></div></div></section>
     {product.whyItMatters&&product.whyItMatters!==product.verdict?<p className="mt-6 leading-8">{product.whyItMatters}</p>:null}
     {product.editorialSections?.length?<article className="network-article-section prose-lite">{product.editorialSections.map(section=><section key={section.heading}><h2>{buyerFacingHeading(section.heading)}</h2><p>{buyerFacingBody(section.body)}</p></section>)}</article>:null}

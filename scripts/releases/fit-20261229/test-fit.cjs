@@ -14,7 +14,7 @@ const port=Number(process.argv[2]),out=[],errors=[];
   page.on("pageerror",e=>errors.push(e.message.slice(0,110)));
   async function open(site,path="/"){
    const url="http://"+(site?site+".":"")+"localhost:"+(site?port+1:port)+path;
-   await page.goto(url,{waitUntil:"load"});await page.waitForTimeout(410);
+   await page.goto(url,{waitUntil:"load",timeout:30000});await page.waitForTimeout(410);
    const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
    if(overflow>1)errors.push({url,width,overflow});
    if(width===390&&["/","/categories/wired","/guides/tapo-p125m-vs-p110m"].includes(path))await page.screenshot({path:process.env.x+"/ui-"+(site||"main")+path.replaceAll("/","-")+".png"});

@@ -27,10 +27,15 @@ const related: Record<string,[string,string,string]> = {
   "2-5g-vs-10g-switch-for-home-nas-guide":["B09M7KSZB2","One uplink and four wired endpoints","Count the NAS, the router and every client. This five-port example fits one NAS and three clients with an uplink. Check their interfaces before paying for 10G."],
   "rfid-feeder-vs-microchip-feeder-guide":["B00O0UIPTY","Separate access from portion control","This option covers a prepared bowl. It won’t dispense the next meal. Check the chip type and watch for a second cat reaching around the first."]
 };
-export function RelatedPart({site,slug}:{site:SiteKey;slug:string}) {
+export function guidePart(site: SiteKey, slug: string) {
   if(!Object.hasOwn(related,slug))return null;
   const [asin,title,note]=related[slug];
   const item=rows.filter(row=>row.site===site).flatMap(row=>row.items).find(x=>x.asin===asin);
-  if(!item)return null;
-  return <aside className="parts-shelf"><h2>{title}</h2><p>{note}</p><Disclosure/><ul><Model site={site} item={item} position="guide-task-fit"/></ul></aside>;
+  return item ? { item, title, note } : null;
+}
+export function RelatedPart({site,slug}:{site:SiteKey;slug:string}) {
+  const part = guidePart(site, slug);
+  if (!part) return null;
+  const { item, title, note } = part;
+  return <aside id="guide-related-part" className="parts-shelf"><h2>{title}</h2><p>{note}</p><Disclosure/><ul><Model site={site} item={item} position="guide-task-fit"/></ul></aside>;
 }

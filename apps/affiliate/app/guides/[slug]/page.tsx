@@ -1,6 +1,7 @@
 import { ToolEntry } from "@/components/ToolEntry";
 import { modelNote, FitNotes } from "@/components/FitNotes";
 import { ResearchLink } from "@/components/ResearchLink";
+import { setups } from "../../../../shared/setups/catalog";
 import { GuideEntry } from "../../../../shared/setups/Entry";
 import { ReaderDecision } from "@/components/ReaderDecision";
 import { PracticalCheck } from "@/components/PracticalCheck";
@@ -8,7 +9,7 @@ import { editTopic, includedGuides, readerDecision, taskComparison, topicDestina
 import { TopicChecks, TopicJump } from "@/components/TopicChecks";
 import { FieldNotes } from "@/components/FieldNotes";
 import { BuyingNote } from "@/components/BuyingNote";
-import { RelatedPart } from "@/components/PartsShelf";
+import { RelatedPart, guidePart } from "@/components/PartsShelf";
 import { DecoTool, TapoTool } from "@/components/DecisionTools";
 import decision from "@/components/DecisionTools.module.css";
 import { decoPath, tapoPath, ports } from "@/lib/decision-tools";
@@ -22,7 +23,7 @@ import { DecisionReference } from "@/components/DecisionReference";
 import { GuideSetupDecision, setupModuleForGuide } from "@/components/GuideSetupDecision";
 import { DecisionWorkedExamples } from "@/components/DecisionWorkedExamples";
 import { FocusedGuideRoutes } from "@/components/FocusedGuideRoutes";
-import { GuideTaskAlternative } from "@/components/GuideTaskAlternative";
+import { GuideTaskAlternative, hasGuideAlternative } from "@/components/GuideTaskAlternative";
 import { GuideTaskPaths } from "@/components/GuideTaskPaths";
 import { taskGuidePaths } from "@/lib/task-guide-paths";
 import { GuideMerchant21Routes } from "@/components/GuideMerchant21Routes";
@@ -410,8 +411,36 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     && !cjFamilyAffiliateOffer,
   );
 
+  // Match the same conditional sections rendered below. A link to a setup or
+  // alternative must land on the qualification and disclosure, never bypass it.
+  const showDecision = guide.decisionPurchase && !plannerTopic && !taskOnly && decisionPurchaseIdentity && decisionPurchaseOffer
+    ? { details: guide.decisionPurchase, identity: decisionPurchaseIdentity, offer: decisionPurchaseOffer }
+    : null;
+  const showFamily = site.key !== "network" && amazonFamilyProduct && amazonFamilyIdentity && amazonFamilyOffer
+    ? { product: amazonFamilyProduct, identity: amazonFamilyIdentity, offer: amazonFamilyOffer }
+    : null;
+  const showRetailer = site.key !== "network" && !plannerTopic && !requiresTopologyChoice && !taskOnly && (amazonFamilyBlock || (!amazonFamilyProduct && !cjFamilyAffiliateOffer && (topProduct || topRoundup || commerceProduct)));
+  const crimper = site.key === "network" && guide.slug === "pass-through-ethernet-crimping-tools-buying-guide" && amazonFamilyIdentity && amazonFamilyOffer ? { identity: amazonFamilyIdentity, offer: amazonFamilyOffer } : null;
+  const hasSetup = setups.some(item => item.site === site.key && item.guide === path);
+  const check = setupModule === "xfinity" ? ["xfinity-setup-planner", "Plan my setup"]
+    : setupModule ? ["aqara-feature-check", "Check features"]
+    : plannerTopic ? ["compatibility-checker", "Check fit"]
+    : worksheetKind ? ["fit-worksheet", "Measure first"]
+    : guide.comparisonTable || scenario ? ["guide-comparison", "Compare"]
+    : null;
+  const option = buyingChoices.length ? ["guide-deco-packs", "Choose a pack"]
+    : showDecision ? ["guide-exact-fit", "Fit & buying"]
+    : hasSetup ? ["guide-setup-options", "Setup options"]
+    : crimper ? ["guide-crimper", "Tool & fit"]
+    : hasGuideAlternative(site.key, slug) ? ["guide-other-option", "Alternative"]
+    : showFamily ? ["guide-family-option", "Model & seller"]
+    : showRetailer && !commercePathPaused && commerceProduct?.offers.length
+      ? ["guide-retailer", commerceIsAlternative ? "Alternative" : "Buying option"]
+    : guidePart(site.key, slug) ? ["guide-related-part", "Related option"]
+    : null;
+
   return (
-    <main className="section">
+    <main className="section guide-reader">
       <JsonLd
         data={breadcrumbSchema(site, [
           { name: "Home", path: "/" },
@@ -444,6 +473,12 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <Link className="underline underline-offset-4" href="/about">Prepared by the {site.name} editorial desk</Link>
           {effectiveUpdatedAt ? <span>Updated {effectiveUpdatedAt}</span> : null}
         </div>
+        {check || option ? (
+          <nav className="guide-stops" aria-label="Guide shortcuts">
+            {check && <a href={`#${check[0]}`}>{check[1]} <span aria-hidden="true">↓</span></a>}
+            {option && <a href={`#${option[0]}`}>{option[1]} <span aria-hidden="true">↓</span></a>}
+          </nav>
+        ) : null}
         <section className="mt-8 scroll-mt-24 rounded-md border border-[var(--brand)] bg-[var(--brand-soft)] p-5" aria-labelledby="guide-quick-answer" id={!dedicatedAnswer || (decisionNote && guide.sections[0]?.body.trim() === directAnswer.trim()) ? "guide-section-1" : undefined}>
           <p className="eyebrow">Quick answer</p>
           <h2 className="mt-2 scroll-mt-24 text-xl font-bold" id="guide-quick-answer">{answerHeading}</h2>
@@ -454,7 +489,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         <details className="guide-toc mt-6"><summary>On this page</summary><nav aria-label="Guide contents"><ul><li><a href="#guide-quick-answer">Quick answer</a></li>{guide.comparisonTable || scenario ? <li><a href="#guide-comparison">Decision table</a></li> : null}{setupModule ? <li><a href={setupModule === "xfinity" ? "#xfinity-setup-planner" : "#aqara-feature-check"}>{setupModule === "xfinity" ? "Build my setup checklist" : "Check my exact Aqara device"}</a></li> : null}{worksheetKind ? <li><a href="#fit-worksheet">Measurement worksheet</a></li> : null}{plannerTopic ? <li><a href="#compatibility-checker">Check my setup</a></li> : null}{plannerTopic === "mini-pcs" ? <li><a href="#parts-reference">Parts, quantities and exact-FRU steps</a></li> : null}{guide.sections.map((section, index) => <li key={`${index}-${section.heading}`}><a href={`#guide-section-${index + 1}`}>{buyerFacingHeading(section.heading)}</a></li>)}</ul></nav></details>
         <FieldNotes site={site.key} path={"/guides/"+slug} />
         <PracticalCheck site={site.key} path={"/guides/"+slug} />
-        <GuideEntry site={site.key} slug={slug} />
+        {hasSetup && <div id="guide-setup-options"><GuideEntry site={site.key} slug={slug} /></div>}
         <FocusedGuideRoutes site={site.key} slug={guide.slug} />
         <GuideSetupDecision site={site.key} slug={guide.slug} />
         {plannerTopic ? <>
@@ -465,7 +500,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         </> : null}
         {site.key === "network" ? <GuideDecisionTable table={guide.comparisonTable} scenario={scenario} /> : null}
         {buyingChoices.length ? (
-          <section className="mt-6 grid gap-3 sm:grid-cols-3" aria-label="Choose the exact Deco model and pack">
+          <section className="mt-6 grid gap-3 sm:grid-cols-3" id="guide-deco-packs" aria-label="Choose the exact Deco model and pack">
             {buyingChoices.map((choice) => (
               <div className="min-w-0 rounded-md border border-[var(--border)] bg-white p-4" key={choice.slug}>
                 <h2 className="text-lg font-bold">{choice.label}</h2>
@@ -481,24 +516,24 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         {site.key === "network" && slug === "xfinity-gateway-bridge-mode-vs-own-router-guide" ? <EquipmentCostWorksheet /> : null}
         {site.key === "baby" && slug === "bottle-washer-vs-sterilizer-vs-dryer-guide" ? <BottleLoadWorksheet /> : null}
         {site.key !== "network" ? <GuideTaskPaths site={site.key} slug={guide.slug} /> : null}
-        {guide.decisionPurchase && !plannerTopic && !taskOnly && decisionPurchaseIdentity && decisionPurchaseOffer ? (
-          <aside className="mt-4 rounded-md border border-[var(--border)] bg-white p-5" aria-label={`Next step for ${guide.decisionPurchase.model}`} data-guide-decision-purchase="true">
-            <h2 className="text-lg font-bold">When {guide.decisionPurchase.model} fits</h2>
-            <p className="mt-2 text-sm leading-6">{guide.decisionPurchase.qualifies}</p>
-            <p className="mt-3 text-sm leading-6 text-[var(--muted)]">{guide.decisionPurchase.stop}</p>
-            <div className="mt-3"><AffiliateButton site={site.key} product={decisionPurchaseIdentity} offer={decisionPurchaseOffer} modelLabel={guide.decisionPurchase.model} position="guide-decision-exact-model" resolveCreatorsListing={false} /></div>
-            <p className="mt-2 text-sm leading-6 text-[var(--muted)]">{guide.decisionPurchase.keep}</p>
+        {showDecision ? (
+          <aside className="mt-4 rounded-md border border-[var(--border)] bg-white p-5" id="guide-exact-fit" aria-label={`Next step for ${showDecision.details.model}`} data-guide-decision-purchase="true">
+            <h2 className="text-lg font-bold">When {showDecision.details.model} fits</h2>
+            <p className="mt-2 text-sm leading-6">{showDecision.details.qualifies}</p>
+            <p className="mt-3 text-sm leading-6 text-[var(--muted)]">{showDecision.details.stop}</p>
+            <div className="mt-3"><AffiliateButton site={site.key} product={showDecision.identity} offer={showDecision.offer} modelLabel={showDecision.details.model} position="guide-decision-exact-model" resolveCreatorsListing={false} /></div>
+            <p className="mt-2 text-sm leading-6 text-[var(--muted)]">{showDecision.details.keep}</p>
           </aside>
         ) : null}
         <DecisionReference site={site.key} slug={guide.slug} />
         {!(site.key === "smarthome" && slug === "robot-vacuums-buying-guide") ? <GuideTaskAlternative site={site.key} slug={guide.slug} /> : null}
         <GuideMerchant21Routes site={site.key} slug={guide.slug} />
         <GuideMerchant22Routes site={site.key} slug={guide.slug} />
-        {site.key === "network" && guide.slug === "pass-through-ethernet-crimping-tools-buying-guide" && amazonFamilyIdentity && amazonFamilyOffer ? <aside className="mt-4 rounded-md border border-[var(--border)] p-4" aria-label="Exact crimper retailer option" data-guide-decision-purchase="true">
+        {crimper ? <aside id="guide-crimper" className="mt-4 rounded-md border border-[var(--border)] p-4" aria-label="Exact crimper retailer option" data-guide-decision-purchase="true">
           <h2 className="text-lg font-bold">Compare VDV226-110 after matching the connector</h2>
           <p className="mt-3 text-sm leading-6">Consider this crimper after matching the actual cable and a documented Klein Pass-Thru plug from the reference above. Confirm the selected tool and included pieces.</p>
           <p className="mt-3 text-sm leading-6">Stop if the plug system, conductor or diameter fit, or termination procedure remains unclear. Compatibility with other RJ45 systems is not established by the cable category.</p>
-          <div className="mt-3"><AffiliateButton site={site.key} product={amazonFamilyIdentity} offer={{...amazonFamilyOffer,label:"Check Klein VDV226-110 on Amazon"}} position="guide-decision-exact-model" modelLabel="Klein VDV226-110" resolveCreatorsListing={false} /></div>
+          <div className="mt-3"><AffiliateButton site={site.key} product={crimper.identity} offer={{...crimper.offer,label:"Check Klein VDV226-110 on Amazon"}} position="guide-decision-exact-model" modelLabel="Klein VDV226-110" resolveCreatorsListing={false} /></div>
           <p className="mt-3 text-sm leading-6">Keep factory-made patch leads when they already meet the job. The connector packs and replacement blades listed above are separate parts; do not assume they are included with the tool.</p>
         </aside> : null}
         <div id="guide-commerce-start" className="h-px" aria-hidden="true" />
@@ -522,10 +557,10 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         <RelatedPart site={site.key} slug={slug}/>
         <TopicChecks guide={guide} items={integrated} />
         {site.key === "smarthome" && slug === "robot-vacuums-buying-guide" ? <GuideTaskAlternative site={site.key} slug={guide.slug} /> : null}
-        {site.key !== "network" && !plannerTopic && !requiresTopologyChoice && !taskOnly && (amazonFamilyBlock || (!amazonFamilyProduct && !cjFamilyAffiliateOffer && (topProduct || topRoundup || commerceProduct))) ? (
+        {showRetailer ? (
           <section
             className="mt-4 rounded-md border border-[var(--border)] bg-[var(--surface-muted)] p-4 sm:mt-5 sm:p-5"
-            aria-label="Retailer options after the guide"
+            id="guide-retailer" aria-label="Retailer options after the guide"
             data-commerce-paused={commercePathPaused ? "true" : undefined}
             data-guide-retailer-option="true"
           >
@@ -573,30 +608,30 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           </section>
         ) : null}
         {site.key === "homeoffice" && !["desktop-teleprompters-buying-guide", "fido-hardware-security-keys-buying-guide"].includes(guide.slug) ? <aside className="discovery-card mt-8"><h2>Continue with this decision</h2><p><Link href={discoveryTopic === "other" ? "/search" : `/search?topic=${discoveryTopic}`}>Browse the model references and comparisons</Link></p>{plannerTopic ? <p><Link href={`/compatibility/${plannerTopic}`}>Check compatibility, missing parts and sources</Link></p> : null}</aside> : null}
-        {site.key !== "network" && amazonFamilyProduct && amazonFamilyIdentity && amazonFamilyOffer ? (
-          <section className="mt-10 rounded-md border border-[var(--border)] bg-white p-5" aria-labelledby="amazon-family-listing" data-guide-family-purchase-reference="true">
+        {showFamily ? (
+          <section className="mt-10 rounded-md border border-[var(--border)] bg-white p-5" id="guide-family-option" aria-labelledby="amazon-family-listing" data-guide-family-purchase-reference="true">
             <p className="eyebrow">Amazon US</p>
-            <h2 className="mt-3 scroll-mt-24 text-2xl font-bold [overflow-wrap:anywhere]" id="amazon-family-listing">{amazonFamilyProduct.title}</h2>
+            <h2 className="mt-3 scroll-mt-24 text-2xl font-bold [overflow-wrap:anywhere]" id="amazon-family-listing">{showFamily.product.title}</h2>
             <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-3">
               <div>
                 <dt className="font-bold">ASIN</dt>
-                <dd className="mt-1 text-[var(--muted)]">{amazonFamilyProduct.asin}</dd>
+                <dd className="mt-1 text-[var(--muted)]">{showFamily.product.asin}</dd>
               </div>
               <div>
                 <dt className="font-bold">Brand</dt>
-                <dd className="mt-1 text-[var(--muted)]">{amazonFamilyProduct.brand}</dd>
+                <dd className="mt-1 text-[var(--muted)]">{showFamily.product.brand}</dd>
               </div>
               <div>
                 <dt className="font-bold">Model checked</dt>
-                <dd className="mt-1 text-[var(--muted)]">{new Date(amazonFamilyProduct.verifiedAt).toLocaleDateString("en-US", { timeZone: "UTC" })}</dd>
+                <dd className="mt-1 text-[var(--muted)]">{new Date(showFamily.product.verifiedAt).toLocaleDateString("en-US", { timeZone: "UTC" })}</dd>
               </div>
             </dl>
 
             {guide.sources?.length ? <a className="mt-2 inline-block text-sm font-semibold underline" href="#guide-sources">Read the separately dated source and offer observations</a> : null}
-            <BuyingNote model={amazonFamilyProduct.title} asin={amazonFamilyProduct.asin}
+            <BuyingNote model={showFamily.product.title} asin={showFamily.product.asin}
               advice={buyerFacingBody(directAnswer)} page={site.domain + path} />
             <div className="mt-5">
-              <AffiliateButton site={site.key} product={amazonFamilyIdentity} offer={amazonFamilyOffer} modelLabel={familyDecisionMatches ? guide.decisionPurchase?.model : undefined} position="family-guide-amazon-anchor" resolveCreatorsListing={false} sticky stickyStartId="guide-commerce-start" />
+              <AffiliateButton site={site.key} product={showFamily.identity} offer={showFamily.offer} modelLabel={familyDecisionMatches ? guide.decisionPurchase?.model : undefined} position="family-guide-amazon-anchor" resolveCreatorsListing={false} sticky stickyStartId="guide-commerce-start" />
             </div>
           </section>
         ) : null}

@@ -1,0 +1,65 @@
+{
+  "buildIds": {
+    "main": "6BokbC18m5QwDmtFexmS6",
+    "affiliate": "YWXN_IOl5MHelg0EqD2tp"
+  },
+  "description": "Offline SSR with local styles, fonts and images. Separate interactive checks in local-reading and local-interaction.",
+  "before": {
+    "widths": {
+      "1360": 67,
+      "320": 67,
+      "360": 1072
+    },
+    "errors": {
+      "tiny": [],
+      "over": [
+        "https://madabase.com/editorial-policy",
+        "https://madabase.com/methodology"
+      ],
+      "overflow": [],
+      "dupes": [],
+      "missed": []
+    },
+    "purchasableGuides": 705,
+    "medianGuideFirstLinkPx": 2144,
+    "deepWithoutShortcut": 572
+  },
+  "after": {
+    "widths": {
+      "360": 1072,
+      "320": 67,
+      "1360": 67
+    },
+    "errors": {
+      "tiny": [],
+      "over": [],
+      "overflow": [],
+      "dupes": [],
+      "missed": []
+    },
+    "purchasableGuides": 705,
+    "medianGuideFirstLinkPx": 2083,
+    "deepWithoutShortcut": 0,
+    "shortcuts": 1398,
+    "guideCount": 731,
+    "purchaseShortcuts": 697,
+    "types": {
+      "#guide-comparison": 685,
+      "#guide-exact-fit": 397,
+      "#compatibility-checker": 12,
+      "#guide-setup-options": 25,
+      "#xfinity-setup-planner": 1,
+      "#guide-retailer": 52,
+      "#aqara-feature-check": 1,
+      "#guide-other-option": 136,
+      "#guide-related-part": 1,
+      "#guide-family-option": 84,
+      "#fit-worksheet": 2,
+      "#guide-deco-packs": 1,
+      "#guide-crimper": 1
+    },
+    "medianPurchaseShortcutTopPx": 429,
+    "maxPurchaseShortcutTopPx": 566,
+    "minHeight": 44
+  }
+}

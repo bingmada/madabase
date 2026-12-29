@@ -1,0 +1,557 @@
+{
+  "checks": [
+    {
+      "width": 320,
+      "url": "https://baby.madabase.com/guides/childproof-refrigerator-locks-buying-guide",
+      "targets": [
+        [
+          "#guide-comparison",
+          28
+        ],
+        [
+          "#guide-exact-fit",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "url": "https://baby.madabase.com/guides/baby-food-makers-buying-guide",
+      "targets": [
+        [
+          "#guide-comparison",
+          28
+        ],
+        [
+          "#guide-other-option",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "url": "https://homeoffice.madabase.com/guides/usb-c-dock-vs-monitor-hub-guide",
+      "targets": [
+        [
+          "#compatibility-checker",
+          14
+        ],
+        [
+          "#guide-setup-options",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "url": "https://pets.madabase.com/guides/rfid-feeder-vs-microchip-feeder-guide",
+      "targets": [
+        [
+          "#guide-retailer",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "url": "https://smarthome.madabase.com/guides/smart-floor-lamps-buying-guide",
+      "targets": [
+        [
+          "#guide-comparison",
+          28
+        ],
+        [
+          "#guide-exact-fit",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "url": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "targets": [
+        [
+          "#xfinity-setup-planner",
+          14
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "url": "https://network.madabase.com/guides/pass-through-ethernet-crimping-tools-buying-guide",
+      "targets": [
+        [
+          "#guide-comparison",
+          28
+        ],
+        [
+          "#guide-crimper",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "url": "https://network.madabase.com/guides/2-5g-vs-10g-switch-for-home-nas-guide",
+      "targets": [
+        [
+          "#guide-related-part",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "url": "https://network.madabase.com/reviews/apc-back-ups-router-modem-bundle",
+      "targets": [
+        [
+          "#model-fit",
+          33
+        ],
+        [
+          "#model-specifications",
+          33
+        ],
+        [
+          "#model-buying-option",
+          33
+        ],
+        [
+          "#model-sources",
+          33
+        ],
+        [
+          "#network-next-step",
+          33
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "url": "https://network.madabase.com/best/tl-sg105-m2-vs-ms305-vs-teg-s350",
+      "targets": [
+        [
+          "#roundup-comparison",
+          33
+        ],
+        [
+          "#comparison-models",
+          33
+        ],
+        [
+          "#comparison-sources",
+          33
+        ],
+        [
+          "#network-next-step",
+          33
+        ]
+      ],
+      "overflow": 0,
+      "pinned": [
+        348,
+        1,
+        1
+      ]
+    },
+    {
+      "width": 320,
+      "url": "https://network.madabase.com/categories/wired",
+      "targets": [],
+      "overflow": 0,
+      "inputs": [
+        252,
+        252,
+        252
+      ]
+    },
+    {
+      "width": 320,
+      "url": "https://madabase.com/editorial-policy",
+      "targets": [],
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "url": "https://baby.madabase.com/methodology",
+      "targets": [],
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "url": "https://baby.madabase.com/guides/childproof-refrigerator-locks-buying-guide",
+      "targets": [
+        [
+          "#guide-comparison",
+          28
+        ],
+        [
+          "#guide-exact-fit",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "url": "https://baby.madabase.com/guides/baby-food-makers-buying-guide",
+      "targets": [
+        [
+          "#guide-comparison",
+          28
+        ],
+        [
+          "#guide-other-option",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "url": "https://homeoffice.madabase.com/guides/usb-c-dock-vs-monitor-hub-guide",
+      "targets": [
+        [
+          "#compatibility-checker",
+          14
+        ],
+        [
+          "#guide-setup-options",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "url": "https://pets.madabase.com/guides/rfid-feeder-vs-microchip-feeder-guide",
+      "targets": [
+        [
+          "#guide-retailer",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "url": "https://smarthome.madabase.com/guides/smart-floor-lamps-buying-guide",
+      "targets": [
+        [
+          "#guide-comparison",
+          28
+        ],
+        [
+          "#guide-exact-fit",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "url": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "targets": [
+        [
+          "#xfinity-setup-planner",
+          14
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "url": "https://network.madabase.com/guides/pass-through-ethernet-crimping-tools-buying-guide",
+      "targets": [
+        [
+          "#guide-comparison",
+          28
+        ],
+        [
+          "#guide-crimper",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "url": "https://network.madabase.com/guides/2-5g-vs-10g-switch-for-home-nas-guide",
+      "targets": [
+        [
+          "#guide-related-part",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "url": "https://network.madabase.com/reviews/apc-back-ups-router-modem-bundle",
+      "targets": [
+        [
+          "#model-fit",
+          33
+        ],
+        [
+          "#model-specifications",
+          33
+        ],
+        [
+          "#model-buying-option",
+          33
+        ],
+        [
+          "#model-sources",
+          33
+        ],
+        [
+          "#network-next-step",
+          33
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "url": "https://network.madabase.com/best/tl-sg105-m2-vs-ms305-vs-teg-s350",
+      "targets": [
+        [
+          "#roundup-comparison",
+          33
+        ],
+        [
+          "#comparison-models",
+          33
+        ],
+        [
+          "#comparison-sources",
+          33
+        ],
+        [
+          "#network-next-step",
+          33
+        ]
+      ],
+      "overflow": 0,
+      "pinned": [
+        488,
+        1,
+        1
+      ]
+    },
+    {
+      "width": 390,
+      "url": "https://network.madabase.com/categories/wired",
+      "targets": [],
+      "overflow": 0,
+      "inputs": [
+        314,
+        314,
+        314
+      ]
+    },
+    {
+      "width": 390,
+      "url": "https://madabase.com/editorial-policy",
+      "targets": [],
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "url": "https://baby.madabase.com/methodology",
+      "targets": [],
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "url": "https://baby.madabase.com/guides/childproof-refrigerator-locks-buying-guide",
+      "targets": [
+        [
+          "#guide-comparison",
+          8
+        ],
+        [
+          "#guide-exact-fit",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "url": "https://baby.madabase.com/guides/baby-food-makers-buying-guide",
+      "targets": [
+        [
+          "#guide-comparison",
+          8
+        ],
+        [
+          "#guide-other-option",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "url": "https://homeoffice.madabase.com/guides/usb-c-dock-vs-monitor-hub-guide",
+      "targets": [
+        [
+          "#compatibility-checker",
+          14
+        ],
+        [
+          "#guide-setup-options",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "url": "https://pets.madabase.com/guides/rfid-feeder-vs-microchip-feeder-guide",
+      "targets": [
+        [
+          "#guide-retailer",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "url": "https://smarthome.madabase.com/guides/smart-floor-lamps-buying-guide",
+      "targets": [
+        [
+          "#guide-comparison",
+          8
+        ],
+        [
+          "#guide-exact-fit",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "url": "https://network.madabase.com/guides/xfinity-gateway-bridge-mode-vs-own-router-guide",
+      "targets": [
+        [
+          "#xfinity-setup-planner",
+          14
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "url": "https://network.madabase.com/guides/pass-through-ethernet-crimping-tools-buying-guide",
+      "targets": [
+        [
+          "#guide-comparison",
+          8
+        ],
+        [
+          "#guide-crimper",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "url": "https://network.madabase.com/guides/2-5g-vs-10g-switch-for-home-nas-guide",
+      "targets": [
+        [
+          "#guide-related-part",
+          16
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "url": "https://network.madabase.com/reviews/apc-back-ups-router-modem-bundle",
+      "targets": [
+        [
+          "#model-fit",
+          13
+        ],
+        [
+          "#model-specifications",
+          13
+        ],
+        [
+          "#model-buying-option",
+          13
+        ],
+        [
+          "#model-sources",
+          13
+        ],
+        [
+          "#network-next-step",
+          13
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "url": "https://network.madabase.com/best/tl-sg105-m2-vs-ms305-vs-teg-s350",
+      "targets": [
+        [
+          "#roundup-comparison",
+          13
+        ],
+        [
+          "#comparison-models",
+          13
+        ],
+        [
+          "#comparison-sources",
+          13
+        ],
+        [
+          "#network-next-step",
+          13
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "url": "https://network.madabase.com/categories/wired",
+      "targets": [],
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "url": "https://madabase.com/editorial-policy",
+      "targets": [],
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "url": "https://baby.madabase.com/methodology",
+      "targets": [],
+      "overflow": 0
+    }
+  ],
+  "errors": [],
+  "builds": {
+    "main": "6BokbC18m5QwDmtFexmS6",
+    "affiliate": "YWXN_IOl5MHelg0EqD2tp"
+  }
+}

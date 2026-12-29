@@ -15,7 +15,7 @@ export function Merchant13TaskOption({ site, slug, market }: { site: SiteKey; sl
     const { keep } = option;
     const product = findCommerceProduct(site, option.product.slug);
     if (!product?.offers.length || product.asin !== option.product.asin) return null;
-    return <aside className="mt-6 min-w-0 rounded-md border border-[var(--border)] bg-white p-5" aria-label={`Separate option: ${product.name}`} data-guide-task-alternative={product.asin}>
+    return <aside className="mt-6 min-w-0 rounded-md border border-[var(--border)] bg-white p-5" aria-label={`Separate option: ${product.name}`} id="guide-other-option" data-guide-task-alternative={product.asin}>
       <p className="eyebrow">Another option for this task</p>
       <h2 className="mt-2 text-xl font-bold">{product.name}</h2>
       <p className="mt-3 text-sm leading-6">{product.summary} {product.verdict}</p>
