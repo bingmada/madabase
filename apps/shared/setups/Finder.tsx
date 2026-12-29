@@ -120,6 +120,7 @@ export function Finder({ directory, site, cases = [], index = [] }: Props) {
       <h1>{site ? introductions[site][0] : "Start with your space."}</h1>
       <p>{site ? introductions[site][1] :
         "Find a project across the house, compare models or go straight to a buying guide."}</p>
+      <a className="su-to-products" href="/#choose-products">Compare models side by side →</a>
       <Disclosure />
       {site && shown.length > 0 && <a className="su-to-products" href={"#options-" + shown[0].id}>Compare shopping options ↓</a>}
     </header>

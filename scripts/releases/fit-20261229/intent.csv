@@ -1,0 +1,284 @@
+URL,intent,same-product-family,prior-overlap-percent,distinct check
+https://smarthome.madabase.com/guides/smart-light-strips-buying-guide,buying-guide,False,30.1,Draw the unlit gaps before paying for a longer strip.
+https://smarthome.madabase.com/guides/smart-light-strips-compatibility-and-fit-guide,fit-guide,False,29.0,Can the strip turn that corner without cutting across a segment?
+https://smarthome.madabase.com/guides/smart-light-strips-setup-and-daily-workflow,daily-workflow,False,30.8,Run a color change and a plain white scene before peeling off the backing.
+https://smarthome.madabase.com/guides/smart-wall-switches-buying-guide,buying-guide,True,28.9,How many separate lights do you actually switch?
+https://smarthome.madabase.com/guides/smart-wall-switches-compatibility-and-fit-guide,fit-guide,True,29.5,"Ask about each load and the wall box, even when the faceplate looks identical."
+https://smarthome.madabase.com/guides/smart-wall-switches-setup-and-daily-workflow,daily-workflow,True,29.8,Label each button by the light it controls before adding voice commands.
+https://smarthome.madabase.com/guides/smart-dimmer-switches-buying-guide,buying-guide,True,21.0,Start with the lamps already fitted.
+https://smarthome.madabase.com/guides/smart-dimmer-switches-vs-alternatives,vs-alternatives,True,21.6,Would one dimmable bulb solve the problem at less cost?
+https://smarthome.madabase.com/guides/smart-dimmer-switches-compatibility-and-fit-guide,fit-guide,True,22.5,Match the dimmer kit to both control locations.
+https://smarthome.madabase.com/guides/smart-dimmer-switches-setup-and-daily-workflow,daily-workflow,True,22.4,Test the lowest stable brightness with all lamps installed.
+https://smarthome.madabase.com/guides/smart-power-strips-buying-guide,buying-guide,True,0.0,Count the bulky adapters that will sit side by side.
+https://smarthome.madabase.com/guides/smart-power-strips-compatibility-and-fit-guide,fit-guide,True,0.0,"Which sockets switch independently, and which stay on?"
+https://smarthome.madabase.com/guides/smart-contact-sensors-buying-guide,buying-guide,True,0.0,Choose a sensor by what an open door should trigger.
+https://smarthome.madabase.com/guides/smart-contact-sensors-vs-alternatives,vs-alternatives,True,0.0,Could a motion detector miss a door that stays open?
+https://smarthome.madabase.com/guides/smart-contact-sensors-compatibility-and-fit-guide,fit-guide,True,0.0,Measure the closed gap and the setback of the frame.
+https://smarthome.madabase.com/guides/indoor-air-quality-monitors-buying-guide,buying-guide,False,23.0,Choose the reading that would change what you do in the room.
+https://smarthome.madabase.com/guides/indoor-air-quality-monitors-vs-alternatives,vs-alternatives,False,23.3,A CO₂ trend and a particle spike call for different investigations.
+https://smarthome.madabase.com/guides/indoor-air-quality-monitors-compatibility-and-fit-guide,fit-guide,False,22.9,Where can the sensor sample room air away from a window draft?
+https://smarthome.madabase.com/guides/indoor-air-quality-monitors-setup-and-daily-workflow,daily-workflow,False,22.9,Log occupancy alongside the reading for a week.
+https://smarthome.madabase.com/guides/smart-blind-motors-buying-guide,buying-guide,True,28.7,Do the slats need to rotate or does the blind need to lift?
+https://smarthome.madabase.com/guides/smart-blind-motors-vs-alternatives,vs-alternatives,True,28.3,Compare a wand retrofit with replacing the complete shade.
+https://smarthome.madabase.com/guides/smart-blind-motors-compatibility-and-fit-guide,fit-guide,True,29.7,Photograph the wand coupling and headrail before ordering.
+https://smarthome.madabase.com/guides/smart-blind-motors-setup-and-daily-workflow,daily-workflow,True,29.9,Check the end positions with the blind in view.
+https://smarthome.madabase.com/guides/smart-curtain-motors-buying-guide,buying-guide,True,0.0,Look at the rail profile before choosing a motor.
+https://smarthome.madabase.com/guides/smart-curtain-motors-ownership-cost-and-maintenance,and-maintenance,True,0.0,How often can you reach the motor to charge it?
+https://smarthome.madabase.com/guides/smart-curtain-motors-setup-and-daily-workflow,daily-workflow,True,0.0,Try a full close with the curtains overlapping in the middle.
+https://smarthome.madabase.com/guides/whole-home-energy-monitors-buying-guide,buying-guide,False,28.3,Identify the circuits that would explain the bill.
+https://smarthome.madabase.com/guides/whole-home-energy-monitors-compatibility-and-fit-guide,fit-guide,False,27.1,Have the panel layout and monitoring points reviewed together.
+https://smarthome.madabase.com/guides/whole-home-energy-monitors-ownership-cost-and-maintenance,and-maintenance,False,25.8,What would you still learn with only the utility’s free interval data?
+https://smarthome.madabase.com/guides/smart-water-shutoff-valves-buying-guide,buying-guide,True,15.3,Should a leak send an alert or also close the supply?
+https://smarthome.madabase.com/guides/smart-water-shutoff-valves-vs-alternatives,vs-alternatives,True,15.2,Compare an actuator with an inline replacement.
+https://smarthome.madabase.com/guides/smart-water-shutoff-valves-compatibility-and-fit-guide,fit-guide,True,15.8,"Check handle travel, obstructions and manual access with a plumber."
+https://smarthome.madabase.com/guides/smart-water-shutoff-valves-ownership-cost-and-maintenance,and-maintenance,True,26.7,Budget for battery checks and the occasional access visit.
+https://smarthome.madabase.com/guides/smart-water-shutoff-valves-setup-and-daily-workflow,daily-workflow,True,25.5,Agree who can reopen the supply after the leak is resolved.
+https://smarthome.madabase.com/guides/smart-irrigation-controllers-buying-guide,buying-guide,True,23.4,How many zones need different start times?
+https://smarthome.madabase.com/guides/smart-irrigation-controllers-vs-alternatives,vs-alternatives,True,24.4,Compare an independent tap timer with a connected controller.
+https://smarthome.madabase.com/guides/smart-irrigation-controllers-compatibility-and-fit-guide,fit-guide,True,25.3,Verify whether the connection is at a hose tap or an existing valve manifold.
+https://smarthome.madabase.com/guides/smart-irrigation-controllers-setup-and-daily-workflow,daily-workflow,True,25.3,Test the rain delay against the next scheduled run.
+https://smarthome.madabase.com/guides/smart-home-sirens-buying-guide,buying-guide,True,0.0,Where does someone need to hear the alert?
+https://smarthome.madabase.com/guides/smart-home-sirens-vs-alternatives,vs-alternatives,True,0.0,Compare a local sounder with a notification on a phone.
+https://smarthome.madabase.com/guides/smart-home-sirens-ownership-cost-and-maintenance,and-maintenance,True,0.0,List the batteries and service fees required for the warning path.
+https://smarthome.madabase.com/guides/smart-home-sirens-setup-and-daily-workflow,daily-workflow,True,0.0,Who can silence a test alert and reset the system?
+https://smarthome.madabase.com/guides/indoor-security-cameras-buying-guide,buying-guide,False,26.6,Choose the exact event you need to see again.
+https://smarthome.madabase.com/guides/indoor-security-cameras-vs-alternatives,vs-alternatives,False,22.6,Would a fixed view cover the doorway more consistently?
+https://smarthome.madabase.com/guides/indoor-security-cameras-compatibility-and-fit-guide,fit-guide,False,28.6,Locate a power outlet that does not force the camera into the wrong corner.
+https://smarthome.madabase.com/guides/indoor-security-cameras-ownership-cost-and-maintenance,and-maintenance,False,27.9,Price enough retention to cover a trip away.
+https://smarthome.madabase.com/guides/indoor-security-cameras-setup-and-daily-workflow,daily-workflow,False,25.7,Try finding a specific minute of footage before you rely on playback.
+https://smarthome.madabase.com/guides/outdoor-security-cameras-buying-guide,buying-guide,False,28.6,Sketch the near and far edges of the scene.
+https://smarthome.madabase.com/guides/outdoor-security-cameras-compatibility-and-fit-guide,fit-guide,False,28.0,Check where the outdoor-rated portion of the cable ends.
+https://smarthome.madabase.com/guides/outdoor-security-cameras-setup-and-daily-workflow,daily-workflow,False,27.6,Look at a night clip for glare from siding and eaves.
+https://smarthome.madabase.com/guides/robot-vacuums-buying-guide,buying-guide,True,19.3,Is the worst patch of floor reachable from the dock?
+https://smarthome.madabase.com/guides/robot-vacuums-setup-and-daily-workflow,daily-workflow,True,23.2,Watch a return trip with the chair legs in their normal positions.
+https://smarthome.madabase.com/guides/robot-mops-buying-guide,buying-guide,True,1.5,What soil does the mop need to lift?
+https://smarthome.madabase.com/guides/robot-mops-vs-alternatives,vs-alternatives,True,0.0,Compare a powered mop with a vacuum that drags a damp pad.
+https://smarthome.madabase.com/guides/robot-mops-ownership-cost-and-maintenance,and-maintenance,True,1.4,"Count a week of pad changes, tank rinses and drying time."
+https://smarthome.madabase.com/guides/robot-mops-setup-and-daily-workflow,daily-workflow,True,0.0,Plan a dry route home across mixed flooring.
+https://smarthome.madabase.com/guides/smart-speakers-buying-guide,buying-guide,True,0.0,Who will issue commands in the shared room?
+https://smarthome.madabase.com/guides/smart-speakers-vs-alternatives,vs-alternatives,True,0.0,Compare room audio with a dedicated control panel.
+https://smarthome.madabase.com/guides/smart-speakers-compatibility-and-fit-guide,fit-guide,True,0.0,Confirm which household account owns each routine.
+https://smarthome.madabase.com/guides/smart-ev-chargers-buying-guide,buying-guide,True,0.0,How much driving must one night of charging replace?
+https://smarthome.madabase.com/guides/smart-ev-chargers-vs-alternatives,vs-alternatives,True,2.1,Compare home charging with the stops already on your route.
+https://smarthome.madabase.com/guides/smart-ev-chargers-compatibility-and-fit-guide,fit-guide,True,0.0,Get the parking layout and electrical capacity assessed together.
+https://smarthome.madabase.com/guides/smart-ev-chargers-ownership-cost-and-maintenance,and-maintenance,True,0.0,Separate the installation quote from recurring energy costs.
+https://smarthome.madabase.com/guides/smart-ev-chargers-setup-and-daily-workflow,daily-workflow,True,2.2,Check that the car and charger schedules do not conflict.
+https://homeoffice.madabase.com/guides/ultrawide-office-monitors-buying-guide,buying-guide,True,0.0,Which two application windows must fit at once?
+https://homeoffice.madabase.com/guides/ultrawide-office-monitors-vs-alternatives,vs-alternatives,True,0.0,Try the same document across two screens with a center bezel.
+https://homeoffice.madabase.com/guides/ultrawide-office-monitors-compatibility-and-fit-guide,fit-guide,True,0.0,Confirm native resolution on the work laptop’s actual output.
+https://homeoffice.madabase.com/guides/ultrawide-office-monitors-ownership-cost-and-maintenance,and-maintenance,True,0.0,Include an arm rated for the panel’s dimensions and weight.
+https://homeoffice.madabase.com/guides/ultrawide-office-monitors-setup-and-daily-workflow,daily-workflow,True,0.0,Share one application window to check what coworkers see.
+https://homeoffice.madabase.com/guides/vertical-office-monitors-buying-guide,buying-guide,True,0.0,Preview a long document in portrait orientation.
+https://homeoffice.madabase.com/guides/vertical-office-monitors-vs-alternatives,vs-alternatives,True,0.0,Would a second smaller screen handle the same reference material?
+https://homeoffice.madabase.com/guides/vertical-office-monitors-compatibility-and-fit-guide,fit-guide,True,0.0,Measure corner clearance during rotation.
+https://homeoffice.madabase.com/guides/vertical-office-monitors-ownership-cost-and-maintenance,and-maintenance,True,0.0,Account for the replacement stand if the stock one cannot pivot.
+https://homeoffice.madabase.com/guides/vertical-office-monitors-setup-and-daily-workflow,daily-workflow,True,0.0,Arrange the displays so the cursor crosses at the correct edge.
+https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide,buying-guide,True,0.0,Decide whether the deliverable is print or screen.
+https://homeoffice.madabase.com/guides/monitor-color-calibrators-compatibility-and-fit-guide,fit-guide,True,0.0,Is your display supported by this software version?
+https://homeoffice.madabase.com/guides/monitor-color-calibrators-setup-and-daily-workflow,daily-workflow,True,0.0,Save a dated profile and compare the next validation report.
+https://homeoffice.madabase.com/guides/ergonomic-split-keyboards-buying-guide,buying-guide,True,0.0,Which keys still pull your hands inward?
+https://homeoffice.madabase.com/guides/ergonomic-split-keyboards-vs-alternatives,vs-alternatives,True,0.0,Compare a split layout with removing the number pad.
+https://homeoffice.madabase.com/guides/ergonomic-split-keyboards-compatibility-and-fit-guide,fit-guide,True,0.0,Allow room for the connecting lead at your preferred separation.
+https://homeoffice.madabase.com/guides/ergonomic-split-keyboards-ownership-cost-and-maintenance,and-maintenance,True,0.0,Include tenting feet and compatible palm supports.
+https://homeoffice.madabase.com/guides/usb-condenser-microphones-buying-guide,buying-guide,True,0.0,Check the distance between your mouth and the mic.
+https://homeoffice.madabase.com/guides/usb-condenser-microphones-vs-alternatives,vs-alternatives,True,0.0,Is the headset clearer when the room gets noisy?
+https://homeoffice.madabase.com/guides/usb-condenser-microphones-compatibility-and-fit-guide,fit-guide,True,0.0,Confirm that your meeting app lets you select this input.
+https://homeoffice.madabase.com/guides/usb-condenser-microphones-ownership-cost-and-maintenance,and-maintenance,True,0.0,Allow for a boom and an adapter if the desk edge is occupied.
+https://homeoffice.madabase.com/guides/usb-condenser-microphones-setup-and-daily-workflow,daily-workflow,True,0.4,Record a sentence with the keyboard in use.
+https://homeoffice.madabase.com/guides/xlr-office-microphones-buying-guide,buying-guide,True,0.0,Choose around the voice level and working distance.
+https://homeoffice.madabase.com/guides/xlr-office-microphones-ownership-cost-and-maintenance,and-maintenance,True,0.0,"Price the interface, mount and cable alongside the microphone."
+https://homeoffice.madabase.com/guides/xlr-office-microphones-setup-and-daily-workflow,daily-workflow,True,0.5,Listen to the direct signal before enabling software monitoring.
+https://homeoffice.madabase.com/guides/desktop-audio-interfaces-buying-guide,buying-guide,True,19.6,How many people must record separate tracks at once?
+https://homeoffice.madabase.com/guides/desktop-audio-interfaces-vs-alternatives,vs-alternatives,True,20.4,Would a USB microphone already give you the headphone return you need?
+https://homeoffice.madabase.com/guides/desktop-audio-interfaces-compatibility-and-fit-guide,fit-guide,True,21.1,List the exact connectors on the instruments and headphones.
+https://homeoffice.madabase.com/guides/desktop-audio-interfaces-ownership-cost-and-maintenance,and-maintenance,True,20.8,"Include cabling, stand and driver support in the comparison."
+https://homeoffice.madabase.com/guides/desktop-audio-interfaces-setup-and-daily-workflow,daily-workflow,True,19.6,Check for duplicated audio when software monitoring is enabled.
+https://homeoffice.madabase.com/guides/sheetfed-document-scanners-buying-guide,buying-guide,True,0.0,Sort the originals by thickness and size before counting pages.
+https://homeoffice.madabase.com/guides/sheetfed-document-scanners-vs-alternatives,vs-alternatives,True,0.0,Which originals need a flat glass surface?
+https://homeoffice.madabase.com/guides/sheetfed-document-scanners-compatibility-and-fit-guide,fit-guide,True,0.0,Check the narrowest receipt against feeder limits.
+https://homeoffice.madabase.com/guides/sheetfed-document-scanners-ownership-cost-and-maintenance,and-maintenance,True,0.0,Estimate roller replacements from your real batch volume.
+https://homeoffice.madabase.com/guides/sheetfed-document-scanners-setup-and-daily-workflow,daily-workflow,True,0.0,Run a double-sided sample and check for missed backs.
+https://homeoffice.madabase.com/guides/flatbed-document-scanners-buying-guide,buying-guide,True,0.0,Does the book have a spine you cannot flatten?
+https://homeoffice.madabase.com/guides/flatbed-document-scanners-vs-alternatives,vs-alternatives,True,0.0,Compare a raised camera with a glass bed for bound pages.
+https://homeoffice.madabase.com/guides/flatbed-document-scanners-setup-and-daily-workflow,daily-workflow,True,0.0,Check the inside margin on the first spread before scanning the rest.
+https://homeoffice.madabase.com/guides/monochrome-laser-printers-buying-guide,buying-guide,True,0.0,How many black pages do you print in a quiet month?
+https://homeoffice.madabase.com/guides/monochrome-laser-printers-compatibility-and-fit-guide,fit-guide,True,0.8,Allow room for the rear exit and envelope feed.
+https://homeoffice.madabase.com/guides/monochrome-laser-printers-ownership-cost-and-maintenance,and-maintenance,True,0.0,Separate starter toner from replacement yield.
+https://homeoffice.madabase.com/guides/monochrome-laser-printers-setup-and-daily-workflow,daily-workflow,True,0.8,Test duplex margins on your most common form.
+https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-buying-guide,buying-guide,True,36.0,Count how many jobs truly need color.
+https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-vs-alternatives,vs-alternatives,True,28.1,Compare outsourced color pages with keeping four toner supplies.
+https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-compatibility-and-fit-guide,fit-guide,True,35.5,Can the feeder capture both sides in one pass?
+https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-ownership-cost-and-maintenance,and-maintenance,True,26.3,Build a cost estimate for your actual mix of color and black pages.
+https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-setup-and-daily-workflow,daily-workflow,True,36.2,Send a scan to its final destination before committing to the workflow.
+https://homeoffice.madabase.com/guides/adjustable-laptop-stands-buying-guide,buying-guide,False,24.9,Where will your hands rest once the screen is raised?
+https://homeoffice.madabase.com/guides/adjustable-laptop-stands-vs-alternatives,vs-alternatives,False,23.5,Compare an arm against a folding stand with the same keyboard in place.
+https://homeoffice.madabase.com/guides/adjustable-laptop-stands-compatibility-and-fit-guide,fit-guide,False,21.3,Mark the underside vents and the points where the support touches.
+https://homeoffice.madabase.com/guides/adjustable-laptop-stands-ownership-cost-and-maintenance,and-maintenance,False,27.3,Include a second set of input devices if the stand stays behind.
+https://homeoffice.madabase.com/guides/under-desk-keyboard-trays-buying-guide,buying-guide,True,0.5,Can the whole typing and pointing area move together?
+https://homeoffice.madabase.com/guides/under-desk-keyboard-trays-vs-alternatives,vs-alternatives,True,0.0,Compare lowering the keyboard with adjusting the seat and foot support.
+https://homeoffice.madabase.com/guides/under-desk-keyboard-trays-compatibility-and-fit-guide,fit-guide,True,0.5,Trace the sliding rail against the desk crossbar.
+https://homeoffice.madabase.com/guides/under-desk-keyboard-trays-ownership-cost-and-maintenance,and-maintenance,True,0.0,Include mounting hardware approved for the worktop.
+https://homeoffice.madabase.com/guides/under-desk-keyboard-trays-setup-and-daily-workflow,daily-workflow,True,0.0,Slide the tray fully in with the cables attached.
+https://homeoffice.madabase.com/guides/office-footrests-buying-guide,buying-guide,True,0.0,What gap remains under your feet at a workable typing height?
+https://homeoffice.madabase.com/guides/office-footrests-vs-alternatives,vs-alternatives,True,0.0,Try a fixed surface before paying for a rocking mechanism.
+https://homeoffice.madabase.com/guides/office-footrests-compatibility-and-fit-guide,fit-guide,True,0.5,Will a chair caster catch the rear edge?
+https://homeoffice.madabase.com/guides/office-footrests-ownership-cost-and-maintenance,and-maintenance,True,0.0,Check whether the surface cover is replaceable.
+https://homeoffice.madabase.com/guides/office-footrests-setup-and-daily-workflow,daily-workflow,True,0.0,Recheck reach after sitting back against the chair.
+https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-buying-guide,buying-guide,True,0.0,How long do you stand between seated tasks?
+https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-compatibility-and-fit-guide,fit-guide,True,0.0,Mark the caster path and the mat edge.
+https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-setup-and-daily-workflow,daily-workflow,True,0.0,Where can you park the mat during a seated call?
+https://homeoffice.madabase.com/guides/home-office-acoustic-panels-buying-guide,buying-guide,True,0.0,Locate the reflection you hear in a recording.
+https://homeoffice.madabase.com/guides/home-office-acoustic-panels-vs-alternatives,vs-alternatives,True,0.0,Will a divider help with speech coming directly from the next seat?
+https://homeoffice.madabase.com/guides/home-office-acoustic-panels-ownership-cost-and-maintenance,and-maintenance,True,0.0,Price wall mounting and removal as well as the panels.
+https://homeoffice.madabase.com/guides/under-desk-cable-trays-buying-guide,buying-guide,True,0.0,Lay out the power bricks before choosing a tray width.
+https://homeoffice.madabase.com/guides/under-desk-cable-trays-vs-alternatives,vs-alternatives,True,0.0,Compare a rigid basket with a flexible sling at full desk height.
+https://homeoffice.madabase.com/guides/under-desk-cable-trays-compatibility-and-fit-guide,fit-guide,True,0.0,Locate the mechanism and mounting limits under the desktop.
+https://homeoffice.madabase.com/guides/under-desk-cable-trays-ownership-cost-and-maintenance,and-maintenance,True,0.0,Which fasteners can be reused after a move?
+https://homeoffice.madabase.com/guides/under-desk-cable-trays-setup-and-daily-workflow,daily-workflow,True,0.0,Leave a service loop where the desk moves.
+https://homeoffice.madabase.com/guides/desktop-power-centers-setup-and-daily-workflow,daily-workflow,False,20.2,Trace every device back to the wall before adding another power supply.
+https://network.madabase.com/guides/hardware-firewall-appliances-buying-guide,buying-guide,False,21.2,Write down the network rule your existing router cannot enforce.
+https://network.madabase.com/guides/hardware-firewall-appliances-vs-alternatives,vs-alternatives,False,21.2,Compare a managed appliance with a system you maintain yourself.
+https://network.madabase.com/guides/hardware-firewall-appliances-compatibility-and-fit-guide,fit-guide,False,22.5,"Trace WAN, LAN and recovery access on the physical ports."
+https://network.madabase.com/guides/hardware-firewall-appliances-ownership-cost-and-maintenance,and-maintenance,False,25.0,"Budget for storage, updates and restoring the configuration."
+https://baby.madabase.com/guides/infant-car-seats-buying-guide,buying-guide,True,18.3,Will the carrier still be moved out of the car every day?
+https://baby.madabase.com/guides/infant-car-seats-vs-alternatives,vs-alternatives,True,19.1,Compare the convenience of a removable carrier with a fixed seat.
+https://baby.madabase.com/guides/infant-car-seats-compatibility-and-fit-guide,fit-guide,True,17.8,Check the exact vehicle seating position in both manuals.
+https://baby.madabase.com/guides/infant-car-seats-setup-and-daily-workflow,daily-workflow,True,18.6,Do all caregivers know the approved installation method?
+https://baby.madabase.com/guides/infant-car-seats-safety-and-skip-guide,skip-guide,True,19.1,Reject a seat if its history or required parts cannot be verified.
+https://baby.madabase.com/guides/convertible-car-seats-buying-guide,buying-guide,True,0.0,Choose by the child’s current mode and fit.
+https://baby.madabase.com/guides/convertible-car-seats-compatibility-and-fit-guide,fit-guide,True,1.2,Check front-seat clearance at the required recline.
+https://baby.madabase.com/guides/convertible-car-seats-setup-and-daily-workflow,daily-workflow,True,0.0,Practice adjusting the harness as clothing changes.
+https://baby.madabase.com/guides/convertible-car-seats-safety-and-skip-guide,skip-guide,True,0.0,Which limit ends the present mode?
+https://baby.madabase.com/guides/belt-positioning-booster-seats-buying-guide,buying-guide,True,0.0,Does the child meet the stated requirements and sit correctly for the trip?
+https://baby.madabase.com/guides/belt-positioning-booster-seats-compatibility-and-fit-guide,fit-guide,True,0.0,Check the belt path in the specific vehicle seat.
+https://baby.madabase.com/guides/belt-positioning-booster-seats-ownership-cost-and-maintenance,and-maintenance,True,0.0,Allow for another seating position if the belt geometry changes.
+https://baby.madabase.com/guides/belt-positioning-booster-seats-setup-and-daily-workflow,daily-workflow,True,0.0,Recheck belt position every ride.
+https://baby.madabase.com/guides/belt-positioning-booster-seats-safety-and-skip-guide,skip-guide,True,2.5,Stop if the belt will not stay correctly positioned.
+https://baby.madabase.com/guides/full-size-strollers-buying-guide,buying-guide,True,0.0,How often must one adult lift the folded frame?
+https://baby.madabase.com/guides/full-size-strollers-vs-alternatives,vs-alternatives,True,0.0,Compare basket access with the compact stroller you already have.
+https://baby.madabase.com/guides/full-size-strollers-ownership-cost-and-maintenance,and-maintenance,True,0.0,Check replacement wheel and fabric availability.
+https://baby.madabase.com/guides/full-size-strollers-setup-and-daily-workflow,daily-workflow,True,0.4,Practice the fold with an empty basket.
+https://baby.madabase.com/guides/full-size-strollers-safety-and-skip-guide,skip-guide,True,2.5,Retire the stroller from use if the latch does not fully engage.
+https://baby.madabase.com/guides/jogging-strollers-buying-guide,buying-guide,True,16.6,Will you actually run on the typical route?
+https://baby.madabase.com/guides/jogging-strollers-setup-and-daily-workflow,daily-workflow,True,18.1,Check wheel settings and brake function before each outing.
+https://baby.madabase.com/guides/jogging-strollers-safety-and-skip-guide,skip-guide,True,21.1,Walking approval does not establish permission to run.
+https://baby.madabase.com/guides/stroller-wagons-buying-guide,buying-guide,True,2.2,How much of the route allows a wagon?
+https://baby.madabase.com/guides/stroller-wagons-vs-alternatives,vs-alternatives,True,1.9,Compare the loaded turning circle with a double stroller.
+https://baby.madabase.com/guides/stroller-wagons-compatibility-and-fit-guide,fit-guide,True,2.3,Check usable space with each approved seat installed.
+https://baby.madabase.com/guides/stroller-wagons-ownership-cost-and-maintenance,and-maintenance,True,2.0,Include the rain cover only if approved for the exact frame.
+https://baby.madabase.com/guides/stroller-wagons-setup-and-daily-workflow,daily-workflow,True,2.1,Practice stopping and parking an empty wagon.
+https://baby.madabase.com/guides/stroller-wagons-safety-and-skip-guide,skip-guide,True,2.3,Check destination restrictions before packing.
+https://baby.madabase.com/guides/baby-travel-systems-buying-guide,buying-guide,True,0.0,Which component will you move between the car and the sidewalk?
+https://baby.madabase.com/guides/baby-travel-systems-vs-alternatives,vs-alternatives,True,0.0,Price a separate stroller using the car seat you already own.
+https://baby.madabase.com/guides/baby-travel-systems-compatibility-and-fit-guide,fit-guide,True,0.0,Match both model numbers to the approved adapter list.
+https://baby.madabase.com/guides/baby-travel-systems-ownership-cost-and-maintenance,and-maintenance,True,0.0,How long will the adapter actually be useful?
+https://baby.madabase.com/guides/baby-travel-systems-setup-and-daily-workflow,daily-workflow,True,0.0,Rehearse the transfer without a child first.
+https://baby.madabase.com/guides/baby-travel-systems-safety-and-skip-guide,skip-guide,True,0.0,Do not use an undocumented adapter combination.
+https://baby.madabase.com/guides/baby-wraps-slings-buying-guide,buying-guide,True,1.1,Can you reproduce the fit without another adult helping?
+https://baby.madabase.com/guides/baby-wraps-slings-vs-alternatives,vs-alternatives,True,0.0,Compare adjustment points on a wrap and a structured carrier.
+https://baby.madabase.com/guides/baby-wraps-slings-compatibility-and-fit-guide,fit-guide,True,0.0,Check the maker’s size range for both wearer and baby.
+https://baby.madabase.com/guides/baby-wraps-slings-ownership-cost-and-maintenance,and-maintenance,True,0.0,Include laundering and drying time between outings.
+https://baby.madabase.com/guides/baby-wraps-slings-setup-and-daily-workflow,daily-workflow,True,0.0,Keep the baby’s face visible throughout wear.
+https://baby.madabase.com/guides/baby-wraps-slings-safety-and-skip-guide,skip-guide,True,1.5,Stop when the airway or support position is uncertain.
+https://baby.madabase.com/guides/hip-seat-carriers-buying-guide,buying-guide,True,0.0,Is this for brief assisted carries or extended wear?
+https://baby.madabase.com/guides/hip-seat-carriers-vs-alternatives,vs-alternatives,True,0.0,Compare hand support requirements with a full carrier.
+https://baby.madabase.com/guides/hip-seat-carriers-compatibility-and-fit-guide,fit-guide,True,0.0,Check which parts must be attached for the chosen mode.
+https://baby.madabase.com/guides/hip-seat-carriers-setup-and-daily-workflow,daily-workflow,True,0.0,Repeat the fit check each time the wearer changes.
+https://baby.madabase.com/guides/hip-seat-carriers-safety-and-skip-guide,skip-guide,True,0.0,Do not assume the seat alone permits hands-free use.
+https://baby.madabase.com/guides/bedside-bassinets-buying-guide,buying-guide,True,0.0,Choose the intended mode before checking the bed height.
+https://baby.madabase.com/guides/bedside-bassinets-vs-alternatives,vs-alternatives,True,0.0,Would a freestanding bassinet fit the same reach?
+https://baby.madabase.com/guides/bedside-bassinets-compatibility-and-fit-guide,fit-guide,True,0.0,Measure from the floor to the adult mattress and inspect the bed frame.
+https://baby.madabase.com/guides/bedside-bassinets-ownership-cost-and-maintenance,and-maintenance,True,0.0,Price only approved fitted bedding for this model.
+https://baby.madabase.com/guides/bedside-bassinets-setup-and-daily-workflow,daily-workflow,True,0.0,Recheck the attachment after moving the bed.
+https://baby.madabase.com/guides/bedside-bassinets-safety-and-skip-guide,skip-guide,True,0.0,Rule out any configuration outside the manual’s fit range.
+https://baby.madabase.com/guides/convertible-baby-cribs-buying-guide,buying-guide,True,0.0,Will the assembled crib fit through the doorway?
+https://baby.madabase.com/guides/convertible-baby-cribs-vs-alternatives,vs-alternatives,True,0.0,Compare a separate toddler bed with a conversion kit.
+https://baby.madabase.com/guides/convertible-baby-cribs-compatibility-and-fit-guide,fit-guide,True,0.0,Check the mattress specification for each mode.
+https://baby.madabase.com/guides/convertible-baby-cribs-ownership-cost-and-maintenance,and-maintenance,True,0.0,Find the exact conversion rail before valuing later stages.
+https://baby.madabase.com/guides/convertible-baby-cribs-setup-and-daily-workflow,daily-workflow,True,0.4,Keep a labeled record of every hardware change.
+https://baby.madabase.com/guides/convertible-baby-cribs-safety-and-skip-guide,skip-guide,True,0.0,Do not improvise missing rails or fasteners.
+https://baby.madabase.com/guides/crib-mattresses-buying-guide,buying-guide,True,0.0,Use the crib instructions to narrow the dimensions first.
+https://baby.madabase.com/guides/crib-mattresses-compatibility-and-fit-guide,fit-guide,True,0.0,Check the fit of the actual pair after assembly.
+https://baby.madabase.com/guides/crib-mattresses-setup-and-daily-workflow,daily-workflow,True,0.0,Inspect the surface when changing the fitted sheet.
+https://baby.madabase.com/guides/crib-mattresses-safety-and-skip-guide,skip-guide,True,0.0,Exclude add-on padding from the sleep space.
+https://baby.madabase.com/guides/travel-cribs-playards-buying-guide,buying-guide,True,19.2,How often will you carry the packed playard up stairs?
+https://baby.madabase.com/guides/travel-cribs-playards-compatibility-and-fit-guide,fit-guide,True,18.6,"Verify the original pad, frame and mode as a set."
+https://baby.madabase.com/guides/travel-cribs-playards-setup-and-daily-workflow,daily-workflow,True,19.2,Practice the locking sequence before the first trip.
+https://baby.madabase.com/guides/travel-cribs-playards-safety-and-skip-guide,skip-guide,True,20.8,Skip a borrowed unit with a missing pad or unclear instructions.
+https://baby.madabase.com/guides/adjustable-high-chairs-buying-guide,buying-guide,True,0.0,Will the chair pull up to the table at the needed height?
+https://baby.madabase.com/guides/adjustable-high-chairs-vs-alternatives,vs-alternatives,True,0.0,Compare the feeding position with a separate booster.
+https://baby.madabase.com/guides/adjustable-high-chairs-compatibility-and-fit-guide,fit-guide,True,0.0,Check tray clearance against the table apron.
+https://baby.madabase.com/guides/adjustable-high-chairs-ownership-cost-and-maintenance,and-maintenance,True,0.0,List the parts included at each stage.
+https://baby.madabase.com/guides/adjustable-high-chairs-setup-and-daily-workflow,daily-workflow,True,0.0,Practice adjusting and fastening the restraint before the meal.
+https://baby.madabase.com/guides/adjustable-high-chairs-safety-and-skip-guide,skip-guide,True,0.0,Pause use if the restraint or lock is damaged.
+https://baby.madabase.com/guides/table-booster-seats-buying-guide,buying-guide,True,0.0,Which dining chair will stay available for the booster?
+https://baby.madabase.com/guides/table-booster-seats-compatibility-and-fit-guide,fit-guide,True,0.0,Measure the seat surface and check the required attachment points.
+https://baby.madabase.com/guides/table-booster-seats-setup-and-daily-workflow,daily-workflow,True,0.0,Recheck every strap after shifting the chair.
+https://baby.madabase.com/guides/table-booster-seats-safety-and-skip-guide,skip-guide,True,0.4,Skip an unsupported base even when the seat appears level.
+https://baby.madabase.com/guides/baby-food-makers-buying-guide,buying-guide,True,0.0,How small is your usual batch?
+https://baby.madabase.com/guides/baby-food-makers-vs-alternatives,vs-alternatives,True,0.0,Compare the cleanup with a steamer and blender you own.
+https://baby.madabase.com/guides/baby-food-makers-ownership-cost-and-maintenance,and-maintenance,True,0.0,"Check blade, gasket and bowl replacement availability."
+https://baby.madabase.com/guides/baby-food-makers-setup-and-daily-workflow,daily-workflow,True,0.0,Trace the food path through the lid and seal after use.
+https://baby.madabase.com/guides/baby-food-makers-safety-and-skip-guide,skip-guide,True,0.5,Keep hot components out of reach during cooling.
+https://baby.madabase.com/guides/structured-diaper-bags-buying-guide,buying-guide,False,24.2,Pack the items you actually carry for half a day.
+https://baby.madabase.com/guides/structured-diaper-bags-vs-alternatives,vs-alternatives,False,24.6,Try pouches in an ordinary backpack first.
+https://baby.madabase.com/guides/structured-diaper-bags-compatibility-and-fit-guide,fit-guide,False,23.1,Will the changing mat fit with bottles upright?
+https://baby.madabase.com/guides/structured-diaper-bags-ownership-cost-and-maintenance,and-maintenance,False,24.2,Compare the cost of a separate wet bag and insulated sleeve.
+https://baby.madabase.com/guides/structured-diaper-bags-safety-and-skip-guide,skip-guide,False,25.2,Keep loose bag straps away from the child.
+https://baby.madabase.com/guides/hardware-mounted-baby-gates-buying-guide,buying-guide,True,0.0,Which opening needs a barrier at all times?
+https://baby.madabase.com/guides/hardware-mounted-baby-gates-vs-alternatives,vs-alternatives,True,0.0,Check where a pressure gate is expressly excluded.
+https://baby.madabase.com/guides/hardware-mounted-baby-gates-compatibility-and-fit-guide,fit-guide,True,0.0,Locate structural mounting points on both sides.
+https://baby.madabase.com/guides/hardware-mounted-baby-gates-ownership-cost-and-maintenance,and-maintenance,True,0.5,Include the approved mounting kit for the banister.
+https://baby.madabase.com/guides/hardware-mounted-baby-gates-setup-and-daily-workflow,daily-workflow,True,0.0,Test the latch after every adjustment.
+https://baby.madabase.com/guides/hardware-mounted-baby-gates-safety-and-skip-guide,skip-guide,True,0.5,Stop when the child reaches a stated use limit.
+https://baby.madabase.com/guides/nursery-humidifiers-buying-guide,buying-guide,True,23.7,Measure room humidity before choosing tank size.
+https://baby.madabase.com/guides/nursery-humidifiers-ownership-cost-and-maintenance,and-maintenance,True,21.7,Count descaling supplies and filter changes over a season.
+https://baby.madabase.com/guides/nursery-humidifiers-setup-and-daily-workflow,daily-workflow,True,23.1,Where can the tank drain and dry between fills?
+https://baby.madabase.com/guides/nursery-humidifiers-safety-and-skip-guide,skip-guide,True,23.6,Pause use if condensation is building on nearby surfaces.
+https://pets.madabase.com/guides/wet-food-automatic-feeders-buying-guide,buying-guide,True,15.7,Which meal needs to stay chilled?
+https://pets.madabase.com/guides/wet-food-automatic-feeders-vs-alternatives,vs-alternatives,True,16.7,Compare a timed opening with refrigerated storage.
+https://pets.madabase.com/guides/wet-food-automatic-feeders-compatibility-and-fit-guide,fit-guide,True,16.1,Check portion depth and the food maker’s storage instructions.
+https://pets.madabase.com/guides/wet-food-automatic-feeders-ownership-cost-and-maintenance,and-maintenance,True,20.7,Include tray cleaning and cooling preparation in the daily budget.
+https://pets.madabase.com/guides/wet-food-automatic-feeders-setup-and-daily-workflow,daily-workflow,True,19.4,Observe a complete cycle before leaving the feeder in charge.
+https://pets.madabase.com/guides/microchip-pet-feeders-buying-guide,buying-guide,True,0.0,Whose food needs to be protected?
+https://pets.madabase.com/guides/microchip-pet-feeders-vs-alternatives,vs-alternatives,True,0.0,Compare a collar tag with an implanted chip reader.
+https://pets.madabase.com/guides/microchip-pet-feeders-compatibility-and-fit-guide,fit-guide,True,0.0,Can a second pet reach the bowl from behind?
+https://pets.madabase.com/guides/motorized-smart-pet-doors-buying-guide,buying-guide,True,24.7,Which animal needs independent entry?
+https://pets.madabase.com/guides/motorized-smart-pet-doors-vs-alternatives,vs-alternatives,True,25.7,Compare selective entry with an ordinary flap and supervised access.
+https://pets.madabase.com/guides/motorized-smart-pet-doors-compatibility-and-fit-guide,fit-guide,True,23.0,Check the cutout against the installation template before modifying a door.
+https://pets.madabase.com/guides/motorized-smart-pet-doors-setup-and-daily-workflow,daily-workflow,True,24.9,Test the manual release and low-power behavior with the pet away.
+https://pets.madabase.com/guides/treat-dispensing-pet-cameras-buying-guide,buying-guide,True,26.1,"Is watching the pet enough, or do you also want to dispense treats?"
+https://pets.madabase.com/guides/treat-dispensing-pet-cameras-compatibility-and-fit-guide,fit-guide,True,26.4,Measure the kibble against the chute specification.
+https://pets.madabase.com/guides/treat-dispensing-pet-cameras-setup-and-daily-workflow,daily-workflow,True,29.4,Check where treats land and whether a second animal intercepts them.
+https://pets.madabase.com/guides/open-top-self-cleaning-litter-boxes-buying-guide,buying-guide,True,23.1,Is the entrance comfortable for the smallest cat?
+https://pets.madabase.com/guides/open-top-self-cleaning-litter-boxes-compatibility-and-fit-guide,fit-guide,True,22.6,Confirm the maker’s weight and age restrictions for every cat.
+https://pets.madabase.com/guides/open-top-self-cleaning-litter-boxes-setup-and-daily-workflow,daily-workflow,True,23.0,Keep the familiar tray available while observing early visits.
+https://pets.madabase.com/guides/top-entry-litter-boxes-buying-guide,buying-guide,True,0.0,Will the cat willingly enter from above?
+https://pets.madabase.com/guides/top-entry-litter-boxes-compatibility-and-fit-guide,fit-guide,True,0.0,Measure overhead clearance with the lid removed.
+https://pets.madabase.com/guides/top-entry-litter-boxes-ownership-cost-and-maintenance,and-maintenance,True,0.0,Check how often the top needs cleaning along with the tray.
+https://pets.madabase.com/guides/pet-hair-vacuum-tools-buying-guide,buying-guide,True,0.0,What surface is holding the hair?
+https://pets.madabase.com/guides/pet-hair-vacuum-tools-compatibility-and-fit-guide,fit-guide,True,0.0,Match the locking tab and wand diameter to the vacuum.
+https://pets.madabase.com/guides/pet-hair-vacuum-tools-setup-and-daily-workflow,daily-workflow,True,0.0,Inspect the roller ends after cleaning the sofa.
+https://pets.madabase.com/guides/pet-hair-clippers-buying-guide,buying-guide,True,0.0,Check whether the coat requires a professional groomer.
+https://pets.madabase.com/guides/pet-hair-clippers-compatibility-and-fit-guide,fit-guide,True,0.0,Match the blade system before choosing guide combs.
+https://pets.madabase.com/guides/pet-hair-clippers-ownership-cost-and-maintenance,and-maintenance,True,0.0,Allow for maintenance and replacement blades.
+https://pets.madabase.com/guides/pet-hair-clippers-setup-and-daily-workflow,daily-workflow,True,0.0,Follow the maker’s blade checks and stop if the animal is distressed.
+https://pets.madabase.com/guides/pet-nail-grinders-buying-guide,buying-guide,True,19.9,Does the dog tolerate a motor near its paws?
+https://pets.madabase.com/guides/pet-nail-grinders-compatibility-and-fit-guide,fit-guide,True,22.9,Check the drum and guard against the nail size.
+https://pets.madabase.com/guides/pet-nail-grinders-setup-and-daily-workflow,daily-workflow,True,21.8,Introduce the sound separately from nail contact.
+https://pets.madabase.com/guides/pet-dryers-buying-guide,buying-guide,True,25.3,Is drying time or handling the real difficulty?
+https://pets.madabase.com/guides/pet-dryers-compatibility-and-fit-guide,fit-guide,True,26.9,Check hose reach and the available air settings.
+https://pets.madabase.com/guides/pet-dryers-setup-and-daily-workflow,daily-workflow,True,28.7,Try a brief introduction away from the bathing area.
+https://pets.madabase.com/guides/soft-sided-pet-carriers-buying-guide,buying-guide,True,15.5,Start with the animal’s standing height and turning space.
+https://pets.madabase.com/guides/soft-sided-pet-carriers-vs-alternatives,vs-alternatives,True,16.6,Compare a flexible shell with a rigid carrier on the same route.
+https://pets.madabase.com/guides/soft-sided-pet-carriers-compatibility-and-fit-guide,fit-guide,True,16.1,Confirm the operating carrier’s rules for this flight.
+https://pets.madabase.com/guides/soft-sided-pet-carriers-ownership-cost-and-maintenance,and-maintenance,True,21.2,Include replacement liners and airline fees.
+https://pets.madabase.com/guides/soft-sided-pet-carriers-setup-and-daily-workflow,daily-workflow,True,22.1,Practice closing both zippers before travel.
+https://pets.madabase.com/guides/vehicle-pet-restraints-buying-guide,buying-guide,True,17.0,What positions does the maker allow in your vehicle?
+https://pets.madabase.com/guides/vehicle-pet-restraints-vs-alternatives,vs-alternatives,True,18.1,Compare a harness system with a secured crate.
+https://pets.madabase.com/guides/vehicle-pet-restraints-compatibility-and-fit-guide,fit-guide,True,16.8,"Match restraint size, attachment and seating location together."
+https://pets.madabase.com/guides/vehicle-pet-restraints-ownership-cost-and-maintenance,and-maintenance,True,23.3,Check the maker’s replacement guidance after an incident.
+https://pets.madabase.com/guides/vehicle-pet-restraints-setup-and-daily-workflow,daily-workflow,True,21.4,Inspect attachment points before every ride.
+https://pets.madabase.com/guides/smart-bird-feeders-buying-guide,buying-guide,True,12.9,Will the camera help identify visitors at your feeder?
+https://pets.madabase.com/guides/smart-bird-feeders-vs-alternatives,vs-alternatives,True,14.0,Compare a separate outdoor camera with an integrated feeder.
+https://pets.madabase.com/guides/smart-bird-feeders-compatibility-and-fit-guide,fit-guide,True,14.0,Can the tray come out for cleaning without disturbing the mount?

@@ -28,7 +28,7 @@ export function matchSetup(row: Setup, q: string) {
   return matches(row, q, [row.guideTitle, row.check, row.skip, ...row.options.flatMap(o => [o.maker, o.name, o.condition, o.detail])]);
 }
 
-export type ExtraModel = Ref & Pick<Choice, "url" | "name" | "condition" | "maker" | "asin">;
+export type ExtraModel = Ref & Pick<Setup,"check"|"skip"|"category"> & Pick<Choice, "url" | "name" | "condition" | "detail" | "maker" | "asin">;
 export function matchModel(x: ExtraModel, query: string) {
-  return matches({ ...x, guide: "", category: "" }, query, [x.name, x.condition, x.maker]);
+  return matches({ ...x, guide: "" }, query, [x.name, x.asin, x.condition, x.maker]);
 }

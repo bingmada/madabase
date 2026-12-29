@@ -1,4 +1,5 @@
 "use client";
+import { AffiliateButton } from "./AffiliateButton";
 import Link from "next/link";
 
 import { useEffect, useRef, useState } from "react";
@@ -368,6 +369,14 @@ export function DecoTool() {
   );
 }
 
+function PackMatch({id,count}:{id:keyof typeof plugs;count:number}) {
+  const {asin,slug,pack,single}=plugs[id];
+  if(count!==pack)return <p>Our verified US listing contains {pack} plugs. {count<pack?"That leaves "+(pack-count)+" extra.":"One box falls short."} <a href={single} target="_blank" rel="noopener noreferrer">Check the maker’s single-unit version</a>. US single-unit stock is unconfirmed.</p>;
+  return <div><p>As an Amazon Associate I earn from qualifying purchases.</p>
+    <AffiliateButton site="smarthome" product={{name:id+" US "+pack+"-pack",slug,asin,specs:{}}}
+      position="plug-exact-pack" modelLabel={id+" "+pack+"-pack"} resolveCreatorsListing={false}
+      offer={{merchant:"Amazon US",url:"https://www.amazon.com/dp/"+asin+"?tag=madabasesmart-20&linkCode=ll2&language=en_US&ref_=as_li_ss_tl",label:"Amazon US",priceNote:""}} /></div>;
+}
 export function TapoTool() {
   useEntry();
   const [need, setNeed] = useState<Need>("control"),
@@ -504,7 +513,8 @@ export function TapoTool() {
             <h3>{result.title}</h3>
             <p>{result.detail}</p>
             {(result.id === "P110M" || result.id === "P125M") &&
-              details(result.id)}
+              <PackMatch id={result.id} count={count} /> }
+            {(result.id === "P110M" || result.id === "P125M") && details(result.id)}
             {need === "platform" && (
               <Link href="/guides/tapo-p110m-matter-vs-tapo-integration">
                 Compare Matter and Tapo in Home Assistant →

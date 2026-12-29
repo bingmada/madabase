@@ -11,7 +11,7 @@ const first=filterShoppingChoices(choices,{}).slice(0,9);
 assert.ok(first.every(c=>c.retailerLinkProvided));assert.equal(new Set(first.map(c=>c.site)).size,5);
 assert.equal(new Set(choices.map(c=>c.id)).size,choices.length);
 const held=choices.find(c=>!c.retailerLinkProvided);assert.ok(held);assert.ok(filterShoppingChoices(choices,{query:held.name}).some(c=>c.id===held.id));
-const b={eventType:"shopping_filter",site:"main",path:"/",releaseId:"shopping-20261205",sessionId:"12345678-1234-4234-8234-123456789012",device:"desktop",channel:"search",source:"bing",campaign:"",productSlug:"",merchant:"",position:"task:mesh"};
+const b={eventType:"shopping_filter",site:"main",path:"/",releaseId:"shopping-20261229",sessionId:"12345678-1234-4234-8234-123456789012",device:"desktop",channel:"search",source:"bing",campaign:"",productSlug:"",merchant:"",position:"task:mesh"};
 assert.ok(validateShoppingEvent(b,"madabase.com",choices));
 for(const change of [{path:"/?q=private"},{site:"network"},{source:"private@example.com"},{position:"query:my private search"},{position:"requirement:invented"},{productSlug:"network:invented"},{eventType:"shopping_order"},{releaseId:"old"}])assert.equal(validateShoppingEvent({...b,...change},"madabase.com",choices),undefined);
 assert.equal(validateShoppingEvent(b,"evil.test",choices),undefined);

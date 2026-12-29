@@ -1,3 +1,4 @@
+import { PartsShelf } from "@/components/PartsShelf";
 import { SetupEntry } from "../../../../shared/setups/Entry";
 import { taskNames } from "@/components/TopicChecks";
 import { FieldNotes } from "@/components/FieldNotes";
@@ -205,7 +206,9 @@ export default async function CategoryPage({
             ))}
           </ul>
         </section>
+        <a className="task-jump" href="#by-task">Shop by task ↓</a>
         <div className="mt-7"><ShoppingBrowser category={slug} choices={choices} initialSite={site.key} title={`Find & compare ${category.name.toLowerCase()} models`} /></div>
+        <PartsShelf site={site.key} category={slug}/>
         <SetupEntry site={site.key} category={slug} />
         <FieldNotes site={site.key} path={"/categories/"+slug} />
         <BaseMarketEditionLinks site={site} basePath={`/categories/${slug}`} />

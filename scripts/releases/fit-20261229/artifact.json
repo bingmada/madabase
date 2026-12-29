@@ -1,0 +1,26 @@
+{
+  "builtLocally": true,
+  "serverBuildAllowed": false,
+  "artifacts": {
+    "main": {
+      "buildId": "btbWLrxJSLmSTMKJf0YHA",
+      "sha256": "42819f85e28e44c48fa9ef83f0bddab9485bd2ce9f51ec5d6f5663e7947841b7",
+      "bytes": 32892960,
+      "distDir": ".next-release",
+      "archivePath": "apps/main/.release/main-runtime.tgz",
+      "archiveFiles": 5088,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    },
+    "affiliate": {
+      "buildId": "dH3sYOIneh_Ndu9O852mp",
+      "sha256": "be136096811089f17ce05758082d5811dccd4547308c70859112c607af119f70",
+      "bytes": 65621685,
+      "distDir": ".next-release",
+      "archivePath": "apps/affiliate/.release/affiliate-runtime.tgz",
+      "archiveFiles": 6382,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    }
+  }
+}

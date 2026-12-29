@@ -1,3 +1,4 @@
+import { FitNotes } from "@/components/FitNotes";
 import { ResearchLink } from "@/components/ResearchLink";
 import { articleRevision, taskComparison } from "@/lib/topic-guides";
 import { ReaderDecision } from "@/components/ReaderDecision";
@@ -239,7 +240,8 @@ export default async function RoundupPage({ params }: { params: Promise<{ slug: 
         </div>
         <div className="mt-8 grid min-w-0 gap-5 lg:grid-cols-[minmax(0,1fr)_320px]">
           <div className="min-w-0 space-y-5">
-            <FieldNotes site={site.key} path={"/best/"+slug} />
+            <FitNotes slug={slug}/>
+        <FieldNotes site={site.key} path={"/best/"+slug} />
             <ReaderDecision site={site.key} path={"/best/" + slug} />
             <PracticalCheck site={site.key} path={"/best/"+slug} />
         {!decisionFirst && picks.length ? (

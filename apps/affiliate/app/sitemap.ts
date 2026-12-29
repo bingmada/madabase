@@ -86,6 +86,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     url: new URL(entry.path || "/", site.domain).toString(),
     changeFrequency: entry.changeFrequency,
     priority: entry.priority,
-    ...(entry.lastModified ? { lastModified: entry.lastModified } : {}),
+    ...((!entry.path || entry.path==="/setups" || entry.path==="/compatibility/mini-pcs" || entry.path.startsWith("/categories/")) ? {lastModified:new Date("2026-12-29")} : entry.lastModified ? { lastModified: entry.lastModified } : {}),
   }));
 }

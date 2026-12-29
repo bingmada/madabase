@@ -1,0 +1,3426 @@
+{
+  "edits": 250,
+  "secondPass": 81,
+  "checked": 408,
+  "sections": 90,
+  "examples": 63,
+  "intros": 149,
+  "failed": [],
+  "results": [
+    {
+      "url": "https://baby.madabase.com/guides/adjustable-high-chairs-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/adjustable-high-chairs-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/adjustable-high-chairs-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/adjustable-high-chairs-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/adjustable-high-chairs-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/adjustable-high-chairs-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-bath-kneelers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-bouncers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-food-makers-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "fit"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-food-makers-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-food-makers-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-food-makers-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-food-makers-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-food-storage-containers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-monitor-subscription-and-privacy-checklist",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-play-gyms-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-travel-systems-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-travel-systems-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-travel-systems-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-travel-systems-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-travel-systems-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-travel-systems-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wipe-dispensers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wipe-warmers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wraps-slings-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wraps-slings-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wraps-slings-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wraps-slings-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wraps-slings-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/baby-wraps-slings-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/bathtub-spout-covers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/bedside-bassinets-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/bedside-bassinets-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/bedside-bassinets-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/bedside-bassinets-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/bedside-bassinets-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/bedside-bassinets-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/belt-positioning-booster-seats-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/belt-positioning-booster-seats-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/bottle-sterilizer-hard-water-descaling-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/changing-pads-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/changing-pads-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/changing-pads-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/changing-pads-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/changing-pads-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/changing-pads-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/childproof-cabinet-locks-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/childproof-outlet-covers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/childproof-refrigerator-locks-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/childproof-stove-knob-covers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/childproof-toilet-locks-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-baby-cribs-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-baby-cribs-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-baby-cribs-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-baby-cribs-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-baby-cribs-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-baby-cribs-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/convertible-car-seats-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "ownership",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/crib-mattresses-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "ownership",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/crib-mattresses-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/crib-mattresses-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/crib-mattresses-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/diaper-caddies-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/ergobaby-omni-breeze-cleaning-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://baby.madabase.com/guides/ergobaby-omni-breeze-newborn-fit-checklist",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/formula-mixing-pitchers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/full-size-strollers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "fit"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/furniture-anchor-kits-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hardware-mounted-baby-gates-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hardware-mounted-baby-gates-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hardware-mounted-baby-gates-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hardware-mounted-baby-gates-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hardware-mounted-baby-gates-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hardware-mounted-baby-gates-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hip-seat-carriers-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "ownership"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hip-seat-carriers-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hip-seat-carriers-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hip-seat-carriers-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/hip-seat-carriers-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/infant-car-seats-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "ownership"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/infant-car-seats-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/infant-car-seats-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/infant-car-seats-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/infant-car-seats-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/jogging-strollers-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "fit",
+        "ownership",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/jogging-strollers-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/jogging-strollers-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-glider-chairs-safety-and-skip-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-humidifiers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "fit",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-humidifiers-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-humidifiers-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/nursery-humidifiers-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/portable-changing-mats-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/potty-training-seats-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/roll-up-feeding-bibs-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/silicone-feeding-placemats-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-cup-holders-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-fans-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-buying-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/stroller-wagons-vs-alternatives",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/structured-diaper-bags-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "workflow"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/structured-diaper-bags-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/structured-diaper-bags-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/structured-diaper-bags-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/structured-diaper-bags-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "ownership",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/table-booster-seats-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/toddler-learning-towers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/travel-cribs-playards-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "ownership",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/travel-cribs-playards-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/travel-cribs-playards-safety-and-skip-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/guides/travel-cribs-playards-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/babybjorn-carrier-mini-3d-mesh",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/bc-babycare-baby-food-maker",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/bc-babycare-clarvion-bottle-washer",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/bc-babycare-hexa-effortless-carrier",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/infant-optics-dxr-8-pro",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://baby.madabase.com/reviews/nanit-pro-smart-baby-monitor",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/best/best-walking-pad-and-monitor-arm-setup",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/acoustic-desk-dividers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/adjustable-laptop-stands-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "workflow"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/adjustable-laptop-stands-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/adjustable-laptop-stands-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/business-usb-c-monitors-vs-alternatives",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/color-laser-multifunction-printers-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-audio-interfaces-buying-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-audio-interfaces-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-audio-interfaces-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-audio-interfaces-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-audio-interfaces-vs-alternatives",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-label-printers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-power-centers-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "ownership"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-power-centers-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-power-centers-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/desktop-power-centers-vs-alternatives",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ergonomic-kneeling-chairs-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/ergonomic-split-keyboards-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "workflow"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/fido-hardware-security-keys-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/flatbed-document-scanners-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "fit",
+        "ownership"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/heavy-monitor-arm-weight-and-pivot-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/home-office-acoustic-panels-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "fit",
+        "workflow"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/key-light-for-glasses-glare-placement",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/macbook-dual-monitor-dock-chip-compatibility-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-arm-compatibility-checklist",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-color-calibrators-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-mounted-key-light-vs-desk-light",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monitor-privacy-screens-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/monochrome-laser-printers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-call-headsets-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-call-headsets-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-call-headsets-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-call-headsets-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-call-headsets-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-footrests-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/office-paper-shredders-vs-alternatives",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/productivity-mice-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "workflow",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/standing-desk-anti-fatigue-mats-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "ownership",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/thinkcentre-m720q-upgrade-compatibility-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/thinkcentre-m920q-upgrade-compatibility-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/thinkcentre-m920x-upgrade-compatibility-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/thunderbolt-kvm-docks-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "workflow"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-cable-trays-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-cable-trays-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-cable-trays-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-drawers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/under-desk-keyboard-trays-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/usb-c-dock-vs-monitor-hub-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/usb-condenser-microphones-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/usb-document-cameras-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/vertical-laptop-stands-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/vertical-mice-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "fit"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/video-call-setup-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/walking-pad-desk-measurement-checklist",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/walking-pad-speed-monitor-stability-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/guides/xlr-office-microphones-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "fit",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/benq-screenbar-halo",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/insta360-link-2-webcam",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/plugable-usbc-6950pdz-displaylink-dock",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://homeoffice.madabase.com/reviews/uplift-v3-standing-desk",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/best/arris-s33-vs-motorola-mb8611-vs-hitron-coda56",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/best/best-cable-modems-for-xfinity-spectrum-cox",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/best/best-deco-wifi-7-mesh-for-wired-backhaul",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/best/best-mesh-wifi-for-2-5gbps-internet",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/best/best-mesh-wifi-for-apartments-and-homes",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/best/tp-link-tl-sg1005p-vs-tl-sg108pe-vs-netgear-gs308epp",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/guides/5-port-vs-8-port-2-5gbe-switch",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/guides/cable-modem-2-5g-port-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/guides/deco-wifi-7-model-number-buyer-checklist",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/guides/deco-wifi-7-single-unit-vs-two-pack",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/guides/direct-attach-copper-cables-vs-alternatives",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/ethernet-keystone-jacks-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/ethernet-patch-panels-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/ethernet-surge-protectors-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/fiber-media-converters-vs-alternatives",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/hardware-firewall-appliances-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/hardware-firewall-appliances-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/hardware-firewall-appliances-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/home-network-racks-vs-alternatives",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/managed-vs-unmanaged-poe-switch-home-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/guides/mobile-hotspots-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/moca-2-5-vs-ethernet-run-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/guides/moca-network-adapters-vs-alternatives",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/moca-splitter-filter-checklist",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/guides/outdoor-wifi-access-points-vs-alternatives",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/poe-extenders-vs-alternatives",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/poe-network-video-recorders-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/poe-switch-for-home-cameras-and-access-points-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/guides/poe-switch-power-budget-calculator-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/guides/powerline-network-adapters-vs-alternatives",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/guides/router-placement-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/guides/structured-media-enclosures-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/reviews/amazon-eero-7-mesh-wifi-router",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/reviews/amazon-eero-pro-7-mesh-wifi-router",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://network.madabase.com/reviews/apc-back-ups-router-modem-bundle",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/reviews/cyberpower-sl700u-router-ups",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/reviews/netgear-gs308epp-poe-switch",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/reviews/netgear-ms305-2-5g-switch",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/reviews/netgear-orbi-970-wifi-7-mesh",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/reviews/sabrent-nt-25ga-2-5g-usb-c-ethernet-adapter",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/reviews/tp-link-be400-wifi-7-router",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/reviews/tp-link-tl-sg1005p-poe-switch",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/reviews/tp-link-tl-sg105-m2-2-5g-switch",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/reviews/tp-link-tl-sg108pe-poe-switch",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://network.madabase.com/reviews/ugreen-revodok-usb-c-gigabit-ethernet-hub",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://pets.madabase.com/best/best-pet-cameras-for-apartments",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/best/furbo-360-vs-wyze-cam-pan-v3-for-pets",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/air-purifier-pet-hair-dander-odor-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/air-purifier-pet-odor-source-control-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/air-purifier-placement-near-litter-box",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/airtag-pet-collar-holders-setup-and-daily-workflow",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/apartment-litter-odor-control-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/automatic-aquarium-feeders-setup-and-daily-workflow",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/cat-trees-and-towers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/collapsible-wire-dog-crates-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-car-seat-covers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-exercise-pens-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/dog-life-jackets-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/furbo-360-placement-height-and-wifi-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/furbo-360-treat-size-and-jam-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/interactive-puzzle-feeders-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/large-dog-water-fountains-vs-alternatives",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/levoit-vital-200s-p-filter-cost-and-maintenance",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/microchip-pet-doors-vs-alternatives",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/microchip-pet-feeders-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "ownership",
+        "workflow"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/microchip-pet-feeders-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/microchip-pet-feeders-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/motorized-smart-pet-doors-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "ownership"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/motorized-smart-pet-doors-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/motorized-smart-pet-doors-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/motorized-smart-pet-doors-vs-alternatives",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/open-top-self-cleaning-litter-boxes-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/open-top-self-cleaning-litter-boxes-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/open-top-self-cleaning-litter-boxes-setup-and-daily-workflow",
+      "edits": 2,
+      "secondPass": false,
+      "sections": [
+        "ownership"
+      ],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-carrier-backpacks-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-dryers-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-dryers-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-dryers-setup-and-daily-workflow",
+      "edits": 2,
+      "secondPass": false,
+      "sections": [
+        "ownership"
+      ],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-clippers-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-clippers-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-clippers-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-clippers-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-vacuum-tools-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "ownership",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-vacuum-tools-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-hair-vacuum-tools-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-nail-grinders-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-nail-grinders-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-nail-grinders-setup-and-daily-workflow",
+      "edits": 2,
+      "secondPass": false,
+      "sections": [
+        "ownership"
+      ],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pet-strollers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/pressure-mounted-pet-gates-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/rfid-feeder-vs-microchip-feeder-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://pets.madabase.com/guides/robot-vacuums-for-pet-hair-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/slow-feeder-dog-bowls-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/smart-bird-feeders-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "ownership",
+        "workflow"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/smart-bird-feeders-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/smart-bird-feeders-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/soft-sided-pet-carriers-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/soft-sided-pet-carriers-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/soft-sided-pet-carriers-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/soft-sided-pet-carriers-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/soft-sided-pet-carriers-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/top-entry-litter-boxes-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "workflow",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/top-entry-litter-boxes-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/top-entry-litter-boxes-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/treat-dispensing-pet-cameras-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "ownership",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/treat-dispensing-pet-cameras-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/treat-dispensing-pet-cameras-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/vehicle-pet-restraints-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/vehicle-pet-restraints-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/vehicle-pet-restraints-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/vehicle-pet-restraints-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/vehicle-pet-restraints-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wet-food-automatic-feeders-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wet-food-automatic-feeders-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wet-food-automatic-feeders-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wet-food-automatic-feeders-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wet-food-automatic-feeders-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/guides/wireless-pump-pet-fountains-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "fit",
+        "ownership",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://pets.madabase.com/reviews/litter-genie-plus-pail",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://pets.madabase.com/reviews/wyze-cam-pan-v3-pet-camera",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/aqara-t1-vs-yolink-bulldog-vs-moen-flo",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/aqara-vs-govee-vs-xsense-vs-yolink-leak-sensors",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/best-smart-water-shutoff-valves-retrofit-inline",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/best-tapo-matter-smart-plug-for-energy-or-compact-control",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/best-water-leak-sensors-for-sinks-water-heaters",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/best/matter-starter-kit-hub-sensor-smart-plug",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/apple-home-key-smart-lock-buying-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/floodlight-security-cameras-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "ownership"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/ikea-parasoll-vs-myggbett-zigbee-matter-thread",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/indoor-air-quality-monitors-buying-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/indoor-air-quality-monitors-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/indoor-air-quality-monitors-setup-and-daily-workflow",
+      "edits": 2,
+      "secondPass": true,
+      "sections": [
+        "ownership"
+      ],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/indoor-air-quality-monitors-vs-alternatives",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/indoor-security-cameras-buying-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/indoor-security-cameras-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/indoor-security-cameras-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/indoor-security-cameras-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/indoor-security-cameras-vs-alternatives",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/leak-sensor-to-water-shutoff-automation-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-hubs-bridges-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-hubs-bridges-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-hubs-bridges-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-smart-bulbs-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/matter-smart-lock-controller-checklist",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/mmwave-presence-sensors-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "ownership"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/mmwave-presence-sensors-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/mmwave-presence-sensors-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/outdoor-security-cameras-buying-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/outdoor-security-cameras-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/outdoor-security-cameras-setup-and-daily-workflow",
+      "edits": 2,
+      "secondPass": true,
+      "sections": [
+        "ownership"
+      ],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/outdoor-smart-plugs-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "fit",
+        "ownership",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/robot-lawn-mowers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/robot-mops-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "fit"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/robot-vacuums-buying-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [
+        "fit",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/robot-vacuums-setup-and-daily-workflow",
+      "edits": 2,
+      "secondPass": false,
+      "sections": [
+        "ownership"
+      ],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-air-purifiers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-aroma-diffusers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-blind-motors-buying-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-blind-motors-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-blind-motors-setup-and-daily-workflow",
+      "edits": 2,
+      "secondPass": true,
+      "sections": [
+        "ownership"
+      ],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-blind-motors-vs-alternatives",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-ceiling-fan-controllers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-contact-sensors-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "ownership",
+        "workflow"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-countertop-composters-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-curtain-motors-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "fit",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-dehumidifiers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-dimmer-switches-buying-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [
+        "ownership"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-dimmer-switches-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-dimmer-switches-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-dimmer-switches-vs-alternatives",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-electric-kettles-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-floor-vents-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-home-sirens-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "fit"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-hose-faucet-timers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-humidifiers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-indoor-gardens-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-irrigation-controllers-buying-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [
+        "ownership"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-irrigation-controllers-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-irrigation-controllers-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-irrigation-controllers-vs-alternatives",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-light-strips-buying-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [
+        "ownership",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-light-strips-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-light-strips-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-lock-door-fit-hub-compatibility",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-lock-wifi-vs-matter-thread-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-motion-sensors-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "workflow"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-motion-sensors-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-motion-sensors-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-peephole-cameras-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-power-strips-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "ownership",
+        "workflow",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-scene-buttons-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "workflow"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-smoke-co-alarms-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-speakers-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [
+        "ownership",
+        "workflow"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-tower-fans-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-wall-switches-buying-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [
+        "ownership",
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-wall-switches-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-wall-switches-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-water-shutoff-valve-fit-checklist",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-water-shutoff-valves-buying-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-water-shutoff-valves-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-water-shutoff-valves-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-water-shutoff-valves-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-water-shutoff-valves-vs-alternatives",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/smart-window-air-conditioners-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/tapo-p110m-aqara-hub-m3-pairing",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/tapo-p110m-matter-vs-tapo-integration",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/temperature-humidity-sensors-buying-guide",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/temperature-humidity-sensors-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/temperature-humidity-sensors-vs-alternatives",
+      "edits": 1,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/water-leak-sensor-placement-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/whole-home-energy-monitors-buying-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [
+        "comparison"
+      ],
+      "intro": true,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/whole-home-energy-monitors-compatibility-and-fit-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/whole-home-energy-monitors-ownership-cost-and-maintenance",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/whole-home-energy-monitors-setup-and-daily-workflow",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": false
+    },
+    {
+      "url": "https://smarthome.madabase.com/guides/wifi-vs-zigbee-vs-lora-water-leak-sensor-guide",
+      "edits": 1,
+      "secondPass": true,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/meross-msg100-homekit-garage-door-opener",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/moen-flo-900-001-smart-water-shutoff",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/yale-assure-lock-2-touch-fingerprint",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    },
+    {
+      "url": "https://smarthome.madabase.com/reviews/yolink-x3-bulldog-valve-controller",
+      "edits": 0,
+      "secondPass": false,
+      "sections": [],
+      "intro": false,
+      "example": true
+    }
+  ]
+}

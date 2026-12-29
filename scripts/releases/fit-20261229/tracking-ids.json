@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-27",
+  "source": "https://affiliate-program.amazon.com/home/account/tag/manage",
+  "store": "madabase-20",
+  "observed": [
+    "madabasebaby-20",
+    "madabasenet-20",
+    "madabaseoffice-20",
+    "madabasepets-20",
+    "madabasesmart-20"
+  ],
+  "activePlacements": {
+    "madabasebaby-20": 574,
+    "madabasesmart-20": 629,
+    "madabaseoffice-20": 633,
+    "madabasepets-20": 568,
+    "madabasenet-20": 420
+  },
+  "mode": "Matched new HTML with Associates tracking IDs observed on December 27. No purchase or commission test.",
+  "placementCheck": "2026-12-29"
+}

@@ -1,0 +1,197 @@
+{
+  "out": [
+    {
+      "site": "",
+      "path": "/",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "network",
+      "path": "/",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "smarthome",
+      "path": "/",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "baby",
+      "path": "/",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "pet",
+      "path": "/",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "homeoffice",
+      "path": "/",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "network",
+      "path": "/?shop_task=access-point&shop_q=NWA55BE#choose-products",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "network",
+      "path": "/categories/wired",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "smarthome",
+      "path": "/guides/tapo-p125m-vs-p110m",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "network",
+      "path": "/guides/deco-be63-ethernet-backhaul-setup?free=1&nodes=2&wired=1&poe=0&watts=0#port-plan",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "smarthome",
+      "path": "/guides/matter-controller-vs-thread-border-router?device=IKEA+MYGGBETT&platform=Home+Assistant#platform-plan",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "homeoffice",
+      "path": "/compatibility/mini-pcs",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "homeoffice",
+      "path": "/compatibility/mini-pcs?tiny=m70q-gen2#tiny-list",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "pets",
+      "path": "/guides/rfid-feeder-vs-microchip-feeder-guide",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "baby",
+      "path": "/reviews/hatch-rest-sound-machine",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "network",
+      "path": "/guides/netgear-gs908e-review",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "site": "",
+      "path": "/",
+      "width": 1280,
+      "overflow": 0
+    },
+    {
+      "site": "network",
+      "path": "/",
+      "width": 1280,
+      "overflow": 0
+    },
+    {
+      "site": "smarthome",
+      "path": "/",
+      "width": 1280,
+      "overflow": 0
+    },
+    {
+      "site": "baby",
+      "path": "/",
+      "width": 1280,
+      "overflow": 0
+    },
+    {
+      "site": "pet",
+      "path": "/",
+      "width": 1280,
+      "overflow": 0
+    },
+    {
+      "site": "homeoffice",
+      "path": "/",
+      "width": 1280,
+      "overflow": 0
+    },
+    {
+      "site": "network",
+      "path": "/?shop_task=access-point&shop_q=NWA55BE#choose-products",
+      "width": 1280,
+      "overflow": 0
+    },
+    {
+      "site": "network",
+      "path": "/categories/wired",
+      "width": 1280,
+      "overflow": 0
+    },
+    {
+      "site": "smarthome",
+      "path": "/guides/tapo-p125m-vs-p110m",
+      "width": 1280,
+      "overflow": 0
+    },
+    {
+      "site": "network",
+      "path": "/guides/deco-be63-ethernet-backhaul-setup?free=1&nodes=2&wired=1&poe=0&watts=0#port-plan",
+      "width": 1280,
+      "overflow": 0
+    },
+    {
+      "site": "smarthome",
+      "path": "/guides/matter-controller-vs-thread-border-router?device=IKEA+MYGGBETT&platform=Home+Assistant#platform-plan",
+      "width": 1280,
+      "overflow": 0
+    },
+    {
+      "site": "homeoffice",
+      "path": "/compatibility/mini-pcs",
+      "width": 1280,
+      "overflow": 0
+    },
+    {
+      "site": "homeoffice",
+      "path": "/compatibility/mini-pcs?tiny=m70q-gen2#tiny-list",
+      "width": 1280,
+      "overflow": 0
+    },
+    {
+      "site": "pets",
+      "path": "/guides/rfid-feeder-vs-microchip-feeder-guide",
+      "width": 1280,
+      "overflow": 0
+    },
+    {
+      "site": "baby",
+      "path": "/reviews/hatch-rest-sound-machine",
+      "width": 1280,
+      "overflow": 0
+    },
+    {
+      "site": "network",
+      "path": "/guides/netgear-gs908e-review",
+      "width": 1280,
+      "overflow": 0
+    }
+  ],
+  "errors": []
+}

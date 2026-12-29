@@ -1,0 +1,16 @@
+{
+  "mobile": {
+    "checked": 656,
+    "pages": 211,
+    "width": 390,
+    "failed": [],
+    "build": "dH3sYOIneh_Ndu9O852mp"
+  },
+  "desktop": {
+    "checked": 656,
+    "pages": 211,
+    "width": 1280,
+    "failed": [],
+    "build": "dH3sYOIneh_Ndu9O852mp"
+  }
+}

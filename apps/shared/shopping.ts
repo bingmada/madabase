@@ -106,6 +106,6 @@ export function shoppingComparisonRows(choices: ShoppingChoice[]) {
       if(choices.some(c => c.attributes.some(a => a.key === key)))rows.push({key,label,values:choices.map(c => c.attributes.find(a => a.key === key)?.value || "Not established in this model’s guide")});
     }
   }
-  rows.push({key:"price",label:"Price tier",values:choices.map(c => `${c.priceBand} · check current seller total`)});
+  rows.push({key:"price",label:"Price tier",values:choices.map(c => !c.priceBand ? "Tier not documented" : `${c.priceBand} · check current seller total`)});
   return rows;
 }

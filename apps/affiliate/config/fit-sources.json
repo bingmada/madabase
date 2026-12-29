@@ -1,0 +1,242 @@
+{
+  "smart-countertop-composters-buying-guide": {
+    "label": "EPA · Home composting",
+    "url": "https://www.epa.gov/recycle/composting-home",
+    "title": "Where will tomorrow’s scraps go?",
+    "body": "Before buying a countertop unit, ask the local collection service whether it accepts the processed output. Drying scraps and producing finished compost are different jobs."
+  },
+  "smart-floor-lamps-buying-guide": {
+    "label": "US Department of Energy · LED basics",
+    "url": "https://www.energy.gov/cmei/ssl/led-basics",
+    "title": "Map the reading chair",
+    "body": "Mark the lamp base on the floor and check the sight line from the chair. A shade that hides the LED when you stand may expose it when you sit."
+  },
+  "smart-indoor-gardens-buying-guide": {
+    "label": "University of Minnesota Extension · Indoor plant lighting",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants",
+    "title": "Full-grown height matters",
+    "body": "Compare the distance from the planting deck to the raised light with the mature height of the tallest crop. Tall herbs can shade the next row."
+  },
+  "smart-landscape-spotlights-buying-guide": {
+    "label": "DarkSky · Outdoor light principles",
+    "url": "https://darksky.org/app/uploads/2023/09/Five-Lighting-Principles-5.5x8.5inchbleed-08-2023.pdf#page=1",
+    "title": "Aim from the far side of the property",
+    "body": "Check the beam from the neighbor’s side of the fence. Lowering the angle may do more for glare than reducing brightness in the app."
+  },
+  "smart-pathway-lights-buying-guide": {
+    "label": "DarkSky · Outdoor light principles",
+    "url": "https://darksky.org/app/uploads/2023/09/Five-Lighting-Principles-5.5x8.5inchbleed-08-2023.pdf#page=1",
+    "title": "Walk towards the light",
+    "body": "Try one position on a bend before repeating the spacing down the path. The source should stay out of view while the edge of the path remains visible."
+  },
+  "smart-peephole-cameras-buying-guide": {
+    "label": "FTC · Home camera security",
+    "url": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras",
+    "title": "Who keeps the footage?",
+    "body": "List every person who should see the door and check how to remove one account. A shared password makes that change unnecessarily difficult."
+  },
+  "smart-radiator-valves-buying-guide": {
+    "label": "Energy Saving Trust · Heating controls",
+    "url": "https://energysavingtrust.org.uk/take-control-your-heating-home/",
+    "title": "Which room calls for heat?",
+    "body": "Ask the installer what happens when the main thermostat is satisfied but the radiator in another room still needs heat. The answer depends on the installed controls."
+  },
+  "smart-recessed-lights-buying-guide": {
+    "label": "US Department of Energy · LED basics",
+    "url": "https://www.energy.gov/cmei/ssl/led-basics",
+    "title": "One fitting before a ceiling full",
+    "body": "Ask for an exact trim, housing and control match. Compare the beam on a wall at the intended spacing before specifying a full room."
+  },
+  "smart-sous-vide-cookers-buying-guide": {
+    "label": "USDA National Agricultural Library · Sous vide research",
+    "url": "https://www.nal.usda.gov/research-tools/food-safety-research-projects/investigation-and-determination-safe-guidelines-sous",
+    "title": "Keep the cooking instructions separate",
+    "body": "An app timer cannot validate a process for a particular thickness, food or storage plan. Use a validated procedure for the actual food. This comparison covers equipment only."
+  },
+  "smart-table-lamps-buying-guide": {
+    "label": "US Department of Energy · LED basics",
+    "url": "https://www.energy.gov/cmei/ssl/led-basics",
+    "title": "Try the bedside switch",
+    "body": "Check whether a physical control remains reachable and whether power restoration brings the lamp back at its previous brightness."
+  },
+  "smart-under-cabinet-lights-buying-guide": {
+    "label": "US Department of Energy · LED basics",
+    "url": "https://www.energy.gov/cmei/ssl/led-basics",
+    "title": "Test against the countertop finish",
+    "body": "A strip hidden by the cabinet lip can still reflect in polished stone. Mock up the diffuser position above the working edge before choosing lengths."
+  },
+  "acoustic-desk-dividers-buying-guide": {
+    "label": "NIOSH · Engineering controls for noise",
+    "url": "https://www.cdc.gov/niosh/noise/prevent/engineering.html",
+    "title": "Find the direct sound path",
+    "body": "Have a colleague speak from the next seat. A low panel may hide a screen yet leave an uninterrupted path between speaker and microphone."
+  },
+  "desk-cable-grommets-buying-guide": {
+    "label": "OSHA · Workstation desk layout",
+    "url": "https://www.osha.gov/etools/computer-workstations/components/desks/",
+    "title": "Size the opening for the largest plug",
+    "body": "Pass the widest molded connector through a paper template. Measure the clear gap with the insert fitted and check for a crossbar below."
+  },
+  "desk-cable-sleeves-buying-guide": {
+    "label": "OSHA · Workstation desk layout",
+    "url": "https://www.osha.gov/etools/computer-workstations/components/desks/",
+    "title": "Follow the desk through its travel",
+    "body": "Move an adjustable desk through its full range before bundling. Mark the slack required where the moving top meets stationary equipment."
+  },
+  "desktop-computer-speakers-buying-guide": {
+    "label": "NIOSH · Engineering controls for noise",
+    "url": "https://www.cdc.gov/niosh/noise/prevent/engineering.html",
+    "title": "Listen from the next desk",
+    "body": "Play a spoken passage at a level you can understand. If it disrupts the adjacent seat, move the speakers closer before paying for higher output."
+  },
+  "desktop-file-organizers-buying-guide": {
+    "label": "OSHA · Workstation desk layout",
+    "url": "https://www.osha.gov/etools/computer-workstations/components/desks/",
+    "title": "Count active folders",
+    "body": "Separate this week’s files from archives. Keep a sample folder open on the desk and allow enough clearance to lift it without hitting the monitor."
+  },
+  "desktop-shelf-systems-buying-guide": {
+    "label": "OSHA · Workstation desk layout",
+    "url": "https://www.osha.gov/etools/computer-workstations/components/desks/",
+    "title": "Measure the space you lose",
+    "body": "Mark the depth of the shelf feet and compare the remaining surface with the keyboard, wrist space and an open notebook."
+  },
+  "four-k-webcams-buying-guide": {
+    "label": "Logitech · BRIO 4K troubleshooting",
+    "url": "https://hub.sync.logitech.com/brio/post/how-come-i-m-not-seeing-4k-resolution-with-my-brio-rlCggkspZGmmvMQ",
+    "title": "Trace the capture path",
+    "body": "Check capture in the camera app first and then in your usual meeting app. A lower meeting resolution can persist even with a 4K camera. Logitech’s example applies to BRIO."
+  },
+  "laptop-cooling-pads-buying-guide": {
+    "label": "Apple Support · Notebook operating temperature",
+    "url": "https://support.apple.com/en-la/102336",
+    "title": "Locate the actual vents",
+    "body": "Compare fan positions with your laptop’s intake layout. Follow the computer maker’s airflow guidance. Apple’s example applies to Mac notebooks."
+  },
+  "monitor-privacy-screens-buying-guide": {
+    "label": "OSHA · Monitor placement",
+    "url": "https://www.osha.gov/etools/computer-workstations/components/monitors",
+    "title": "Check straight-on readability",
+    "body": "Set the display to its normal working angle. If text becomes hard to read from your own seat, a narrower viewing cone may cost more than it helps."
+  },
+  "office-printer-stands-buying-guide": {
+    "label": "CPSC · Furniture tip-over prevention",
+    "url": "https://www.cpsc.gov/s3fs-public/GetOnTopofItBeforeTheyDoPub250_05-2019en.pdf#page=1",
+    "title": "Allow for the open tray",
+    "body": "Measure the printer in its working position with paper loaded. Verify the stand’s rated load and stability instructions before moving equipment onto it."
+  },
+  "rolling-file-cabinets-buying-guide": {
+    "label": "CPSC · Furniture tip-over prevention",
+    "url": "https://www.cpsc.gov/s3fs-public/GetOnTopofItBeforeTheyDoPub250_05-2019en.pdf#page=1",
+    "title": "Look beyond the wheel brakes",
+    "body": "Check drawer interlocks and the maker’s anti-tip instructions. A cabinet that stays in place can still tip when a loaded drawer opens."
+  },
+  "under-desk-pedal-exercisers-buying-guide": {
+    "label": "OSHA · Workstation leg clearance",
+    "url": "https://www.osha.gov/etools/computer-workstations/components/desks/",
+    "title": "Measure the top of the pedal stroke",
+    "body": "Check knee clearance at the highest point while wearing your normal shoes. Raising the chair to compensate may put the keyboard too low."
+  },
+  "vesa-monitor-adapters-buying-guide": {
+    "label": "Ergotron · VESA mounting patterns",
+    "url": "https://www.ergotron.com/en-ca/support/vesa-standard",
+    "title": "Match both faces",
+    "body": "Draw the hole spacing on the display and the mount separately. Include the adapter in the load and check for a recessed back or blocked ports."
+  },
+  "webcam-key-lights-buying-guide": {
+    "label": "OSHA · Screen positioning",
+    "url": "https://www.osha.gov/etools/computer-workstations/components/monitors",
+    "title": "Look for two reflections",
+    "body": "Check a dark screen and a live camera preview. A lamp that clears the monitor can still reflect in glasses when you look down to read notes."
+  },
+  "industrial-ethernet-switches-buying-guide": {
+    "label": "TP-Link · IES206G installation specifications",
+    "url": "https://static.tp-link.com/upload/product-overview/2026/202612/20261211/IES206G%28UN%291.0_Datasheet.pdf#page=1",
+    "title": "Allow for rail and terminal space",
+    "body": "Compare the enclosure’s usable depth with the switch, connector projection and cable bend. The data sheet is an example of what to request for your exact revision."
+  },
+  "waterproof-rj45-couplers-buying-guide": {
+    "label": "Fluke Networks · Industrial Ethernet cabling",
+    "url": "https://www.flukenetworks.com/blog/cabling-chronicles/closer-look-industrial-ethernet-cables",
+    "title": "Check the gland opening",
+    "body": "Measure the jacket outside diameter and the molded boot separately. A cable can fit the seal while its plug cannot pass through the housing. Check the complete assembly rating."
+  },
+  "baby-wipe-dispensers-buying-guide": {
+    "label": "FDA · Disposable wipes",
+    "url": "https://www.fda.gov/cosmetics/cosmetic-products/disposable-wipes",
+    "title": "Read the refill label",
+    "body": "Check storage directions before taking wipes out of their original package. Save the lot code and confirm that the dispenser closes without pinching the next sheet."
+  },
+  "childproof-refrigerator-locks-buying-guide": {
+    "label": "CPSC · Childproofing the home",
+    "url": "https://www.cpsc.gov/safety-education/safety-guides/kids-and-babies/Childproofing-Your-Home",
+    "title": "Check the closed door",
+    "body": "Trace where the latch would sit with the gasket fully seated. Confirm adult access and continued closure after use. No latch replaces supervision."
+  },
+  "high-chair-floor-mats-buying-guide": {
+    "label": "American Academy of Pediatrics · Kitchen safety",
+    "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Kitchen-Safety.aspx",
+    "title": "Check the chair footprint",
+    "body": "Outline all chair feet and the route to the sink. Keep the mat edge out of the walking path and follow the chair maker’s surface requirements."
+  },
+  "silicone-feeding-placemats-buying-guide": {
+    "label": "CDC · Cleaning infant feeding equipment",
+    "url": "https://www.cdc.gov/hygiene/about/clean-sanitize-store-infant-feeding-items.html",
+    "title": "Inspect the underside",
+    "body": "Turn the mat over after a meal. If the underside has channels or a suction rim, allow room to wash and air-dry both faces."
+  },
+  "stroller-cup-holders-buying-guide": {
+    "label": "UPPAbaby · Cup holder compatibility",
+    "url": "https://uppababy.com/accessories/strollers-accessories/stroller-cup-holder/",
+    "title": "Use the stroller’s model year",
+    "body": "Check the frame name and generation in the accessory list, then confirm the folding procedure. The linked example covers UPPAbaby frames only."
+  },
+  "toddler-step-stools-buying-guide": {
+    "label": "American Academy of Pediatrics · Kitchen safety",
+    "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Kitchen-Safety.aspx",
+    "title": "Look from the new height",
+    "body": "Recheck what the child could reach from the top step. Relocate the stool if that includes heat, sharp tools or cleaners."
+  },
+  "hands-free-dog-leashes-buying-guide": {
+    "label": "Ruffwear · Roamer leash configurations",
+    "url": "https://ruffwear.com/products/roamer-bungee-dog-leash",
+    "title": "Allow for extension",
+    "body": "Compare relaxed and extended lengths with the width of the path. If you need close control in a crowd, check that you can easily reach a handhold."
+  },
+  "collapsible-travel-pet-bowls-buying-guide": {
+    "label": "CDC · Cleaning pet supplies",
+    "url": "https://www.cdc.gov/healthy-pets/about/cleaning-and-disinfecting-pet-supplies.html",
+    "title": "Unfold it at the sink",
+    "body": "Inspect each fold for trapped residue. Leave enough time for the creases to dry before stowing the bowl in a sealed pack."
+  },
+  "dog-paw-washers-buying-guide": {
+    "label": "Washington State University · Bathing a dog",
+    "url": "https://hospital.vetmed.wsu.edu/2021/11/10/bathing-your-dog/",
+    "title": "Does the paw fit comfortably?",
+    "body": "Compare the opening with the widest part of the paw. Stop if insertion requires force. A damp cloth may be easier for an animal that dislikes being handled."
+  },
+  "quick-dry-dog-towels-buying-guide": {
+    "label": "Washington State University · Bathing a dog",
+    "url": "https://hospital.vetmed.wsu.edu/2021/11/10/bathing-your-dog/",
+    "title": "Plan the second towel",
+    "body": "Lay one towel where the dog steps out and keep the drying towel within reach. Compare unfolded dimensions with the area you actually need to cover."
+  },
+  "aquarium-led-lights-buying-guide": {
+    "label": "Aqueon · Aquarium lighting ranges",
+    "url": "https://www.aqueon.com/products/lighting",
+    "title": "Measure the span between supports",
+    "body": "Note the lid openings and the distance between mounting points. Check the fixture’s intended tank type alongside the needs of your particular plants and animals."
+  },
+  "portable-dog-water-bottles-buying-guide": {
+    "label": "CDC · Cleaning pet supplies",
+    "url": "https://www.cdc.gov/healthy-pets/about/cleaning-and-disinfecting-pet-supplies.html",
+    "title": "Where does unused water go?",
+    "body": "Trace the path back to the reservoir. Check whether you can remove and clean the valve and gasket after a walk."
+  },
+  "dog-bath-sprayers-buying-guide": {
+    "label": "Washington State University · Bathing a dog",
+    "url": "https://hospital.vetmed.wsu.edu/2021/11/10/bathing-your-dog/",
+    "title": "Check reach at floor level",
+    "body": "Measure from the connection point to the far side of the bathing area. Confirm that you can stop the flow without leaving the dog unattended."
+  }
+}

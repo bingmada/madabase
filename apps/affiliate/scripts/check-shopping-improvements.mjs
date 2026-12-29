@@ -23,7 +23,7 @@ for(const site of ['homeoffice','network','smarthome','baby','pet']){const resul
 assert.equal(librarySearch('network',{query:'eero Pro 7',kind:'product'}).items.filter(x=>x.title.includes('Pro 7')).length,1);
 assert.equal(librarySearch('network',{query:'zzzz-no-model-982376'}).total,0);
 assert.ok(librarySearch('baby',{category:'feeding'}).items.every(x=>x.category==='feeding'));
-const b={eventType:'shopping_filter',site:'main',path:'/',releaseId:'shopping-20261205',sessionId:'12345678-1234-4234-8234-123456789012',device:'desktop',channel:'search',source:'bing',campaign:'',productSlug:'',merchant:''};
+const b={eventType:'shopping_filter',site:'main',path:'/',releaseId:'shopping-20261229',sessionId:'12345678-1234-4234-8234-123456789012',device:'desktop',channel:'search',source:'bing',campaign:'',productSlug:'',merchant:''};
 for(const position of ['mesh-pack:all','mesh-pack:2','mesh-10g:2'])assert.ok(validateShoppingEvent({...b,position},'madabase.com',choices));
 for(const position of ['mesh-pack:99','mesh-10g:0','mesh-10g:private'])assert.equal(validateShoppingEvent({...b,position},'madabase.com',choices),undefined);
 console.log(JSON.stringify({passed:true,meshModels:mesh.length,knownTwo10GModels:two.length,unknownRetailPacksExcluded:true,urlStateRoundTrip:true,maxThreeAndUnknownRejected:true,compactLibraryAllSites:true,strictEventPositions:true}));

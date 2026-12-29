@@ -1,3 +1,4 @@
+import { extraModels } from "../../shared/setups/catalog";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowDown, ArrowRight, ArrowUpRight, ArrowLeft } from "lucide-react";
@@ -45,7 +46,7 @@ export function RoomCover({
           </div>
         </div>
         <a className="st-textLink viewGear" href="#choose-products">
-          All {choices.length} models <ArrowDown size={18} />
+          All {choices.length + extraModels(site.key).length} models <ArrowDown size={18} />
         </a>
       </div>
       <RoomShowcase
@@ -53,6 +54,10 @@ export function RoomCover({
         zone={scene.zone}
         spots={spots}
       />
+      <div className="st-links"><Link href="/setups">Find a setup →</Link><a href="#choose-products">Filter &amp; compare ↓</a><a href="#guides">Troubleshoot ↓</a>
+        {network&&<Link href="/guides/deco-be63-ethernet-backhaul-setup#port-plan">Draw a LAN plan →</Link>}
+        {site.key==="smarthome"&&<Link href="/guides/matter-controller-vs-thread-border-router#platform-plan">Check your hub →</Link>}
+      </div>
       <nav aria-label="Questions to check before buying" className="helpRail">
         {scene.resources.map(([label, question, path, hint]) => (
           <Link href={path} key={path}>

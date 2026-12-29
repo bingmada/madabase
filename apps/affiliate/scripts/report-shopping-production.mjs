@@ -27,7 +27,7 @@ try{
      AND o."productSlug"=c.site||':'||c."productSlug"
      AND c.path='/reviews/'||c."productSlug" AND c."createdAt">=o."createdAt") AS matched
    FROM e o LEFT JOIN first_view v USING ("sessionId",site,path)
-   WHERE o."releaseId"='decision-20261217'
+   WHERE o."releaseId" IN ('decision-20261217','decision-20261229')
  )
  SELECT site,path,entry,channel,source,campaign,device,
    count(DISTINCT "sessionId") FILTER(WHERE "eventType"='decision_view')::int AS views,
@@ -41,7 +41,7 @@ try{
    count(DISTINCT "sessionId") FILTER(WHERE "eventType"='shopping_model_open' AND matched AND "productSlug"='smarthome:tapo-p125m-matter-smart-plug')::int AS "p125mRetailer"
  FROM task_events GROUP BY 1,2,3,4,5,6,7 ORDER BY 1,2,3,4,5,6,7`,[start,end]);
  const decisions=await client.query(base+` SELECT site,path,"eventType",position,"productSlug",count(DISTINCT "sessionId")::int AS sessions
-   FROM e WHERE "releaseId"='decision-20261217' GROUP BY 1,2,3,4,5 ORDER BY 1,2,3,4,5`,[start,end]);
+   FROM e WHERE "releaseId" IN ('decision-20261217','decision-20261229') GROUP BY 1,2,3,4,5 ORDER BY 1,2,3,4,5`,[start,end]);
  const daily=await client.query(`SELECT to_char("createdAt",'YYYY-MM-DD') AS day,"eventType",COUNT(*)::int AS events,COUNT(DISTINCT "sessionId")::int AS sessions FROM "CommerceEvent" WHERE "createdAt">=($1::timestamptz AT TIME ZONE 'UTC') AND "createdAt"<($2::timestamptz AT TIME ZONE 'UTC') GROUP BY 1,2 ORDER BY 1,2`,[start,end]);
  await client.query("ROLLBACK");
  console.log(JSON.stringify({generatedAt:new Date().toISOString(),period:{start,end,endExclusive:true,timeZone:"UTC",timestampStorage:"UTC wall time; SQL boundaries and aggregate extrema explicitly converted"},readOnly:true,definitions:{scope:"First-party collected events, not verified humans or US visitors. Collection excludes known automation and QA, but does not prove all traffic human. No orders or revenue inferred.",attribution:"Matched click: same anonymous session, source, channel, device and canonical site:model; model open precedes retailer click within the interval. Direct content landings remain separate. Group participation overlaps and is not a closed conversion funnel.",versions:"Coverage includes release IDs; avoid treating different measurement versions or incomplete dates as directly comparable.",privacy:"Only aggregate counts; no raw sessions, IPs, referrers, search text or calculator answers."},decisionScope:"Session counts. Landing includes missing referrers. Keep unattributed and internal entries separate. Saves count copy success or file requests. Matched retailer requires an open of that exact model before its review-page click. No order, country, or completed download is inferred.",taskSessions:tasks.rows,decisionBreakdown:decisions.rows,coverage:coverage.rows,groups:groups.rows,daily:daily.rows},null,2));

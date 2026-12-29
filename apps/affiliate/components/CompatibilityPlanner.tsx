@@ -1,4 +1,5 @@
 "use client";
+import { CopyPlan } from "./PlanBench";
 import { ResearchLink } from "@/components/ResearchLink";
 import {trackShopping} from "../../../shared/shopping-analytics";
 import { TinyFruResolver } from "./TinyFruResolver";
@@ -77,6 +78,15 @@ export function CompatibilityPlanner({ topic, initialModel = "", purchaseOptions
   const [monitorId, setMonitorId] = useState("custom");
   const [task,setTask] = useState("");
   const [tinyModel,setTinyModel] = useState(initialModel);
+  useEffect(()=>{
+    if(topic!=="mini-pcs")return;
+    const model=new URLSearchParams(window.location.search).get("tiny");
+    if(model&&miniPcProfiles.some(x=>x.id===model)){
+      setTinyModel(model);
+      const field=formRef.current?.querySelector<HTMLSelectElement>('select[name="model"]');
+      if(field)field.value=model;
+    }
+  },[topic]);
   const tinyProfile = miniPcProfiles.find((model) => model.id === tinyModel);
   const tinyMemory: [string,string][] = [["-1","Not inspected"],["0","Empty"],...[4,8,16,32].filter((gb) => gb <= (tinyProfile?.validatedRamGb ?? 32)/2 && !(tinyProfile?.memoryGeneration === "DDR5" && gb < 8)).map((gb):[string,string] => [String(gb),`${gb}GB`])];
   const [selectedMac,setSelectedMac] = useState("");
@@ -196,6 +206,13 @@ export function CompatibilityPlanner({ topic, initialModel = "", purchaseOptions
       </fieldset>
     </form>
     {result ? <Result key={JSON.stringify(result)} result={result} purchaseOptions={purchaseOptions} /> : null}
+    {topic==="mini-pcs" && tinyProfile && <aside className="bench" id="tiny-list">
+      <h2>{tinyProfile.name} · parts checklist</h2>
+      <div className="path-map"><span>{tinyProfile.memoryGeneration} · {tinyProfile.validatedRamGb} GB documented</span><b>+</b><span>{tinyProfile.nvmeSlots} storage M.2</span><b>+</b><span>{tinyProfile.sataBays} SATA bay</span></div>
+      <p>{tinyProfile.note}</p>
+      <p>Record fitted modules, free slots and the appropriate cable and carrier. Confirm the as-built list at <a href="https://support.lenovo.com/us/en/parts-lookup">Lenovo Parts Lookup</a>. Only the model travels with this link. Exact part numbers stay private.</p>
+      <CopyPlan params={{tiny:tinyModel}} anchor="tiny-list"/>
+    </aside>}
     {topic === "mini-pcs" ? <TinyFruResolver key={tinyModel} modelId={tinyModel} /> : null}
     {comparison ? <section className="mt-6" id="dock-comparison" style={{scrollMarginTop:110}} tabIndex={-1} aria-label="Dock comparison results"><h3 className="text-xl font-bold">Compare all three docks with these same requirements</h3><p>{comparison.guidance}</p><p>Choose a route below to see its exact wiring, missing pieces and cost worksheet. A conflict or unknown result is a reason to hold that purchase.</p><div className="discovery-grid">{comparison.candidates.map(({id,name,result:candidate}) => <article className="discovery-card" key={id}><h3>{name}</h3><p><strong>{statusLabels[candidate.status]}</strong> · {candidate.title}</p><ul>{candidate.reasons.map((reason) => <li key={reason}>{reason}</li>)}</ul><button type="button" className="decision-button" onClick={() => chooseDock(id)}>Show checklist for {name}</button><p><a href={candidate.href}>Read exact model</a></p><PurchaseStep result={{...candidate,noBuy:comparison.noBuy}} options={purchaseOptions} position={`compatibility-comparison-${id}`} /></article>)}</div></section> : null}
     {!result && !comparison ? <p className="evidence-note mt-4">Choose your equipment and submit to see the result. No model is recommended before these checks.</p> : null}

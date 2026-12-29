@@ -159,3 +159,15 @@
   .su.su-finder .su-controls .su-filter button { flex:none; min-height:44px }
   .su.su-finder .su-controls { min-width:0; grid-template-columns:minmax(0,1fr) }
 }
+.su-extra .shop-compare-check,.su-extra summary {min-height:44px;cursor:pointer}
+.su-extra .shop-compare-check {display:flex;align-items:center;gap:.6rem}
+.su-extra .shop-compare-check input {inline-size:1.2rem;block-size:1.2rem}
+@media(max-width:640px){
+  #choose-products .shop-filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+  #choose-products .shop-filters label:has(input[type=search]){grid-column:1/-1}
+  #choose-products .shop-filters :is(input,select){max-width:100%;font-size:16px;min-width:0;min-height:44px}
+  #choose-products .shop-filters label{min-width:0;overflow-wrap:anywhere}
+  #choose-products .shop-filters select{text-overflow:ellipsis}
+  #choose-products .shop-heading h2{font-size:1.65rem}
+  .su-extra .su-projects{grid-template-columns:1fr}
+}

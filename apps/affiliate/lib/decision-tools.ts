@@ -233,12 +233,16 @@ export function checkWiring(a: Wiring) {
 
 export const plugs = {
   P110M: {
+    asin:"B0DKG52WQ4",
+    single:"https://www.tp-link.com/us/home-networking/smart-plug/tapo-p110m/v1%20%281-pack%29/",
     slug: "tapo-p110m-energy-monitoring-smart-plug",
     pack: 4,
     feature: "Energy monitoring",
     detail: "See usage history in Tapo.",
   },
   P125M: {
+    asin:"B0BXMNJDW3",
+    single:"https://www.tp-link.com/us/home-networking/smart-plug/tapo-p125m/v1.20%20%281-pack%29/",
     slug: "tapo-p125m-matter-smart-plug",
     pack: 3,
     feature: "Compact control",
@@ -284,7 +288,7 @@ export function pickPlug(need: Need, fit: boolean, count: number) {
           ".";
   return {
     id,
-    title: "Consider the " + id,
+    title: count === pack ? id + " · " + pack + " outlets" : id + " fits the job, check pack size",
     detail: plugs[id].detail + " " + budget,
   };
 }

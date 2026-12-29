@@ -1,0 +1,2884 @@
+{
+  "smart-light-strips-buying-guide": {
+    "check": "Draw the unlit gaps before paying for a longer strip.",
+    "to": [
+      "smart-light-strips-compatibility-and-fit-guide",
+      "smart-light-strips-setup-and-daily-workflow"
+    ]
+  },
+  "smart-light-strips-compatibility-and-fit-guide": {
+    "check": "Can the strip turn that corner without cutting across a segment?",
+    "to": [
+      "smart-light-strips-buying-guide",
+      "smart-light-strips-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-2",
+      "evidence": "smart-light-strips-buying-guide#guide-section-2",
+      "note": "AXMOTUT cut intervals conflict. Do not cut or power it using the L930-5 instructions.",
+      "prefix": "The AXMOTUT 2700 K / 9.8"
+    }
+  },
+  "smart-light-strips-setup-and-daily-workflow": {
+    "check": "Run a color change and a plain white scene before peeling off the backing.",
+    "to": [
+      "smart-light-strips-buying-guide",
+      "smart-light-strips-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-2",
+      "evidence": "smart-light-strips-buying-guide#guide-section-2",
+      "note": "AXMOTUT cut intervals conflict. Do not cut or power it using the L930-5 instructions.",
+      "prefix": "The AXMOTUT 2700 K / 9.8"
+    }
+  },
+  "smart-wall-switches-buying-guide": {
+    "check": "How many separate lights do you actually switch?",
+    "to": [
+      "smart-wall-switches-compatibility-and-fit-guide",
+      "smart-wall-switches-setup-and-daily-workflow"
+    ]
+  },
+  "smart-wall-switches-compatibility-and-fit-guide": {
+    "check": "Ask about each load and the wall box, even when the faceplate looks identical.",
+    "to": [
+      "smart-wall-switches-buying-guide",
+      "smart-wall-switches-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-2",
+      "evidence": "smart-wall-switches-buying-guide#guide-section-2",
+      "note": "NillWay’s electrical ratings conflict. Do not use the S505 wiring diagram for that switch.",
+      "prefix": "NillWay’s selected two-b"
+    }
+  },
+  "smart-wall-switches-setup-and-daily-workflow": {
+    "check": "Label each button by the light it controls before adding voice commands.",
+    "to": [
+      "smart-wall-switches-buying-guide",
+      "smart-wall-switches-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-2",
+      "evidence": "smart-wall-switches-buying-guide#guide-section-2",
+      "note": "NillWay’s electrical ratings conflict. Do not use the S505 wiring diagram for that switch.",
+      "prefix": "NillWay’s selected two-b"
+    }
+  },
+  "smart-dimmer-switches-buying-guide": {
+    "check": "Start with the lamps already fitted.",
+    "to": [
+      "smart-dimmer-switches-vs-alternatives",
+      "smart-dimmer-switches-compatibility-and-fit-guide",
+      "smart-dimmer-switches-setup-and-daily-workflow"
+    ]
+  },
+  "smart-dimmer-switches-vs-alternatives": {
+    "check": "Would one dimmable bulb solve the problem at less cost?",
+    "to": [
+      "smart-dimmer-switches-buying-guide",
+      "smart-dimmer-switches-compatibility-and-fit-guide",
+      "smart-dimmer-switches-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-3",
+      "evidence": "smart-dimmer-switches-buying-guide#guide-section-2",
+      "note": "The KS230 KIT V2 has its own paired hardware. Resolve the conflicting US limits with the manufacturer first.",
+      "prefix": "KS230 KIT V2 is its own "
+    }
+  },
+  "smart-dimmer-switches-compatibility-and-fit-guide": {
+    "check": "Match the dimmer kit to both control locations.",
+    "to": [
+      "smart-dimmer-switches-buying-guide",
+      "smart-dimmer-switches-vs-alternatives",
+      "smart-dimmer-switches-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-2",
+      "evidence": "smart-dimmer-switches-buying-guide#guide-section-2",
+      "note": "The KS230 KIT V2 has its own paired hardware. Resolve the conflicting US limits with the manufacturer first.",
+      "prefix": "KS230 KIT V2 is its own "
+    }
+  },
+  "smart-dimmer-switches-setup-and-daily-workflow": {
+    "check": "Test the lowest stable brightness with all lamps installed.",
+    "to": [
+      "smart-dimmer-switches-buying-guide",
+      "smart-dimmer-switches-vs-alternatives",
+      "smart-dimmer-switches-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-2",
+      "evidence": "smart-dimmer-switches-buying-guide#guide-section-2",
+      "note": "The KS230 KIT V2 has its own paired hardware. Resolve the conflicting US limits with the manufacturer first.",
+      "prefix": "KS230 KIT V2 is its own "
+    }
+  },
+  "smart-power-strips-buying-guide": {
+    "check": "Count the bulky adapters that will sit side by side.",
+    "to": [
+      "smart-power-strips-compatibility-and-fit-guide"
+    ]
+  },
+  "smart-power-strips-compatibility-and-fit-guide": {
+    "check": "Which sockets switch independently, and which stay on?",
+    "to": [
+      "smart-power-strips-buying-guide"
+    ]
+  },
+  "smart-contact-sensors-buying-guide": {
+    "check": "Choose a sensor by what an open door should trigger.",
+    "to": [
+      "smart-contact-sensors-vs-alternatives",
+      "smart-contact-sensors-compatibility-and-fit-guide"
+    ]
+  },
+  "smart-contact-sensors-vs-alternatives": {
+    "check": "Could a motion detector miss a door that stays open?",
+    "to": [
+      "smart-contact-sensors-buying-guide",
+      "smart-contact-sensors-compatibility-and-fit-guide"
+    ]
+  },
+  "smart-contact-sensors-compatibility-and-fit-guide": {
+    "check": "Measure the closed gap and the setback of the frame.",
+    "to": [
+      "smart-contact-sensors-buying-guide",
+      "smart-contact-sensors-vs-alternatives"
+    ]
+  },
+  "indoor-air-quality-monitors-buying-guide": {
+    "check": "Choose the reading that would change what you do in the room.",
+    "to": [
+      "indoor-air-quality-monitors-vs-alternatives",
+      "indoor-air-quality-monitors-compatibility-and-fit-guide",
+      "indoor-air-quality-monitors-setup-and-daily-workflow"
+    ]
+  },
+  "indoor-air-quality-monitors-vs-alternatives": {
+    "check": "A CO₂ trend and a particle spike call for different investigations.",
+    "to": [
+      "indoor-air-quality-monitors-buying-guide",
+      "indoor-air-quality-monitors-compatibility-and-fit-guide",
+      "indoor-air-quality-monitors-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-3",
+      "evidence": "indoor-air-quality-monitors-buying-guide#guide-section-3",
+      "note": "For AQItech AK16C the sensor method, accuracy and calibration remain unverified. Do not substitute another monitor’s readings.",
+      "prefix": "AQItech AK16C’s exact se"
+    }
+  },
+  "indoor-air-quality-monitors-compatibility-and-fit-guide": {
+    "check": "Where can the sensor sample room air away from a window draft?",
+    "to": [
+      "indoor-air-quality-monitors-buying-guide",
+      "indoor-air-quality-monitors-vs-alternatives",
+      "indoor-air-quality-monitors-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-3",
+      "evidence": "indoor-air-quality-monitors-buying-guide#guide-section-3",
+      "note": "For AQItech AK16C the sensor method, accuracy and calibration remain unverified. Do not substitute another monitor’s readings.",
+      "prefix": "AQItech AK16C’s exact se"
+    }
+  },
+  "indoor-air-quality-monitors-setup-and-daily-workflow": {
+    "check": "Log occupancy alongside the reading for a week.",
+    "to": [
+      "indoor-air-quality-monitors-buying-guide",
+      "indoor-air-quality-monitors-vs-alternatives",
+      "indoor-air-quality-monitors-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-3",
+      "evidence": "indoor-air-quality-monitors-buying-guide#guide-section-3",
+      "note": "For AQItech AK16C the sensor method, accuracy and calibration remain unverified. Do not substitute another monitor’s readings.",
+      "prefix": "AQItech AK16C’s exact se"
+    }
+  },
+  "smart-blind-motors-buying-guide": {
+    "check": "Do the slats need to rotate or does the blind need to lift?",
+    "to": [
+      "smart-blind-motors-vs-alternatives",
+      "smart-blind-motors-compatibility-and-fit-guide",
+      "smart-blind-motors-setup-and-daily-workflow"
+    ]
+  },
+  "smart-blind-motors-vs-alternatives": {
+    "check": "Compare a wand retrofit with replacing the complete shade.",
+    "to": [
+      "smart-blind-motors-buying-guide",
+      "smart-blind-motors-compatibility-and-fit-guide",
+      "smart-blind-motors-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-2",
+      "evidence": "smart-blind-motors-buying-guide#guide-section-2",
+      "note": "The GM25LEU lacks a confirmed tube, adapter and load match. Do not transfer wand-motor instructions.",
+      "prefix": "The GM25LEU full-suffix "
+    }
+  },
+  "smart-blind-motors-compatibility-and-fit-guide": {
+    "check": "Photograph the wand coupling and headrail before ordering.",
+    "to": [
+      "smart-blind-motors-buying-guide",
+      "smart-blind-motors-vs-alternatives",
+      "smart-blind-motors-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-2",
+      "evidence": "smart-blind-motors-buying-guide#guide-section-2",
+      "note": "The GM25LEU lacks a confirmed tube, adapter and load match. Do not transfer wand-motor instructions.",
+      "prefix": "The GM25LEU full-suffix "
+    }
+  },
+  "smart-blind-motors-setup-and-daily-workflow": {
+    "check": "Check the end positions with the blind in view.",
+    "to": [
+      "smart-blind-motors-buying-guide",
+      "smart-blind-motors-vs-alternatives",
+      "smart-blind-motors-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-2",
+      "evidence": "smart-blind-motors-buying-guide#guide-section-2",
+      "note": "The GM25LEU lacks a confirmed tube, adapter and load match. Do not transfer wand-motor instructions.",
+      "prefix": "The GM25LEU full-suffix "
+    }
+  },
+  "smart-curtain-motors-buying-guide": {
+    "check": "Look at the rail profile before choosing a motor.",
+    "to": [
+      "smart-curtain-motors-ownership-cost-and-maintenance",
+      "smart-curtain-motors-setup-and-daily-workflow"
+    ]
+  },
+  "smart-curtain-motors-ownership-cost-and-maintenance": {
+    "check": "How often can you reach the motor to charge it?",
+    "to": [
+      "smart-curtain-motors-buying-guide",
+      "smart-curtain-motors-setup-and-daily-workflow"
+    ]
+  },
+  "smart-curtain-motors-setup-and-daily-workflow": {
+    "check": "Try a full close with the curtains overlapping in the middle.",
+    "to": [
+      "smart-curtain-motors-buying-guide",
+      "smart-curtain-motors-ownership-cost-and-maintenance"
+    ]
+  },
+  "whole-home-energy-monitors-buying-guide": {
+    "check": "Identify the circuits that would explain the bill.",
+    "to": [
+      "whole-home-energy-monitors-compatibility-and-fit-guide",
+      "whole-home-energy-monitors-ownership-cost-and-maintenance"
+    ]
+  },
+  "whole-home-energy-monitors-compatibility-and-fit-guide": {
+    "check": "Have the panel layout and monitoring points reviewed together.",
+    "to": [
+      "whole-home-energy-monitors-buying-guide",
+      "whole-home-energy-monitors-ownership-cost-and-maintenance"
+    ],
+    "shared": {
+      "anchor": "guide-section-2",
+      "evidence": "whole-home-energy-monitors-buying-guide#guide-section-2",
+      "note": "The HNA0A bundle needs its own firmware and data-path confirmation before planning an installation.",
+      "prefix": "The HNA0A HAParent bundl"
+    }
+  },
+  "whole-home-energy-monitors-ownership-cost-and-maintenance": {
+    "check": "What would you still learn with only the utility’s free interval data?",
+    "to": [
+      "whole-home-energy-monitors-buying-guide",
+      "whole-home-energy-monitors-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-3",
+      "evidence": "whole-home-energy-monitors-buying-guide#guide-section-2",
+      "note": "The HNA0A bundle needs its own firmware and data-path confirmation before planning an installation.",
+      "prefix": "The HNA0A HAParent bundl"
+    }
+  },
+  "smart-water-shutoff-valves-buying-guide": {
+    "check": "Should a leak send an alert or also close the supply?",
+    "to": [
+      "smart-water-shutoff-valves-vs-alternatives",
+      "smart-water-shutoff-valves-compatibility-and-fit-guide",
+      "smart-water-shutoff-valves-ownership-cost-and-maintenance",
+      "smart-water-shutoff-valves-setup-and-daily-workflow"
+    ]
+  },
+  "smart-water-shutoff-valves-vs-alternatives": {
+    "check": "Compare an actuator with an inline replacement.",
+    "to": [
+      "smart-water-shutoff-valves-buying-guide",
+      "smart-water-shutoff-valves-compatibility-and-fit-guide",
+      "smart-water-shutoff-valves-ownership-cost-and-maintenance",
+      "smart-water-shutoff-valves-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-3",
+      "evidence": "smart-water-shutoff-valves-buying-guide#guide-section-3",
+      "note": "Owfeel’s valve size and mechanism are unresolved. Aqara’s clamp and manual recovery procedures do not apply.",
+      "prefix": "The original Owfeel sele"
+    }
+  },
+  "smart-water-shutoff-valves-compatibility-and-fit-guide": {
+    "check": "Check handle travel, obstructions and manual access with a plumber.",
+    "to": [
+      "smart-water-shutoff-valves-buying-guide",
+      "smart-water-shutoff-valves-vs-alternatives",
+      "smart-water-shutoff-valves-ownership-cost-and-maintenance",
+      "smart-water-shutoff-valves-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-3",
+      "evidence": "smart-water-shutoff-valves-buying-guide#guide-section-3",
+      "note": "Owfeel’s valve size and mechanism are unresolved. Aqara’s clamp and manual recovery procedures do not apply.",
+      "prefix": "The original Owfeel sele"
+    }
+  },
+  "smart-water-shutoff-valves-ownership-cost-and-maintenance": {
+    "check": "Budget for battery checks and the occasional access visit.",
+    "to": [
+      "smart-water-shutoff-valves-buying-guide",
+      "smart-water-shutoff-valves-vs-alternatives",
+      "smart-water-shutoff-valves-compatibility-and-fit-guide",
+      "smart-water-shutoff-valves-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-3",
+      "evidence": "smart-water-shutoff-valves-buying-guide#guide-section-3",
+      "note": "Owfeel’s valve size and mechanism are unresolved. Aqara’s clamp and manual recovery procedures do not apply.",
+      "prefix": "The original Owfeel sele"
+    }
+  },
+  "smart-water-shutoff-valves-setup-and-daily-workflow": {
+    "check": "Agree who can reopen the supply after the leak is resolved.",
+    "to": [
+      "smart-water-shutoff-valves-buying-guide",
+      "smart-water-shutoff-valves-vs-alternatives",
+      "smart-water-shutoff-valves-compatibility-and-fit-guide",
+      "smart-water-shutoff-valves-ownership-cost-and-maintenance"
+    ],
+    "shared": {
+      "anchor": "guide-section-3",
+      "evidence": "smart-water-shutoff-valves-buying-guide#guide-section-3",
+      "note": "Owfeel’s valve size and mechanism are unresolved. Aqara’s clamp and manual recovery procedures do not apply.",
+      "prefix": "The original Owfeel sele"
+    }
+  },
+  "smart-irrigation-controllers-buying-guide": {
+    "check": "How many zones need different start times?",
+    "to": [
+      "smart-irrigation-controllers-vs-alternatives",
+      "smart-irrigation-controllers-compatibility-and-fit-guide",
+      "smart-irrigation-controllers-setup-and-daily-workflow"
+    ]
+  },
+  "smart-irrigation-controllers-vs-alternatives": {
+    "check": "Compare an independent tap timer with a connected controller.",
+    "to": [
+      "smart-irrigation-controllers-buying-guide",
+      "smart-irrigation-controllers-compatibility-and-fit-guide",
+      "smart-irrigation-controllers-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-3",
+      "evidence": "smart-irrigation-controllers-buying-guide#guide-section-3",
+      "note": "WHT-002 needs a matching two-outlet guide. The one-outlet timer’s setup will not establish its schedule behavior.",
+      "prefix": "WHT-002 is a two-outlet "
+    }
+  },
+  "smart-irrigation-controllers-compatibility-and-fit-guide": {
+    "check": "Verify whether the connection is at a hose tap or an existing valve manifold.",
+    "to": [
+      "smart-irrigation-controllers-buying-guide",
+      "smart-irrigation-controllers-vs-alternatives",
+      "smart-irrigation-controllers-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-3",
+      "evidence": "smart-irrigation-controllers-buying-guide#guide-section-3",
+      "note": "WHT-002 needs a matching two-outlet guide. The one-outlet timer’s setup will not establish its schedule behavior.",
+      "prefix": "WHT-002 is a two-outlet "
+    }
+  },
+  "smart-irrigation-controllers-setup-and-daily-workflow": {
+    "check": "Test the rain delay against the next scheduled run.",
+    "to": [
+      "smart-irrigation-controllers-buying-guide",
+      "smart-irrigation-controllers-vs-alternatives",
+      "smart-irrigation-controllers-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-3",
+      "evidence": "smart-irrigation-controllers-buying-guide#guide-section-3",
+      "note": "WHT-002 needs a matching two-outlet guide. The one-outlet timer’s setup will not establish its schedule behavior.",
+      "prefix": "WHT-002 is a two-outlet "
+    }
+  },
+  "smart-home-sirens-buying-guide": {
+    "check": "Where does someone need to hear the alert?",
+    "to": [
+      "smart-home-sirens-vs-alternatives",
+      "smart-home-sirens-ownership-cost-and-maintenance",
+      "smart-home-sirens-setup-and-daily-workflow"
+    ]
+  },
+  "smart-home-sirens-vs-alternatives": {
+    "check": "Compare a local sounder with a notification on a phone.",
+    "to": [
+      "smart-home-sirens-buying-guide",
+      "smart-home-sirens-ownership-cost-and-maintenance",
+      "smart-home-sirens-setup-and-daily-workflow"
+    ]
+  },
+  "smart-home-sirens-ownership-cost-and-maintenance": {
+    "check": "List the batteries and service fees required for the warning path.",
+    "to": [
+      "smart-home-sirens-buying-guide",
+      "smart-home-sirens-vs-alternatives",
+      "smart-home-sirens-setup-and-daily-workflow"
+    ]
+  },
+  "smart-home-sirens-setup-and-daily-workflow": {
+    "check": "Who can silence a test alert and reset the system?",
+    "to": [
+      "smart-home-sirens-buying-guide",
+      "smart-home-sirens-vs-alternatives",
+      "smart-home-sirens-ownership-cost-and-maintenance"
+    ]
+  },
+  "indoor-security-cameras-buying-guide": {
+    "check": "Choose the exact event you need to see again.",
+    "to": [
+      "indoor-security-cameras-vs-alternatives",
+      "indoor-security-cameras-compatibility-and-fit-guide",
+      "indoor-security-cameras-ownership-cost-and-maintenance",
+      "indoor-security-cameras-setup-and-daily-workflow"
+    ]
+  },
+  "indoor-security-cameras-vs-alternatives": {
+    "check": "Would a fixed view cover the doorway more consistently?",
+    "to": [
+      "indoor-security-cameras-buying-guide",
+      "indoor-security-cameras-compatibility-and-fit-guide",
+      "indoor-security-cameras-ownership-cost-and-maintenance",
+      "indoor-security-cameras-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-3",
+      "evidence": "indoor-security-cameras-buying-guide#guide-section-2",
+      "note": "Confirm the exact US camera pack. Do not transfer GP5B-4 storage or network assumptions to P5W-4.",
+      "prefix": "The US P5W-4/GP5 four-pa"
+    }
+  },
+  "indoor-security-cameras-compatibility-and-fit-guide": {
+    "check": "Locate a power outlet that does not force the camera into the wrong corner.",
+    "to": [
+      "indoor-security-cameras-buying-guide",
+      "indoor-security-cameras-vs-alternatives",
+      "indoor-security-cameras-ownership-cost-and-maintenance",
+      "indoor-security-cameras-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-2",
+      "evidence": "indoor-security-cameras-buying-guide#guide-section-2",
+      "note": "Confirm the exact US camera pack. Do not transfer GP5B-4 storage or network assumptions to P5W-4.",
+      "prefix": "The US P5W-4/GP5 four-pa"
+    }
+  },
+  "indoor-security-cameras-ownership-cost-and-maintenance": {
+    "check": "Price enough retention to cover a trip away.",
+    "to": [
+      "indoor-security-cameras-buying-guide",
+      "indoor-security-cameras-vs-alternatives",
+      "indoor-security-cameras-compatibility-and-fit-guide",
+      "indoor-security-cameras-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-2",
+      "evidence": "indoor-security-cameras-buying-guide#guide-section-2",
+      "note": "Confirm the exact US camera pack. Do not transfer GP5B-4 storage or network assumptions to P5W-4.",
+      "prefix": "The US P5W-4/GP5 four-pa"
+    }
+  },
+  "indoor-security-cameras-setup-and-daily-workflow": {
+    "check": "Try finding a specific minute of footage before you rely on playback.",
+    "to": [
+      "indoor-security-cameras-buying-guide",
+      "indoor-security-cameras-vs-alternatives",
+      "indoor-security-cameras-compatibility-and-fit-guide",
+      "indoor-security-cameras-ownership-cost-and-maintenance"
+    ],
+    "shared": {
+      "anchor": "guide-section-3",
+      "evidence": "indoor-security-cameras-buying-guide#guide-section-2",
+      "note": "Confirm the exact US camera pack. Do not transfer GP5B-4 storage or network assumptions to P5W-4.",
+      "prefix": "The US P5W-4/GP5 four-pa"
+    }
+  },
+  "outdoor-security-cameras-buying-guide": {
+    "check": "Sketch the near and far edges of the scene.",
+    "to": [
+      "outdoor-security-cameras-compatibility-and-fit-guide",
+      "outdoor-security-cameras-setup-and-daily-workflow"
+    ]
+  },
+  "outdoor-security-cameras-compatibility-and-fit-guide": {
+    "check": "Check where the outdoor-rated portion of the cable ends.",
+    "to": [
+      "outdoor-security-cameras-buying-guide",
+      "outdoor-security-cameras-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-2",
+      "evidence": "outdoor-security-cameras-buying-guide#guide-section-2",
+      "note": "Charging and weather protection remain unverified for this CG6 revision. Keep it off the outdoor shortlist until documented.",
+      "prefix": "The selected CG6 2K/3MP "
+    }
+  },
+  "outdoor-security-cameras-setup-and-daily-workflow": {
+    "check": "Look at a night clip for glare from siding and eaves.",
+    "to": [
+      "outdoor-security-cameras-buying-guide",
+      "outdoor-security-cameras-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-2",
+      "evidence": "outdoor-security-cameras-buying-guide#guide-section-2",
+      "note": "Charging and weather protection remain unverified for this CG6 revision. Keep it off the outdoor shortlist until documented.",
+      "prefix": "The selected CG6 2K/3MP "
+    }
+  },
+  "robot-vacuums-buying-guide": {
+    "check": "Is the worst patch of floor reachable from the dock?",
+    "to": [
+      "robot-vacuums-setup-and-daily-workflow"
+    ]
+  },
+  "robot-vacuums-setup-and-daily-workflow": {
+    "check": "Watch a return trip with the chair legs in their normal positions.",
+    "to": [
+      "robot-vacuums-buying-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-3",
+      "evidence": "robot-vacuums-buying-guide#guide-section-4",
+      "note": "The M6 Pro’s instructions and availability remain unresolved. Do not apply another robot’s setup.",
+      "prefix": "The original M6 Pro had "
+    }
+  },
+  "robot-mops-buying-guide": {
+    "check": "What soil does the mop need to lift?",
+    "to": [
+      "robot-mops-vs-alternatives",
+      "robot-mops-ownership-cost-and-maintenance",
+      "robot-mops-setup-and-daily-workflow"
+    ]
+  },
+  "robot-mops-vs-alternatives": {
+    "check": "Compare a powered mop with a vacuum that drags a damp pad.",
+    "to": [
+      "robot-mops-buying-guide",
+      "robot-mops-ownership-cost-and-maintenance",
+      "robot-mops-setup-and-daily-workflow"
+    ]
+  },
+  "robot-mops-ownership-cost-and-maintenance": {
+    "check": "Count a week of pad changes, tank rinses and drying time.",
+    "to": [
+      "robot-mops-buying-guide",
+      "robot-mops-vs-alternatives",
+      "robot-mops-setup-and-daily-workflow"
+    ]
+  },
+  "robot-mops-setup-and-daily-workflow": {
+    "check": "Plan a dry route home across mixed flooring.",
+    "to": [
+      "robot-mops-buying-guide",
+      "robot-mops-vs-alternatives",
+      "robot-mops-ownership-cost-and-maintenance"
+    ]
+  },
+  "smart-speakers-buying-guide": {
+    "check": "Who will issue commands in the shared room?",
+    "to": [
+      "smart-speakers-vs-alternatives",
+      "smart-speakers-compatibility-and-fit-guide"
+    ]
+  },
+  "smart-speakers-vs-alternatives": {
+    "check": "Compare room audio with a dedicated control panel.",
+    "to": [
+      "smart-speakers-buying-guide",
+      "smart-speakers-compatibility-and-fit-guide"
+    ]
+  },
+  "smart-speakers-compatibility-and-fit-guide": {
+    "check": "Confirm which household account owns each routine.",
+    "to": [
+      "smart-speakers-buying-guide",
+      "smart-speakers-vs-alternatives"
+    ]
+  },
+  "smart-ev-chargers-buying-guide": {
+    "check": "How much driving must one night of charging replace?",
+    "to": [
+      "smart-ev-chargers-vs-alternatives",
+      "smart-ev-chargers-compatibility-and-fit-guide",
+      "smart-ev-chargers-ownership-cost-and-maintenance",
+      "smart-ev-chargers-setup-and-daily-workflow"
+    ]
+  },
+  "smart-ev-chargers-vs-alternatives": {
+    "check": "Compare home charging with the stops already on your route.",
+    "to": [
+      "smart-ev-chargers-buying-guide",
+      "smart-ev-chargers-compatibility-and-fit-guide",
+      "smart-ev-chargers-ownership-cost-and-maintenance",
+      "smart-ev-chargers-setup-and-daily-workflow"
+    ]
+  },
+  "smart-ev-chargers-compatibility-and-fit-guide": {
+    "check": "Get the parking layout and electrical capacity assessed together.",
+    "to": [
+      "smart-ev-chargers-buying-guide",
+      "smart-ev-chargers-vs-alternatives",
+      "smart-ev-chargers-ownership-cost-and-maintenance",
+      "smart-ev-chargers-setup-and-daily-workflow"
+    ]
+  },
+  "smart-ev-chargers-ownership-cost-and-maintenance": {
+    "check": "Separate the installation quote from recurring energy costs.",
+    "to": [
+      "smart-ev-chargers-buying-guide",
+      "smart-ev-chargers-vs-alternatives",
+      "smart-ev-chargers-compatibility-and-fit-guide",
+      "smart-ev-chargers-setup-and-daily-workflow"
+    ]
+  },
+  "smart-ev-chargers-setup-and-daily-workflow": {
+    "check": "Check that the car and charger schedules do not conflict.",
+    "to": [
+      "smart-ev-chargers-buying-guide",
+      "smart-ev-chargers-vs-alternatives",
+      "smart-ev-chargers-compatibility-and-fit-guide",
+      "smart-ev-chargers-ownership-cost-and-maintenance"
+    ]
+  },
+  "ultrawide-office-monitors-buying-guide": {
+    "check": "Which two application windows must fit at once?",
+    "to": [
+      "ultrawide-office-monitors-vs-alternatives",
+      "ultrawide-office-monitors-compatibility-and-fit-guide",
+      "ultrawide-office-monitors-ownership-cost-and-maintenance",
+      "ultrawide-office-monitors-setup-and-daily-workflow"
+    ]
+  },
+  "ultrawide-office-monitors-vs-alternatives": {
+    "check": "Try the same document across two screens with a center bezel.",
+    "to": [
+      "ultrawide-office-monitors-buying-guide",
+      "ultrawide-office-monitors-compatibility-and-fit-guide",
+      "ultrawide-office-monitors-ownership-cost-and-maintenance",
+      "ultrawide-office-monitors-setup-and-daily-workflow"
+    ]
+  },
+  "ultrawide-office-monitors-compatibility-and-fit-guide": {
+    "check": "Confirm native resolution on the work laptop’s actual output.",
+    "to": [
+      "ultrawide-office-monitors-buying-guide",
+      "ultrawide-office-monitors-vs-alternatives",
+      "ultrawide-office-monitors-ownership-cost-and-maintenance",
+      "ultrawide-office-monitors-setup-and-daily-workflow"
+    ]
+  },
+  "ultrawide-office-monitors-ownership-cost-and-maintenance": {
+    "check": "Include an arm rated for the panel’s dimensions and weight.",
+    "to": [
+      "ultrawide-office-monitors-buying-guide",
+      "ultrawide-office-monitors-vs-alternatives",
+      "ultrawide-office-monitors-compatibility-and-fit-guide",
+      "ultrawide-office-monitors-setup-and-daily-workflow"
+    ]
+  },
+  "ultrawide-office-monitors-setup-and-daily-workflow": {
+    "check": "Share one application window to check what coworkers see.",
+    "to": [
+      "ultrawide-office-monitors-buying-guide",
+      "ultrawide-office-monitors-vs-alternatives",
+      "ultrawide-office-monitors-compatibility-and-fit-guide",
+      "ultrawide-office-monitors-ownership-cost-and-maintenance"
+    ]
+  },
+  "vertical-office-monitors-buying-guide": {
+    "check": "Preview a long document in portrait orientation.",
+    "to": [
+      "vertical-office-monitors-vs-alternatives",
+      "vertical-office-monitors-compatibility-and-fit-guide",
+      "vertical-office-monitors-ownership-cost-and-maintenance",
+      "vertical-office-monitors-setup-and-daily-workflow"
+    ]
+  },
+  "vertical-office-monitors-vs-alternatives": {
+    "check": "Would a second smaller screen handle the same reference material?",
+    "to": [
+      "vertical-office-monitors-buying-guide",
+      "vertical-office-monitors-compatibility-and-fit-guide",
+      "vertical-office-monitors-ownership-cost-and-maintenance",
+      "vertical-office-monitors-setup-and-daily-workflow"
+    ]
+  },
+  "vertical-office-monitors-compatibility-and-fit-guide": {
+    "check": "Measure corner clearance during rotation.",
+    "to": [
+      "vertical-office-monitors-buying-guide",
+      "vertical-office-monitors-vs-alternatives",
+      "vertical-office-monitors-ownership-cost-and-maintenance",
+      "vertical-office-monitors-setup-and-daily-workflow"
+    ]
+  },
+  "vertical-office-monitors-ownership-cost-and-maintenance": {
+    "check": "Account for the replacement stand if the stock one cannot pivot.",
+    "to": [
+      "vertical-office-monitors-buying-guide",
+      "vertical-office-monitors-vs-alternatives",
+      "vertical-office-monitors-compatibility-and-fit-guide",
+      "vertical-office-monitors-setup-and-daily-workflow"
+    ]
+  },
+  "vertical-office-monitors-setup-and-daily-workflow": {
+    "check": "Arrange the displays so the cursor crosses at the correct edge.",
+    "to": [
+      "vertical-office-monitors-buying-guide",
+      "vertical-office-monitors-vs-alternatives",
+      "vertical-office-monitors-compatibility-and-fit-guide",
+      "vertical-office-monitors-ownership-cost-and-maintenance"
+    ]
+  },
+  "monitor-color-calibrators-buying-guide": {
+    "check": "Decide whether the deliverable is print or screen.",
+    "to": [
+      "monitor-color-calibrators-compatibility-and-fit-guide",
+      "monitor-color-calibrators-setup-and-daily-workflow"
+    ]
+  },
+  "monitor-color-calibrators-compatibility-and-fit-guide": {
+    "check": "Is your display supported by this software version?",
+    "to": [
+      "monitor-color-calibrators-buying-guide",
+      "monitor-color-calibrators-setup-and-daily-workflow"
+    ]
+  },
+  "monitor-color-calibrators-setup-and-daily-workflow": {
+    "check": "Save a dated profile and compare the next validation report.",
+    "to": [
+      "monitor-color-calibrators-buying-guide",
+      "monitor-color-calibrators-compatibility-and-fit-guide"
+    ]
+  },
+  "ergonomic-split-keyboards-buying-guide": {
+    "check": "Which keys still pull your hands inward?",
+    "to": [
+      "ergonomic-split-keyboards-vs-alternatives",
+      "ergonomic-split-keyboards-compatibility-and-fit-guide",
+      "ergonomic-split-keyboards-ownership-cost-and-maintenance"
+    ]
+  },
+  "ergonomic-split-keyboards-vs-alternatives": {
+    "check": "Compare a split layout with removing the number pad.",
+    "to": [
+      "ergonomic-split-keyboards-buying-guide",
+      "ergonomic-split-keyboards-compatibility-and-fit-guide",
+      "ergonomic-split-keyboards-ownership-cost-and-maintenance"
+    ]
+  },
+  "ergonomic-split-keyboards-compatibility-and-fit-guide": {
+    "check": "Allow room for the connecting lead at your preferred separation.",
+    "to": [
+      "ergonomic-split-keyboards-buying-guide",
+      "ergonomic-split-keyboards-vs-alternatives",
+      "ergonomic-split-keyboards-ownership-cost-and-maintenance"
+    ]
+  },
+  "ergonomic-split-keyboards-ownership-cost-and-maintenance": {
+    "check": "Include tenting feet and compatible palm supports.",
+    "to": [
+      "ergonomic-split-keyboards-buying-guide",
+      "ergonomic-split-keyboards-vs-alternatives",
+      "ergonomic-split-keyboards-compatibility-and-fit-guide"
+    ]
+  },
+  "usb-condenser-microphones-buying-guide": {
+    "check": "Check the distance between your mouth and the mic.",
+    "to": [
+      "usb-condenser-microphones-vs-alternatives",
+      "usb-condenser-microphones-compatibility-and-fit-guide",
+      "usb-condenser-microphones-ownership-cost-and-maintenance",
+      "usb-condenser-microphones-setup-and-daily-workflow"
+    ]
+  },
+  "usb-condenser-microphones-vs-alternatives": {
+    "check": "Is the headset clearer when the room gets noisy?",
+    "to": [
+      "usb-condenser-microphones-buying-guide",
+      "usb-condenser-microphones-compatibility-and-fit-guide",
+      "usb-condenser-microphones-ownership-cost-and-maintenance",
+      "usb-condenser-microphones-setup-and-daily-workflow"
+    ]
+  },
+  "usb-condenser-microphones-compatibility-and-fit-guide": {
+    "check": "Confirm that your meeting app lets you select this input.",
+    "to": [
+      "usb-condenser-microphones-buying-guide",
+      "usb-condenser-microphones-vs-alternatives",
+      "usb-condenser-microphones-ownership-cost-and-maintenance",
+      "usb-condenser-microphones-setup-and-daily-workflow"
+    ]
+  },
+  "usb-condenser-microphones-ownership-cost-and-maintenance": {
+    "check": "Allow for a boom and an adapter if the desk edge is occupied.",
+    "to": [
+      "usb-condenser-microphones-buying-guide",
+      "usb-condenser-microphones-vs-alternatives",
+      "usb-condenser-microphones-compatibility-and-fit-guide",
+      "usb-condenser-microphones-setup-and-daily-workflow"
+    ]
+  },
+  "usb-condenser-microphones-setup-and-daily-workflow": {
+    "check": "Record a sentence with the keyboard in use.",
+    "to": [
+      "usb-condenser-microphones-buying-guide",
+      "usb-condenser-microphones-vs-alternatives",
+      "usb-condenser-microphones-compatibility-and-fit-guide",
+      "usb-condenser-microphones-ownership-cost-and-maintenance"
+    ]
+  },
+  "xlr-office-microphones-buying-guide": {
+    "check": "Choose around the voice level and working distance.",
+    "to": [
+      "xlr-office-microphones-ownership-cost-and-maintenance",
+      "xlr-office-microphones-setup-and-daily-workflow"
+    ]
+  },
+  "xlr-office-microphones-ownership-cost-and-maintenance": {
+    "check": "Price the interface, mount and cable alongside the microphone.",
+    "to": [
+      "xlr-office-microphones-buying-guide",
+      "xlr-office-microphones-setup-and-daily-workflow"
+    ]
+  },
+  "xlr-office-microphones-setup-and-daily-workflow": {
+    "check": "Listen to the direct signal before enabling software monitoring.",
+    "to": [
+      "xlr-office-microphones-buying-guide",
+      "xlr-office-microphones-ownership-cost-and-maintenance"
+    ]
+  },
+  "desktop-audio-interfaces-buying-guide": {
+    "check": "How many people must record separate tracks at once?",
+    "to": [
+      "desktop-audio-interfaces-vs-alternatives",
+      "desktop-audio-interfaces-compatibility-and-fit-guide",
+      "desktop-audio-interfaces-ownership-cost-and-maintenance",
+      "desktop-audio-interfaces-setup-and-daily-workflow"
+    ]
+  },
+  "desktop-audio-interfaces-vs-alternatives": {
+    "check": "Would a USB microphone already give you the headphone return you need?",
+    "to": [
+      "desktop-audio-interfaces-buying-guide",
+      "desktop-audio-interfaces-compatibility-and-fit-guide",
+      "desktop-audio-interfaces-ownership-cost-and-maintenance",
+      "desktop-audio-interfaces-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "desktop-audio-interfaces-buying-guide#guide-section-1",
+      "note": "Focusrite’s input and monitoring specifications apply only to the separately named Scarlett Solo.",
+      "prefix": "The original model and i"
+    }
+  },
+  "desktop-audio-interfaces-compatibility-and-fit-guide": {
+    "check": "List the exact connectors on the instruments and headphones.",
+    "to": [
+      "desktop-audio-interfaces-buying-guide",
+      "desktop-audio-interfaces-vs-alternatives",
+      "desktop-audio-interfaces-ownership-cost-and-maintenance",
+      "desktop-audio-interfaces-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "desktop-audio-interfaces-buying-guide#guide-section-1",
+      "note": "Focusrite’s input and monitoring specifications apply only to the separately named Scarlett Solo.",
+      "prefix": "The original model and i"
+    }
+  },
+  "desktop-audio-interfaces-ownership-cost-and-maintenance": {
+    "check": "Include cabling, stand and driver support in the comparison.",
+    "to": [
+      "desktop-audio-interfaces-buying-guide",
+      "desktop-audio-interfaces-vs-alternatives",
+      "desktop-audio-interfaces-compatibility-and-fit-guide",
+      "desktop-audio-interfaces-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "desktop-audio-interfaces-buying-guide#guide-section-1",
+      "note": "Focusrite’s input and monitoring specifications apply only to the separately named Scarlett Solo.",
+      "prefix": "The original model and i"
+    }
+  },
+  "desktop-audio-interfaces-setup-and-daily-workflow": {
+    "check": "Check for duplicated audio when software monitoring is enabled.",
+    "to": [
+      "desktop-audio-interfaces-buying-guide",
+      "desktop-audio-interfaces-vs-alternatives",
+      "desktop-audio-interfaces-compatibility-and-fit-guide",
+      "desktop-audio-interfaces-ownership-cost-and-maintenance"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "desktop-audio-interfaces-buying-guide#guide-section-1",
+      "note": "Focusrite’s input and monitoring specifications apply only to the separately named Scarlett Solo.",
+      "prefix": "The original model and i"
+    }
+  },
+  "sheetfed-document-scanners-buying-guide": {
+    "check": "Sort the originals by thickness and size before counting pages.",
+    "to": [
+      "sheetfed-document-scanners-vs-alternatives",
+      "sheetfed-document-scanners-compatibility-and-fit-guide",
+      "sheetfed-document-scanners-ownership-cost-and-maintenance",
+      "sheetfed-document-scanners-setup-and-daily-workflow"
+    ]
+  },
+  "sheetfed-document-scanners-vs-alternatives": {
+    "check": "Which originals need a flat glass surface?",
+    "to": [
+      "sheetfed-document-scanners-buying-guide",
+      "sheetfed-document-scanners-compatibility-and-fit-guide",
+      "sheetfed-document-scanners-ownership-cost-and-maintenance",
+      "sheetfed-document-scanners-setup-and-daily-workflow"
+    ]
+  },
+  "sheetfed-document-scanners-compatibility-and-fit-guide": {
+    "check": "Check the narrowest receipt against feeder limits.",
+    "to": [
+      "sheetfed-document-scanners-buying-guide",
+      "sheetfed-document-scanners-vs-alternatives",
+      "sheetfed-document-scanners-ownership-cost-and-maintenance",
+      "sheetfed-document-scanners-setup-and-daily-workflow"
+    ]
+  },
+  "sheetfed-document-scanners-ownership-cost-and-maintenance": {
+    "check": "Estimate roller replacements from your real batch volume.",
+    "to": [
+      "sheetfed-document-scanners-buying-guide",
+      "sheetfed-document-scanners-vs-alternatives",
+      "sheetfed-document-scanners-compatibility-and-fit-guide",
+      "sheetfed-document-scanners-setup-and-daily-workflow"
+    ]
+  },
+  "sheetfed-document-scanners-setup-and-daily-workflow": {
+    "check": "Run a double-sided sample and check for missed backs.",
+    "to": [
+      "sheetfed-document-scanners-buying-guide",
+      "sheetfed-document-scanners-vs-alternatives",
+      "sheetfed-document-scanners-compatibility-and-fit-guide",
+      "sheetfed-document-scanners-ownership-cost-and-maintenance"
+    ]
+  },
+  "flatbed-document-scanners-buying-guide": {
+    "check": "Does the book have a spine you cannot flatten?",
+    "to": [
+      "flatbed-document-scanners-vs-alternatives",
+      "flatbed-document-scanners-setup-and-daily-workflow"
+    ]
+  },
+  "flatbed-document-scanners-vs-alternatives": {
+    "check": "Compare a raised camera with a glass bed for bound pages.",
+    "to": [
+      "flatbed-document-scanners-buying-guide",
+      "flatbed-document-scanners-setup-and-daily-workflow"
+    ]
+  },
+  "flatbed-document-scanners-setup-and-daily-workflow": {
+    "check": "Check the inside margin on the first spread before scanning the rest.",
+    "to": [
+      "flatbed-document-scanners-buying-guide",
+      "flatbed-document-scanners-vs-alternatives"
+    ]
+  },
+  "monochrome-laser-printers-buying-guide": {
+    "check": "How many black pages do you print in a quiet month?",
+    "to": [
+      "monochrome-laser-printers-compatibility-and-fit-guide",
+      "monochrome-laser-printers-ownership-cost-and-maintenance",
+      "monochrome-laser-printers-setup-and-daily-workflow"
+    ]
+  },
+  "monochrome-laser-printers-compatibility-and-fit-guide": {
+    "check": "Allow room for the rear exit and envelope feed.",
+    "to": [
+      "monochrome-laser-printers-buying-guide",
+      "monochrome-laser-printers-ownership-cost-and-maintenance",
+      "monochrome-laser-printers-setup-and-daily-workflow"
+    ]
+  },
+  "monochrome-laser-printers-ownership-cost-and-maintenance": {
+    "check": "Separate starter toner from replacement yield.",
+    "to": [
+      "monochrome-laser-printers-buying-guide",
+      "monochrome-laser-printers-compatibility-and-fit-guide",
+      "monochrome-laser-printers-setup-and-daily-workflow"
+    ]
+  },
+  "monochrome-laser-printers-setup-and-daily-workflow": {
+    "check": "Test duplex margins on your most common form.",
+    "to": [
+      "monochrome-laser-printers-buying-guide",
+      "monochrome-laser-printers-compatibility-and-fit-guide",
+      "monochrome-laser-printers-ownership-cost-and-maintenance"
+    ]
+  },
+  "color-laser-multifunction-printers-buying-guide": {
+    "check": "Count how many jobs truly need color.",
+    "to": [
+      "color-laser-multifunction-printers-vs-alternatives",
+      "color-laser-multifunction-printers-compatibility-and-fit-guide",
+      "color-laser-multifunction-printers-ownership-cost-and-maintenance",
+      "color-laser-multifunction-printers-setup-and-daily-workflow"
+    ]
+  },
+  "color-laser-multifunction-printers-vs-alternatives": {
+    "check": "Compare outsourced color pages with keeping four toner supplies.",
+    "to": [
+      "color-laser-multifunction-printers-buying-guide",
+      "color-laser-multifunction-printers-compatibility-and-fit-guide",
+      "color-laser-multifunction-printers-ownership-cost-and-maintenance",
+      "color-laser-multifunction-printers-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "color-laser-multifunction-printers-buying-guide#guide-section-1",
+      "note": "For CX431adw, follow the direct supply rule. Do not use an extension cord, power strip, extender or UPS. Confirm seller warranty independently.",
+      "prefix": "On November 1 the exact "
+    }
+  },
+  "color-laser-multifunction-printers-compatibility-and-fit-guide": {
+    "check": "Can the feeder capture both sides in one pass?",
+    "to": [
+      "color-laser-multifunction-printers-buying-guide",
+      "color-laser-multifunction-printers-vs-alternatives",
+      "color-laser-multifunction-printers-ownership-cost-and-maintenance",
+      "color-laser-multifunction-printers-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "color-laser-multifunction-printers-buying-guide#guide-section-1",
+      "note": "For CX431adw, follow the direct supply rule. Do not use an extension cord, power strip, extender or UPS. Confirm seller warranty independently.",
+      "prefix": "On November 1 the exact "
+    }
+  },
+  "color-laser-multifunction-printers-ownership-cost-and-maintenance": {
+    "check": "Build a cost estimate for your actual mix of color and black pages.",
+    "to": [
+      "color-laser-multifunction-printers-buying-guide",
+      "color-laser-multifunction-printers-vs-alternatives",
+      "color-laser-multifunction-printers-compatibility-and-fit-guide",
+      "color-laser-multifunction-printers-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "color-laser-multifunction-printers-buying-guide#guide-section-1",
+      "note": "For CX431adw, follow the direct supply rule. Do not use an extension cord, power strip, extender or UPS. Confirm seller warranty independently.",
+      "prefix": "On November 1 the exact "
+    }
+  },
+  "color-laser-multifunction-printers-setup-and-daily-workflow": {
+    "check": "Send a scan to its final destination before committing to the workflow.",
+    "to": [
+      "color-laser-multifunction-printers-buying-guide",
+      "color-laser-multifunction-printers-vs-alternatives",
+      "color-laser-multifunction-printers-compatibility-and-fit-guide",
+      "color-laser-multifunction-printers-ownership-cost-and-maintenance"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "color-laser-multifunction-printers-buying-guide#guide-section-1",
+      "note": "For CX431adw, follow the direct supply rule. Do not use an extension cord, power strip, extender or UPS. Confirm seller warranty independently.",
+      "prefix": "On November 1 the exact "
+    }
+  },
+  "adjustable-laptop-stands-buying-guide": {
+    "check": "Where will your hands rest once the screen is raised?",
+    "to": [
+      "adjustable-laptop-stands-vs-alternatives",
+      "adjustable-laptop-stands-compatibility-and-fit-guide",
+      "adjustable-laptop-stands-ownership-cost-and-maintenance"
+    ]
+  },
+  "adjustable-laptop-stands-vs-alternatives": {
+    "check": "Compare an arm against a folding stand with the same keyboard in place.",
+    "to": [
+      "adjustable-laptop-stands-buying-guide",
+      "adjustable-laptop-stands-compatibility-and-fit-guide",
+      "adjustable-laptop-stands-ownership-cost-and-maintenance"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "adjustable-laptop-stands-buying-guide#guide-section-1",
+      "note": "Check the ZB-1688 Classic Black label before applying the stand dimensions.",
+      "prefix": "The current selected mod"
+    }
+  },
+  "adjustable-laptop-stands-compatibility-and-fit-guide": {
+    "check": "Mark the underside vents and the points where the support touches.",
+    "to": [
+      "adjustable-laptop-stands-buying-guide",
+      "adjustable-laptop-stands-vs-alternatives",
+      "adjustable-laptop-stands-ownership-cost-and-maintenance"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "adjustable-laptop-stands-buying-guide#guide-section-1",
+      "note": "Check the ZB-1688 Classic Black label before applying the stand dimensions.",
+      "prefix": "The current selected mod"
+    }
+  },
+  "adjustable-laptop-stands-ownership-cost-and-maintenance": {
+    "check": "Include a second set of input devices if the stand stays behind.",
+    "to": [
+      "adjustable-laptop-stands-buying-guide",
+      "adjustable-laptop-stands-vs-alternatives",
+      "adjustable-laptop-stands-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "adjustable-laptop-stands-buying-guide#guide-section-1",
+      "note": "Check the ZB-1688 Classic Black label before applying the stand dimensions.",
+      "prefix": "The current selected mod"
+    }
+  },
+  "under-desk-keyboard-trays-buying-guide": {
+    "check": "Can the whole typing and pointing area move together?",
+    "to": [
+      "under-desk-keyboard-trays-vs-alternatives",
+      "under-desk-keyboard-trays-compatibility-and-fit-guide",
+      "under-desk-keyboard-trays-ownership-cost-and-maintenance",
+      "under-desk-keyboard-trays-setup-and-daily-workflow"
+    ]
+  },
+  "under-desk-keyboard-trays-vs-alternatives": {
+    "check": "Compare lowering the keyboard with adjusting the seat and foot support.",
+    "to": [
+      "under-desk-keyboard-trays-buying-guide",
+      "under-desk-keyboard-trays-compatibility-and-fit-guide",
+      "under-desk-keyboard-trays-ownership-cost-and-maintenance",
+      "under-desk-keyboard-trays-setup-and-daily-workflow"
+    ]
+  },
+  "under-desk-keyboard-trays-compatibility-and-fit-guide": {
+    "check": "Trace the sliding rail against the desk crossbar.",
+    "to": [
+      "under-desk-keyboard-trays-buying-guide",
+      "under-desk-keyboard-trays-vs-alternatives",
+      "under-desk-keyboard-trays-ownership-cost-and-maintenance",
+      "under-desk-keyboard-trays-setup-and-daily-workflow"
+    ]
+  },
+  "under-desk-keyboard-trays-ownership-cost-and-maintenance": {
+    "check": "Include mounting hardware approved for the worktop.",
+    "to": [
+      "under-desk-keyboard-trays-buying-guide",
+      "under-desk-keyboard-trays-vs-alternatives",
+      "under-desk-keyboard-trays-compatibility-and-fit-guide",
+      "under-desk-keyboard-trays-setup-and-daily-workflow"
+    ]
+  },
+  "under-desk-keyboard-trays-setup-and-daily-workflow": {
+    "check": "Slide the tray fully in with the cables attached.",
+    "to": [
+      "under-desk-keyboard-trays-buying-guide",
+      "under-desk-keyboard-trays-vs-alternatives",
+      "under-desk-keyboard-trays-compatibility-and-fit-guide",
+      "under-desk-keyboard-trays-ownership-cost-and-maintenance"
+    ]
+  },
+  "office-footrests-buying-guide": {
+    "check": "What gap remains under your feet at a workable typing height?",
+    "to": [
+      "office-footrests-vs-alternatives",
+      "office-footrests-compatibility-and-fit-guide",
+      "office-footrests-ownership-cost-and-maintenance",
+      "office-footrests-setup-and-daily-workflow"
+    ]
+  },
+  "office-footrests-vs-alternatives": {
+    "check": "Try a fixed surface before paying for a rocking mechanism.",
+    "to": [
+      "office-footrests-buying-guide",
+      "office-footrests-compatibility-and-fit-guide",
+      "office-footrests-ownership-cost-and-maintenance",
+      "office-footrests-setup-and-daily-workflow"
+    ]
+  },
+  "office-footrests-compatibility-and-fit-guide": {
+    "check": "Will a chair caster catch the rear edge?",
+    "to": [
+      "office-footrests-buying-guide",
+      "office-footrests-vs-alternatives",
+      "office-footrests-ownership-cost-and-maintenance",
+      "office-footrests-setup-and-daily-workflow"
+    ]
+  },
+  "office-footrests-ownership-cost-and-maintenance": {
+    "check": "Check whether the surface cover is replaceable.",
+    "to": [
+      "office-footrests-buying-guide",
+      "office-footrests-vs-alternatives",
+      "office-footrests-compatibility-and-fit-guide",
+      "office-footrests-setup-and-daily-workflow"
+    ]
+  },
+  "office-footrests-setup-and-daily-workflow": {
+    "check": "Recheck reach after sitting back against the chair.",
+    "to": [
+      "office-footrests-buying-guide",
+      "office-footrests-vs-alternatives",
+      "office-footrests-compatibility-and-fit-guide",
+      "office-footrests-ownership-cost-and-maintenance"
+    ]
+  },
+  "standing-desk-anti-fatigue-mats-buying-guide": {
+    "check": "How long do you stand between seated tasks?",
+    "to": [
+      "standing-desk-anti-fatigue-mats-compatibility-and-fit-guide",
+      "standing-desk-anti-fatigue-mats-setup-and-daily-workflow"
+    ]
+  },
+  "standing-desk-anti-fatigue-mats-compatibility-and-fit-guide": {
+    "check": "Mark the caster path and the mat edge.",
+    "to": [
+      "standing-desk-anti-fatigue-mats-buying-guide",
+      "standing-desk-anti-fatigue-mats-setup-and-daily-workflow"
+    ]
+  },
+  "standing-desk-anti-fatigue-mats-setup-and-daily-workflow": {
+    "check": "Where can you park the mat during a seated call?",
+    "to": [
+      "standing-desk-anti-fatigue-mats-buying-guide",
+      "standing-desk-anti-fatigue-mats-compatibility-and-fit-guide"
+    ]
+  },
+  "home-office-acoustic-panels-buying-guide": {
+    "check": "Locate the reflection you hear in a recording.",
+    "to": [
+      "home-office-acoustic-panels-vs-alternatives",
+      "home-office-acoustic-panels-ownership-cost-and-maintenance"
+    ]
+  },
+  "home-office-acoustic-panels-vs-alternatives": {
+    "check": "Will a divider help with speech coming directly from the next seat?",
+    "to": [
+      "home-office-acoustic-panels-buying-guide",
+      "home-office-acoustic-panels-ownership-cost-and-maintenance"
+    ]
+  },
+  "home-office-acoustic-panels-ownership-cost-and-maintenance": {
+    "check": "Price wall mounting and removal as well as the panels.",
+    "to": [
+      "home-office-acoustic-panels-buying-guide",
+      "home-office-acoustic-panels-vs-alternatives"
+    ]
+  },
+  "under-desk-cable-trays-buying-guide": {
+    "check": "Lay out the power bricks before choosing a tray width.",
+    "to": [
+      "under-desk-cable-trays-vs-alternatives",
+      "under-desk-cable-trays-compatibility-and-fit-guide",
+      "under-desk-cable-trays-ownership-cost-and-maintenance",
+      "under-desk-cable-trays-setup-and-daily-workflow"
+    ]
+  },
+  "under-desk-cable-trays-vs-alternatives": {
+    "check": "Compare a rigid basket with a flexible sling at full desk height.",
+    "to": [
+      "under-desk-cable-trays-buying-guide",
+      "under-desk-cable-trays-compatibility-and-fit-guide",
+      "under-desk-cable-trays-ownership-cost-and-maintenance",
+      "under-desk-cable-trays-setup-and-daily-workflow"
+    ]
+  },
+  "under-desk-cable-trays-compatibility-and-fit-guide": {
+    "check": "Locate the mechanism and mounting limits under the desktop.",
+    "to": [
+      "under-desk-cable-trays-buying-guide",
+      "under-desk-cable-trays-vs-alternatives",
+      "under-desk-cable-trays-ownership-cost-and-maintenance",
+      "under-desk-cable-trays-setup-and-daily-workflow"
+    ]
+  },
+  "under-desk-cable-trays-ownership-cost-and-maintenance": {
+    "check": "Which fasteners can be reused after a move?",
+    "to": [
+      "under-desk-cable-trays-buying-guide",
+      "under-desk-cable-trays-vs-alternatives",
+      "under-desk-cable-trays-compatibility-and-fit-guide",
+      "under-desk-cable-trays-setup-and-daily-workflow"
+    ]
+  },
+  "under-desk-cable-trays-setup-and-daily-workflow": {
+    "check": "Leave a service loop where the desk moves.",
+    "to": [
+      "under-desk-cable-trays-buying-guide",
+      "under-desk-cable-trays-vs-alternatives",
+      "under-desk-cable-trays-compatibility-and-fit-guide",
+      "under-desk-cable-trays-ownership-cost-and-maintenance"
+    ]
+  },
+  "desktop-power-centers-setup-and-daily-workflow": {
+    "check": "Trace every device back to the wall before adding another power supply.",
+    "to": []
+  },
+  "hardware-firewall-appliances-buying-guide": {
+    "check": "Write down the network rule your existing router cannot enforce.",
+    "to": [
+      "hardware-firewall-appliances-vs-alternatives",
+      "hardware-firewall-appliances-compatibility-and-fit-guide",
+      "hardware-firewall-appliances-ownership-cost-and-maintenance"
+    ]
+  },
+  "hardware-firewall-appliances-vs-alternatives": {
+    "check": "Compare a managed appliance with a system you maintain yourself.",
+    "to": [
+      "hardware-firewall-appliances-buying-guide",
+      "hardware-firewall-appliances-compatibility-and-fit-guide",
+      "hardware-firewall-appliances-ownership-cost-and-maintenance"
+    ],
+    "shared": {
+      "anchor": "guide-section-5",
+      "evidence": "hardware-firewall-appliances-buying-guide#guide-section-5",
+      "note": "The four-port V1410 has its own fixed memory configuration. Price it independently of the original appliance.",
+      "prefix": "Protectli V1410 is a sep"
+    }
+  },
+  "hardware-firewall-appliances-compatibility-and-fit-guide": {
+    "check": "Trace WAN, LAN and recovery access on the physical ports.",
+    "to": [
+      "hardware-firewall-appliances-buying-guide",
+      "hardware-firewall-appliances-vs-alternatives",
+      "hardware-firewall-appliances-ownership-cost-and-maintenance"
+    ],
+    "shared": {
+      "anchor": "guide-section-5",
+      "evidence": "hardware-firewall-appliances-buying-guide#guide-section-5",
+      "note": "The four-port V1410 has its own fixed memory configuration. Price it independently of the original appliance.",
+      "prefix": "Protectli V1410 is a sep"
+    }
+  },
+  "hardware-firewall-appliances-ownership-cost-and-maintenance": {
+    "check": "Budget for storage, updates and restoring the configuration.",
+    "to": [
+      "hardware-firewall-appliances-buying-guide",
+      "hardware-firewall-appliances-vs-alternatives",
+      "hardware-firewall-appliances-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-5",
+      "evidence": "hardware-firewall-appliances-buying-guide#guide-section-5",
+      "note": "The four-port V1410 has its own fixed memory configuration. Price it independently of the original appliance.",
+      "prefix": "Protectli V1410 is a sep"
+    }
+  },
+  "infant-car-seats-buying-guide": {
+    "check": "Will the carrier still be moved out of the car every day?",
+    "to": [
+      "infant-car-seats-vs-alternatives",
+      "infant-car-seats-compatibility-and-fit-guide",
+      "infant-car-seats-setup-and-daily-workflow",
+      "infant-car-seats-safety-and-skip-guide"
+    ]
+  },
+  "infant-car-seats-vs-alternatives": {
+    "check": "Compare the convenience of a removable carrier with a fixed seat.",
+    "to": [
+      "infant-car-seats-buying-guide",
+      "infant-car-seats-compatibility-and-fit-guide",
+      "infant-car-seats-setup-and-daily-workflow",
+      "infant-car-seats-safety-and-skip-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "infant-car-seats-buying-guide#guide-section-1",
+      "note": "For Studio 2110186, verify the manufacture label, full seat history, current notices and child and vehicle fit. No installation was inspected.",
+      "prefix": "The exact Studio 2110186"
+    }
+  },
+  "infant-car-seats-compatibility-and-fit-guide": {
+    "check": "Check the exact vehicle seating position in both manuals.",
+    "to": [
+      "infant-car-seats-buying-guide",
+      "infant-car-seats-vs-alternatives",
+      "infant-car-seats-setup-and-daily-workflow",
+      "infant-car-seats-safety-and-skip-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "infant-car-seats-buying-guide#guide-section-1",
+      "note": "For Studio 2110186, verify the manufacture label, full seat history, current notices and child and vehicle fit. No installation was inspected.",
+      "prefix": "The exact Studio 2110186"
+    }
+  },
+  "infant-car-seats-setup-and-daily-workflow": {
+    "check": "Do all caregivers know the approved installation method?",
+    "to": [
+      "infant-car-seats-buying-guide",
+      "infant-car-seats-vs-alternatives",
+      "infant-car-seats-compatibility-and-fit-guide",
+      "infant-car-seats-safety-and-skip-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "infant-car-seats-buying-guide#guide-section-1",
+      "note": "For Studio 2110186, verify the manufacture label, full seat history, current notices and child and vehicle fit. No installation was inspected.",
+      "prefix": "The exact Studio 2110186"
+    }
+  },
+  "infant-car-seats-safety-and-skip-guide": {
+    "check": "Reject a seat if its history or required parts cannot be verified.",
+    "to": [
+      "infant-car-seats-buying-guide",
+      "infant-car-seats-vs-alternatives",
+      "infant-car-seats-compatibility-and-fit-guide",
+      "infant-car-seats-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "infant-car-seats-buying-guide#guide-section-1",
+      "note": "For Studio 2110186, verify the manufacture label, full seat history, current notices and child and vehicle fit. No installation was inspected.",
+      "prefix": "The exact Studio 2110186"
+    }
+  },
+  "convertible-car-seats-buying-guide": {
+    "check": "Choose by the child’s current mode and fit.",
+    "to": [
+      "convertible-car-seats-compatibility-and-fit-guide",
+      "convertible-car-seats-setup-and-daily-workflow",
+      "convertible-car-seats-safety-and-skip-guide"
+    ]
+  },
+  "convertible-car-seats-compatibility-and-fit-guide": {
+    "check": "Check front-seat clearance at the required recline.",
+    "to": [
+      "convertible-car-seats-buying-guide",
+      "convertible-car-seats-setup-and-daily-workflow",
+      "convertible-car-seats-safety-and-skip-guide"
+    ]
+  },
+  "convertible-car-seats-setup-and-daily-workflow": {
+    "check": "Practice adjusting the harness as clothing changes.",
+    "to": [
+      "convertible-car-seats-buying-guide",
+      "convertible-car-seats-compatibility-and-fit-guide",
+      "convertible-car-seats-safety-and-skip-guide"
+    ]
+  },
+  "convertible-car-seats-safety-and-skip-guide": {
+    "check": "Which limit ends the present mode?",
+    "to": [
+      "convertible-car-seats-buying-guide",
+      "convertible-car-seats-compatibility-and-fit-guide",
+      "convertible-car-seats-setup-and-daily-workflow"
+    ]
+  },
+  "belt-positioning-booster-seats-buying-guide": {
+    "check": "Does the child meet the stated requirements and sit correctly for the trip?",
+    "to": [
+      "belt-positioning-booster-seats-compatibility-and-fit-guide",
+      "belt-positioning-booster-seats-ownership-cost-and-maintenance",
+      "belt-positioning-booster-seats-setup-and-daily-workflow",
+      "belt-positioning-booster-seats-safety-and-skip-guide"
+    ]
+  },
+  "belt-positioning-booster-seats-compatibility-and-fit-guide": {
+    "check": "Check the belt path in the specific vehicle seat.",
+    "to": [
+      "belt-positioning-booster-seats-buying-guide",
+      "belt-positioning-booster-seats-ownership-cost-and-maintenance",
+      "belt-positioning-booster-seats-setup-and-daily-workflow",
+      "belt-positioning-booster-seats-safety-and-skip-guide"
+    ]
+  },
+  "belt-positioning-booster-seats-ownership-cost-and-maintenance": {
+    "check": "Allow for another seating position if the belt geometry changes.",
+    "to": [
+      "belt-positioning-booster-seats-buying-guide",
+      "belt-positioning-booster-seats-compatibility-and-fit-guide",
+      "belt-positioning-booster-seats-setup-and-daily-workflow",
+      "belt-positioning-booster-seats-safety-and-skip-guide"
+    ]
+  },
+  "belt-positioning-booster-seats-setup-and-daily-workflow": {
+    "check": "Recheck belt position every ride.",
+    "to": [
+      "belt-positioning-booster-seats-buying-guide",
+      "belt-positioning-booster-seats-compatibility-and-fit-guide",
+      "belt-positioning-booster-seats-ownership-cost-and-maintenance",
+      "belt-positioning-booster-seats-safety-and-skip-guide"
+    ]
+  },
+  "belt-positioning-booster-seats-safety-and-skip-guide": {
+    "check": "Stop if the belt will not stay correctly positioned.",
+    "to": [
+      "belt-positioning-booster-seats-buying-guide",
+      "belt-positioning-booster-seats-compatibility-and-fit-guide",
+      "belt-positioning-booster-seats-ownership-cost-and-maintenance",
+      "belt-positioning-booster-seats-setup-and-daily-workflow"
+    ]
+  },
+  "full-size-strollers-buying-guide": {
+    "check": "How often must one adult lift the folded frame?",
+    "to": [
+      "full-size-strollers-vs-alternatives",
+      "full-size-strollers-ownership-cost-and-maintenance",
+      "full-size-strollers-setup-and-daily-workflow",
+      "full-size-strollers-safety-and-skip-guide"
+    ]
+  },
+  "full-size-strollers-vs-alternatives": {
+    "check": "Compare basket access with the compact stroller you already have.",
+    "to": [
+      "full-size-strollers-buying-guide",
+      "full-size-strollers-ownership-cost-and-maintenance",
+      "full-size-strollers-setup-and-daily-workflow",
+      "full-size-strollers-safety-and-skip-guide"
+    ]
+  },
+  "full-size-strollers-ownership-cost-and-maintenance": {
+    "check": "Check replacement wheel and fabric availability.",
+    "to": [
+      "full-size-strollers-buying-guide",
+      "full-size-strollers-vs-alternatives",
+      "full-size-strollers-setup-and-daily-workflow",
+      "full-size-strollers-safety-and-skip-guide"
+    ]
+  },
+  "full-size-strollers-setup-and-daily-workflow": {
+    "check": "Practice the fold with an empty basket.",
+    "to": [
+      "full-size-strollers-buying-guide",
+      "full-size-strollers-vs-alternatives",
+      "full-size-strollers-ownership-cost-and-maintenance",
+      "full-size-strollers-safety-and-skip-guide"
+    ]
+  },
+  "full-size-strollers-safety-and-skip-guide": {
+    "check": "Retire the stroller from use if the latch does not fully engage.",
+    "to": [
+      "full-size-strollers-buying-guide",
+      "full-size-strollers-vs-alternatives",
+      "full-size-strollers-ownership-cost-and-maintenance",
+      "full-size-strollers-setup-and-daily-workflow"
+    ]
+  },
+  "jogging-strollers-buying-guide": {
+    "check": "Will you actually run on the typical route?",
+    "to": [
+      "jogging-strollers-setup-and-daily-workflow",
+      "jogging-strollers-safety-and-skip-guide"
+    ]
+  },
+  "jogging-strollers-setup-and-daily-workflow": {
+    "check": "Check wheel settings and brake function before each outing.",
+    "to": [
+      "jogging-strollers-buying-guide",
+      "jogging-strollers-safety-and-skip-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "jogging-strollers-buying-guide#guide-section-1",
+      "note": "The BOB Revolution Flex 3.0 is a separate stroller. Never infer permission to run from another listing.",
+      "prefix": "The original model and i"
+    }
+  },
+  "jogging-strollers-safety-and-skip-guide": {
+    "check": "Walking approval does not establish permission to run.",
+    "to": [
+      "jogging-strollers-buying-guide",
+      "jogging-strollers-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "jogging-strollers-buying-guide#guide-section-1",
+      "note": "The BOB Revolution Flex 3.0 is a separate stroller. Never infer permission to run from another listing.",
+      "prefix": "The original model and i"
+    }
+  },
+  "stroller-wagons-buying-guide": {
+    "check": "How much of the route allows a wagon?",
+    "to": [
+      "stroller-wagons-vs-alternatives",
+      "stroller-wagons-compatibility-and-fit-guide",
+      "stroller-wagons-ownership-cost-and-maintenance",
+      "stroller-wagons-setup-and-daily-workflow",
+      "stroller-wagons-safety-and-skip-guide"
+    ]
+  },
+  "stroller-wagons-vs-alternatives": {
+    "check": "Compare the loaded turning circle with a double stroller.",
+    "to": [
+      "stroller-wagons-buying-guide",
+      "stroller-wagons-compatibility-and-fit-guide",
+      "stroller-wagons-ownership-cost-and-maintenance",
+      "stroller-wagons-setup-and-daily-workflow",
+      "stroller-wagons-safety-and-skip-guide"
+    ]
+  },
+  "stroller-wagons-compatibility-and-fit-guide": {
+    "check": "Check usable space with each approved seat installed.",
+    "to": [
+      "stroller-wagons-buying-guide",
+      "stroller-wagons-vs-alternatives",
+      "stroller-wagons-ownership-cost-and-maintenance",
+      "stroller-wagons-setup-and-daily-workflow",
+      "stroller-wagons-safety-and-skip-guide"
+    ]
+  },
+  "stroller-wagons-ownership-cost-and-maintenance": {
+    "check": "Include the rain cover only if approved for the exact frame.",
+    "to": [
+      "stroller-wagons-buying-guide",
+      "stroller-wagons-vs-alternatives",
+      "stroller-wagons-compatibility-and-fit-guide",
+      "stroller-wagons-setup-and-daily-workflow",
+      "stroller-wagons-safety-and-skip-guide"
+    ]
+  },
+  "stroller-wagons-setup-and-daily-workflow": {
+    "check": "Practice stopping and parking an empty wagon.",
+    "to": [
+      "stroller-wagons-buying-guide",
+      "stroller-wagons-vs-alternatives",
+      "stroller-wagons-compatibility-and-fit-guide",
+      "stroller-wagons-ownership-cost-and-maintenance",
+      "stroller-wagons-safety-and-skip-guide"
+    ]
+  },
+  "stroller-wagons-safety-and-skip-guide": {
+    "check": "Check destination restrictions before packing.",
+    "to": [
+      "stroller-wagons-buying-guide",
+      "stroller-wagons-vs-alternatives",
+      "stroller-wagons-compatibility-and-fit-guide",
+      "stroller-wagons-ownership-cost-and-maintenance",
+      "stroller-wagons-setup-and-daily-workflow"
+    ]
+  },
+  "baby-travel-systems-buying-guide": {
+    "check": "Which component will you move between the car and the sidewalk?",
+    "to": [
+      "baby-travel-systems-vs-alternatives",
+      "baby-travel-systems-compatibility-and-fit-guide",
+      "baby-travel-systems-ownership-cost-and-maintenance",
+      "baby-travel-systems-setup-and-daily-workflow",
+      "baby-travel-systems-safety-and-skip-guide"
+    ]
+  },
+  "baby-travel-systems-vs-alternatives": {
+    "check": "Price a separate stroller using the car seat you already own.",
+    "to": [
+      "baby-travel-systems-buying-guide",
+      "baby-travel-systems-compatibility-and-fit-guide",
+      "baby-travel-systems-ownership-cost-and-maintenance",
+      "baby-travel-systems-setup-and-daily-workflow",
+      "baby-travel-systems-safety-and-skip-guide"
+    ]
+  },
+  "baby-travel-systems-compatibility-and-fit-guide": {
+    "check": "Match both model numbers to the approved adapter list.",
+    "to": [
+      "baby-travel-systems-buying-guide",
+      "baby-travel-systems-vs-alternatives",
+      "baby-travel-systems-ownership-cost-and-maintenance",
+      "baby-travel-systems-setup-and-daily-workflow",
+      "baby-travel-systems-safety-and-skip-guide"
+    ]
+  },
+  "baby-travel-systems-ownership-cost-and-maintenance": {
+    "check": "How long will the adapter actually be useful?",
+    "to": [
+      "baby-travel-systems-buying-guide",
+      "baby-travel-systems-vs-alternatives",
+      "baby-travel-systems-compatibility-and-fit-guide",
+      "baby-travel-systems-setup-and-daily-workflow",
+      "baby-travel-systems-safety-and-skip-guide"
+    ]
+  },
+  "baby-travel-systems-setup-and-daily-workflow": {
+    "check": "Rehearse the transfer without a child first.",
+    "to": [
+      "baby-travel-systems-buying-guide",
+      "baby-travel-systems-vs-alternatives",
+      "baby-travel-systems-compatibility-and-fit-guide",
+      "baby-travel-systems-ownership-cost-and-maintenance",
+      "baby-travel-systems-safety-and-skip-guide"
+    ]
+  },
+  "baby-travel-systems-safety-and-skip-guide": {
+    "check": "Do not use an undocumented adapter combination.",
+    "to": [
+      "baby-travel-systems-buying-guide",
+      "baby-travel-systems-vs-alternatives",
+      "baby-travel-systems-compatibility-and-fit-guide",
+      "baby-travel-systems-ownership-cost-and-maintenance",
+      "baby-travel-systems-setup-and-daily-workflow"
+    ]
+  },
+  "baby-wraps-slings-buying-guide": {
+    "check": "Can you reproduce the fit without another adult helping?",
+    "to": [
+      "baby-wraps-slings-vs-alternatives",
+      "baby-wraps-slings-compatibility-and-fit-guide",
+      "baby-wraps-slings-ownership-cost-and-maintenance",
+      "baby-wraps-slings-setup-and-daily-workflow",
+      "baby-wraps-slings-safety-and-skip-guide"
+    ]
+  },
+  "baby-wraps-slings-vs-alternatives": {
+    "check": "Compare adjustment points on a wrap and a structured carrier.",
+    "to": [
+      "baby-wraps-slings-buying-guide",
+      "baby-wraps-slings-compatibility-and-fit-guide",
+      "baby-wraps-slings-ownership-cost-and-maintenance",
+      "baby-wraps-slings-setup-and-daily-workflow",
+      "baby-wraps-slings-safety-and-skip-guide"
+    ]
+  },
+  "baby-wraps-slings-compatibility-and-fit-guide": {
+    "check": "Check the maker’s size range for both wearer and baby.",
+    "to": [
+      "baby-wraps-slings-buying-guide",
+      "baby-wraps-slings-vs-alternatives",
+      "baby-wraps-slings-ownership-cost-and-maintenance",
+      "baby-wraps-slings-setup-and-daily-workflow",
+      "baby-wraps-slings-safety-and-skip-guide"
+    ]
+  },
+  "baby-wraps-slings-ownership-cost-and-maintenance": {
+    "check": "Include laundering and drying time between outings.",
+    "to": [
+      "baby-wraps-slings-buying-guide",
+      "baby-wraps-slings-vs-alternatives",
+      "baby-wraps-slings-compatibility-and-fit-guide",
+      "baby-wraps-slings-setup-and-daily-workflow",
+      "baby-wraps-slings-safety-and-skip-guide"
+    ]
+  },
+  "baby-wraps-slings-setup-and-daily-workflow": {
+    "check": "Keep the baby’s face visible throughout wear.",
+    "to": [
+      "baby-wraps-slings-buying-guide",
+      "baby-wraps-slings-vs-alternatives",
+      "baby-wraps-slings-compatibility-and-fit-guide",
+      "baby-wraps-slings-ownership-cost-and-maintenance",
+      "baby-wraps-slings-safety-and-skip-guide"
+    ]
+  },
+  "baby-wraps-slings-safety-and-skip-guide": {
+    "check": "Stop when the airway or support position is uncertain.",
+    "to": [
+      "baby-wraps-slings-buying-guide",
+      "baby-wraps-slings-vs-alternatives",
+      "baby-wraps-slings-compatibility-and-fit-guide",
+      "baby-wraps-slings-ownership-cost-and-maintenance",
+      "baby-wraps-slings-setup-and-daily-workflow"
+    ]
+  },
+  "hip-seat-carriers-buying-guide": {
+    "check": "Is this for brief assisted carries or extended wear?",
+    "to": [
+      "hip-seat-carriers-vs-alternatives",
+      "hip-seat-carriers-compatibility-and-fit-guide",
+      "hip-seat-carriers-setup-and-daily-workflow",
+      "hip-seat-carriers-safety-and-skip-guide"
+    ]
+  },
+  "hip-seat-carriers-vs-alternatives": {
+    "check": "Compare hand support requirements with a full carrier.",
+    "to": [
+      "hip-seat-carriers-buying-guide",
+      "hip-seat-carriers-compatibility-and-fit-guide",
+      "hip-seat-carriers-setup-and-daily-workflow",
+      "hip-seat-carriers-safety-and-skip-guide"
+    ]
+  },
+  "hip-seat-carriers-compatibility-and-fit-guide": {
+    "check": "Check which parts must be attached for the chosen mode.",
+    "to": [
+      "hip-seat-carriers-buying-guide",
+      "hip-seat-carriers-vs-alternatives",
+      "hip-seat-carriers-setup-and-daily-workflow",
+      "hip-seat-carriers-safety-and-skip-guide"
+    ]
+  },
+  "hip-seat-carriers-setup-and-daily-workflow": {
+    "check": "Repeat the fit check each time the wearer changes.",
+    "to": [
+      "hip-seat-carriers-buying-guide",
+      "hip-seat-carriers-vs-alternatives",
+      "hip-seat-carriers-compatibility-and-fit-guide",
+      "hip-seat-carriers-safety-and-skip-guide"
+    ]
+  },
+  "hip-seat-carriers-safety-and-skip-guide": {
+    "check": "Do not assume the seat alone permits hands-free use.",
+    "to": [
+      "hip-seat-carriers-buying-guide",
+      "hip-seat-carriers-vs-alternatives",
+      "hip-seat-carriers-compatibility-and-fit-guide",
+      "hip-seat-carriers-setup-and-daily-workflow"
+    ]
+  },
+  "bedside-bassinets-buying-guide": {
+    "check": "Choose the intended mode before checking the bed height.",
+    "to": [
+      "bedside-bassinets-vs-alternatives",
+      "bedside-bassinets-compatibility-and-fit-guide",
+      "bedside-bassinets-ownership-cost-and-maintenance",
+      "bedside-bassinets-setup-and-daily-workflow",
+      "bedside-bassinets-safety-and-skip-guide"
+    ]
+  },
+  "bedside-bassinets-vs-alternatives": {
+    "check": "Would a freestanding bassinet fit the same reach?",
+    "to": [
+      "bedside-bassinets-buying-guide",
+      "bedside-bassinets-compatibility-and-fit-guide",
+      "bedside-bassinets-ownership-cost-and-maintenance",
+      "bedside-bassinets-setup-and-daily-workflow",
+      "bedside-bassinets-safety-and-skip-guide"
+    ]
+  },
+  "bedside-bassinets-compatibility-and-fit-guide": {
+    "check": "Measure from the floor to the adult mattress and inspect the bed frame.",
+    "to": [
+      "bedside-bassinets-buying-guide",
+      "bedside-bassinets-vs-alternatives",
+      "bedside-bassinets-ownership-cost-and-maintenance",
+      "bedside-bassinets-setup-and-daily-workflow",
+      "bedside-bassinets-safety-and-skip-guide"
+    ]
+  },
+  "bedside-bassinets-ownership-cost-and-maintenance": {
+    "check": "Price only approved fitted bedding for this model.",
+    "to": [
+      "bedside-bassinets-buying-guide",
+      "bedside-bassinets-vs-alternatives",
+      "bedside-bassinets-compatibility-and-fit-guide",
+      "bedside-bassinets-setup-and-daily-workflow",
+      "bedside-bassinets-safety-and-skip-guide"
+    ]
+  },
+  "bedside-bassinets-setup-and-daily-workflow": {
+    "check": "Recheck the attachment after moving the bed.",
+    "to": [
+      "bedside-bassinets-buying-guide",
+      "bedside-bassinets-vs-alternatives",
+      "bedside-bassinets-compatibility-and-fit-guide",
+      "bedside-bassinets-ownership-cost-and-maintenance",
+      "bedside-bassinets-safety-and-skip-guide"
+    ]
+  },
+  "bedside-bassinets-safety-and-skip-guide": {
+    "check": "Rule out any configuration outside the manual’s fit range.",
+    "to": [
+      "bedside-bassinets-buying-guide",
+      "bedside-bassinets-vs-alternatives",
+      "bedside-bassinets-compatibility-and-fit-guide",
+      "bedside-bassinets-ownership-cost-and-maintenance",
+      "bedside-bassinets-setup-and-daily-workflow"
+    ]
+  },
+  "convertible-baby-cribs-buying-guide": {
+    "check": "Will the assembled crib fit through the doorway?",
+    "to": [
+      "convertible-baby-cribs-vs-alternatives",
+      "convertible-baby-cribs-compatibility-and-fit-guide",
+      "convertible-baby-cribs-ownership-cost-and-maintenance",
+      "convertible-baby-cribs-setup-and-daily-workflow",
+      "convertible-baby-cribs-safety-and-skip-guide"
+    ]
+  },
+  "convertible-baby-cribs-vs-alternatives": {
+    "check": "Compare a separate toddler bed with a conversion kit.",
+    "to": [
+      "convertible-baby-cribs-buying-guide",
+      "convertible-baby-cribs-compatibility-and-fit-guide",
+      "convertible-baby-cribs-ownership-cost-and-maintenance",
+      "convertible-baby-cribs-setup-and-daily-workflow",
+      "convertible-baby-cribs-safety-and-skip-guide"
+    ]
+  },
+  "convertible-baby-cribs-compatibility-and-fit-guide": {
+    "check": "Check the mattress specification for each mode.",
+    "to": [
+      "convertible-baby-cribs-buying-guide",
+      "convertible-baby-cribs-vs-alternatives",
+      "convertible-baby-cribs-ownership-cost-and-maintenance",
+      "convertible-baby-cribs-setup-and-daily-workflow",
+      "convertible-baby-cribs-safety-and-skip-guide"
+    ]
+  },
+  "convertible-baby-cribs-ownership-cost-and-maintenance": {
+    "check": "Find the exact conversion rail before valuing later stages.",
+    "to": [
+      "convertible-baby-cribs-buying-guide",
+      "convertible-baby-cribs-vs-alternatives",
+      "convertible-baby-cribs-compatibility-and-fit-guide",
+      "convertible-baby-cribs-setup-and-daily-workflow",
+      "convertible-baby-cribs-safety-and-skip-guide"
+    ]
+  },
+  "convertible-baby-cribs-setup-and-daily-workflow": {
+    "check": "Keep a labeled record of every hardware change.",
+    "to": [
+      "convertible-baby-cribs-buying-guide",
+      "convertible-baby-cribs-vs-alternatives",
+      "convertible-baby-cribs-compatibility-and-fit-guide",
+      "convertible-baby-cribs-ownership-cost-and-maintenance",
+      "convertible-baby-cribs-safety-and-skip-guide"
+    ]
+  },
+  "convertible-baby-cribs-safety-and-skip-guide": {
+    "check": "Do not improvise missing rails or fasteners.",
+    "to": [
+      "convertible-baby-cribs-buying-guide",
+      "convertible-baby-cribs-vs-alternatives",
+      "convertible-baby-cribs-compatibility-and-fit-guide",
+      "convertible-baby-cribs-ownership-cost-and-maintenance",
+      "convertible-baby-cribs-setup-and-daily-workflow"
+    ]
+  },
+  "crib-mattresses-buying-guide": {
+    "check": "Use the crib instructions to narrow the dimensions first.",
+    "to": [
+      "crib-mattresses-compatibility-and-fit-guide",
+      "crib-mattresses-setup-and-daily-workflow",
+      "crib-mattresses-safety-and-skip-guide"
+    ]
+  },
+  "crib-mattresses-compatibility-and-fit-guide": {
+    "check": "Check the fit of the actual pair after assembly.",
+    "to": [
+      "crib-mattresses-buying-guide",
+      "crib-mattresses-setup-and-daily-workflow",
+      "crib-mattresses-safety-and-skip-guide"
+    ]
+  },
+  "crib-mattresses-setup-and-daily-workflow": {
+    "check": "Inspect the surface when changing the fitted sheet.",
+    "to": [
+      "crib-mattresses-buying-guide",
+      "crib-mattresses-compatibility-and-fit-guide",
+      "crib-mattresses-safety-and-skip-guide"
+    ]
+  },
+  "crib-mattresses-safety-and-skip-guide": {
+    "check": "Exclude add-on padding from the sleep space.",
+    "to": [
+      "crib-mattresses-buying-guide",
+      "crib-mattresses-compatibility-and-fit-guide",
+      "crib-mattresses-setup-and-daily-workflow"
+    ]
+  },
+  "travel-cribs-playards-buying-guide": {
+    "check": "How often will you carry the packed playard up stairs?",
+    "to": [
+      "travel-cribs-playards-compatibility-and-fit-guide",
+      "travel-cribs-playards-setup-and-daily-workflow",
+      "travel-cribs-playards-safety-and-skip-guide"
+    ]
+  },
+  "travel-cribs-playards-compatibility-and-fit-guide": {
+    "check": "Verify the original pad, frame and mode as a set.",
+    "to": [
+      "travel-cribs-playards-buying-guide",
+      "travel-cribs-playards-setup-and-daily-workflow",
+      "travel-cribs-playards-safety-and-skip-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "travel-cribs-playards-buying-guide#guide-section-1",
+      "note": "The former Lotus listing failed a dated check. The Chicco Alfa Lite is a different playard with its own pad and limits.",
+      "prefix": "The linked Lotus ASIN B0"
+    }
+  },
+  "travel-cribs-playards-setup-and-daily-workflow": {
+    "check": "Practice the locking sequence before the first trip.",
+    "to": [
+      "travel-cribs-playards-buying-guide",
+      "travel-cribs-playards-compatibility-and-fit-guide",
+      "travel-cribs-playards-safety-and-skip-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "travel-cribs-playards-buying-guide#guide-section-1",
+      "note": "The former Lotus listing failed a dated check. The Chicco Alfa Lite is a different playard with its own pad and limits.",
+      "prefix": "The linked Lotus ASIN B0"
+    }
+  },
+  "travel-cribs-playards-safety-and-skip-guide": {
+    "check": "Skip a borrowed unit with a missing pad or unclear instructions.",
+    "to": [
+      "travel-cribs-playards-buying-guide",
+      "travel-cribs-playards-compatibility-and-fit-guide",
+      "travel-cribs-playards-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "travel-cribs-playards-buying-guide#guide-section-1",
+      "note": "The former Lotus listing failed a dated check. The Chicco Alfa Lite is a different playard with its own pad and limits.",
+      "prefix": "The linked Lotus ASIN B0"
+    }
+  },
+  "adjustable-high-chairs-buying-guide": {
+    "check": "Will the chair pull up to the table at the needed height?",
+    "to": [
+      "adjustable-high-chairs-vs-alternatives",
+      "adjustable-high-chairs-compatibility-and-fit-guide",
+      "adjustable-high-chairs-ownership-cost-and-maintenance",
+      "adjustable-high-chairs-setup-and-daily-workflow",
+      "adjustable-high-chairs-safety-and-skip-guide"
+    ]
+  },
+  "adjustable-high-chairs-vs-alternatives": {
+    "check": "Compare the feeding position with a separate booster.",
+    "to": [
+      "adjustable-high-chairs-buying-guide",
+      "adjustable-high-chairs-compatibility-and-fit-guide",
+      "adjustable-high-chairs-ownership-cost-and-maintenance",
+      "adjustable-high-chairs-setup-and-daily-workflow",
+      "adjustable-high-chairs-safety-and-skip-guide"
+    ]
+  },
+  "adjustable-high-chairs-compatibility-and-fit-guide": {
+    "check": "Check tray clearance against the table apron.",
+    "to": [
+      "adjustable-high-chairs-buying-guide",
+      "adjustable-high-chairs-vs-alternatives",
+      "adjustable-high-chairs-ownership-cost-and-maintenance",
+      "adjustable-high-chairs-setup-and-daily-workflow",
+      "adjustable-high-chairs-safety-and-skip-guide"
+    ]
+  },
+  "adjustable-high-chairs-ownership-cost-and-maintenance": {
+    "check": "List the parts included at each stage.",
+    "to": [
+      "adjustable-high-chairs-buying-guide",
+      "adjustable-high-chairs-vs-alternatives",
+      "adjustable-high-chairs-compatibility-and-fit-guide",
+      "adjustable-high-chairs-setup-and-daily-workflow",
+      "adjustable-high-chairs-safety-and-skip-guide"
+    ]
+  },
+  "adjustable-high-chairs-setup-and-daily-workflow": {
+    "check": "Practice adjusting and fastening the restraint before the meal.",
+    "to": [
+      "adjustable-high-chairs-buying-guide",
+      "adjustable-high-chairs-vs-alternatives",
+      "adjustable-high-chairs-compatibility-and-fit-guide",
+      "adjustable-high-chairs-ownership-cost-and-maintenance",
+      "adjustable-high-chairs-safety-and-skip-guide"
+    ]
+  },
+  "adjustable-high-chairs-safety-and-skip-guide": {
+    "check": "Pause use if the restraint or lock is damaged.",
+    "to": [
+      "adjustable-high-chairs-buying-guide",
+      "adjustable-high-chairs-vs-alternatives",
+      "adjustable-high-chairs-compatibility-and-fit-guide",
+      "adjustable-high-chairs-ownership-cost-and-maintenance",
+      "adjustable-high-chairs-setup-and-daily-workflow"
+    ]
+  },
+  "table-booster-seats-buying-guide": {
+    "check": "Which dining chair will stay available for the booster?",
+    "to": [
+      "table-booster-seats-compatibility-and-fit-guide",
+      "table-booster-seats-setup-and-daily-workflow",
+      "table-booster-seats-safety-and-skip-guide"
+    ]
+  },
+  "table-booster-seats-compatibility-and-fit-guide": {
+    "check": "Measure the seat surface and check the required attachment points.",
+    "to": [
+      "table-booster-seats-buying-guide",
+      "table-booster-seats-setup-and-daily-workflow",
+      "table-booster-seats-safety-and-skip-guide"
+    ]
+  },
+  "table-booster-seats-setup-and-daily-workflow": {
+    "check": "Recheck every strap after shifting the chair.",
+    "to": [
+      "table-booster-seats-buying-guide",
+      "table-booster-seats-compatibility-and-fit-guide",
+      "table-booster-seats-safety-and-skip-guide"
+    ]
+  },
+  "table-booster-seats-safety-and-skip-guide": {
+    "check": "Skip an unsupported base even when the seat appears level.",
+    "to": [
+      "table-booster-seats-buying-guide",
+      "table-booster-seats-compatibility-and-fit-guide",
+      "table-booster-seats-setup-and-daily-workflow"
+    ]
+  },
+  "baby-food-makers-buying-guide": {
+    "check": "How small is your usual batch?",
+    "to": [
+      "baby-food-makers-vs-alternatives",
+      "baby-food-makers-ownership-cost-and-maintenance",
+      "baby-food-makers-setup-and-daily-workflow",
+      "baby-food-makers-safety-and-skip-guide"
+    ]
+  },
+  "baby-food-makers-vs-alternatives": {
+    "check": "Compare the cleanup with a steamer and blender you own.",
+    "to": [
+      "baby-food-makers-buying-guide",
+      "baby-food-makers-ownership-cost-and-maintenance",
+      "baby-food-makers-setup-and-daily-workflow",
+      "baby-food-makers-safety-and-skip-guide"
+    ]
+  },
+  "baby-food-makers-ownership-cost-and-maintenance": {
+    "check": "Check blade, gasket and bowl replacement availability.",
+    "to": [
+      "baby-food-makers-buying-guide",
+      "baby-food-makers-vs-alternatives",
+      "baby-food-makers-setup-and-daily-workflow",
+      "baby-food-makers-safety-and-skip-guide"
+    ]
+  },
+  "baby-food-makers-setup-and-daily-workflow": {
+    "check": "Trace the food path through the lid and seal after use.",
+    "to": [
+      "baby-food-makers-buying-guide",
+      "baby-food-makers-vs-alternatives",
+      "baby-food-makers-ownership-cost-and-maintenance",
+      "baby-food-makers-safety-and-skip-guide"
+    ]
+  },
+  "baby-food-makers-safety-and-skip-guide": {
+    "check": "Keep hot components out of reach during cooling.",
+    "to": [
+      "baby-food-makers-buying-guide",
+      "baby-food-makers-vs-alternatives",
+      "baby-food-makers-ownership-cost-and-maintenance",
+      "baby-food-makers-setup-and-daily-workflow"
+    ]
+  },
+  "structured-diaper-bags-buying-guide": {
+    "check": "Pack the items you actually carry for half a day.",
+    "to": [
+      "structured-diaper-bags-vs-alternatives",
+      "structured-diaper-bags-compatibility-and-fit-guide",
+      "structured-diaper-bags-ownership-cost-and-maintenance",
+      "structured-diaper-bags-safety-and-skip-guide"
+    ]
+  },
+  "structured-diaper-bags-vs-alternatives": {
+    "check": "Try pouches in an ordinary backpack first.",
+    "to": [
+      "structured-diaper-bags-buying-guide",
+      "structured-diaper-bags-compatibility-and-fit-guide",
+      "structured-diaper-bags-ownership-cost-and-maintenance",
+      "structured-diaper-bags-safety-and-skip-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "structured-diaper-bags-buying-guide#guide-section-1",
+      "note": "Verify the Chocolate bag’s exact item code and dimensions. Seller terms may have changed.",
+      "prefix": "The selected B0H2YVRMNT "
+    }
+  },
+  "structured-diaper-bags-compatibility-and-fit-guide": {
+    "check": "Will the changing mat fit with bottles upright?",
+    "to": [
+      "structured-diaper-bags-buying-guide",
+      "structured-diaper-bags-vs-alternatives",
+      "structured-diaper-bags-ownership-cost-and-maintenance",
+      "structured-diaper-bags-safety-and-skip-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "structured-diaper-bags-buying-guide#guide-section-1",
+      "note": "Verify the Chocolate bag’s exact item code and dimensions. Seller terms may have changed.",
+      "prefix": "The selected B0H2YVRMNT "
+    }
+  },
+  "structured-diaper-bags-ownership-cost-and-maintenance": {
+    "check": "Compare the cost of a separate wet bag and insulated sleeve.",
+    "to": [
+      "structured-diaper-bags-buying-guide",
+      "structured-diaper-bags-vs-alternatives",
+      "structured-diaper-bags-compatibility-and-fit-guide",
+      "structured-diaper-bags-safety-and-skip-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "structured-diaper-bags-buying-guide#guide-section-1",
+      "note": "Verify the Chocolate bag’s exact item code and dimensions. Seller terms may have changed.",
+      "prefix": "The selected B0H2YVRMNT "
+    }
+  },
+  "structured-diaper-bags-safety-and-skip-guide": {
+    "check": "Keep loose bag straps away from the child.",
+    "to": [
+      "structured-diaper-bags-buying-guide",
+      "structured-diaper-bags-vs-alternatives",
+      "structured-diaper-bags-compatibility-and-fit-guide",
+      "structured-diaper-bags-ownership-cost-and-maintenance"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "structured-diaper-bags-buying-guide#guide-section-1",
+      "note": "Verify the Chocolate bag’s exact item code and dimensions. Seller terms may have changed.",
+      "prefix": "The selected B0H2YVRMNT "
+    }
+  },
+  "hardware-mounted-baby-gates-buying-guide": {
+    "check": "Which opening needs a barrier at all times?",
+    "to": [
+      "hardware-mounted-baby-gates-vs-alternatives",
+      "hardware-mounted-baby-gates-compatibility-and-fit-guide",
+      "hardware-mounted-baby-gates-ownership-cost-and-maintenance",
+      "hardware-mounted-baby-gates-setup-and-daily-workflow",
+      "hardware-mounted-baby-gates-safety-and-skip-guide"
+    ]
+  },
+  "hardware-mounted-baby-gates-vs-alternatives": {
+    "check": "Check where a pressure gate is expressly excluded.",
+    "to": [
+      "hardware-mounted-baby-gates-buying-guide",
+      "hardware-mounted-baby-gates-compatibility-and-fit-guide",
+      "hardware-mounted-baby-gates-ownership-cost-and-maintenance",
+      "hardware-mounted-baby-gates-setup-and-daily-workflow",
+      "hardware-mounted-baby-gates-safety-and-skip-guide"
+    ]
+  },
+  "hardware-mounted-baby-gates-compatibility-and-fit-guide": {
+    "check": "Locate structural mounting points on both sides.",
+    "to": [
+      "hardware-mounted-baby-gates-buying-guide",
+      "hardware-mounted-baby-gates-vs-alternatives",
+      "hardware-mounted-baby-gates-ownership-cost-and-maintenance",
+      "hardware-mounted-baby-gates-setup-and-daily-workflow",
+      "hardware-mounted-baby-gates-safety-and-skip-guide"
+    ]
+  },
+  "hardware-mounted-baby-gates-ownership-cost-and-maintenance": {
+    "check": "Include the approved mounting kit for the banister.",
+    "to": [
+      "hardware-mounted-baby-gates-buying-guide",
+      "hardware-mounted-baby-gates-vs-alternatives",
+      "hardware-mounted-baby-gates-compatibility-and-fit-guide",
+      "hardware-mounted-baby-gates-setup-and-daily-workflow",
+      "hardware-mounted-baby-gates-safety-and-skip-guide"
+    ]
+  },
+  "hardware-mounted-baby-gates-setup-and-daily-workflow": {
+    "check": "Test the latch after every adjustment.",
+    "to": [
+      "hardware-mounted-baby-gates-buying-guide",
+      "hardware-mounted-baby-gates-vs-alternatives",
+      "hardware-mounted-baby-gates-compatibility-and-fit-guide",
+      "hardware-mounted-baby-gates-ownership-cost-and-maintenance",
+      "hardware-mounted-baby-gates-safety-and-skip-guide"
+    ]
+  },
+  "hardware-mounted-baby-gates-safety-and-skip-guide": {
+    "check": "Stop when the child reaches a stated use limit.",
+    "to": [
+      "hardware-mounted-baby-gates-buying-guide",
+      "hardware-mounted-baby-gates-vs-alternatives",
+      "hardware-mounted-baby-gates-compatibility-and-fit-guide",
+      "hardware-mounted-baby-gates-ownership-cost-and-maintenance",
+      "hardware-mounted-baby-gates-setup-and-daily-workflow"
+    ]
+  },
+  "nursery-humidifiers-buying-guide": {
+    "check": "Measure room humidity before choosing tank size.",
+    "to": [
+      "nursery-humidifiers-ownership-cost-and-maintenance",
+      "nursery-humidifiers-setup-and-daily-workflow",
+      "nursery-humidifiers-safety-and-skip-guide"
+    ]
+  },
+  "nursery-humidifiers-ownership-cost-and-maintenance": {
+    "check": "Count descaling supplies and filter changes over a season.",
+    "to": [
+      "nursery-humidifiers-buying-guide",
+      "nursery-humidifiers-setup-and-daily-workflow",
+      "nursery-humidifiers-safety-and-skip-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "nursery-humidifiers-buying-guide#guide-section-1",
+      "note": "Check humidity independently before using the Classic 160. Follow LUH-A251-WUS placement, filling and cleaning instructions.",
+      "prefix": "The current selection id"
+    }
+  },
+  "nursery-humidifiers-setup-and-daily-workflow": {
+    "check": "Where can the tank drain and dry between fills?",
+    "to": [
+      "nursery-humidifiers-buying-guide",
+      "nursery-humidifiers-ownership-cost-and-maintenance",
+      "nursery-humidifiers-safety-and-skip-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "nursery-humidifiers-buying-guide#guide-section-1",
+      "note": "Check humidity independently before using the Classic 160. Follow LUH-A251-WUS placement, filling and cleaning instructions.",
+      "prefix": "The current selection id"
+    }
+  },
+  "nursery-humidifiers-safety-and-skip-guide": {
+    "check": "Pause use if condensation is building on nearby surfaces.",
+    "to": [
+      "nursery-humidifiers-buying-guide",
+      "nursery-humidifiers-ownership-cost-and-maintenance",
+      "nursery-humidifiers-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-1",
+      "evidence": "nursery-humidifiers-buying-guide#guide-section-1",
+      "note": "Check humidity independently before using the Classic 160. Follow LUH-A251-WUS placement, filling and cleaning instructions.",
+      "prefix": "The current selection id"
+    }
+  },
+  "wet-food-automatic-feeders-buying-guide": {
+    "check": "Which meal needs to stay chilled?",
+    "to": [
+      "wet-food-automatic-feeders-vs-alternatives",
+      "wet-food-automatic-feeders-compatibility-and-fit-guide",
+      "wet-food-automatic-feeders-ownership-cost-and-maintenance",
+      "wet-food-automatic-feeders-setup-and-daily-workflow"
+    ]
+  },
+  "wet-food-automatic-feeders-vs-alternatives": {
+    "check": "Compare a timed opening with refrigerated storage.",
+    "to": [
+      "wet-food-automatic-feeders-buying-guide",
+      "wet-food-automatic-feeders-compatibility-and-fit-guide",
+      "wet-food-automatic-feeders-ownership-cost-and-maintenance",
+      "wet-food-automatic-feeders-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-6",
+      "evidence": "wet-food-automatic-feeders-buying-guide#guide-section-6",
+      "note": "Bsemax 021 still lacks a confirmed model match. Do not infer safe food holding time from a different feeder.",
+      "prefix": "Bsemax 021 wet feeder bl"
+    }
+  },
+  "wet-food-automatic-feeders-compatibility-and-fit-guide": {
+    "check": "Check portion depth and the food maker’s storage instructions.",
+    "to": [
+      "wet-food-automatic-feeders-buying-guide",
+      "wet-food-automatic-feeders-vs-alternatives",
+      "wet-food-automatic-feeders-ownership-cost-and-maintenance",
+      "wet-food-automatic-feeders-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-6",
+      "evidence": "wet-food-automatic-feeders-buying-guide#guide-section-6",
+      "note": "Bsemax 021 still lacks a confirmed model match. Do not infer safe food holding time from a different feeder.",
+      "prefix": "Bsemax 021 wet feeder bl"
+    }
+  },
+  "wet-food-automatic-feeders-ownership-cost-and-maintenance": {
+    "check": "Include tray cleaning and cooling preparation in the daily budget.",
+    "to": [
+      "wet-food-automatic-feeders-buying-guide",
+      "wet-food-automatic-feeders-vs-alternatives",
+      "wet-food-automatic-feeders-compatibility-and-fit-guide",
+      "wet-food-automatic-feeders-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-6",
+      "evidence": "wet-food-automatic-feeders-buying-guide#guide-section-6",
+      "note": "Bsemax 021 still lacks a confirmed model match. Do not infer safe food holding time from a different feeder.",
+      "prefix": "Bsemax 021 wet feeder bl"
+    }
+  },
+  "wet-food-automatic-feeders-setup-and-daily-workflow": {
+    "check": "Observe a complete cycle before leaving the feeder in charge.",
+    "to": [
+      "wet-food-automatic-feeders-buying-guide",
+      "wet-food-automatic-feeders-vs-alternatives",
+      "wet-food-automatic-feeders-compatibility-and-fit-guide",
+      "wet-food-automatic-feeders-ownership-cost-and-maintenance"
+    ],
+    "shared": {
+      "anchor": "guide-section-6",
+      "evidence": "wet-food-automatic-feeders-buying-guide#guide-section-6",
+      "note": "Bsemax 021 still lacks a confirmed model match. Do not infer safe food holding time from a different feeder.",
+      "prefix": "Bsemax 021 wet feeder bl"
+    }
+  },
+  "microchip-pet-feeders-buying-guide": {
+    "check": "Whose food needs to be protected?",
+    "to": [
+      "microchip-pet-feeders-vs-alternatives",
+      "microchip-pet-feeders-compatibility-and-fit-guide"
+    ]
+  },
+  "microchip-pet-feeders-vs-alternatives": {
+    "check": "Compare a collar tag with an implanted chip reader.",
+    "to": [
+      "microchip-pet-feeders-buying-guide",
+      "microchip-pet-feeders-compatibility-and-fit-guide"
+    ]
+  },
+  "microchip-pet-feeders-compatibility-and-fit-guide": {
+    "check": "Can a second pet reach the bowl from behind?",
+    "to": [
+      "microchip-pet-feeders-buying-guide",
+      "microchip-pet-feeders-vs-alternatives"
+    ]
+  },
+  "motorized-smart-pet-doors-buying-guide": {
+    "check": "Which animal needs independent entry?",
+    "to": [
+      "motorized-smart-pet-doors-vs-alternatives",
+      "motorized-smart-pet-doors-compatibility-and-fit-guide",
+      "motorized-smart-pet-doors-setup-and-daily-workflow"
+    ]
+  },
+  "motorized-smart-pet-doors-vs-alternatives": {
+    "check": "Compare selective entry with an ordinary flap and supervised access.",
+    "to": [
+      "motorized-smart-pet-doors-buying-guide",
+      "motorized-smart-pet-doors-compatibility-and-fit-guide",
+      "motorized-smart-pet-doors-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-5",
+      "evidence": "motorized-smart-pet-doors-buying-guide#guide-section-5",
+      "note": "Leave the AJKJ door uninstalled until movement, key operation and backup access are documented.",
+      "prefix": "AJKJ PT001-2025 (B0FQJVD"
+    }
+  },
+  "motorized-smart-pet-doors-compatibility-and-fit-guide": {
+    "check": "Check the cutout against the installation template before modifying a door.",
+    "to": [
+      "motorized-smart-pet-doors-buying-guide",
+      "motorized-smart-pet-doors-vs-alternatives",
+      "motorized-smart-pet-doors-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-5",
+      "evidence": "motorized-smart-pet-doors-buying-guide#guide-section-5",
+      "note": "Leave the AJKJ door uninstalled until movement, key operation and backup access are documented.",
+      "prefix": "AJKJ PT001-2025 (B0FQJVD"
+    }
+  },
+  "motorized-smart-pet-doors-setup-and-daily-workflow": {
+    "check": "Test the manual release and low-power behavior with the pet away.",
+    "to": [
+      "motorized-smart-pet-doors-buying-guide",
+      "motorized-smart-pet-doors-vs-alternatives",
+      "motorized-smart-pet-doors-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-5",
+      "evidence": "motorized-smart-pet-doors-buying-guide#guide-section-5",
+      "note": "Leave the AJKJ door uninstalled until movement, key operation and backup access are documented.",
+      "prefix": "AJKJ PT001-2025 (B0FQJVD"
+    }
+  },
+  "treat-dispensing-pet-cameras-buying-guide": {
+    "check": "Is watching the pet enough, or do you also want to dispense treats?",
+    "to": [
+      "treat-dispensing-pet-cameras-compatibility-and-fit-guide",
+      "treat-dispensing-pet-cameras-setup-and-daily-workflow"
+    ]
+  },
+  "treat-dispensing-pet-cameras-compatibility-and-fit-guide": {
+    "check": "Measure the kibble against the chute specification.",
+    "to": [
+      "treat-dispensing-pet-cameras-buying-guide",
+      "treat-dispensing-pet-cameras-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-5",
+      "evidence": "treat-dispensing-pet-cameras-buying-guide#guide-section-5",
+      "note": "Belcore T1’s charging, treat and navigation limits remain unresolved. Do not transfer a fixed camera’s instructions.",
+      "prefix": "Belcore T1 tracked robot"
+    }
+  },
+  "treat-dispensing-pet-cameras-setup-and-daily-workflow": {
+    "check": "Check where treats land and whether a second animal intercepts them.",
+    "to": [
+      "treat-dispensing-pet-cameras-buying-guide",
+      "treat-dispensing-pet-cameras-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-5",
+      "evidence": "treat-dispensing-pet-cameras-buying-guide#guide-section-5",
+      "note": "Belcore T1’s charging, treat and navigation limits remain unresolved. Do not transfer a fixed camera’s instructions.",
+      "prefix": "Belcore T1 tracked robot"
+    }
+  },
+  "open-top-self-cleaning-litter-boxes-buying-guide": {
+    "check": "Is the entrance comfortable for the smallest cat?",
+    "to": [
+      "open-top-self-cleaning-litter-boxes-compatibility-and-fit-guide",
+      "open-top-self-cleaning-litter-boxes-setup-and-daily-workflow"
+    ]
+  },
+  "open-top-self-cleaning-litter-boxes-compatibility-and-fit-guide": {
+    "check": "Confirm the maker’s weight and age restrictions for every cat.",
+    "to": [
+      "open-top-self-cleaning-litter-boxes-buying-guide",
+      "open-top-self-cleaning-litter-boxes-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-5",
+      "evidence": "open-top-self-cleaning-litter-boxes-buying-guide#guide-section-5",
+      "note": "Keep the Zoquid FJ108 out of use until cat eligibility, detection, movement and litter restrictions are established.",
+      "prefix": "Zoquid FJ108 (B0H5X15MHS"
+    }
+  },
+  "open-top-self-cleaning-litter-boxes-setup-and-daily-workflow": {
+    "check": "Keep the familiar tray available while observing early visits.",
+    "to": [
+      "open-top-self-cleaning-litter-boxes-buying-guide",
+      "open-top-self-cleaning-litter-boxes-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-5",
+      "evidence": "open-top-self-cleaning-litter-boxes-buying-guide#guide-section-5",
+      "note": "Keep the Zoquid FJ108 out of use until cat eligibility, detection, movement and litter restrictions are established.",
+      "prefix": "Zoquid FJ108 (B0H5X15MHS"
+    }
+  },
+  "top-entry-litter-boxes-buying-guide": {
+    "check": "Will the cat willingly enter from above?",
+    "to": [
+      "top-entry-litter-boxes-compatibility-and-fit-guide",
+      "top-entry-litter-boxes-ownership-cost-and-maintenance"
+    ]
+  },
+  "top-entry-litter-boxes-compatibility-and-fit-guide": {
+    "check": "Measure overhead clearance with the lid removed.",
+    "to": [
+      "top-entry-litter-boxes-buying-guide",
+      "top-entry-litter-boxes-ownership-cost-and-maintenance"
+    ]
+  },
+  "top-entry-litter-boxes-ownership-cost-and-maintenance": {
+    "check": "Check how often the top needs cleaning along with the tray.",
+    "to": [
+      "top-entry-litter-boxes-buying-guide",
+      "top-entry-litter-boxes-compatibility-and-fit-guide"
+    ]
+  },
+  "pet-hair-vacuum-tools-buying-guide": {
+    "check": "What surface is holding the hair?",
+    "to": [
+      "pet-hair-vacuum-tools-compatibility-and-fit-guide",
+      "pet-hair-vacuum-tools-setup-and-daily-workflow"
+    ]
+  },
+  "pet-hair-vacuum-tools-compatibility-and-fit-guide": {
+    "check": "Match the locking tab and wand diameter to the vacuum.",
+    "to": [
+      "pet-hair-vacuum-tools-buying-guide",
+      "pet-hair-vacuum-tools-setup-and-daily-workflow"
+    ]
+  },
+  "pet-hair-vacuum-tools-setup-and-daily-workflow": {
+    "check": "Inspect the roller ends after cleaning the sofa.",
+    "to": [
+      "pet-hair-vacuum-tools-buying-guide",
+      "pet-hair-vacuum-tools-compatibility-and-fit-guide"
+    ]
+  },
+  "pet-hair-clippers-buying-guide": {
+    "check": "Check whether the coat requires a professional groomer.",
+    "to": [
+      "pet-hair-clippers-compatibility-and-fit-guide",
+      "pet-hair-clippers-ownership-cost-and-maintenance",
+      "pet-hair-clippers-setup-and-daily-workflow"
+    ]
+  },
+  "pet-hair-clippers-compatibility-and-fit-guide": {
+    "check": "Match the blade system before choosing guide combs.",
+    "to": [
+      "pet-hair-clippers-buying-guide",
+      "pet-hair-clippers-ownership-cost-and-maintenance",
+      "pet-hair-clippers-setup-and-daily-workflow"
+    ]
+  },
+  "pet-hair-clippers-ownership-cost-and-maintenance": {
+    "check": "Allow for maintenance and replacement blades.",
+    "to": [
+      "pet-hair-clippers-buying-guide",
+      "pet-hair-clippers-compatibility-and-fit-guide",
+      "pet-hair-clippers-setup-and-daily-workflow"
+    ]
+  },
+  "pet-hair-clippers-setup-and-daily-workflow": {
+    "check": "Follow the maker’s blade checks and stop if the animal is distressed.",
+    "to": [
+      "pet-hair-clippers-buying-guide",
+      "pet-hair-clippers-compatibility-and-fit-guide",
+      "pet-hair-clippers-ownership-cost-and-maintenance"
+    ]
+  },
+  "pet-nail-grinders-buying-guide": {
+    "check": "Does the dog tolerate a motor near its paws?",
+    "to": [
+      "pet-nail-grinders-compatibility-and-fit-guide",
+      "pet-nail-grinders-setup-and-daily-workflow"
+    ]
+  },
+  "pet-nail-grinders-compatibility-and-fit-guide": {
+    "check": "Check the drum and guard against the nail size.",
+    "to": [
+      "pet-nail-grinders-buying-guide",
+      "pet-nail-grinders-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-5",
+      "evidence": "pet-nail-grinders-buying-guide#guide-section-5",
+      "note": "Do not transfer drum, guard or speed settings to the LOPSIC grinder without its matching manual.",
+      "prefix": "LOPSIC Powerful-style na"
+    }
+  },
+  "pet-nail-grinders-setup-and-daily-workflow": {
+    "check": "Introduce the sound separately from nail contact.",
+    "to": [
+      "pet-nail-grinders-buying-guide",
+      "pet-nail-grinders-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-5",
+      "evidence": "pet-nail-grinders-buying-guide#guide-section-5",
+      "note": "Do not transfer drum, guard or speed settings to the LOPSIC grinder without its matching manual.",
+      "prefix": "LOPSIC Powerful-style na"
+    }
+  },
+  "pet-dryers-buying-guide": {
+    "check": "Is drying time or handling the real difficulty?",
+    "to": [
+      "pet-dryers-compatibility-and-fit-guide",
+      "pet-dryers-setup-and-daily-workflow"
+    ]
+  },
+  "pet-dryers-compatibility-and-fit-guide": {
+    "check": "Check hose reach and the available air settings.",
+    "to": [
+      "pet-dryers-buying-guide",
+      "pet-dryers-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-5",
+      "evidence": "pet-dryers-buying-guide#guide-section-5",
+      "note": "Verify the exact Xapigo electrical version and controls before use. The other dryer’s heat settings do not transfer.",
+      "prefix": "Xapigo XP-00 dryer (B0CW"
+    }
+  },
+  "pet-dryers-setup-and-daily-workflow": {
+    "check": "Try a brief introduction away from the bathing area.",
+    "to": [
+      "pet-dryers-buying-guide",
+      "pet-dryers-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-5",
+      "evidence": "pet-dryers-buying-guide#guide-section-5",
+      "note": "Verify the exact Xapigo electrical version and controls before use. The other dryer’s heat settings do not transfer.",
+      "prefix": "Xapigo XP-00 dryer (B0CW"
+    }
+  },
+  "soft-sided-pet-carriers-buying-guide": {
+    "check": "Start with the animal’s standing height and turning space.",
+    "to": [
+      "soft-sided-pet-carriers-vs-alternatives",
+      "soft-sided-pet-carriers-compatibility-and-fit-guide",
+      "soft-sided-pet-carriers-ownership-cost-and-maintenance",
+      "soft-sided-pet-carriers-setup-and-daily-workflow"
+    ]
+  },
+  "soft-sided-pet-carriers-vs-alternatives": {
+    "check": "Compare a flexible shell with a rigid carrier on the same route.",
+    "to": [
+      "soft-sided-pet-carriers-buying-guide",
+      "soft-sided-pet-carriers-compatibility-and-fit-guide",
+      "soft-sided-pet-carriers-ownership-cost-and-maintenance",
+      "soft-sided-pet-carriers-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-6",
+      "evidence": "soft-sided-pet-carriers-buying-guide#guide-section-6",
+      "note": "The Top tasta weight guidance conflicts. Confirm both fit and the official limit before travel.",
+      "prefix": "Top tasta Green top tast"
+    }
+  },
+  "soft-sided-pet-carriers-compatibility-and-fit-guide": {
+    "check": "Confirm the operating carrier’s rules for this flight.",
+    "to": [
+      "soft-sided-pet-carriers-buying-guide",
+      "soft-sided-pet-carriers-vs-alternatives",
+      "soft-sided-pet-carriers-ownership-cost-and-maintenance",
+      "soft-sided-pet-carriers-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-6",
+      "evidence": "soft-sided-pet-carriers-buying-guide#guide-section-6",
+      "note": "The Top tasta weight guidance conflicts. Confirm both fit and the official limit before travel.",
+      "prefix": "Top tasta Green top tast"
+    }
+  },
+  "soft-sided-pet-carriers-ownership-cost-and-maintenance": {
+    "check": "Include replacement liners and airline fees.",
+    "to": [
+      "soft-sided-pet-carriers-buying-guide",
+      "soft-sided-pet-carriers-vs-alternatives",
+      "soft-sided-pet-carriers-compatibility-and-fit-guide",
+      "soft-sided-pet-carriers-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-6",
+      "evidence": "soft-sided-pet-carriers-buying-guide#guide-section-6",
+      "note": "The Top tasta weight guidance conflicts. Confirm both fit and the official limit before travel.",
+      "prefix": "Top tasta Green top tast"
+    }
+  },
+  "soft-sided-pet-carriers-setup-and-daily-workflow": {
+    "check": "Practice closing both zippers before travel.",
+    "to": [
+      "soft-sided-pet-carriers-buying-guide",
+      "soft-sided-pet-carriers-vs-alternatives",
+      "soft-sided-pet-carriers-compatibility-and-fit-guide",
+      "soft-sided-pet-carriers-ownership-cost-and-maintenance"
+    ],
+    "shared": {
+      "anchor": "guide-section-6",
+      "evidence": "soft-sided-pet-carriers-buying-guide#guide-section-6",
+      "note": "The Top tasta weight guidance conflicts. Confirm both fit and the official limit before travel.",
+      "prefix": "Top tasta Green top tast"
+    }
+  },
+  "vehicle-pet-restraints-buying-guide": {
+    "check": "What positions does the maker allow in your vehicle?",
+    "to": [
+      "vehicle-pet-restraints-vs-alternatives",
+      "vehicle-pet-restraints-compatibility-and-fit-guide",
+      "vehicle-pet-restraints-ownership-cost-and-maintenance",
+      "vehicle-pet-restraints-setup-and-daily-workflow"
+    ]
+  },
+  "vehicle-pet-restraints-vs-alternatives": {
+    "check": "Compare a harness system with a secured crate.",
+    "to": [
+      "vehicle-pet-restraints-buying-guide",
+      "vehicle-pet-restraints-compatibility-and-fit-guide",
+      "vehicle-pet-restraints-ownership-cost-and-maintenance",
+      "vehicle-pet-restraints-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-6",
+      "evidence": "vehicle-pet-restraints-buying-guide#guide-section-6",
+      "note": "The COOYOO extension is not a complete restraint. A harness’s test results cannot be applied to that combination.",
+      "prefix": "COOYOO HB-AQD-01 elastic"
+    }
+  },
+  "vehicle-pet-restraints-compatibility-and-fit-guide": {
+    "check": "Match restraint size, attachment and seating location together.",
+    "to": [
+      "vehicle-pet-restraints-buying-guide",
+      "vehicle-pet-restraints-vs-alternatives",
+      "vehicle-pet-restraints-ownership-cost-and-maintenance",
+      "vehicle-pet-restraints-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-6",
+      "evidence": "vehicle-pet-restraints-buying-guide#guide-section-6",
+      "note": "The COOYOO extension is not a complete restraint. A harness’s test results cannot be applied to that combination.",
+      "prefix": "COOYOO HB-AQD-01 elastic"
+    }
+  },
+  "vehicle-pet-restraints-ownership-cost-and-maintenance": {
+    "check": "Check the maker’s replacement guidance after an incident.",
+    "to": [
+      "vehicle-pet-restraints-buying-guide",
+      "vehicle-pet-restraints-vs-alternatives",
+      "vehicle-pet-restraints-compatibility-and-fit-guide",
+      "vehicle-pet-restraints-setup-and-daily-workflow"
+    ],
+    "shared": {
+      "anchor": "guide-section-6",
+      "evidence": "vehicle-pet-restraints-buying-guide#guide-section-6",
+      "note": "The COOYOO extension is not a complete restraint. A harness’s test results cannot be applied to that combination.",
+      "prefix": "COOYOO HB-AQD-01 elastic"
+    }
+  },
+  "vehicle-pet-restraints-setup-and-daily-workflow": {
+    "check": "Inspect attachment points before every ride.",
+    "to": [
+      "vehicle-pet-restraints-buying-guide",
+      "vehicle-pet-restraints-vs-alternatives",
+      "vehicle-pet-restraints-compatibility-and-fit-guide",
+      "vehicle-pet-restraints-ownership-cost-and-maintenance"
+    ],
+    "shared": {
+      "anchor": "guide-section-6",
+      "evidence": "vehicle-pet-restraints-buying-guide#guide-section-6",
+      "note": "The COOYOO extension is not a complete restraint. A harness’s test results cannot be applied to that combination.",
+      "prefix": "COOYOO HB-AQD-01 elastic"
+    }
+  },
+  "smart-bird-feeders-buying-guide": {
+    "check": "Will the camera help identify visitors at your feeder?",
+    "to": [
+      "smart-bird-feeders-vs-alternatives",
+      "smart-bird-feeders-compatibility-and-fit-guide"
+    ]
+  },
+  "smart-bird-feeders-vs-alternatives": {
+    "check": "Compare a separate outdoor camera with an integrated feeder.",
+    "to": [
+      "smart-bird-feeders-buying-guide",
+      "smart-bird-feeders-compatibility-and-fit-guide"
+    ],
+    "shared": {
+      "anchor": "guide-section-6",
+      "evidence": "smart-bird-feeders-buying-guide#guide-section-6",
+      "note": "The HEAPETS G02 package description conflicts with the solar-cover listing. Check the exact camera and power package.",
+      "prefix": "HEAPETS Red G02 MPHE276G"
+    }
+  },
+  "smart-bird-feeders-compatibility-and-fit-guide": {
+    "check": "Can the tray come out for cleaning without disturbing the mount?",
+    "to": [
+      "smart-bird-feeders-buying-guide",
+      "smart-bird-feeders-vs-alternatives"
+    ],
+    "shared": {
+      "anchor": "guide-section-6",
+      "evidence": "smart-bird-feeders-buying-guide#guide-section-6",
+      "note": "The HEAPETS G02 package description conflicts with the solar-cover listing. Check the exact camera and power package.",
+      "prefix": "HEAPETS Red G02 MPHE276G"
+    }
+  }
+}

@@ -5,13 +5,15 @@ import {
   eventRelease,
   type ShoppingEventType,
 } from "../../../shared/shopping-events";
-import { setups } from "../../shared/setups/catalog";
+import { projectChoice } from "../../shared/setups/project-choice";
+import { setups, extraModels } from "../../shared/setups/catalog";
 import type { ShoppingChoice } from "../../shared/shopping";
 
 import { decoPath, tapoPath, xfinityPath, plugs } from "./decision-tools";
 import { compatibilityTopicForGuide } from "./compatibility-topics";
 import type { SiteKey } from "./types";
 
+const projects = extraModels().map(x=>projectChoice(x));
 function allowedDecision(
   site: string,
   path: string,
@@ -91,8 +93,9 @@ export function validateShoppingEvent(
   )
     return;
   const productSlug = field("productSlug", 180);
+  const all = [...choices, ...projects];
   const scoped =
-    site === "main" ? choices : choices.filter((c) => c.site === site);
+    site === "main" ? all : all.filter((c) => c.site === site);
   if (type === "affiliate_click") {
     const allowed = path === "/" ? ["setup-entry", "setup-finder"] :
       path === "/setups" ? ["setup-finder"] : path === "/search" ? ["setup-search"] : [];

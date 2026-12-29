@@ -36,6 +36,7 @@ export function StudioHome({
   }
   return (
     <section className="st-stage" aria-label="Explore rooms">
+      <script dangerouslySetInnerHTML={{__html:`(function(){var t=document.documentElement.dataset.theme==='day'?'day':'house';var p=document.createElement('link');p.rel='preload';p.as='image';p.fetchPriority='high';p.href='/studio/'+t+(matchMedia('(max-width:760px)').matches?'-800':'-1536')+'.webp';document.head.appendChild(p)})()`}}/>
       <div className="st-stageSky" />
       <div className="st-wrap st-above">
         <div className="st-intro">
@@ -84,6 +85,7 @@ export function StudioHome({
               <Search size={19} />
               Find a model
             </a>
+            <a className="st-textLink" href="#choose-products">Compare models ↓</a>
           </div>
         </div>
         <div className="st-world">

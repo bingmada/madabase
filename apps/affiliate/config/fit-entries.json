@@ -1,0 +1,98 @@
+{
+  "xfinity-gateway-bridge-mode-vs-own-router-guide": {
+    "title": "Which box should hand out addresses?",
+    "body": "If the gateway still routes, put the mesh in access point mode when supported. With a bridged gateway, the first downstream device needs to route. Decide that before moving the switch."
+  },
+  "deco-be63-ethernet-backhaul-setup": {
+    "title": "A quick isolation test",
+    "body": "If one satellite falls back to wireless, try a short known-good cable on the LAN side of the main Deco. Success there points you toward the installed run or the intermediate switch."
+  },
+  "tapo-p125m-vs-p110m": {
+    "title": "A one-outlet test",
+    "body": "Write down the reading or action you want to see tomorrow. Switching a lamp is easy to verify. For energy history, check which app actually retains the readings before equipping the whole room."
+  },
+  "matter-controller-vs-thread-border-router": {
+    "title": "Two roles on the same shelf",
+    "body": "A controller runs the Matter home. A Thread border router connects the Thread network to the rest of your home network. One box may do both. A Matter device using Wi-Fi does not add a Thread requirement."
+  },
+  "wall-plate-access-points-buying-guide": {
+    "title": "Start behind the wall plate",
+    "body": "Identify the cable that returns to the switch. A second socket on the faceplate may be a pass-through with its own wiring or power requirements. Verify the exact port diagram."
+  },
+  "aqara-hub-m3-home-assistant-matter-guide": {
+    "title": "A device joins, but one feature is missing",
+    "body": "In Home Assistant, compare the exposed entities with the functions you use in Aqara Home. A working open/closed sensor does not prove that a vendor-specific scene or sensitivity setting crossed the bridge."
+  },
+  "ikea-parasoll-vs-myggbett-zigbee-matter-thread": {
+    "title": "Moving one door at a time",
+    "body": "Keep the working contact sensor until the new door event reaches the intended automation. Record which hub sees it, which controller runs the rule and what happens after a restart."
+  },
+  "aqara-hub-m3-vs-m2": {
+    "title": "List the devices you would have to pair again",
+    "body": "Mark the devices that already work on M2. If all you need is one new accessory, check its individual path before deciding to move every room to a new hub."
+  },
+  "tl-sg105-m2-vs-ms305-vs-teg-s350": {
+    "title": "A five-port sketch",
+    "body": "Router, NAS, desktop, access point and a second room use all five sockets. If another cable is already waiting, spend time on an eight-port comparison before choosing between these five-port models."
+  },
+  "changing-pads-vs-alternatives": {
+    "title": "Compare the whole changing surface",
+    "body": "Lay out the pad, fresh diaper and wipes within adult reach. Check that the support surface and attachment follow the maker’s instructions. Keep a hand on the baby."
+  },
+  "floodlight-security-cameras-vs-alternatives": {
+    "title": "Two jobs at the same doorway",
+    "body": "Draw the area where you need usable light separately from the area where you want recorded events. A passing car should not have to appear in the recording just to light the steps."
+  },
+  "tp-link-deco-be63-wifi-7-mesh": {
+    "title": "Where to spend the next cable",
+    "body": "Compare a wired test at the primary unit and at the remote unit using the same client. A better result at the primary end suggests investigating the return path first."
+  },
+  "robot-mops-ownership-cost-and-maintenance": {
+    "title": "Price a month of real use",
+    "body": "Four runs a week with a fresh pad each time means sixteen pad uses in four weeks. Count washing, drying and tank care alongside replacement supplies. The number of uses is different from the number of pads to buy."
+  },
+  "ergobaby-omni-breeze-positions-by-age": {
+    "title": "Check the exact carry mode",
+    "body": "Find the diagram for your carrier version, then verify the child’s measurements and developmental requirements for that position. Age by itself cannot clear the next mode."
+  },
+  "bottle-washer-vs-sterilizer-vs-dryer-guide": {
+    "title": "The last load of the evening",
+    "body": "Lay out every collar, valve and insert. If one component cannot go in the appliance, include its manual wash and drying time in both comparisons."
+  },
+  "bedside-bassinets-compatibility-and-fit-guide": {
+    "title": "Measure at the actual bedside",
+    "body": "Record the mattress height and frame projection on the side you plan to use. Check those measurements against the exact approved mode before buying bedding or accessories."
+  },
+  "deco-be63-multigig-ports-guide": {
+    "title": "Trace a local file copy",
+    "body": "A copy from a desktop to a NAS on the same switch need not use the internet uplink. Check both clients’ link rates, the switch and storage before changing the router."
+  },
+  "usb-c-dock-vs-monitor-hub-guide": {
+    "title": "One cable at the start of the day",
+    "body": "List the display inputs, USB return connection and charging requirement separately. If the monitor already handles all three, the missing feature may be a single peripheral port."
+  },
+  "philips-avent-scf358-vs-baby-brezza-smart-bottle-warmer": {
+    "title": "Compare like for like",
+    "body": "Use the same starting temperature, bottle material and fill volume when reading each maker’s warming chart. Keep the measuring and cleaning steps in your comparison."
+  },
+  "adjustable-high-chairs-vs-alternatives": {
+    "title": "Will it fit at dinner?",
+    "body": "Measure the gap between the table legs as well as the height below the apron. Allow for the chair base even when the tray is removed."
+  },
+  "ethernet-patch-panels-buying-guide": {
+    "title": "Follow one run end to end",
+    "body": "Give the room jack, panel position and switch port separate labels. A move changes the short patch lead. It should not require a new label at the wall."
+  },
+  "asus-rt-be86u-wifi-7-gaming-router": {
+    "title": "Do two fast paths need to run together?",
+    "body": "Draw the internet path and local storage path separately. Check which physical socket is already occupied by WAN before counting what remains for a fast LAN client."
+  },
+  "deco-be63-vs-be67-vs-be85-buying-guide": {
+    "title": "Sketch tomorrow’s busiest hour",
+    "body": "A remote workstation copying to storage while another room streams is more revealing than an internet speed alone. Mark which traffic shares a wired hop between floors."
+  },
+  "amazon-eero-6-mesh-wifi-system": {
+    "title": "Check the contents of the pack",
+    "body": "Write down which nodes need a cable or wired client. Verify the Ethernet sockets on each included unit, especially when a listing mixes routers and extenders."
+  }
+}

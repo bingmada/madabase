@@ -1,3 +1,5 @@
+import { ToolEntry } from "@/components/ToolEntry";
+import { modelNote, FitNotes } from "@/components/FitNotes";
 import { ResearchLink } from "@/components/ResearchLink";
 import { GuideEntry } from "../../../../shared/setups/Entry";
 import { ReaderDecision } from "@/components/ReaderDecision";
@@ -6,6 +8,7 @@ import { editTopic, includedGuides, readerDecision, taskComparison, topicDestina
 import { TopicChecks, TopicJump } from "@/components/TopicChecks";
 import { FieldNotes } from "@/components/FieldNotes";
 import { BuyingNote } from "@/components/BuyingNote";
+import { RelatedPart } from "@/components/PartsShelf";
 import { DecoTool, TapoTool } from "@/components/DecisionTools";
 import decision from "@/components/DecisionTools.module.css";
 import { decoPath, tapoPath, ports } from "@/lib/decision-tools";
@@ -282,6 +285,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <h1>{guide.title}</h1>
           <p id="guide-quick-answer">{guide.quickAnswer}</p>
           {deco ? <DecoTool /> : <TapoTool />}
+          <FitNotes slug={slug}/>
+        <ToolEntry slug={slug}/>
           <GuideEntry site={site.key} slug={slug} />
           <section className={decision.section}>
             <h2>{deco ? "Set up and test each link" : "Before ordering a US plug"}</h2>
@@ -445,6 +450,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <p className="mt-3 leading-7 text-[var(--text)]">{directAnswer}</p>
         </section>
         <TopicJump items={integrated} />
+        {slug==="netgear-gs908e-review"&&<ToolEntry slug={slug}/>}
         <details className="guide-toc mt-6"><summary>On this page</summary><nav aria-label="Guide contents"><ul><li><a href="#guide-quick-answer">Quick answer</a></li>{guide.comparisonTable || scenario ? <li><a href="#guide-comparison">Decision table</a></li> : null}{setupModule ? <li><a href={setupModule === "xfinity" ? "#xfinity-setup-planner" : "#aqara-feature-check"}>{setupModule === "xfinity" ? "Build my setup checklist" : "Check my exact Aqara device"}</a></li> : null}{worksheetKind ? <li><a href="#fit-worksheet">Measurement worksheet</a></li> : null}{plannerTopic ? <li><a href="#compatibility-checker">Check my setup</a></li> : null}{plannerTopic === "mini-pcs" ? <li><a href="#parts-reference">Parts, quantities and exact-FRU steps</a></li> : null}{guide.sections.map((section, index) => <li key={`${index}-${section.heading}`}><a href={`#guide-section-${index + 1}`}>{buyerFacingHeading(section.heading)}</a></li>)}</ul></nav></details>
         <FieldNotes site={site.key} path={"/guides/"+slug} />
         <PracticalCheck site={site.key} path={"/guides/"+slug} />
@@ -497,20 +503,23 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         </aside> : null}
         <div id="guide-commerce-start" className="h-px" aria-hidden="true" />
         {worksheetKind ? <FitWorksheet kind={worksheetKind} /> : null}
+        <FitNotes slug={slug}/>
+        {slug!=="netgear-gs908e-review"&&<ToolEntry slug={slug}/>}
         <article className="prose-lite mt-8">
           <ReaderDecision site={site.key} path={path} />
           {guide.sections.map((section, index) => (!dedicatedAnswer && index === 0) ||
             (decisionNote && index === 0 && section.body.trim() === directAnswer.trim()) ? null : (
             <section className="scroll-mt-24" id={`guide-section-${index + 1}`} key={section.heading}>
-              {scenario && section.heading.startsWith("Original reference:") ? (
-                <details><summary className="cursor-pointer py-2 font-semibold">{buyerFacingHeading(section.heading)}</summary>
-                  <p>{buyerFacingBody(section.body)}</p>
+              {modelNote(slug,index,buyerFacingBody(section.body)) ?? (/^(Original reference:|What remains unresolved for |Current selected US offer|Current purchase boundary|A different documented four-|Separate option: )/.test(section.heading) ? (
+                <details><summary className="cursor-pointer py-2 font-semibold">{buyerFacingHeading(section.heading).replace(/^Current /,"Recorded ")} · model notes</summary>
+                  <p className="leading-7">{buyerFacingBody(section.body).replace(/The current selected offer/g,"The previously observed offer").replace(/The current selected US offer/g,"The previously observed US offer")}</p>
                 </details>
               ) : <><h2>{buyerFacingHeading(section.heading)}</h2>
-                <p>{buyerFacingBody(section.body)}</p></>}
+                <p>{buyerFacingBody(section.body)}</p></>)}
             </section>
           ))}
         </article>
+        <RelatedPart site={site.key} slug={slug}/>
         <TopicChecks guide={guide} items={integrated} />
         {site.key === "smarthome" && slug === "robot-vacuums-buying-guide" ? <GuideTaskAlternative site={site.key} slug={guide.slug} /> : null}
         {site.key !== "network" && !plannerTopic && !requiresTopologyChoice && !taskOnly && (amazonFamilyBlock || (!amazonFamilyProduct && !cjFamilyAffiliateOffer && (topProduct || topRoundup || commerceProduct))) ? (
@@ -623,7 +632,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <section className="mt-10 scroll-mt-24 rounded-md border border-[var(--border)] bg-white p-5" id="guide-sources">
             <h2 className="text-xl font-bold">Sources</h2>
             <details className="mt-3">
-              <summary className="cursor-pointer py-2 font-semibold">{guide.sources.length} references and model notes</summary>
+              <summary className="cursor-pointer py-2 font-semibold">{guide.sources.length===1?"1 reference and model notes":<>{guide.sources.length} references and model notes</>}</summary>
             <ul className="mt-4 space-y-4">
               {guide.sources.map((source) => (
                 <li key={source.url + (source.note ?? "")}>

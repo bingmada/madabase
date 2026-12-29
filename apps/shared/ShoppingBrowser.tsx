@@ -1,7 +1,8 @@
 "use client";
+import { projectChoice } from "./setups/project-choice";
 import { hrefFor, matchModel, type ExtraModel } from "./setups/model";
 import { BrandLink, Disclosure } from "./setups/BrandLink";
-import { type ReactNode, useEffect, useRef, useState } from "react";
+import { type ReactNode, useEffect, useMemo, useRef, useState } from "react";
 import {SaveModel} from "./StudioHeader";
 import art from "./studio-art.json";
 import {Baby,House,Monitor,PawPrint,Router} from "lucide-react";
@@ -17,11 +18,14 @@ function ModelArt({choice}:{choice: ShoppingChoice}){
   </>;
 }
 
-export function ShoppingBrowser({ extras = [], choices, title = "Find the right model", initialSite = "", compact = false, renderPurchaseAction }: {
+const noExtras: ExtraModel[] = [];
+export function ShoppingBrowser({ extras = noExtras, choices, title = "Find the right model", initialSite = "", compact = false, renderPurchaseAction }: {
   extras?: ExtraModel[];
   choices: ShoppingChoice[]; title?: string; initialSite?: string; compact?: boolean;
   renderPurchaseAction?: (id:string, position:"catalog-card"|"catalog-comparison")=>ReactNode;
 }) {
+  const projects=useMemo(()=>extras.map(x=>({x,c:projectChoice(x,initialSite)})),[extras,initialSite]);
+  const catalog=useMemo(()=>[...choices,...projects.map(p=>p.c)],[projects,choices]);
   const [selection,setSelection] = useState(() => emptyShoppingSelection(initialSite));
   const [restored,setRestored] = useState(false);
   const [limit,setLimit] = useState(compact ? 6 : 9);
@@ -32,12 +36,19 @@ export function ShoppingBrowser({ extras = [], choices, title = "Find the right 
   const region=useRef<HTMLElement>(null);
   const {site,task,query,requirement,priceBand:band,meshPack,meshTenGig,selected,differences} = selection;
   useEffect(() => {
-    const restore = () => {setSelection(readShoppingSelection(window.location.search,choices,initialSite));setRestored(true);};
+    const restore = () => {
+      let search=window.location.search;
+      if(location.hash==="#choose-products"&&!new URLSearchParams(search).has("shop_task")&&!/[?&](shop_|compare=)/.test(search)){
+        try{search=sessionStorage.getItem("mb-picker-"+location.pathname) || search;}catch{}
+      }
+      setSelection(readShoppingSelection(search,catalog,initialSite));setRestored(true);
+    };
     restore();window.addEventListener("popstate",restore);
     return () => window.removeEventListener("popstate",restore);
-  },[choices,initialSite]);
+  },[catalog,initialSite]);
   useEffect(() => {
     if(!restored)return;
+    try{sessionStorage.setItem("mb-picker-"+location.pathname,shoppingSelectionSearch("",selection))}catch{}
     const next = shoppingSelectionSearch(window.location.search,selection);
     const url = `${window.location.pathname}${next ? `?${next}` : ""}${window.location.hash}`;
     if(url !== `${window.location.pathname}${window.location.search}${window.location.hash}`)window.history.replaceState(window.history.state,"",url);
@@ -51,16 +62,17 @@ export function ShoppingBrowser({ extras = [], choices, title = "Find the right 
     document.addEventListener("visibilitychange",start);
     return()=>{clearTimeout(timer);observer.disconnect();document.removeEventListener("visibilitychange",start);};
   },[]);
-  function change(values:Partial<ShoppingSelection>) {setSelection(previous=>({...previous,...values}));setLimit(compact?6:9);setShareLink("");}
+  function change(values:Partial<ShoppingSelection>) {setSelection(previous=>({...previous,...values}));setExtraLimit(8);setLimit(compact?6:9);setShareLink("");}
   function filterEvent(field:string,value:string) {trackShopping("shopping_view","browser");trackShopping("shopping_filter",`${field}:${value||"all"}`);}
   function openModel(choice:ShoppingChoice,position:string) {trackShopping("shopping_view","browser");trackShopping("shopping_model_open",position,choice.id);}
-  const scoped=choices.filter(c=>!site||c.site===site);
+  const scoped=catalog.filter(c=>!site||c.site===site);
   const tasks=[...new Map(scoped.map(c=>[c.task,c.taskLabel])).entries()].sort((a,b)=>a[1].localeCompare(b[1]));
   const availableRequirements=[...new Map(scoped.filter(c=>!task||c.task===task).flatMap(c=>c.requirements.map(r=>[r.id,r.label] as const))).entries()].sort((a,b)=>a[1].localeCompare(b[1]));
   const results=filterShoppingChoices(choices,{site,task,query,priceBand:band,requirement,meshPack,meshTenGig});
-  const extra = task || band || requirement || meshPack || meshTenGig ? [] :
-    extras.filter(x => (!site || x.site === site) && matchModel(x, query));
-  const compared=selected.flatMap(id=>choices.find(c=>c.id===id)??[]);
+  const candidates=projects.filter(({x,c})=>(!site||x.site===site)&&(!task||c.task===task)&&
+    (!requirement||c.requirements.some(r=>r.id===requirement))&&matchModel(x,query));
+  const extra=band?[]:candidates;
+  const compared=selected.flatMap(id=>catalog.find(c=>c.id===id)??[]);
   const allRows=shoppingComparisonRows(compared);
   const rows=allRows.filter(row=>!differences||compared.length<2||new Set(row.values).size>1);
   function toggle(choice:ShoppingChoice) {
@@ -79,7 +91,7 @@ export function ShoppingBrowser({ extras = [], choices, title = "Find the right 
     catch {setShareLink(url.href);setNotice("Copy the selection link below.");}
   }
   return <section ref={region} className="shop-browser" id="choose-products" aria-label={title}>
-    <header className="shop-heading"><div><p className="shop-eyebrow">Choose by the job</p><h2>{title}</h2><p>Start with what you need, then compare the models and their limits.</p></div><a className="shop-text-link" href="#model-comparison">Your comparison ({compared.length}) ↓</a></header>
+    <header className="shop-heading"><div><p className="shop-eyebrow">Choose by the job</p><h2>{title}</h2><p>Start with what you need, then compare the models and their limits.</p></div><a className="shop-text-link" href="#model-comparison">Your comparison ({compared.length}) ↓</a><a className="shop-text-link" href="#model-results">Results ↓</a></header>
     <div className="shop-filters">
       {!initialSite?<label>Shop category<select value={site} onChange={e=>{change({site:e.target.value,task:"",requirement:"",meshPack:"",meshTenGig:""});filterEvent("category",e.target.value);}}><option value="">All categories</option>{Object.entries(shoppingSiteNames).map(([id,label])=><option key={id} value={id}>{label}</option>)}</select></label>:null}
       <label>What do you need?<select value={task} onChange={e=>{change({task:e.target.value,requirement:"",meshPack:"",meshTenGig:""});filterEvent("task",e.target.value);}}><option value="">All uses</option>{tasks.map(([id,label])=><option key={id} value={id}>{label}</option>)}</select></label>
@@ -91,15 +103,17 @@ export function ShoppingBrowser({ extras = [], choices, title = "Find the right 
       </>:null}
       <label>Price tier<select value={band} onChange={e=>{change({priceBand:e.target.value});filterEvent("price",e.target.value);}}><option value="">All tiers</option>{["$","$$","$$$","$$$$"].map(value=><option key={value}>{value}</option>)}</select></label>
     </div>
-    <div className="shop-result-note"><p role="status">{results.length + extra.length} {results.length + extra.length===1?"model":"models"}{task?` · ${tasks.find(([id])=>id===task)?.[1]}`:""}</p><p>Retailer-linked models appear first. Filters use documented specifications; price tiers are not live prices or stock checks.</p></div>
+    <div id="model-results" style={{scrollMarginTop:96}} className="shop-result-note"><p role="status">{results.length + extra.length} {results.length + extra.length===1?"model":"models"}{task?` · ${tasks.find(([id])=>id===task)?.[1]}`:""}</p><p>Price tiers are estimates. Project options have no verified tier.</p></div>
     {task==="mesh"?<p className="shop-mesh-note">Count WAN, node links and wired clients separately. Port filters omit unknown configurations; a port rate is not measured throughput. <a href="https://network.madabase.com/guides/deco-be63-vs-be67-vs-be85-buying-guide">See the port-path examples →</a></p>:null}
-    {!!extra.length && <details className="su su-extra" open={!!query.trim()}>
+    {band && !!candidates.length && <p className="shop-mesh-note">{candidates.length} project {candidates.length===1?"option has":"options have"} no verified price tier. <button type="button" onClick={()=>{change({priceBand:""});filterEvent("price","");}}>Include unpriced options and all tiers</button></p>}
+    {!!extra.length && <details className="su su-extra" open={!!query.trim()||!!task||!!requirement||!results.length}>
       <summary>{extra.length} {extra.length === 1 ? "model" : "models"} by project · Amazon US</summary>
       <Disclosure />
-      <div className="su-projects">{extra.slice(0, extraLimit).map(x => <article key={x.url}>
+      <div className="su-projects">{extra.slice(0, extraLimit).map(({x,c}) => <article key={x.url}>
         <span className="su-tag">{x.condition}</span>
         <BrandLink choice={x} position="finder" />
-        <a href={hrefFor(x, initialSite)}>{x.title} →</a>
+        <label className="shop-compare-check"><input type="checkbox" checked={selected.includes(c.id)} onChange={()=>toggle(c)} /> Compare</label>
+        <a onClick={()=>openModel(c,"card")} href={hrefFor(x, initialSite)}>{x.title} →</a>
       </article>)}</div>
       {extraLimit < extra.length && <button className="su-more" onClick={() => setExtraLimit(n => n + 12)}>Show more models ↓</button>}
     </details>}
@@ -122,7 +136,7 @@ export function ShoppingBrowser({ extras = [], choices, title = "Find the right 
         <p className="shop-table-hint">Swipe sideways to compare models. The row labels stay in view.</p>
         <div className="shop-table-wrap" tabIndex={0} aria-label="Model comparison, scroll horizontally if needed"><table><thead><tr><th scope="col">What matters</th>{compared.map(c=><th scope="col" key={c.id}><a href={c.href} onClick={()=>openModel(c,"comparison")}>{c.name}</a><button type="button" aria-label={`Remove ${c.name} from comparison`} onClick={()=>{change({selected:selected.filter(id=>id!==c.id)});setNotice("");trackShopping("shopping_compare_remove","comparison",c.id);}}>Remove</button></th>)}</tr></thead><tbody>
           {rows.map(row=><tr key={row.key}><th scope="row">{row.label}</th>{row.values.map((value,index)=><td key={compared[index].id}>{value}</td>)}</tr>)}
-          <tr><th scope="row">Details &amp; buying route</th>{compared.map(c=><td key={c.id}>{renderPurchaseAction?.(c.id,"catalog-comparison")}<a className="shop-text-link" href={c.href} onClick={()=>openModel(c,"comparison")}>{c.retailerLinkProvided?renderPurchaseAction?"View full guide →":"Model & buying options →":"Reference & alternatives →"}</a><details className="shop-fit-details"><summary>Full fit checks &amp; sources</summary><p>{c.purchaseCheck||c.caution}</p>{c.mesh?<p><a href={c.mesh.source} target="_blank" rel="noopener noreferrer">Port-map source</a> · checked {c.mesh.checkedAt}. This configuration’s documented ports; no throughput test.</p>:null}<p>{c.revisedAt?`Guide revised ${c.revisedAt}.`:"See the guide’s source dates."}</p></details></td>)}</tr>
+          <tr><th scope="row">Details &amp; buying route</th>{compared.map(c=><td key={c.id}>{projects.some(p=>p.c.id===c.id)?<><Disclosure/><BrandLink choice={projects.find(p=>p.c.id===c.id)!.x} position="finder"/></>:renderPurchaseAction?.(c.id,"catalog-comparison")}<a className="shop-text-link" href={c.href} onClick={()=>openModel(c,"comparison")}>{c.retailerLinkProvided?renderPurchaseAction?"View full guide →":"Model & buying options →":"Reference & alternatives →"}</a><details className="shop-fit-details"><summary>Buying checks</summary><p>{c.purchaseCheck||c.caution}</p>{c.mesh?<p><a href={c.mesh.source} target="_blank" rel="noopener noreferrer">Port-map source</a> · checked {c.mesh.checkedAt}. This configuration’s documented ports; no throughput test.</p>:null}<p>{c.revisedAt?`Guide revised ${c.revisedAt}.`:"See the guide’s source dates."}</p></details></td>)}</tr>
         </tbody></table></div>
       </>}
     </section>

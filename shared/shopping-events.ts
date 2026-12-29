@@ -1,5 +1,5 @@
-export const shoppingRelease = "shopping-20261205";
-export const decisionRelease = "decision-20261217";
+export const shoppingRelease = "shopping-20261229";
+export const decisionRelease = "decision-20261229";
 export const shoppingEventTypes = ["affiliate_click", "shopping_view", "shopping_filter", "shopping_compare_add", "shopping_compare_remove", "shopping_compare_clear", "shopping_model_open", "shopping_more", "decision_complete", "decision_save", "decision_view"] as const;
 export type ShoppingEventType = typeof shoppingEventTypes[number];
 export const eventRelease = (type:ShoppingEventType, position:string) =>

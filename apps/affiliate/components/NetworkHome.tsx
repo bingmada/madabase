@@ -1,3 +1,4 @@
+import { PartsShelf } from "@/components/PartsShelf";
 import { SetupEntry } from "../../shared/setups/Entry";
 import { FieldLab } from "../../shared/FieldLab";
 import { FieldNotes } from "@/components/FieldNotes";
@@ -50,7 +51,9 @@ export function NetworkCategory({site,slug,market}:{site:SiteConfig;slug:string;
   const topics=networkTopics.filter(topic=>topic.category===slug);
   const entries=networkCatalog().filter(item=>!item.hidden&&topics.some(topic=>topic.id===item.topic));
   return <main className="network-directory shell" lang="en"><JsonLd data={itemListSchema(site,names[slug],entries.map(item=>({name:item.title,path:item.path})))} /><nav className="network-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span>Topic library</span></nav><p className="eyebrow">Browse by the job</p><h1>{names[slug]}</h1><p className="network-dek">{intros[slug]}</p>{market?<NetworkRegionalScope market={market}/>:null}<nav className="network-topic-jump" aria-label="Topics in this library">{topics.map(topic=><a key={topic.id} href={`#${topic.id}`}>{topic.name} ↓</a>)}</nav>
+    {!market && <a className="task-jump" href="#by-task">Shop by task ↓</a>}
     {!market ? <ShoppingBrowser category={slug} choices={shoppingChoicesForSite("network", slug)} initialSite="network" title={`Compare ${names[slug].toLowerCase()}`} /> : null}
+    {!market && <PartsShelf site={site.key} category={slug}/>}
     {!market && <SetupEntry site={site.key} category={slug} />}
     {!market && <FieldNotes site={site.key} path={"/categories/"+slug} />}
     {topics.map(topic=><section id={topic.id} className="network-directory-topic" key={topic.id}><div className="network-section-title"><p className="eyebrow">{topic.question}</p><h2>{topic.name}</h2><p>{topic.intro}</p><Link className="network-text-link" href={networkEditionPath(topic.start,market)}>Start with the decision →</Link></div><div className="network-directory-list">{networkTopicEntries(topic.id).map(item=><article key={item.path}><p className="eyebrow">{item.kind}</p><h3><Link href={networkEditionPath(item.path,market)}>{item.title} →</Link></h3><p>{item.description}</p></article>)}</div></section>)}

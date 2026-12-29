@@ -15,8 +15,8 @@ export function findSetups(query: string, site?: string, category?: string) {
 
 export function extraModels(site?: string, category?: string) {
   const choices = findSetups("", site, category);
-  return [0, 1].flatMap(i => choices.map(({ site, id, title, options }) => {
-    const { name, url, condition, maker, asin } = options[i];
-    return { site, id, title, name, url, condition, maker, asin };
+  return [0, 1].flatMap(i => choices.map(({ site, id, title, category, check, skip, options }) => {
+    const { name, url, detail, condition, maker, asin } = options[i];
+    return { site, id, title, category, check, skip, name, url, detail, condition, maker, asin };
   }));
 }

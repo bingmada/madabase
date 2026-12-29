@@ -57,7 +57,7 @@ export function RoomShowcase({
                 </span>
               </a>
             ))}
-            <span className="sceneCaption">Illustration · + opens product</span>
+            <span className="sceneCaption">Illustration · + opens details</span>
           </div>
         </div>
         <div className="spotDetails">

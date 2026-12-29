@@ -1,3 +1,7 @@
+import fitSources from "../config/fit-sources.json";
+import fitEntries from "../config/fit-entries.json";
+import fitQuestions from "../config/fit-questions.json";
+const fitChanges=new Set(["home-ethernet-switch-guide","netgear-gs908e-review","hatch-rest-sound-machine",...Object.keys(fitSources),...Object.keys(fitEntries),...Object.keys(fitQuestions),"breast-milk-storage-bags-buying-guide","2-5g-vs-10g-switch-for-home-nas-guide","rfid-feeder-vs-microchip-feeder-guide","floodlight-security-cameras-buying-guide"]);
 import type { Guide } from "./types";
 import moves from "../config/guide-moves.json";
 import checks from "../config/practical-checks.json";
@@ -35,6 +39,7 @@ export function includedGuides(guide: Guide, siblings: readonly Guide[]) {
 
 // A new worked example revises the article, not the catalog or offer verification.
 export function articleRevision<T extends { site: string; slug: string; updatedAt?: string }>(kind: "reviews" | "best" | "guides", item: T): T {
+  if (fitChanges.has(item.slug) && !(Date.parse(item.updatedAt ?? "") > Date.UTC(2026,11,29,23,59,59))) return {...item,updatedAt:"December 29, 2026"};
   if (readerDecision(item.site, "/" + kind + "/" + item.slug)) {
     if (Date.parse(item.updatedAt ?? "") > Date.UTC(2026, 11, 27, 23, 59, 59)) return item;
     return { ...item, updatedAt: "December 27, 2026" };
