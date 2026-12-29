@@ -1,0 +1,80 @@
+{
+  "revision": "ea12331848faa33e84be337b4091968bf4a4d21d",
+  "branch": "codex/fit-20261229",
+  "localSource": "1f5be831072ea1c43d118b3f74a9bdc5570db1bf",
+  "priorRuntime": "7092336fcda4b438c1f060a537e73c71322a3c4b",
+  "activatedAt": "2026-12-29T11:37:39.347264+00:00",
+  "delivery": "Local build, Git upload, server pull, pinned digest check and activation.",
+  "remoteHeadVerified": true,
+  "serverHeadVerified": true,
+  "packageDigestsVerified": true,
+  "builds": {
+    "main": {
+      "buildId": "6BokbC18m5QwDmtFexmS6",
+      "sha256": "b57cb879dad5e985af85de7e1f04d64f5c6eb546725852e93c16eb9287eaece0",
+      "bytes": 32892072,
+      "distDir": ".next-release",
+      "archivePath": "apps/main/.release/main-runtime.tgz",
+      "archiveFiles": 5088,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    },
+    "affiliate": {
+      "buildId": "YWXN_IOl5MHelg0EqD2tp",
+      "sha256": "ed859b775e9ecd9a6be8341f546d96140c9829313597d03769ec1a6e684fc798",
+      "bytes": 65622053,
+      "distDir": ".next-release",
+      "archivePath": "apps/affiliate/.release/affiliate-runtime.tgz",
+      "archiveFiles": 6382,
+      "environmentFiles": 0,
+      "unsafeMembers": 0
+    }
+  },
+  "origin": {
+    "revision": "ea12331848faa33e84be337b4091968bf4a4d21d",
+    "status": "origin-verified",
+    "currentPointersVerified": true,
+    "active": [
+      "main",
+      "affiliate"
+    ],
+    "activation": "inactive",
+    "recoveryTimer": "inactive",
+    "activatedAt": "2026-12-29T11:37:39.347264+00:00",
+    "verification": {
+      "main": {
+        "buildId": "6BokbC18m5QwDmtFexmS6",
+        "criticalPages": 4,
+        "hostSitemaps": 1
+      },
+      "affiliate": {
+        "buildId": "YWXN_IOl5MHelg0EqD2tp",
+        "criticalPages": 35,
+        "hostSitemaps": 5
+      }
+    }
+  },
+  "public": {
+    "criticalPages": 39,
+    "sitemaps": 6,
+    "redirects": 96,
+    "failed": 0,
+    "matchingScriptsAndStyles": 129,
+    "qaShoppingApiChecks": 21,
+    "qaCommerceApiChecks": 60,
+    "housePins": 5,
+    "roomPins": 16,
+    "retailerLinksFollowed": false,
+    "commercePages": 1072,
+    "asins": 656,
+    "placements": 2824,
+    "matchedContentPages": 1072
+  },
+  "local": {
+    "checked": 1062,
+    "setupClicks": 400,
+    "productClicks": 1312,
+    "unexpectedSeoChanges": 0,
+    "changedCanonicalPages": 828
+  }
+}
